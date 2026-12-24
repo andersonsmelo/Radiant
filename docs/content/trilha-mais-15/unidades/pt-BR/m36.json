@@ -1,0 +1,2049 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m36",
+    "code": "M36",
+    "title": "Do relato à melhoria",
+    "summary": "Acompanhe uma troca interceptada até a avaliação de uma mudança no serviço."
+  },
+  "sources": [
+    {
+      "id": "report",
+      "title": "Patient safety incident reporting and learning systems",
+      "publisher": "WHO",
+      "url": "https://tdr.who.int/home/our-work/global-engagement/9789240010338",
+      "accessedAt": "2026-12-24",
+      "use": "factual-reference",
+      "licenseNote": "Consulta factual com exemplos autorais."
+    },
+    {
+      "id": "learn",
+      "title": "Patient safety curriculum guide, topics 3, 5–7",
+      "publisher": "WHO",
+      "url": "https://www.who.int/publications/i/item/9789241501958",
+      "accessedAt": "2026-12-24",
+      "use": "factual-reference",
+      "licenseNote": "Consulta factual com exemplos autorais."
+    },
+    {
+      "id": "protection",
+      "title": "Radiation Protection and Safety in Medical Uses of Ionizing Radiation",
+      "publisher": "IAEA",
+      "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/PUB1775_web.pdf",
+      "accessedAt": "2026-12-23",
+      "use": "factual-reference",
+      "licenseNote": "Consulta factual com exemplos autorais."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m36-01",
+      "code": "M36.01",
+      "title": "Uma troca interceptada",
+      "objective": "Hoje você vai conseguir localizar a barreira que interrompeu uma troca.",
+      "competency": "Localizar a barreira que interrompeu uma troca.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Triagem",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Abri a ficha vizinha e parei ao conferir a data."
+          },
+          {
+            "speaker": "lia",
+            "text": "Vamos marcar onde o percurso mudou."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Uma troca interceptada",
+        "body": "Na triagem, uma ficha pode seguir pela fila sem pertencer à pessoa chamada. A conferência que detém a troca antes de atingir a pessoa permite estudar um quase incidente.",
+        "keyPoints": [
+          "Comparar datas revelou a troca a tempo.",
+          "Escolher a linha vizinha muda de quem é a ficha."
+        ],
+        "visual": "conferencia-de-identidade"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Procure o instante em que a diferença apareceu.",
+          "prompt": "Na recepção, o pedido ficou retido ao comparar datas. Que barreira funcionou?",
+          "options": [
+            {
+              "label": "A conferência",
+              "correct": true,
+              "feedback": "Comparar datas revelou a troca a tempo."
+            },
+            {
+              "label": "A seleção da ficha",
+              "correct": false,
+              "feedback": "O clique inicial abriu o registro vizinho."
+            },
+            {
+              "label": "A disposição da fila",
+              "correct": false,
+              "feedback": "A lista cria uma condição para confusão."
+            },
+            {
+              "label": "O relato",
+              "correct": false,
+              "feedback": "O registro posterior permite rever o episódio."
+            }
+          ],
+          "sourceIds": [
+            "report",
+            "learn"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "explainer",
+          "role": "practice",
+          "help": "Observe a forma do encaixe.",
+          "sourceIds": [
+            "report",
+            "learn"
+          ],
+          "prompt": "Na maquete, onde a peça perde passagem?",
+          "diagramId": "barreira-na-triagem",
+          "steps": [
+            {
+              "caption": "Duas peças seguem para a mesma caixa.",
+              "description": "Uma esfera azul e um cubo âmbar avançam numa esteira até um arco circular."
+            },
+            {
+              "caption": "A esfera atravessa o arco.",
+              "description": "A esfera passa rente à borda e cai na caixa à direita."
+            },
+            {
+              "caption": "Os cantos do cubo ficam retidos.",
+              "description": "O cubo para diante do aro enquanto a esfera permanece na caixa."
+            }
+          ],
+          "question": "Em outra esteira, o que impediria uma peça incompatível de chegar à caixa?",
+          "options": [
+            {
+              "label": "Contar peças",
+              "correct": false,
+              "feedback": "Contar mede volume sem testar o encaixe."
+            },
+            {
+              "label": "Testar o encaixe",
+              "correct": true,
+              "feedback": "O teste separa as formas antes da entrega."
+            },
+            {
+              "label": "Fotografar a chegada",
+              "correct": false,
+              "feedback": "A foto documenta uma entrega já feita."
+            },
+            {
+              "label": "Aumentar a distância",
+              "correct": false,
+              "feedback": "Mais espaço retarda qualquer peça."
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "conversation",
+          "role": "practice",
+          "help": "Localize a pessoa no percurso.",
+          "sourceIds": [
+            "report",
+            "learn"
+          ],
+          "prompt": "Como Duda pode contar a troca no plantão?",
+          "feedbackCorrect": "A pausa antecedeu o contato com o paciente.",
+          "feedbackIncorrect": "Ausência de dano também ocorre quando o evento alcança a pessoa.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "Ninguém recebeu o pedido. Omito?",
+              "options": [
+                {
+                  "label": "Apague o episódio.",
+                  "correct": false,
+                  "reply": "Perdemos o exemplo."
+                },
+                {
+                  "label": "Conte a pausa.",
+                  "correct": true,
+                  "reply": "Vou citar as datas."
+                }
+              ]
+            },
+            {
+              "line": "Onde termino a história?",
+              "options": [
+                {
+                  "label": "Na retenção.",
+                  "correct": true,
+                  "reply": "Ali a fila parou."
+                },
+                {
+                  "label": "Na entrega presumida.",
+                  "correct": false,
+                  "reply": "Não houve entrega."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "matching",
+          "role": "practice",
+          "help": "Separe a tela da ação do cursor.",
+          "sourceIds": [
+            "report",
+            "learn"
+          ],
+          "prompt": "Que função teve cada parte do episódio da ficha?",
+          "feedbackCorrect": "Você distinguiu condição, ação, defesa e memória.",
+          "feedbackIncorrect": "A lista aproxima nomes antes de alguém escolher.",
+          "pairs": [
+            {
+              "left": "A seleção da ficha",
+              "right": "introduz a troca"
+            },
+            {
+              "left": "O relato",
+              "right": "preserva a sequência"
+            },
+            {
+              "left": "A conferência",
+              "right": "detecta a divergência"
+            },
+            {
+              "left": "A disposição da fila",
+              "right": "aproxima nomes parecidos"
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "ordering",
+          "role": "transfer",
+          "help": "Comece pela posição dos nomes.",
+          "sourceIds": [
+            "report",
+            "learn"
+          ],
+          "prompt": "Como reconstituir a troca desde a montagem da fila até a reunião?",
+          "feedbackCorrect": "O registro veio após a detecção da diferença.",
+          "feedbackIncorrect": "O segundo nome já estava ali quando o cursor passou.",
+          "items": [
+            "Listar nomes semelhantes juntos",
+            "Abrir a ficha vizinha",
+            "Perceber datas distintas",
+            "Documentar a interrupção"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Triagem",
+        "body": "Se amanhã a lista mudar, procure de novo a ação que detém o engano antes da entrega."
+      },
+      "checkpoint": [
+        {
+          "prompt": "Na fila com dois nomes semelhantes, que ação abriu o prontuário de outra pessoa?",
+          "options": [
+            {
+              "label": "A disposição da fila",
+              "correct": false,
+              "feedback": "Nomes próximos favorecem a troca antes do clique."
+            },
+            {
+              "label": "O relato",
+              "correct": false,
+              "feedback": "O relato só aparece depois da pausa."
+            },
+            {
+              "label": "A conferência",
+              "correct": false,
+              "feedback": "A comparação interrompe a troca já iniciada."
+            },
+            {
+              "label": "A seleção da ficha",
+              "correct": true,
+              "feedback": "Escolher a linha vizinha muda de quem é a ficha."
+            }
+          ],
+          "sourceIds": [
+            "report",
+            "learn"
+          ]
+        },
+        {
+          "prompt": "Que detalhe da tela favoreceu um clique na linha vizinha?",
+          "options": [
+            {
+              "label": "Duas datas de nascimento diferem.",
+              "correct": false,
+              "feedback": "A conferência detecta a divergência."
+            },
+            {
+              "label": "O cursor abre a linha de baixo.",
+              "correct": false,
+              "feedback": "A seleção da ficha introduz a troca."
+            },
+            {
+              "label": "Dois nomes quase iguais ficam juntos.",
+              "correct": true,
+              "feedback": "A disposição da fila aproxima nomes parecidos."
+            },
+            {
+              "label": "Lia documenta a pausa e seu motivo.",
+              "correct": false,
+              "feedback": "O relato preserva a sequência."
+            }
+          ],
+          "sourceIds": [
+            "report",
+            "learn"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Na triagem, uma ficha pode seguir pela fila sem pertencer à pessoa chamada.",
+          "item": {
+            "prompt": "Depois da pausa, que ação deixa uma pista para a reunião?",
+            "options": [
+              {
+                "label": "Duas datas de nascimento diferem.",
+                "correct": false,
+                "feedback": "A conferência detecta a divergência."
+              },
+              {
+                "label": "O cursor abre a linha de baixo.",
+                "correct": false,
+                "feedback": "A seleção da ficha introduz a troca."
+              },
+              {
+                "label": "Dois nomes quase iguais ficam juntos.",
+                "correct": false,
+                "feedback": "A disposição da fila aproxima nomes parecidos."
+              },
+              {
+                "label": "Lia documenta a pausa e seu motivo.",
+                "correct": true,
+                "feedback": "O relato preserva a sequência."
+              }
+            ],
+            "sourceIds": [
+              "report",
+              "learn"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Na coleta, que papel tem a conferência entre etiqueta e pedido?",
+            "options": [
+              {
+                "label": "introduz a troca",
+                "correct": false,
+                "feedback": "O cursor abre a linha de baixo."
+              },
+              {
+                "label": "aproxima nomes parecidos",
+                "correct": false,
+                "feedback": "Dois nomes quase iguais ficam juntos."
+              },
+              {
+                "label": "preserva a sequência",
+                "correct": false,
+                "feedback": "Lia documenta a pausa e seu motivo."
+              },
+              {
+                "label": "detecta a divergência",
+                "correct": true,
+                "feedback": "Duas datas de nascimento diferem."
+              }
+            ],
+            "sourceIds": [
+              "report",
+              "learn"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m36-02",
+      "code": "M36.02",
+      "title": "O que sabemos?",
+      "objective": "Hoje você vai conseguir separar observações de hipóteses no relato.",
+      "competency": "Separar observações de hipóteses no relato.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Revisão da tela",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Li o aviso duas vezes. Será cansaço?"
+          },
+          {
+            "speaker": "lia",
+            "text": "O que outra pessoa consegue conferir?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "O que sabemos?",
+        "body": "A gravação mostra dois avisos, mas o motivo da demora continua em aberto. Marque a hipótese como provisória e procure a evidência que permitiria testá-la.",
+        "keyPoints": [
+          "A imagem preserva a mensagem visível.",
+          "A fadiga é uma explicação que ainda pede evidência."
+        ],
+        "visual": "fluxo-de-pesquisa"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Procure a cor na tela.",
+          "prompt": "Que evidência visual do aviso Lia pode anexar?",
+          "options": [
+            {
+              "label": "A lacuna",
+              "correct": false,
+              "feedback": "Sem áudio, a conversa fica incerta."
+            },
+            {
+              "label": "A captura",
+              "correct": true,
+              "feedback": "A imagem preserva a mensagem visível."
+            },
+            {
+              "label": "A suspeita",
+              "correct": false,
+              "feedback": "A fadiga ainda precisa ser investigada."
+            },
+            {
+              "label": "O registro de acesso",
+              "correct": false,
+              "feedback": "A trilha digital permite datar o acesso."
+            }
+          ],
+          "sourceIds": [
+            "report",
+            "learn"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "conversation",
+          "role": "practice",
+          "help": "Pense no alcance do microfone.",
+          "sourceIds": [
+            "report",
+            "learn"
+          ],
+          "prompt": "Como Duda deve descrever a sala barulhenta?",
+          "feedbackCorrect": "O áudio sustenta a presença de ruído.",
+          "feedbackIncorrect": "Ouvir vozes não prova perda de atenção.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "Ouço risos. Escrevo o quê?",
+              "options": [
+                {
+                  "label": "Houve risos.",
+                  "correct": true,
+                  "reply": "Achei o trecho."
+                },
+                {
+                  "label": "A equipe se distraiu.",
+                  "correct": false,
+                  "reply": "Não vejo os olhos."
+                }
+              ]
+            },
+            {
+              "line": "E a distração?",
+              "options": [
+                {
+                  "label": "Causa comprovada.",
+                  "correct": false,
+                  "reply": "Falta ouvir a equipe."
+                },
+                {
+                  "label": "A investigar.",
+                  "correct": true,
+                  "reply": "Vou perguntar."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "categorize",
+          "role": "practice",
+          "help": "Há algo que você possa reproduzir?",
+          "sourceIds": [
+            "report",
+            "learn"
+          ],
+          "prompt": "Que cartões da reunião trazem evidência direta e quais deixam dúvidas?",
+          "feedbackCorrect": "A imagem e a entrada são verificáveis.",
+          "feedbackIncorrect": "A lacuna aponta para algo ainda ausente.",
+          "categories": [
+            "Evidência direta",
+            "Questão aberta"
+          ],
+          "items": [
+            {
+              "label": "A captura",
+              "category": "Evidência direta"
+            },
+            {
+              "label": "A suspeita",
+              "category": "Questão aberta"
+            },
+            {
+              "label": "O registro de acesso",
+              "category": "Evidência direta"
+            },
+            {
+              "label": "A lacuna",
+              "category": "Questão aberta"
+            }
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "matching",
+          "role": "practice",
+          "help": "Ligue o acesso ao início da sessão.",
+          "sourceIds": [
+            "report",
+            "learn"
+          ],
+          "prompt": "O que cada anexo ou comentário acrescenta à ata?",
+          "feedbackCorrect": "A ata separa o visível do inferido.",
+          "feedbackIncorrect": "Uma suspeita tenta explicar o que a captura mostra.",
+          "pairs": [
+            {
+              "left": "A lacuna",
+              "right": "limita a análise"
+            },
+            {
+              "left": "O registro de acesso",
+              "right": "documenta a entrada"
+            },
+            {
+              "left": "A suspeita",
+              "right": "sugere uma causa"
+            },
+            {
+              "left": "A captura",
+              "right": "mostra o aviso"
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "cloze",
+          "role": "transfer",
+          "help": "Busque uma expressão de dúvida.",
+          "sourceIds": [
+            "report",
+            "learn"
+          ],
+          "prompt": "Como completar a nota sobre o sono sem afirmar demais?",
+          "feedbackCorrect": "A ressalva preserva a incerteza sobre o sono.",
+          "feedbackIncorrect": "A demora admite várias explicações.",
+          "text": "A sonolência é {{1}} para a demora.",
+          "answers": [
+            "uma hipótese"
+          ],
+          "distractors": [
+            "a única explicação",
+            "um motivo confirmado"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Revisão da tela",
+        "body": "Ao escrever a ata, use uma frase para a observação e outra para a dúvida que a equipe vai investigar."
+      },
+      "checkpoint": [
+        {
+          "prompt": "Em que categoria entra a ideia de que houve fadiga?",
+          "options": [
+            {
+              "label": "A suspeita",
+              "correct": true,
+              "feedback": "A fadiga é uma explicação que ainda pede evidência."
+            },
+            {
+              "label": "O registro de acesso",
+              "correct": false,
+              "feedback": "O horário de entrada não mede a atenção da equipe."
+            },
+            {
+              "label": "A lacuna",
+              "correct": false,
+              "feedback": "A lacuna é o dado ausente, enquanto a fadiga é uma interpretação."
+            },
+            {
+              "label": "A captura",
+              "correct": false,
+              "feedback": "A captura registra o aviso sem medir cansaço."
+            }
+          ],
+          "sourceIds": [
+            "report",
+            "learn"
+          ]
+        },
+        {
+          "prompt": "Qual trecho do diário indica quando alguém entrou no sistema?",
+          "options": [
+            {
+              "label": "Falta a fala anterior ao aviso.",
+              "correct": false,
+              "feedback": "A lacuna limita a análise."
+            },
+            {
+              "label": "A tela exibe um alerta amarelo.",
+              "correct": false,
+              "feedback": "A captura mostra o aviso."
+            },
+            {
+              "label": "Talvez o ruído tenha distraído a equipe.",
+              "correct": false,
+              "feedback": "A suspeita sugere uma causa."
+            },
+            {
+              "label": "A sessão começou às oito.",
+              "correct": true,
+              "feedback": "O registro de acesso documenta a entrada."
+            }
+          ],
+          "sourceIds": [
+            "report",
+            "learn"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "A gravação mostra dois avisos, mas o motivo da demora continua em aberto.",
+          "item": {
+            "prompt": "Com o microfone desligado, o que ficou sem registro?",
+            "options": [
+              {
+                "label": "Falta a fala anterior ao aviso.",
+                "correct": true,
+                "feedback": "A lacuna limita a análise."
+              },
+              {
+                "label": "A tela exibe um alerta amarelo.",
+                "correct": false,
+                "feedback": "A captura mostra o aviso."
+              },
+              {
+                "label": "Talvez o ruído tenha distraído a equipe.",
+                "correct": false,
+                "feedback": "A suspeita sugere uma causa."
+              },
+              {
+                "label": "A sessão começou às oito.",
+                "correct": false,
+                "feedback": "O registro de acesso documenta a entrada."
+              }
+            ],
+            "sourceIds": [
+              "report",
+              "learn"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "No painel congelado, que informação a captura preserva?",
+            "options": [
+              {
+                "label": "mostra o aviso",
+                "correct": true,
+                "feedback": "A tela exibe um alerta amarelo."
+              },
+              {
+                "label": "sugere uma causa",
+                "correct": false,
+                "feedback": "Talvez o ruído tenha distraído a equipe."
+              },
+              {
+                "label": "documenta a entrada",
+                "correct": false,
+                "feedback": "A sessão começou às oito."
+              },
+              {
+                "label": "limita a análise",
+                "correct": false,
+                "feedback": "Falta a fala anterior ao aviso."
+              }
+            ],
+            "sourceIds": [
+              "report",
+              "learn"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m36-03",
+      "code": "M36.03",
+      "title": "Antes e depois do alerta",
+      "objective": "Hoje você vai conseguir reconstruir uma sequência com um intervalo sem dados.",
+      "competency": "Reconstruir uma sequência com um intervalo sem dados.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Relógio da sala",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "A câmera parou às nove."
+          },
+          {
+            "speaker": "lia",
+            "text": "Vamos usar os horários do painel."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Antes e depois do alerta",
+        "body": "Antes de combinar duas fontes, confira se usam a mesma referência de tempo. Se a gravação tem uma pausa, delimite o trecho sem atribuir ações a quem estava na sala.",
+        "keyPoints": [
+          "Horários comparáveis permitem ordenar fatos.",
+          "A última imagem válida dá o limite inicial da perda."
+        ],
+        "visual": "cadeia-de-custodia"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Confira a referência dos dois relógios.",
+          "prompt": "O que permite comparar os horários da câmera e do painel?",
+          "options": [
+            {
+              "label": "A retomada do vídeo",
+              "correct": false,
+              "feedback": "A volta da imagem encerra a incerteza visual."
+            },
+            {
+              "label": "O aviso sonoro",
+              "correct": false,
+              "feedback": "O som situa o alerta mesmo sem vídeo."
+            },
+            {
+              "label": "O relógio comum",
+              "correct": true,
+              "feedback": "Horários comparáveis permitem ordenar fatos."
+            },
+            {
+              "label": "O último quadro",
+              "correct": false,
+              "feedback": "A última imagem delimita o início da perda."
+            }
+          ],
+          "sourceIds": [
+            "report",
+            "learn"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "cloze",
+          "role": "practice",
+          "help": "O áudio não mostra as mãos.",
+          "sourceIds": [
+            "report",
+            "learn"
+          ],
+          "prompt": "Como registrar o trecho perdido durante o apito?",
+          "feedbackCorrect": "O intervalo fica marcado para investigação.",
+          "feedbackIncorrect": "Um apito não informa quem tocou no painel.",
+          "text": "Durante o apito, o gesto ficou {{1}}.",
+          "answers": [
+            "sem imagem"
+          ],
+          "distractors": [
+            "confirmado no vídeo",
+            "descrito em detalhe"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "help": "O apito veio no silêncio visual.",
+          "sourceIds": [
+            "report",
+            "learn"
+          ],
+          "prompt": "Como ordenar as notas de uma câmera que falhou durante o alarme?",
+          "feedbackCorrect": "O som caiu entre a perda e o retorno da imagem.",
+          "feedbackIncorrect": "A revisão só começa com a gravação recuperada.",
+          "items": [
+            "Congelamento",
+            "Apito sem imagem",
+            "Volta da imagem",
+            "Revisão do vídeo recuperado"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "conversation",
+          "role": "practice",
+          "help": "Meça a diferença antes de ordenar.",
+          "sourceIds": [
+            "report",
+            "learn"
+          ],
+          "prompt": "Duda viu um relógio adiantado. Como conciliar os registros?",
+          "feedbackCorrect": "Preservar a hora original permite conferir o ajuste.",
+          "feedbackIncorrect": "Apagar a leitura antiga impede refazer a conta.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "Apago a hora antiga?",
+              "options": [
+                {
+                  "label": "Substitua pelo ajuste.",
+                  "correct": false,
+                  "reply": "Perdi o valor inicial."
+                },
+                {
+                  "label": "Guarde as duas.",
+                  "correct": true,
+                  "reply": "Abri outra coluna."
+                }
+              ]
+            },
+            {
+              "line": "Faltou um minuto. Preencho?",
+              "options": [
+                {
+                  "label": "Marque a falta.",
+                  "correct": true,
+                  "reply": "Deixei a faixa vazia."
+                },
+                {
+                  "label": "Repita a cena anterior.",
+                  "correct": false,
+                  "reply": "Parece uma repetição."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "matching",
+          "role": "transfer",
+          "help": "Identifique os limites do vazio visual.",
+          "sourceIds": [
+            "report",
+            "learn"
+          ],
+          "prompt": "Que papel tem cada marco na linha do tempo do alarme?",
+          "feedbackCorrect": "As bordas do intervalo têm funções opostas.",
+          "feedbackIncorrect": "Um som dentro do intervalo não restaura o vídeo.",
+          "pairs": [
+            {
+              "left": "A retomada do vídeo",
+              "right": "fecha o intervalo"
+            },
+            {
+              "left": "O último quadro",
+              "right": "abre a lacuna"
+            },
+            {
+              "left": "O relógio comum",
+              "right": "alinha as fontes"
+            },
+            {
+              "left": "O aviso sonoro",
+              "right": "marca um evento"
+            }
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Relógio da sala",
+        "body": "Use os dois limites da falha para mostrar onde o registro visual deixa de sustentar a narrativa."
+      },
+      "checkpoint": [
+        {
+          "prompt": "Que marco inicia o trecho perdido quando a tela congela?",
+          "options": [
+            {
+              "label": "O relógio comum",
+              "correct": false,
+              "feedback": "O relógio situa o quadro, mas segue funcionando na falha."
+            },
+            {
+              "label": "O último quadro",
+              "correct": true,
+              "feedback": "A última imagem válida dá o limite inicial da perda."
+            },
+            {
+              "label": "A retomada do vídeo",
+              "correct": false,
+              "feedback": "A imagem recuperada marca a outra ponta da lacuna."
+            },
+            {
+              "label": "O aviso sonoro",
+              "correct": false,
+              "feedback": "O aviso soou quando a imagem já estava congelada."
+            }
+          ],
+          "sourceIds": [
+            "report",
+            "learn"
+          ]
+        },
+        {
+          "prompt": "Qual anotação permite fechar a lacuna visual?",
+          "options": [
+            {
+              "label": "A câmera volta a mostrar a mesa.",
+              "correct": true,
+              "feedback": "A retomada do vídeo fecha o intervalo."
+            },
+            {
+              "label": "O áudio registra um apito breve.",
+              "correct": false,
+              "feedback": "O aviso sonoro marca um evento."
+            },
+            {
+              "label": "As câmeras usam a hora do painel.",
+              "correct": false,
+              "feedback": "O relógio comum alinha as fontes."
+            },
+            {
+              "label": "O vídeo congela às nove horas.",
+              "correct": false,
+              "feedback": "O último quadro abre a lacuna."
+            }
+          ],
+          "sourceIds": [
+            "report",
+            "learn"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Antes de combinar duas fontes, confira se usam a mesma referência de tempo.",
+          "item": {
+            "prompt": "Que evidência localiza o alerta durante a falha da câmera?",
+            "options": [
+              {
+                "label": "A câmera volta a mostrar a mesa.",
+                "correct": false,
+                "feedback": "A retomada do vídeo fecha o intervalo."
+              },
+              {
+                "label": "O áudio registra um apito breve.",
+                "correct": true,
+                "feedback": "O aviso sonoro marca um evento."
+              },
+              {
+                "label": "As câmeras usam a hora do painel.",
+                "correct": false,
+                "feedback": "O relógio comum alinha as fontes."
+              },
+              {
+                "label": "O vídeo congela às nove horas.",
+                "correct": false,
+                "feedback": "O último quadro abre a lacuna."
+              }
+            ],
+            "sourceIds": [
+              "report",
+              "learn"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Na revisão de dois vídeos, que função tem o relógio comum?",
+            "options": [
+              {
+                "label": "marca um evento",
+                "correct": false,
+                "feedback": "O áudio registra um apito breve."
+              },
+              {
+                "label": "alinha as fontes",
+                "correct": true,
+                "feedback": "As câmeras usam a hora do painel."
+              },
+              {
+                "label": "abre a lacuna",
+                "correct": false,
+                "feedback": "O vídeo congela às nove horas."
+              },
+              {
+                "label": "fecha o intervalo",
+                "correct": false,
+                "feedback": "A câmera volta a mostrar a mesa."
+              }
+            ],
+            "sourceIds": [
+              "report",
+              "learn"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m36-04",
+      "code": "M36.04",
+      "title": "Além do último gesto",
+      "objective": "Hoje você vai conseguir relacionar ambiente, tarefa e equipamento na investigação.",
+      "competency": "Relacionar ambiente, tarefa e equipamento na investigação.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de treino",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "A porta ficou aberta outra vez."
+          },
+          {
+            "speaker": "lia",
+            "text": "Da bancada dá para ver o corredor?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Além do último gesto",
+        "body": "Uma passagem fora do campo de visão pode tornar a conferência difícil mesmo para uma equipe experiente. Observe a tarefa no local e teste como o ambiente e os controles afetam cada etapa.",
+        "keyPoints": [
+          "A posição da bancada cria um ponto cego.",
+          "Atender e vigiar ao mesmo tempo divide a atenção."
+        ],
+        "visual": "sala-com-riscos"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Trace a linha de visão até a saída.",
+          "prompt": "Que fator investigar quando uma coluna esconde a porta?",
+          "options": [
+            {
+              "label": "A tarefa",
+              "correct": false,
+              "feedback": "Dois pedidos simultâneos disputam atenção."
+            },
+            {
+              "label": "A interface",
+              "correct": false,
+              "feedback": "Botões vizinhos facilitam um toque impreciso."
+            },
+            {
+              "label": "O acordo da equipe",
+              "correct": false,
+              "feedback": "Combinar papéis reduz dúvidas sobre a checagem."
+            },
+            {
+              "label": "O ambiente",
+              "correct": true,
+              "feedback": "A posição da bancada cria um ponto cego."
+            }
+          ],
+          "sourceIds": [
+            "report",
+            "learn"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "conversation",
+          "role": "practice",
+          "help": "Experimente a vista da bancada.",
+          "sourceIds": [
+            "report",
+            "learn"
+          ],
+          "prompt": "Duda atribui a porta aberta à pressa. Como investigar?",
+          "feedbackCorrect": "Reproduzir a posição testa a hipótese visual.",
+          "feedbackIncorrect": "Um palpite sobre pressa deixa o ponto cego intacto.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "De onde observo?",
+              "options": [
+                {
+                  "label": "Da bancada.",
+                  "correct": true,
+                  "reply": "A coluna cobre a maçaneta."
+                },
+                {
+                  "label": "Do meio do corredor.",
+                  "correct": false,
+                  "reply": "Daqui vejo tudo."
+                }
+              ]
+            },
+            {
+              "line": "E se mudarmos a cadeira?",
+              "options": [
+                {
+                  "label": "Encerre a investigação.",
+                  "correct": false,
+                  "reply": "Falta repetir a tarefa."
+                },
+                {
+                  "label": "Teste a vista.",
+                  "correct": true,
+                  "reply": "Agora vejo a porta."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "cloze",
+          "role": "practice",
+          "help": "Conte as demandas simultâneas.",
+          "sourceIds": [
+            "report",
+            "learn"
+          ],
+          "prompt": "Que fator completa a nota sobre o telefone?",
+          "feedbackCorrect": "A chamada coincidiu com a vigilância.",
+          "feedbackIncorrect": "A coincidência mostra concorrência entre tarefas.",
+          "text": "A ligação durante a ronda criou {{1}}.",
+          "answers": [
+            "atenção dividida"
+          ],
+          "distractors": [
+            "uma falha mecânica",
+            "uma barreira física"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "risk-hunt",
+          "role": "practice",
+          "help": "Siga a luz e procure passagens e pessoas desprotegidas.",
+          "sourceIds": [
+            "report",
+            "learn",
+            "protection"
+          ],
+          "prompt": "O alvo é pequeno e o acompanhante pode sair. Que riscos na sala exigem rever o preparo antes da exposição?",
+          "feedbackCorrect": "O preparo inclui acesso, campo e posição das pessoas.",
+          "feedbackIncorrect": "O biombo protege quem está atrás dele, mas deixe a mesa livre de presença desnecessária.",
+          "diagramId": "sala-com-riscos",
+          "regions": [
+            {
+              "label": "Porta aberta",
+              "x": 0.02,
+              "y": 0.08,
+              "width": 0.15,
+              "height": 0.82,
+              "risk": true,
+              "feedback": "A abertura compromete a barreira para o corredor."
+            },
+            {
+              "label": "Pessoa atrás do biombo",
+              "x": 0.7,
+              "y": 0.43,
+              "width": 0.17,
+              "height": 0.47,
+              "risk": false,
+              "feedback": "O operador já está atrás da proteção."
+            },
+            {
+              "label": "Campo de luz",
+              "x": 0.18,
+              "y": 0.26,
+              "width": 0.33,
+              "height": 0.4,
+              "risk": true,
+              "feedback": "O campo ultrapassa o alvo pequeno."
+            },
+            {
+              "label": "Acompanhante",
+              "x": 0.56,
+              "y": 0.45,
+              "width": 0.1,
+              "height": 0.45,
+              "risk": true,
+              "feedback": "A pessoa junto à mesa pode aguardar fora."
+            },
+            {
+              "label": "Avental guardado",
+              "x": 0.85,
+              "y": 0.17,
+              "width": 0.11,
+              "height": 0.24,
+              "risk": false,
+              "feedback": "O avental guardado não indica alguém exposto."
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "matching",
+          "role": "transfer",
+          "help": "Separe posição física de divisão de trabalho.",
+          "sourceIds": [
+            "report",
+            "learn"
+          ],
+          "prompt": "Como ligar cada fator ao efeito visto na simulação da porta?",
+          "feedbackCorrect": "Você localizou quatro pontos para intervir.",
+          "feedbackIncorrect": "A distribuição de papéis depende de uma decisão em grupo.",
+          "pairs": [
+            {
+              "left": "A interface",
+              "right": "aproxima controles"
+            },
+            {
+              "left": "O ambiente",
+              "right": "limita a visibilidade"
+            },
+            {
+              "left": "O acordo da equipe",
+              "right": "distribui funções"
+            },
+            {
+              "left": "A tarefa",
+              "right": "exige atenção dividida"
+            }
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Sala de treino",
+        "body": "Teste uma mudança de cada vez para descobrir se melhora a visão da porta ou reduz a disputa por atenção."
+      },
+      "checkpoint": [
+        {
+          "prompt": "Atender enquanto se vigia a entrada cria que fonte de carga?",
+          "options": [
+            {
+              "label": "O acordo da equipe",
+              "correct": false,
+              "feedback": "Dividir papéis pode aliviar a carga já existente."
+            },
+            {
+              "label": "O ambiente",
+              "correct": false,
+              "feedback": "A bancada prejudica a visão mesmo sem telefonema."
+            },
+            {
+              "label": "A tarefa",
+              "correct": true,
+              "feedback": "Atender e vigiar ao mesmo tempo divide a atenção."
+            },
+            {
+              "label": "A interface",
+              "correct": false,
+              "feedback": "O desenho dos botões interfere na escolha de comandos."
+            }
+          ],
+          "sourceIds": [
+            "report",
+            "learn"
+          ]
+        },
+        {
+          "prompt": "Qual achado aponta para o desenho dos comandos do painel?",
+          "options": [
+            {
+              "label": "É preciso atender e vigiar a porta.",
+              "correct": false,
+              "feedback": "A tarefa exige atenção dividida."
+            },
+            {
+              "label": "Duas teclas iguais ficam lado a lado.",
+              "correct": true,
+              "feedback": "A interface aproxima controles."
+            },
+            {
+              "label": "Caio assume a porta e Lia atende.",
+              "correct": false,
+              "feedback": "O acordo da equipe distribui funções."
+            },
+            {
+              "label": "A estante esconde a entrada.",
+              "correct": false,
+              "feedback": "O ambiente limita a visibilidade."
+            }
+          ],
+          "sourceIds": [
+            "report",
+            "learn"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Uma passagem fora do campo de visão pode tornar a conferência difícil mesmo para uma equipe experiente.",
+          "item": {
+            "prompt": "Que mudança deixa explícito quem observa a entrada?",
+            "options": [
+              {
+                "label": "É preciso atender e vigiar a porta.",
+                "correct": false,
+                "feedback": "A tarefa exige atenção dividida."
+              },
+              {
+                "label": "Duas teclas iguais ficam lado a lado.",
+                "correct": false,
+                "feedback": "A interface aproxima controles."
+              },
+              {
+                "label": "Caio assume a porta e Lia atende.",
+                "correct": true,
+                "feedback": "O acordo da equipe distribui funções."
+              },
+              {
+                "label": "A estante esconde a entrada.",
+                "correct": false,
+                "feedback": "O ambiente limita a visibilidade."
+              }
+            ],
+            "sourceIds": [
+              "report",
+              "learn"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Quando a divisória cobre a janela, como o ambiente afeta o trabalho?",
+            "options": [
+              {
+                "label": "aproxima controles",
+                "correct": false,
+                "feedback": "Duas teclas iguais ficam lado a lado."
+              },
+              {
+                "label": "distribui funções",
+                "correct": false,
+                "feedback": "Caio assume a porta e Lia atende."
+              },
+              {
+                "label": "limita a visibilidade",
+                "correct": true,
+                "feedback": "A estante esconde a entrada."
+              },
+              {
+                "label": "exige atenção dividida",
+                "correct": false,
+                "feedback": "É preciso atender e vigiar a porta."
+              }
+            ],
+            "sourceIds": [
+              "report",
+              "learn"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m36-05",
+      "code": "M36.05",
+      "title": "Uma mudança testável",
+      "objective": "Hoje você vai conseguir escolher uma barreira e medir sua aplicação.",
+      "competency": "Escolher uma barreira e medir sua aplicação.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Reunião de melhoria",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Colamos uma seta. Funcionou?"
+          },
+          {
+            "speaker": "lia",
+            "text": "O que mudou na conferência?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Uma mudança testável",
+        "body": "Uma equipe testa uma pausa antes de enviar pedidos e conta quantas vezes ela ocorre entre os envios elegíveis. Compare períodos com os mesmos critérios e acompanhe também o tempo de espera.",
+        "keyPoints": [
+          "Parar cria tempo para comparar os dados.",
+          "A base reúne todos os envios em que se esperava pausar."
+        ],
+        "visual": "ciclo-de-testes"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Pense no instante anterior ao clique.",
+          "prompt": "Que barreira dá à equipe tempo para revisar a data antes do envio?",
+          "options": [
+            {
+              "label": "A pausa",
+              "correct": true,
+              "feedback": "Parar cria tempo para comparar os dados."
+            },
+            {
+              "label": "O denominador",
+              "correct": false,
+              "feedback": "Todos os envios previstos entram na base."
+            },
+            {
+              "label": "O numerador",
+              "correct": false,
+              "feedback": "Só entram aqui conferências realizadas."
+            },
+            {
+              "label": "O tempo de espera",
+              "correct": false,
+              "feedback": "A fila pode crescer durante o teste."
+            }
+          ],
+          "sourceIds": [
+            "report",
+            "learn",
+            "protection"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "help": "Procure a base da fração.",
+          "sourceIds": [
+            "report",
+            "learn",
+            "protection"
+          ],
+          "prompt": "Que função tem cada parte do teste de pausa?",
+          "feedbackCorrect": "A espera mede uma consequência paralela.",
+          "feedbackIncorrect": "Contar pausas exige distinguir oportunidades de ações.",
+          "pairs": [
+            {
+              "left": "O denominador",
+              "right": "inclui os elegíveis"
+            },
+            {
+              "left": "O tempo de espera",
+              "right": "revela possível atraso"
+            },
+            {
+              "left": "A pausa",
+              "right": "permite conferir"
+            },
+            {
+              "left": "O numerador",
+              "right": "conta as pausas feitas"
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "multi-select",
+          "role": "practice",
+          "help": "Monte uma fração de envios.",
+          "sourceIds": [
+            "report",
+            "learn",
+            "protection"
+          ],
+          "prompt": "Que números da planilha permitem calcular a adesão à pausa?",
+          "feedbackCorrect": "A fração compara pausas feitas e possíveis.",
+          "feedbackIncorrect": "Minutos e cartazes não contam oportunidades.",
+          "options": [
+            {
+              "label": "Envios elegíveis",
+              "correct": true,
+              "feedback": "Cada envio previsto oferece uma chance."
+            },
+            {
+              "label": "Minutos na fila",
+              "correct": false,
+              "feedback": "Tempo indica atraso potencial."
+            },
+            {
+              "label": "Envios com pausa",
+              "correct": true,
+              "feedback": "Esse grupo cumpriu a etapa."
+            },
+            {
+              "label": "Cartazes na recepção",
+              "correct": false,
+              "feedback": "Um cartaz pode orientar muitos envios."
+            }
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "conversation",
+          "role": "practice",
+          "help": "O volume também cresceu.",
+          "sourceIds": [
+            "report",
+            "learn",
+            "protection"
+          ],
+          "prompt": "Duda contou mais pausas no turno maior. Como comparar?",
+          "feedbackCorrect": "As proporções levam em conta o movimento.",
+          "feedbackIncorrect": "Totais maiores podem refletir mais envios.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "Dobrou a contagem. Melhorou?",
+              "options": [
+                {
+                  "label": "Comemore o aumento.",
+                  "correct": false,
+                  "reply": "Vou anunciar o total."
+                },
+                {
+                  "label": "Veja a base.",
+                  "correct": true,
+                  "reply": "Os pedidos triplicaram."
+                }
+              ]
+            },
+            {
+              "line": "E a fila?",
+              "options": [
+                {
+                  "label": "Meça a espera.",
+                  "correct": true,
+                  "reply": "Tenho os horários."
+                },
+                {
+                  "label": "Ignore durante o piloto.",
+                  "correct": false,
+                  "reply": "Há gente esperando."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "ordering",
+          "role": "transfer",
+          "help": "Defina o grupo antes da medição inicial.",
+          "sourceIds": [
+            "report",
+            "learn",
+            "protection"
+          ],
+          "prompt": "Como organizar um novo piloto desde a escolha dos envios?",
+          "feedbackCorrect": "A linha de base precede a intervenção.",
+          "feedbackIncorrect": "Após introduzir a pausa, perde-se o retrato inicial.",
+          "items": [
+            "Definir elegibilidade",
+            "Medir a prática atual",
+            "Introduzir a pausa",
+            "Comparar com a medida inicial"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Reunião de melhoria",
+        "body": "Anote quantos envios pediam a pausa antes de calcular em quantos ela aconteceu."
+      },
+      "checkpoint": [
+        {
+          "prompt": "Qual parte da fração reúne até os envios sem pausa?",
+          "options": [
+            {
+              "label": "O numerador",
+              "correct": false,
+              "feedback": "O numerador exclui as oportunidades perdidas."
+            },
+            {
+              "label": "O tempo de espera",
+              "correct": false,
+              "feedback": "Minutos de espera têm outra unidade de medida."
+            },
+            {
+              "label": "A pausa",
+              "correct": false,
+              "feedback": "A pausa é a ação cuja frequência se quer medir."
+            },
+            {
+              "label": "O denominador",
+              "correct": true,
+              "feedback": "A base reúne todos os envios em que se esperava pausar."
+            }
+          ],
+          "sourceIds": [
+            "report",
+            "learn",
+            "protection"
+          ]
+        },
+        {
+          "prompt": "Que nota fornece a contagem de verificações feitas?",
+          "options": [
+            {
+              "label": "Lia confere a data antes de enviar.",
+              "correct": false,
+              "feedback": "A pausa permite conferir."
+            },
+            {
+              "label": "Houve cem oportunidades de pausar.",
+              "correct": false,
+              "feedback": "O denominador inclui os elegíveis."
+            },
+            {
+              "label": "Oitenta envios tiveram pausa.",
+              "correct": true,
+              "feedback": "O numerador conta as pausas feitas."
+            },
+            {
+              "label": "A espera passou de dois para três minutos.",
+              "correct": false,
+              "feedback": "O tempo de espera revela possível atraso."
+            }
+          ],
+          "sourceIds": [
+            "report",
+            "learn",
+            "protection"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Uma equipe testa uma pausa antes de enviar pedidos e conta quantas vezes ela ocorre entre os envios elegíveis.",
+          "item": {
+            "prompt": "Qual observação sugere um custo do teste para a fila?",
+            "options": [
+              {
+                "label": "Lia confere a data antes de enviar.",
+                "correct": false,
+                "feedback": "A pausa permite conferir."
+              },
+              {
+                "label": "Houve cem oportunidades de pausar.",
+                "correct": false,
+                "feedback": "O denominador inclui os elegíveis."
+              },
+              {
+                "label": "Oitenta envios tiveram pausa.",
+                "correct": false,
+                "feedback": "O numerador conta as pausas feitas."
+              },
+              {
+                "label": "A espera passou de dois para três minutos.",
+                "correct": true,
+                "feedback": "O tempo de espera revela possível atraso."
+              }
+            ],
+            "sourceIds": [
+              "report",
+              "learn",
+              "protection"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "No piloto da recepção, o que a pausa torna possível?",
+            "options": [
+              {
+                "label": "inclui os elegíveis",
+                "correct": false,
+                "feedback": "Houve cem oportunidades de pausar."
+              },
+              {
+                "label": "conta as pausas feitas",
+                "correct": false,
+                "feedback": "Oitenta envios tiveram pausa."
+              },
+              {
+                "label": "revela possível atraso",
+                "correct": false,
+                "feedback": "A espera passou de dois para três minutos."
+              },
+              {
+                "label": "permite conferir",
+                "correct": true,
+                "feedback": "Lia confere a data antes de enviar."
+              }
+            ],
+            "sourceIds": [
+              "report",
+              "learn",
+              "protection"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m36-06",
+      "code": "M36.06",
+      "title": "Mais relatos, mais risco?",
+      "objective": "Hoje você vai conseguir interpretar mudanças na quantidade de notificações.",
+      "competency": "Interpretar mudanças na quantidade de notificações.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Painel mensal",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Recebemos o dobro de relatos."
+          },
+          {
+            "speaker": "lia",
+            "text": "Quando ficou mais fácil notificar?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Mais relatos, mais risco?",
+        "body": "Os registros dependem tanto dos eventos quanto da disposição e da facilidade de relatar. Antes de comparar meses, investigue o volume de trabalho e qualquer mudança no canal de notificação.",
+        "keyPoints": [
+          "Menos campos reduzem o esforço.",
+          "O número de atendimentos muda as oportunidades de ocorrência."
+        ],
+        "visual": "fluxo-de-pesquisa"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Procure uma redução de esforço.",
+          "prompt": "Que mudança no canal pode explicar mais relatos sem mais eventos?",
+          "options": [
+            {
+              "label": "A revisão independente",
+              "correct": false,
+              "feedback": "Uma auditoria observa além do canal."
+            },
+            {
+              "label": "O formulário curto",
+              "correct": true,
+              "feedback": "Menos campos reduzem o esforço."
+            },
+            {
+              "label": "O movimento da sala",
+              "correct": false,
+              "feedback": "Mais atendimentos criam mais oportunidades."
+            },
+            {
+              "label": "A contagem de relatos",
+              "correct": false,
+              "feedback": "O total inclui apenas casos comunicados."
+            }
+          ],
+          "sourceIds": [
+            "report",
+            "learn",
+            "protection"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "conversation",
+          "role": "practice",
+          "help": "Restrinja o título ao dado medido.",
+          "sourceIds": [
+            "report",
+            "learn",
+            "protection"
+          ],
+          "prompt": "Que manchete Duda pode usar após a troca de formulário?",
+          "feedbackCorrect": "O título respeita os limites do painel.",
+          "feedbackIncorrect": "O painel não capta episódios silenciados.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "Escrevo que o risco subiu?",
+              "options": [
+                {
+                  "label": "Subiram os relatos.",
+                  "correct": true,
+                  "reply": "É o eixo do gráfico."
+                },
+                {
+                  "label": "Subiu o risco da sala.",
+                  "correct": false,
+                  "reply": "Não medi o risco."
+                }
+              ]
+            },
+            {
+              "line": "Cito a troca?",
+              "options": [
+                {
+                  "label": "Esconda a alteração.",
+                  "correct": false,
+                  "reply": "Os meses parecem iguais."
+                },
+                {
+                  "label": "Marque a data.",
+                  "correct": true,
+                  "reply": "Vou traçar uma linha."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "help": "Distinga esforço e volume de trabalho.",
+          "sourceIds": [
+            "report",
+            "learn",
+            "protection"
+          ],
+          "prompt": "O que cada elemento do painel mensal ajuda a entender?",
+          "feedbackCorrect": "Uma revisão externa amplia a leitura.",
+          "feedbackIncorrect": "O movimento da sala conta atendimentos, mesmo sem relato.",
+          "pairs": [
+            {
+              "left": "A revisão independente",
+              "right": "oferece outra evidência"
+            },
+            {
+              "left": "A contagem de relatos",
+              "right": "mede registros"
+            },
+            {
+              "left": "O movimento da sala",
+              "right": "altera a exposição"
+            },
+            {
+              "left": "O formulário curto",
+              "right": "facilita o envio"
+            }
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "blitz",
+          "role": "practice",
+          "help": "Questione o que fica fora do canal.",
+          "sourceIds": [
+            "report",
+            "learn",
+            "protection"
+          ],
+          "prompt": "Que conclusões sobre o boletim resistem à revisão?",
+          "feedbackCorrect": "Você separou comunicação de ocorrência.",
+          "feedbackIncorrect": "O silêncio também pode esconder dificuldades de acesso.",
+          "statements": [
+            {
+              "text": "Convém datar mudanças.",
+              "correct": true,
+              "feedback": "A data separa condições de coleta."
+            },
+            {
+              "text": "A soma mede risco real.",
+              "correct": false,
+              "feedback": "Faltam eventos omitidos e exposição."
+            },
+            {
+              "text": "A equipe pode relatar mais.",
+              "correct": true,
+              "feedback": "Treinamento pode estimular registros."
+            },
+            {
+              "text": "O acesso influencia relatos.",
+              "correct": true,
+              "feedback": "Uma senha perdida pode impedir o envio."
+            },
+            {
+              "text": "Todo evento gera ficha.",
+              "correct": false,
+              "feedback": "Um episódio pode passar despercebido."
+            },
+            {
+              "text": "Zero fichas garante segurança.",
+              "correct": false,
+              "feedback": "Há eventos sem notificação."
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "ordering",
+          "role": "transfer",
+          "help": "Localize a troca antes de dividir os dados.",
+          "sourceIds": [
+            "report",
+            "learn",
+            "protection"
+          ],
+          "prompt": "Como preparar a reunião que compara os meses antes e depois do novo canal?",
+          "feedbackCorrect": "O recorte respeita a mudança de canal.",
+          "feedbackIncorrect": "Uma conclusão antecipada ignora diferenças de volume.",
+          "items": [
+            "Datar a troca",
+            "Separar meses pela data",
+            "Conferir volume de cada grupo",
+            "Redigir conclusão com limites"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Painel mensal",
+        "body": "Ao apresentar o gráfico, situe a mudança de formulário e explique o que a contagem deixa de fora."
+      },
+      "checkpoint": [
+        {
+          "prompt": "Que fator varia ao ampliar o número de atendimentos?",
+          "options": [
+            {
+              "label": "O movimento da sala",
+              "correct": true,
+              "feedback": "O número de atendimentos muda as oportunidades de ocorrência."
+            },
+            {
+              "label": "A contagem de relatos",
+              "correct": false,
+              "feedback": "Os relatos podem até ficar iguais se a comunicação cair."
+            },
+            {
+              "label": "A revisão independente",
+              "correct": false,
+              "feedback": "Uma auditoria é outra maneira de procurar eventos."
+            },
+            {
+              "label": "O formulário curto",
+              "correct": false,
+              "feedback": "Um formulário menor muda o esforço para relatar."
+            }
+          ],
+          "sourceIds": [
+            "report",
+            "learn",
+            "protection"
+          ]
+        },
+        {
+          "prompt": "Que nota descreve apenas notificações recebidas?",
+          "options": [
+            {
+              "label": "Lia examinou uma amostra de prontuários.",
+              "correct": false,
+              "feedback": "A revisão independente oferece outra evidência."
+            },
+            {
+              "label": "O registro agora cabe em uma tela.",
+              "correct": false,
+              "feedback": "O formulário curto facilita o envio."
+            },
+            {
+              "label": "A sala recebeu o dobro de pessoas.",
+              "correct": false,
+              "feedback": "O movimento da sala altera a exposição."
+            },
+            {
+              "label": "Chegaram doze fichas ao setor.",
+              "correct": true,
+              "feedback": "A contagem de relatos mede registros."
+            }
+          ],
+          "sourceIds": [
+            "report",
+            "learn",
+            "protection"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Os registros dependem tanto dos eventos quanto da disposição e da facilidade de relatar.",
+          "item": {
+            "prompt": "O que permite contrastar os relatos com outra fonte?",
+            "options": [
+              {
+                "label": "Lia examinou uma amostra de prontuários.",
+                "correct": true,
+                "feedback": "A revisão independente oferece outra evidência."
+              },
+              {
+                "label": "O registro agora cabe em uma tela.",
+                "correct": false,
+                "feedback": "O formulário curto facilita o envio."
+              },
+              {
+                "label": "A sala recebeu o dobro de pessoas.",
+                "correct": false,
+                "feedback": "O movimento da sala altera a exposição."
+              },
+              {
+                "label": "Chegaram doze fichas ao setor.",
+                "correct": false,
+                "feedback": "A contagem de relatos mede registros."
+              }
+            ],
+            "sourceIds": [
+              "report",
+              "learn",
+              "protection"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Após a simplificação do painel, que efeito tem o formulário curto?",
+            "options": [
+              {
+                "label": "facilita o envio",
+                "correct": true,
+                "feedback": "O registro agora cabe em uma tela."
+              },
+              {
+                "label": "altera a exposição",
+                "correct": false,
+                "feedback": "A sala recebeu o dobro de pessoas."
+              },
+              {
+                "label": "mede registros",
+                "correct": false,
+                "feedback": "Chegaram doze fichas ao setor."
+              },
+              {
+                "label": "oferece outra evidência",
+                "correct": false,
+                "feedback": "Lia examinou uma amostra de prontuários."
+              }
+            ],
+            "sourceIds": [
+              "report",
+              "learn",
+              "protection"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

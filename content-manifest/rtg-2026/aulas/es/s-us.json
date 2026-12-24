@@ -1,0 +1,2017 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "s-us",
+    "code": "S-US",
+    "title": "Ecografía para el profesional de imagen",
+    "summary": "Sonido, eco, transductor, frecuencia, modos y artefactos, seguridad en ecografía (ultrasonido) y el límite entre las tareas del estudiante y las del equipo."
+  },
+  "sources": [
+    {
+      "id": "nibib-us",
+      "title": "Ultrasound",
+      "publisher": "NIBIB, National Institutes of Health",
+      "url": "https://www.nibib.nih.gov/science-education/science-topics/ultrasound",
+      "accessedAt": "2026-11-13",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional del NIBIB; consultada para datos técnicos, sin reproducción de texto."
+    },
+    {
+      "id": "fda-us",
+      "title": "Ultrasound Imaging",
+      "publisher": "U.S. Food and Drug Administration",
+      "url": "https://www.fda.gov/radiation-emitting-products/medical-imaging/ultrasound-imaging",
+      "accessedAt": "2026-11-13",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional; consultada para datos técnicos, sin reproducción de texto."
+    },
+    {
+      "id": "radiologyinfo-us",
+      "title": "General Ultrasound",
+      "publisher": "RadiologyInfo.org (RSNA e ACR)",
+      "url": "https://www.radiologyinfo.org/en/info/genus",
+      "accessedAt": "2026-11-13",
+      "use": "factual-reference",
+      "licenseNote": "Página de información al paciente; consultada para datos técnicos, sin reproducción de texto."
+    },
+    {
+      "id": "aium-alara",
+      "title": "As Low As Reasonably Achievable (ALARA) Principle",
+      "publisher": "American Institute of Ultrasound in Medicine (AIUM)",
+      "url": "https://www.aium.org/resources/official-statements/view/as-low-as-reasonably-achievable-(alara)-principle",
+      "accessedAt": "2026-11-13",
+      "use": "factual-reference",
+      "licenseNote": "Declaración oficial de la AIUM; consultada para datos técnicos, sin reproducción de texto."
+    },
+    {
+      "id": "acep-physics",
+      "title": "Ultrasound Physics, SonoGuide",
+      "publisher": "American College of Emergency Physicians (ACEP)",
+      "url": "https://acep.org/sonoguide/physics.html",
+      "accessedAt": "2026-11-13",
+      "use": "factual-reference",
+      "licenseNote": "Página educativa; consultada para datos técnicos, sin reproducción de texto."
+    },
+    {
+      "id": "esr-efrs-seguranca-2019",
+      "title": "Patient Safety in Medical Imaging: a joint paper of the ESR and the EFRS",
+      "publisher": "European Society of Radiology e European Federation of Radiographer Societies, Insights into Imaging (2019)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6449408/",
+      "accessedAt": "2026-11-05",
+      "use": "cc-by-4.0",
+      "licenseNote": "CC BY 4.0. Atribución: ESR y EFRS (2019). Síntesis y actividades originales en español; no es traducción; sin aval de los autores."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "s-us-01",
+      "code": "S-US.01",
+      "title": "Sonido, frecuencia y eco",
+      "objective": "Hoy aprenderás a relacionar frecuencia, longitud de onda y eco con lo que mide un equipo de ecografía.",
+      "competency": "Relacionar frecuencia, longitud de onda y eco con lo que mide el equipo de ecografía.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de ecografía simulada",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "Aquí no hay haz de rayos X. El equipo envía ondas sonoras al cuerpo y escucha lo que regresa."
+          },
+          {
+            "speaker": "duda",
+            "text": "¿Escuchar qué? El sonido no puede tomar una foto de nadie."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Si solo recibe ecos, ¿qué necesita medir para saber a qué distancia está algo?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Sonido que regresa",
+        "body": "El ultrasonido es sonido con una frecuencia por encima de la audición humana, más de 20 kHz, y la mayoría de los transductores operan en el rango de los megahercios. Es una onda mecánica y no usa radiación ionizante. Cuando un pulso sonoro alcanza una interfaz entre dos tejidos, parte rebota como un eco. El equipo mide el tiempo de retorno del eco y, usando la velocidad del sonido en tejido blando, unos 1540 m/s, estima la distancia. Según v = f × λ, con velocidad constante, duplicar la frecuencia reduce a la mitad la longitud de onda.",
+        "keyPoints": [
+          "El ultrasonido es sonido por encima de 20 kHz, habitualmente en el rango de los megahercios.",
+          "El eco se forma en una interfaz entre tejidos; el tiempo de retorno da la distancia.",
+          "Con velocidad fija, mayor frecuencia implica menor longitud de onda."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En un mismo medio, la velocidad de la onda es fija. Si la frecuencia se reduce a la mitad, ¿qué pasa con la longitud de onda?",
+          "options": [
+            {
+              "label": "Se duplica",
+              "correct": true,
+              "feedback": "Con v = f × λ y v fija, lo que pierde la frecuencia lo gana la longitud de onda: se duplica."
+            },
+            {
+              "label": "Se reduce a la mitad",
+              "correct": false,
+              "feedback": "Bajar juntas sería proporción directa, y f × λ dejaría de ser constante. Revisa la ecuación."
+            },
+            {
+              "label": "Se mantiene igual",
+              "correct": false,
+              "feedback": "Si λ siguiera igual mientras f baja, también bajaría la velocidad. Revisa la condición del enunciado."
+            },
+            {
+              "label": "Cae a una cuarta parte",
+              "correct": false,
+              "feedback": "Una cuarta parte corresponde a la ley del inverso del cuadrado, que aquí no aplica. Ambos cambian por el mismo factor."
+            }
+          ],
+          "help": "Pruébalo con números: elige dos valores cuyo producto sea 12.",
+          "sourceIds": [
+            "acep-physics"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "cloze",
+          "role": "prediction",
+          "prompt": "Completa la frase usando palabras del banco.",
+          "text": "El ultrasonido tiene una frecuencia por {{1}} del rango de audición humana, y la mayoría de los transductores operan en el rango de los {{2}}.",
+          "answers": [
+            "encima",
+            "megahercios"
+          ],
+          "distractors": [
+            "debajo",
+            "kilohercios",
+            "gigahercios"
+          ],
+          "feedbackCorrect": "Exacto: el ultrasonido es sonido por encima de 20 kHz, y los transductores habituales operan en el rango de los megahercios.",
+          "feedbackIncorrect": "Piensa en el prefijo: ultra significa más allá del sonido audible, y los transductores usan millones de hercios, no miles ni miles de millones.",
+          "help": "Ultra significa más allá. ¿Cuántos hercios hay en un megahercio?",
+          "sourceIds": [
+            "nibib-us"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Evalúa cada afirmación sobre el sonido y los ecos.",
+          "statements": [
+            {
+              "text": "El equipo estima la distancia a partir del tiempo de retorno del eco.",
+              "correct": true,
+              "feedback": "Verdadero: mide el tiempo de retorno de cada eco y usa la velocidad del sonido en el tejido."
+            },
+            {
+              "text": "El ultrasonido es una onda electromagnética, igual que los rayos X.",
+              "correct": false,
+              "feedback": "Falso: el ultrasonido es sonido, una onda mecánica que necesita materia para propagarse."
+            },
+            {
+              "text": "En el mismo medio, una frecuencia más alta da una longitud de onda más larga.",
+              "correct": false,
+              "feedback": "Falso: con velocidad fija, f × λ es constante, así que mayor frecuencia acorta la longitud de onda."
+            },
+            {
+              "text": "La ecografía diagnóstica no utiliza radiación ionizante.",
+              "correct": true,
+              "feedback": "Verdadero: la ecografía usa ondas sonoras y no produce radiación ionizante como los rayos X."
+            }
+          ],
+          "feedbackCorrect": "Separaste lo que mide el equipo de la naturaleza de la onda.",
+          "feedbackIncorrect": "Revisa el concepto: el ultrasonido es sonido, y el tiempo de retorno del eco es lo que se convierte en distancia.",
+          "help": "Pregúntate: ¿qué tipo de onda es esta y qué regresa al equipo?",
+          "sourceIds": [
+            "nibib-us",
+            "fda-us",
+            "acep-physics"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "multiple-choice",
+          "role": "practice",
+          "prompt": "¿En qué punto del recorrido del pulso se forma el eco que utiliza el equipo?",
+          "options": [
+            {
+              "label": "Dentro del propio transductor",
+              "correct": false,
+              "feedback": "El transductor envía y recibe, pero el eco proviene de fuera de él, dentro del tejido."
+            },
+            {
+              "label": "En una interfaz entre tejidos distintos",
+              "correct": true,
+              "feedback": "El pulso se refleja parcialmente donde cambia el tejido, y esa reflexión es el eco."
+            },
+            {
+              "label": "Sobre la piel, solo cuando hay gel",
+              "correct": false,
+              "feedback": "El gel ayuda a que la onda sonora entre al cuerpo, pero no es lo que genera el eco."
+            },
+            {
+              "label": "En cualquier punto, sin cambio de medio",
+              "correct": false,
+              "feedback": "Sin cambio de medio, casi nada rebota. Recuerda: un eco necesita una interfaz."
+            }
+          ],
+          "help": "Piensa en qué encuentra el pulso sonoro a lo largo de su recorrido.",
+          "sourceIds": [
+            "nibib-us"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "En la pantalla de simulación, un solo pulso produjo dos ecos en la misma línea: el primero volvió rápido y el segundo volvió mucho después.",
+          "prompt": "¿Qué concluye el equipo sobre la interfaz que produjo el segundo eco?",
+          "options": [
+            {
+              "label": "Está más cerca del transductor",
+              "correct": false,
+              "feedback": "Una interfaz más cercana devolvería el eco antes, como el primero."
+            },
+            {
+              "label": "Pertenece a un tejido más rígido",
+              "correct": false,
+              "feedback": "El tiempo de retorno mide distancia; por sí solo no indica rigidez del tejido."
+            },
+            {
+              "label": "Está más lejos del transductor",
+              "correct": true,
+              "feedback": "Cuanto mayor es el tiempo de retorno, más distancia tuvo que recorrer la onda sonora."
+            },
+            {
+              "label": "Está a la misma distancia que la primera",
+              "correct": false,
+              "feedback": "Distancias iguales producirían el mismo tiempo de retorno."
+            }
+          ],
+          "help": "¿Qué magnitud mide el equipo para cada eco?",
+          "sourceIds": [
+            "nibib-us",
+            "acep-physics"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Lo que mide el equipo",
+        "body": "Ya sabes que el ultrasonido es sonido por encima de 20 kHz, que los ecos se forman en interfaces entre tejidos y que el tiempo de retorno se convierte en distancia. Con velocidad fija, mayor frecuencia acorta la longitud de onda.",
+        "line": {
+          "speaker": "lia",
+          "text": "Cuando la imagen parezca magia, vuelve a una sola pregunta: ¿qué tiempo de retorno midió el equipo?"
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Qué propiedad distingue al ultrasonido del sonido que los humanos pueden oír?",
+          "options": [
+            {
+              "label": "Frecuencia superior a 20 kHz",
+              "correct": true,
+              "feedback": "Exacto: ultra significa más allá del rango audible, por encima de 20 kHz."
+            },
+            {
+              "label": "Menor velocidad en el aire",
+              "correct": false,
+              "feedback": "La velocidad en el aire no define el ultrasonido. Revisa el rango de frecuencia."
+            },
+            {
+              "label": "Naturaleza electromagnética",
+              "correct": false,
+              "feedback": "El ultrasonido es sonido, que es una onda mecánica."
+            },
+            {
+              "label": "Necesidad de radiación ionizante",
+              "correct": false,
+              "feedback": "La ecografía diagnóstica no utiliza radiación ionizante."
+            }
+          ],
+          "sourceIds": [
+            "nibib-us"
+          ]
+        },
+        {
+          "prompt": "Con la velocidad del sonido fija en 1540 m/s, ¿qué frecuencia produce la longitud de onda más corta?",
+          "options": [
+            {
+              "label": "1 MHz",
+              "correct": false,
+              "feedback": "Es la frecuencia más baja de la lista, así que da la longitud de onda más larga."
+            },
+            {
+              "label": "2 MHz",
+              "correct": false,
+              "feedback": "Todavía hay una frecuencia más alta en la lista. Revisa v = f × λ."
+            },
+            {
+              "label": "5 MHz",
+              "correct": true,
+              "feedback": "Una frecuencia más alta a velocidad fija acorta la longitud de onda."
+            },
+            {
+              "label": "3 MHz",
+              "correct": false,
+              "feedback": "Hay una opción de mayor frecuencia, así que esta no da la λ más corta."
+            }
+          ],
+          "sourceIds": [
+            "acep-physics"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: el equipo mide el tiempo de retorno del ____.",
+          "item": {
+            "prompt": "¿Qué mide el equipo de cada eco para estimar la distancia?",
+            "options": [
+              {
+                "label": "El color del tejido",
+                "correct": false,
+                "feedback": "El equipo no mide color; mide el tiempo de retorno y la intensidad del eco."
+              },
+              {
+                "label": "El tiempo de retorno",
+                "correct": true,
+                "feedback": "Combinado con la velocidad del sonido en tejido, el tiempo de retorno se convierte en distancia."
+              },
+              {
+                "label": "La dosis de radiación recibida",
+                "correct": false,
+                "feedback": "En ecografía no interviene ninguna dosis de radiación ionizante."
+              },
+              {
+                "label": "El peso del órgano",
+                "correct": false,
+                "feedback": "El peso de un órgano no puede medirse a partir de un eco."
+              }
+            ],
+            "sourceIds": [
+              "nibib-us"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Un eco regresa el doble de tarde que otro en la misma línea. ¿Qué indica eso?",
+            "options": [
+              {
+                "label": "Su interfaz está más cerca",
+                "correct": false,
+                "feedback": "Una interfaz más cercana devolvería el eco antes."
+              },
+              {
+                "label": "Su tejido está más caliente",
+                "correct": false,
+                "feedback": "El tiempo de retorno del eco no mide temperatura."
+              },
+              {
+                "label": "El pulso cambió de tipo de onda",
+                "correct": false,
+                "feedback": "El pulso sigue siendo una onda sonora todo el tiempo."
+              },
+              {
+                "label": "Su interfaz está más lejos",
+                "correct": true,
+                "feedback": "Un mayor tiempo de retorno significa una mayor distancia recorrida."
+              }
+            ],
+            "sourceIds": [
+              "nibib-us",
+              "acep-physics"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "s-us-02",
+      "code": "S-US.02",
+      "title": "El transductor",
+      "objective": "Hoy aprenderás a explicar el efecto piezoeléctrico y por qué se utiliza gel ecográfico.",
+      "competency": "Explicar el efecto piezoeléctrico y para qué sirve el gel ecográfico.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de ecografía simulada",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "¿Este equipo tiene tanto un altavoz como un micrófono dentro del transductor?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Usa cristales especiales. Los mismos cristales hacen ambas tareas."
+          },
+          {
+            "speaker": "lia",
+            "text": "¿Qué propiedad permite que un solo material envíe y reciba sonido?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Un cristal que habla y escucha",
+        "body": "Los elementos activos de un transductor suelen ser cristales cerámicos piezoeléctricos. Al aplicar un campo eléctrico, producen sonido: ese es el pulso emitido. Cuando regresa un eco, el mismo cristal genera un campo eléctrico que el equipo lee. Entre la piel y el transductor, el gel ecográfico elimina bolsas de aire, porque el aire bloquea las ondas sonoras. El recorrido, en el orden de esta lección, es: señal eléctrica al cristal, pulso sonoro, reflexión en una interfaz, eco de vuelta al cristal y cálculo de distancia.",
+        "keyPoints": [
+          "Un cristal piezoeléctrico convierte un campo eléctrico en sonido y el sonido en campo eléctrico.",
+          "El gel ecográfico elimina bolsas de aire, que bloquean las ondas sonoras.",
+          "El mismo elemento se encarga de emitir y recibir."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "De la lección anterior: ¿qué mide el equipo en cada eco para calcular la distancia?",
+          "options": [
+            {
+              "label": "La radiación absorbida",
+              "correct": false,
+              "feedback": "La ecografía no usa radiación ionizante."
+            },
+            {
+              "label": "El tiempo de retorno",
+              "correct": true,
+              "feedback": "Usando la velocidad del sonido, el tiempo de retorno se convierte en distancia."
+            },
+            {
+              "label": "El color del tejido",
+              "correct": false,
+              "feedback": "El color no forma parte de lo que transmite un eco."
+            },
+            {
+              "label": "La temperatura del cristal",
+              "correct": false,
+              "feedback": "La temperatura del cristal no se usa para calcular distancias."
+            }
+          ],
+          "help": "Recuerda qué trae de vuelta cada eco al equipo.",
+          "sourceIds": [
+            "nibib-us"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena el recorrido desde el pulso hasta el eco según la secuencia enseñada en esta lección.",
+          "items": [
+            "El equipo aplica una señal eléctrica al cristal",
+            "El cristal produce el pulso sonoro",
+            "El pulso se refleja en una interfaz entre tejidos",
+            "El eco regresa y el cristal genera una señal eléctrica",
+            "El equipo calcula la distancia según el tiempo de retorno"
+          ],
+          "feedbackCorrect": "Exacto: de señal eléctrica a sonido, del eco que regresa otra vez a señal, y luego a distancia.",
+          "feedbackIncorrect": "Empieza por lo que hace vibrar el cristal y termina con el cálculo; el eco solo existe tras la reflexión.",
+          "help": "El cristal actúa dos veces: una a la ida y otra a la vuelta.",
+          "sourceIds": [
+            "nibib-us"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "cloze",
+          "role": "practice",
+          "prompt": "Completa la frase sobre el cristal piezoeléctrico.",
+          "text": "En un cristal piezoeléctrico, un campo eléctrico aplicado produce {{1}}, y el sonido entrante produce {{2}}.",
+          "answers": [
+            "sonido",
+            "un campo eléctrico"
+          ],
+          "distractors": [
+            "calor",
+            "luz visible",
+            "radiación ionizante"
+          ],
+          "feedbackCorrect": "Exacto: el cristal convierte en ambos sentidos, por eso puede emitir y recibir.",
+          "feedbackIncorrect": "Revisa qué sale y qué regresa: en ambos sentidos el cristal convierte entre electricidad y sonido, no luz ni radiación.",
+          "help": "La conversión funciona en ambos sentidos.",
+          "sourceIds": [
+            "nibib-us"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "multiple-choice",
+          "role": "practice",
+          "prompt": "¿Por qué se coloca gel ecográfico entre la piel y el transductor?",
+          "options": [
+            {
+              "label": "Para eliminar bolsas de aire en el recorrido",
+              "correct": true,
+              "feedback": "El aire bloquea las ondas de ultrasonido, y el gel rellena ese espacio."
+            },
+            {
+              "label": "Para calentar el cristal y crear más ecos",
+              "correct": false,
+              "feedback": "El gel no calienta el cristal, y los ecos provienen de los tejidos."
+            },
+            {
+              "label": "Para proteger al paciente de la radiación",
+              "correct": false,
+              "feedback": "Aquí no hay radiación ionizante, y el gel no actúa como blindaje."
+            },
+            {
+              "label": "Para que la piel se vea más brillante en pantalla",
+              "correct": false,
+              "feedback": "El color de la piel no aparece en una imagen ecográfica."
+            }
+          ],
+          "help": "¿Qué hace el aire con las ondas de ultrasonido?",
+          "sourceIds": [
+            "nibib-us",
+            "fda-us"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "Duda dibuja un transductor con dos piezas separadas: un altavoz que envía sonido y un micrófono que lo recibe. Lia pregunta si eso coincide con lo estudiado.",
+          "prompt": "¿Qué le dices a Duda?",
+          "options": [
+            {
+              "label": "Sí, siempre son dos dispositivos separados sin relación",
+              "correct": false,
+              "feedback": "Aquí un mismo material realiza la conversión en ambos sentidos."
+            },
+            {
+              "label": "No, el transductor solo emite y la piel lee los ecos",
+              "correct": false,
+              "feedback": "El eco que regresa lo lee el propio cristal, no la piel."
+            },
+            {
+              "label": "Sí, porque el gel cumple la función del micrófono",
+              "correct": false,
+              "feedback": "El gel solo elimina bolsas de aire; no detecta sonido."
+            },
+            {
+              "label": "Normalmente el mismo cristal realiza ambas conversiones",
+              "correct": true,
+              "feedback": "El cristal piezoeléctrico produce sonido y también genera un campo eléctrico cuando llega el eco."
+            }
+          ],
+          "help": "¿Cuántas veces participa el cristal en el recorrido del pulso?",
+          "sourceIds": [
+            "nibib-us"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "El cristal y el gel",
+        "body": "Ya sabes que un cristal piezoeléctrico convierte un campo eléctrico en sonido y el sonido en campo eléctrico, y que el gel ecográfico elimina bolsas de aire. Puedes seguir el recorrido desde el pulso emitido hasta la distancia.",
+        "line": {
+          "speaker": "caio",
+          "text": "En la sala de imagen, cuando desaparece una franja de la imagen, el aire atrapado suele ser el primer sospechoso."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Qué elimina el gel ecográfico entre la piel y el transductor?",
+          "options": [
+            {
+              "label": "Descargas eléctricas hacia el cristal",
+              "correct": false,
+              "feedback": "El gel no protege al cristal; rellena el espacio donde quedaría aire."
+            },
+            {
+              "label": "Radiación dispersa en la sala",
+              "correct": false,
+              "feedback": "La ecografía no usa radiación ionizante."
+            },
+            {
+              "label": "Ruido audible en la sala de imagen",
+              "correct": false,
+              "feedback": "El ultrasonido está por encima del rango de audición humana."
+            },
+            {
+              "label": "Bolsas de aire en el paso del sonido",
+              "correct": true,
+              "feedback": "El aire bloquea las ondas de ultrasonido; sin él, las ondas entran al cuerpo."
+            }
+          ],
+          "sourceIds": [
+            "nibib-us",
+            "fda-us"
+          ]
+        },
+        {
+          "prompt": "¿Qué produce el cristal piezoeléctrico cuando le llega un eco?",
+          "options": [
+            {
+              "label": "Un nuevo pulso sonoro igual al eco",
+              "correct": false,
+              "feedback": "Eso sería reemitir sonido; en cambio, convierte sonido en electricidad."
+            },
+            {
+              "label": "Un campo eléctrico leído por el equipo",
+              "correct": true,
+              "feedback": "La conversión piezoeléctrica funciona en ambos sentidos."
+            },
+            {
+              "label": "Calor que entibia la piel del paciente",
+              "correct": false,
+              "feedback": "El cristal no está diseñado para actuar como calentador."
+            },
+            {
+              "label": "Luz que construye la imagen final",
+              "correct": false,
+              "feedback": "La imagen se construye a partir de señales eléctricas, no de luz."
+            }
+          ],
+          "sourceIds": [
+            "nibib-us"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: el cristal convierte un campo eléctrico en ____ y el sonido en campo eléctrico.",
+          "item": {
+            "prompt": "¿Qué paso ocurre justo antes de que el equipo calcule la distancia?",
+            "options": [
+              {
+                "label": "El cristal emite el pulso sonoro",
+                "correct": false,
+                "feedback": "Ese paso ocurre antes de que se produzca la reflexión."
+              },
+              {
+                "label": "Se aplica gel ecográfico sobre la piel",
+                "correct": false,
+                "feedback": "Aplicar gel es la preparación previa al inicio del recorrido del pulso."
+              },
+              {
+                "label": "El eco regresa como señal eléctrica",
+                "correct": true,
+                "feedback": "Solo tras recibir el eco que regresa el equipo tiene un tiempo para medir."
+              },
+              {
+                "label": "El pulso se refleja en una interfaz tisular",
+                "correct": false,
+                "feedback": "El eco todavía debe volver al cristal y convertirse en señal."
+              }
+            ],
+            "sourceIds": [
+              "nibib-us"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En un diagrama, el eco regresa al cristal y no pasa nada. ¿Qué falta en el diagrama?",
+            "options": [
+              {
+                "label": "Convertir sonido en radiación ionizante",
+                "correct": false,
+                "feedback": "El sonido nunca se convierte en radiación ionizante."
+              },
+              {
+                "label": "Convertir sonido en una señal eléctrica",
+                "correct": true,
+                "feedback": "Sin esa conversión, el equipo no puede leer el eco que regresa."
+              },
+              {
+                "label": "Calor liberado por el gel ecográfico",
+                "correct": false,
+                "feedback": "El gel ecográfico no libera calor en el recorrido del pulso."
+              },
+              {
+                "label": "Un cambio en el color del tejido",
+                "correct": false,
+                "feedback": "El color del tejido no forma parte del recorrido del eco."
+              }
+            ],
+            "sourceIds": [
+              "nibib-us"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "s-us-03",
+      "code": "S-US.03",
+      "title": "Frecuencia y profundidad",
+      "objective": "Hoy aprenderás a predecir que una frecuencia más alta mejora el detalle mientras reduce la profundidad de penetración.",
+      "competency": "Predecir que la frecuencia alta mejora el detalle y reduce la profundidad de penetración.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Laboratorio didáctico de imagen",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Si una frecuencia más alta da un detalle más nítido, ¿por qué no usar siempre la frecuencia más alta?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Porque todo tiene una compensación. Esa onda más fina se agota antes."
+          },
+          {
+            "speaker": "pixel",
+            "text": "¿Cuál es la compensación? Piensa en qué le ocurre a una onda sonora al atravesar el tejido."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Detalle frente a alcance",
+        "body": "Los transductores diagnósticos suelen operar entre 2 y 20 MHz. Una frecuencia más alta muestra detalle más fino, pero con menor penetración: las ondas pierden más energía por atenuación con la distancia. Una frecuencia más baja llega más profundo, con menos detalle. Por eso el transductor depende del objetivo. Un transductor lineal de alta frecuencia sirve para estructuras superficiales y vasos sanguíneos. Los transductores curvilíneo y sectorial de menor frecuencia alcanzan estructuras profundas en el abdomen o entre las costillas. Aquí aprendes el principio físico, no a elegir un examen.",
+        "keyPoints": [
+          "Mayor frecuencia: más detalle, menos profundidad.",
+          "Menor frecuencia: más profundidad, menos detalle.",
+          "Esta compensación explica por qué existen distintos transductores."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "De la lección anterior: el elemento activo de un transductor convierte campos eléctricos en sonido y viceversa. ¿De qué está hecho?",
+          "options": [
+            {
+              "label": "Gel ecográfico conductor",
+              "correct": false,
+              "feedback": "El gel solo elimina bolsas de aire entre la piel y el transductor."
+            },
+            {
+              "label": "Blindaje de plomo en capas",
+              "correct": false,
+              "feedback": "El plomo protege contra radiación ionizante, que aquí no interviene."
+            },
+            {
+              "label": "Haz de fibra óptica",
+              "correct": false,
+              "feedback": "La fibra óptica transmite luz; no convierte electricidad en sonido."
+            },
+            {
+              "label": "Un cristal cerámico",
+              "correct": true,
+              "feedback": "La propiedad piezoeléctrica del cristal realiza la conversión en ambos sentidos."
+            }
+          ],
+          "help": "Recuerda el nombre de la propiedad especial del cristal.",
+          "sourceIds": [
+            "nibib-us"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "multiple-choice",
+          "role": "prediction",
+          "prompt": "Compara dos transductores: uno de 3 MHz y otro de 12 MHz. ¿Cuál ofrece detalle más nítido pero alcanza menos profundidad?",
+          "options": [
+            {
+              "label": "El transductor de 3 MHz",
+              "correct": false,
+              "feedback": "Menor frecuencia penetra más profundo, pero muestra menos detalle."
+            },
+            {
+              "label": "Ambos ofrecen el mismo detalle",
+              "correct": false,
+              "feedback": "La frecuencia cambia la resolución, así que ambos transductores difieren."
+            },
+            {
+              "label": "El transductor de 12 MHz",
+              "correct": true,
+              "feedback": "Una frecuencia más alta aporta mayor detalle y pierde penetración."
+            },
+            {
+              "label": "Ninguno; la profundidad no depende de la frecuencia",
+              "correct": false,
+              "feedback": "Las frecuencias más altas se atenúan más rápido, así que la profundidad depende directamente de la frecuencia."
+            }
+          ],
+          "help": "¿Cuál de las dos frecuencias se atenúa más rápido en el tejido?",
+          "sourceIds": [
+            "acep-physics"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Clasifica cada elemento en el grupo de frecuencia que le corresponde.",
+          "categories": [
+            "Mayor frecuencia",
+            "Menor frecuencia"
+          ],
+          "items": [
+            {
+              "label": "Transductor lineal",
+              "category": "Mayor frecuencia"
+            },
+            {
+              "label": "Estructura superficial bajo la piel",
+              "category": "Mayor frecuencia"
+            },
+            {
+              "label": "Transductor curvilíneo",
+              "category": "Menor frecuencia"
+            },
+            {
+              "label": "Transductor sectorial",
+              "category": "Menor frecuencia"
+            },
+            {
+              "label": "Objetivo profundo en el abdomen",
+              "category": "Menor frecuencia"
+            }
+          ],
+          "feedbackCorrect": "Asociaste detalle y objetivos superficiales con mayor frecuencia, y alcance y objetivos profundos con menor frecuencia.",
+          "feedbackIncorrect": "Pregúntate en cada elemento: ¿el objetivo es superficial y requiere detalle, o profundo y requiere alcance?",
+          "help": "¿El objetivo está cerca de la piel o en profundidad dentro del cuerpo?",
+          "sourceIds": [
+            "acep-physics"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "En simulación, una estructura profunda desapareció de la pantalla al cambiar a un transductor de mayor frecuencia. Duda cree que el equipo se estropeó.",
+          "prompt": "¿Qué explicación física ofreces primero?",
+          "options": [
+            {
+              "label": "Mayor frecuencia se atenúa más y penetra menos",
+              "correct": true,
+              "feedback": "Las ondas de mayor frecuencia se debilitan antes de llegar al tejido profundo y el eco no regresa."
+            },
+            {
+              "label": "El gel dejó de funcionar a frecuencias altas",
+              "correct": false,
+              "feedback": "El gel elimina bolsas de aire; su función no depende de la frecuencia."
+            },
+            {
+              "label": "El tiempo de retorno se volvió un número negativo",
+              "correct": false,
+              "feedback": "El tiempo de retorno no puede ser negativo; el eco simplemente quedó demasiado débil."
+            },
+            {
+              "label": "El equipo solo puede mostrar estructuras superficiales",
+              "correct": false,
+              "feedback": "Nada impide al equipo mostrar estructuras profundas con una frecuencia menor."
+            }
+          ],
+          "help": "¿Qué hace una mayor frecuencia con la onda sonora a lo largo de la distancia?",
+          "sourceIds": [
+            "acep-physics"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "Evalúa cada afirmación sobre frecuencia y profundidad.",
+          "statements": [
+            {
+              "text": "Menor frecuencia penetra más profundo, pero muestra menos detalle.",
+              "correct": true,
+              "feedback": "Verdadero: ganar profundidad conlleva pérdida de resolución."
+            },
+            {
+              "text": "Subir la frecuencia siempre mejora la imagen a cualquier profundidad.",
+              "correct": false,
+              "feedback": "Falso: ganar detalle cuesta penetración, así que las estructuras profundas desaparecen."
+            },
+            {
+              "text": "Los transductores diagnósticos operan generalmente entre 2 y 20 MHz.",
+              "correct": true,
+              "feedback": "Verdadero: ese es el rango típico de frecuencia de los transductores diagnósticos."
+            }
+          ],
+          "feedbackCorrect": "Mantuviste clara la compensación entre detalle y alcance.",
+          "feedbackIncorrect": "Revisa el concepto: mayor frecuencia gana detalle y pierde profundidad; menor frecuencia hace lo inverso.",
+          "help": "Cada ganancia de un lado tiene una compensación del otro.",
+          "sourceIds": [
+            "acep-physics"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Detalle frente a alcance",
+        "body": "Puedes predecir que una frecuencia más alta mejora el detalle mientras pierde profundidad, y relacionar los transductores lineal, curvilíneo y sectorial con objetivos superficiales o profundos sin elegir exámenes.",
+        "line": {
+          "speaker": "lia",
+          "text": "Cuando las estructuras profundas se desvanecen, piensa primero en frecuencia y atenuación."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Qué efecto tiene aumentar la frecuencia del transductor?",
+          "options": [
+            {
+              "label": "Menos detalle y más penetración",
+              "correct": false,
+              "feedback": "Ese es el efecto de reducir la frecuencia."
+            },
+            {
+              "label": "Más detalle y más penetración",
+              "correct": false,
+              "feedback": "Ganar una de las dos ocurre a costa de la otra."
+            },
+            {
+              "label": "Más detalle y menos penetración",
+              "correct": true,
+              "feedback": "Una frecuencia más alta se atenúa más, pero produce una imagen más nítida."
+            },
+            {
+              "label": "Ningún cambio en el detalle de la imagen",
+              "correct": false,
+              "feedback": "La frecuencia afecta directamente la resolución de la imagen."
+            }
+          ],
+          "sourceIds": [
+            "acep-physics"
+          ]
+        },
+        {
+          "prompt": "¿Qué descripción corresponde a un transductor de baja frecuencia?",
+          "options": [
+            {
+              "label": "Alcanza más profundidad, con menos detalle",
+              "correct": true,
+              "feedback": "Menor frecuencia penetra más profundo, a costa de menor resolución."
+            },
+            {
+              "label": "Muestra tejido superficial con detalle fino",
+              "correct": false,
+              "feedback": "Eso describe un transductor de alta frecuencia."
+            },
+            {
+              "label": "No logra penetrar más allá de la piel",
+              "correct": false,
+              "feedback": "Un transductor de baja frecuencia penetra más profundo, no menos."
+            },
+            {
+              "label": "Solo funciona con gel ecográfico teñido",
+              "correct": false,
+              "feedback": "El color del gel no tiene nada que ver con la frecuencia del transductor."
+            }
+          ],
+          "sourceIds": [
+            "acep-physics"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: mayor frecuencia da más ____, pero menos profundidad.",
+          "item": {
+            "prompt": "¿Qué par vincula correctamente frecuencia y alcance?",
+            "options": [
+              {
+                "label": "Alta frecuencia y objetivo profundo",
+                "correct": false,
+                "feedback": "La alta frecuencia pierde profundidad de penetración."
+              },
+              {
+                "label": "Baja frecuencia y objetivo profundo",
+                "correct": true,
+                "feedback": "La baja frecuencia alcanza estructuras más profundas."
+              },
+              {
+                "label": "Alta frecuencia y tiempo de retorno cero",
+                "correct": false,
+                "feedback": "Todo eco que regresa tiene un tiempo de retorno medible."
+              },
+              {
+                "label": "Baja frecuencia y máximo detalle",
+                "correct": false,
+                "feedback": "La baja frecuencia produce menos detalle."
+              }
+            ],
+            "sourceIds": [
+              "acep-physics"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Una estructura superficial requiere detalle fino. ¿Qué rango de frecuencia encaja mejor?",
+            "options": [
+              {
+                "label": "Menor frecuencia",
+                "correct": false,
+                "feedback": "Menor frecuencia daría menos detalle del necesario."
+              },
+              {
+                "label": "Cualquier frecuencia, sin diferencia",
+                "correct": false,
+                "feedback": "El detalle de la imagen depende directamente de la frecuencia."
+              },
+              {
+                "label": "Frecuencia cero",
+                "correct": false,
+                "feedback": "Sin frecuencia no existe onda sonora."
+              },
+              {
+                "label": "Mayor frecuencia",
+                "correct": true,
+                "feedback": "Superficial y detallado: encaja mayor frecuencia, y la pérdida de profundidad importa poco."
+              }
+            ],
+            "sourceIds": [
+              "acep-physics"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "s-us-04",
+      "code": "S-US.04",
+      "title": "Modos y visualización",
+      "objective": "Hoy aprenderás a distinguir el modo B, el modo M y el Doppler por lo que muestra cada uno.",
+      "competency": "Distinguir modo B, modo M y Doppler según la información que muestra cada uno.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de ecografía simulada",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "El equipo tiene botones para modo B, modo M y Doppler. ¿Son todos la misma imagen?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Mismo transductor, distintas formas de mostrar los ecos."
+          },
+          {
+            "speaker": "pixel",
+            "text": "¿Qué pone en pantalla cada modo? Piensa en brillo, tiempo y flujo sanguíneo."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Un mismo eco, distintas formas de mostrarlo",
+        "body": "El modo B, o modo brillo, produce la imagen estructural en escala de grises: cuanto más fuerte es el eco, más brillante es el punto. El modo M, o modo movimiento, registra los ecos a lo largo de una sola línea del modo B en el tiempo, mostrando cómo se mueven las estructuras sobre esa línea. El Doppler mide y muestra flujo, como el sanguíneo, con velocidad y dirección; el Doppler color añade un mapa en color. La elastografía, otra función, muestra la rigidez relativa del tejido. Aquí solo distingues qué muestra cada modo.",
+        "keyPoints": [
+          "Modo B: imagen estructural en escala de grises.",
+          "Modo M: una sola línea del modo B seguida en el tiempo.",
+          "Doppler: flujo, mostrando velocidad y dirección."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "De la lección anterior: ¿qué aumenta cuando subes la frecuencia?",
+          "options": [
+            {
+              "label": "Profundidad, con pérdida de detalle",
+              "correct": false,
+              "feedback": "Es al revés: mayor frecuencia penetra menos."
+            },
+            {
+              "label": "Tanto detalle como profundidad a la vez",
+              "correct": false,
+              "feedback": "Existe una compensación entre detalle y profundidad."
+            },
+            {
+              "label": "Detalle, con pérdida de profundidad",
+              "correct": true,
+              "feedback": "Mayor frecuencia mejora la resolución mientras penetra menos."
+            },
+            {
+              "label": "Nada; la imagen queda idéntica",
+              "correct": false,
+              "feedback": "La frecuencia cambia tanto la resolución como el alcance."
+            }
+          ],
+          "help": "Piensa en la compensación entre detalle y alcance.",
+          "sourceIds": [
+            "acep-physics"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada función de ecografía con lo que muestra.",
+          "pairs": [
+            {
+              "left": "Modo B",
+              "right": "Imagen en escala de grises según la intensidad del eco"
+            },
+            {
+              "left": "Modo M",
+              "right": "Una sola línea de ecos seguida en el tiempo"
+            },
+            {
+              "left": "Doppler color",
+              "right": "Mapa en color del flujo con velocidad y dirección"
+            },
+            {
+              "left": "Elastografía",
+              "right": "Rigidez relativa del tejido"
+            }
+          ],
+          "feedbackCorrect": "Cada función extrae información distinta de las mismas ondas sonoras.",
+          "feedbackIncorrect": "Revisa el concepto: comprueba cuál muestra brillo, movimiento en una línea, flujo o rigidez.",
+          "help": "Por cada nombre, pregúntate: ¿muestra estructura, movimiento en una línea, flujo o rigidez?",
+          "sourceIds": [
+            "nibib-us",
+            "acep-physics"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Evalúa cada afirmación sobre los modos de ecografía.",
+          "statements": [
+            {
+              "text": "En modo B, el brillo de cada punto refleja la intensidad del eco.",
+              "correct": true,
+              "feedback": "Verdadero: el modo B convierte la amplitud del eco en tonos de gris."
+            },
+            {
+              "text": "El modo M muestra la imagen estructural completa sin relación con el tiempo.",
+              "correct": false,
+              "feedback": "Falso: el modo M sigue una sola línea del modo B a lo largo del tiempo."
+            },
+            {
+              "text": "El Doppler mide flujo, como el de la sangre, con velocidad y dirección.",
+              "correct": true,
+              "feedback": "Verdadero: el Doppler es la función de ecografía diseñada para evaluar flujo."
+            },
+            {
+              "text": "La elastografía mide qué tan rápido circula la sangre.",
+              "correct": false,
+              "feedback": "Falso: la elastografía muestra la rigidez relativa del tejido, no el flujo sanguíneo."
+            }
+          ],
+          "feedbackCorrect": "Separaste estructura, movimiento, flujo y rigidez.",
+          "feedbackIncorrect": "Revisa el concepto: cada función muestra un tipo distinto de información.",
+          "help": "¿Qué pone en pantalla cada modo?",
+          "sourceIds": [
+            "nibib-us",
+            "acep-physics"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "multiple-choice",
+          "role": "practice",
+          "prompt": "¿Qué modo muestra cómo se mueven las estructuras a lo largo de una sola línea en el tiempo?",
+          "options": [
+            {
+              "label": "Modo B",
+              "correct": false,
+              "feedback": "El modo B produce la imagen estructural sin eje temporal."
+            },
+            {
+              "label": "Elastografía",
+              "correct": false,
+              "feedback": "La elastografía muestra rigidez tisular, no movimiento."
+            },
+            {
+              "label": "Imagen 3D",
+              "correct": false,
+              "feedback": "La imagen 3D muestra volumen, no una sola línea seguida en el tiempo."
+            },
+            {
+              "label": "Modo M",
+              "correct": true,
+              "feedback": "El modo M registra una sola línea del modo B a lo largo del tiempo."
+            }
+          ],
+          "help": "La M de modo M corresponde a movimiento.",
+          "sourceIds": [
+            "acep-physics"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "cloze",
+          "role": "transfer",
+          "prompt": "Completa la frase sobre una exploración ecográfica simulada de una arteria del brazo.",
+          "text": "En una arteria del brazo, el Doppler color muestra la dirección y la {{1}} del flujo sanguíneo.",
+          "answers": [
+            "velocidad"
+          ],
+          "distractors": [
+            "anchura",
+            "temperatura",
+            "densidad"
+          ],
+          "feedbackCorrect": "Exacto: en una arteria del brazo, como en cualquier vaso sanguíneo, el Doppler muestra hacia dónde y cuán rápido circula la sangre.",
+          "feedbackIncorrect": "Piensa en lo que se mide en un flujo en movimiento, no en rasgos estáticos del tejido como anchura o densidad.",
+          "help": "Además de la dirección, ¿qué más describe un flujo en movimiento?",
+          "sourceIds": [
+            "nibib-us"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Qué muestra cada modo",
+        "body": "Puedes distinguir modo B, modo M y Doppler por lo que muestra cada uno, y recordar que la elastografía muestra la rigidez relativa del tejido.",
+        "line": {
+          "speaker": "caio",
+          "text": "Mismas ondas sonoras, distinta información: el modo es la pregunta que le haces al eco."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Qué información muestra el modo B?",
+          "options": [
+            {
+              "label": "Velocidad del flujo mostrada en color",
+              "correct": false,
+              "feedback": "Eso es Doppler color, no modo B."
+            },
+            {
+              "label": "Una imagen estructural en escala de grises",
+              "correct": true,
+              "feedback": "El brillo de cada punto sigue la intensidad de cada eco que regresa."
+            },
+            {
+              "label": "Una sola línea seguida en el tiempo",
+              "correct": false,
+              "feedback": "Eso es modo M, que sigue una sola línea en el tiempo."
+            },
+            {
+              "label": "Rigidez relativa del tejido",
+              "correct": false,
+              "feedback": "Eso es elastografía, que muestra la rigidez relativa del tejido."
+            }
+          ],
+          "sourceIds": [
+            "acep-physics"
+          ]
+        },
+        {
+          "prompt": "¿Qué función muestra la velocidad y la dirección del flujo sanguíneo?",
+          "options": [
+            {
+              "label": "Modo B",
+              "correct": false,
+              "feedback": "El modo B produce la imagen estructural en escala de grises."
+            },
+            {
+              "label": "Modo M",
+              "correct": false,
+              "feedback": "El modo M sigue una sola línea en el tiempo."
+            },
+            {
+              "label": "Elastografía",
+              "correct": false,
+              "feedback": "La elastografía muestra la rigidez relativa del tejido, no el flujo."
+            },
+            {
+              "label": "Doppler",
+              "correct": true,
+              "feedback": "El Doppler mide y visualiza el flujo sanguíneo."
+            }
+          ],
+          "sourceIds": [
+            "nibib-us"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: el modo M sigue una sola ____ del modo B en el tiempo.",
+          "item": {
+            "prompt": "¿Qué función muestra un mapa en color del flujo sanguíneo?",
+            "options": [
+              {
+                "label": "Modo M",
+                "correct": false,
+                "feedback": "El modo M registra una línea en el tiempo y no codifica flujo en color."
+              },
+              {
+                "label": "Modo B",
+                "correct": false,
+                "feedback": "El modo B muestra una imagen en escala de grises, no un mapa en color de flujo."
+              },
+              {
+                "label": "Doppler color",
+                "correct": true,
+                "feedback": "Los colores codifican la velocidad y dirección del flujo."
+              },
+              {
+                "label": "Alta frecuencia",
+                "correct": false,
+                "feedback": "La frecuencia es una propiedad de la onda, no un modo de visualización."
+              }
+            ],
+            "sourceIds": [
+              "nibib-us"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Una pantalla sigue los ecos a lo largo de una sola línea en el tiempo. ¿Qué modo es?",
+            "options": [
+              {
+                "label": "Modo M",
+                "correct": true,
+                "feedback": "Seguir una sola línea del modo B en el tiempo es el modo M."
+              },
+              {
+                "label": "Modo B",
+                "correct": false,
+                "feedback": "El modo B produce la imagen estructural completa en escala de grises."
+              },
+              {
+                "label": "Doppler color",
+                "correct": false,
+                "feedback": "El Doppler color muestra un mapa en color del flujo."
+              },
+              {
+                "label": "Elastografía",
+                "correct": false,
+                "feedback": "La elastografía muestra rigidez relativa del tejido, no una línea en el tiempo."
+              }
+            ],
+            "sourceIds": [
+              "acep-physics"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "s-us-05",
+      "code": "S-US.05",
+      "title": "Artefactos y seguridad",
+      "objective": "Hoy aprenderás a reconocer la sombra y el refuerzo como fenómenos físicos y a aplicar el principio ALARA.",
+      "competency": "Reconocer la sombra acústica y el refuerzo posterior como fenómenos físicos y aplicar el principio ALARA.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de ecografía simulada",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Detrás de ese punto brillante, la imagen se puso oscura. ¿Algo salió mal?"
+          },
+          {
+            "speaker": "lia",
+            "text": "No necesariamente. ¿Qué fenómeno del sonido podría causar eso?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Y algo más: la ecografía no usa radiación ionizante, pero tampoco es ilimitada."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Sombra, refuerzo y ALARA",
+        "body": "La sombra acústica aparece detrás de un reflector intenso, como aire, cálculos o hueso, porque el sonido se refleja o absorbe y casi nada logra atravesarlo. El refuerzo acústico posterior aparece detrás de una estructura llena de líquido sin ecos: el sonido pierde poca energía allí, así que la región posterior se ve más brillante. Ambos son fenómenos físicos del sonido, no diagnósticos. En seguridad: la ecografía no usa radiación ionizante, pero su energía puede calentar levemente los tejidos y causar cavitación. Aplica el principio ALARA (tan bajo como sea razonablemente alcanzable): usa solo la exposición necesaria para la imagen.",
+        "keyPoints": [
+          "Sombra: detrás de un reflector intenso; refuerzo: detrás de líquido sin ecos.",
+          "Ambos resultan de cómo se refleja o atenúa el sonido.",
+          "Principio ALARA: usar solo la exposición necesaria para la imagen."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "De la lección 2: ¿por qué se coloca gel ecográfico entre la piel y el transductor?",
+          "options": [
+            {
+              "label": "Para enfriar el cristal piezoeléctrico",
+              "correct": false,
+              "feedback": "El gel ecográfico no regula la temperatura del cristal."
+            },
+            {
+              "label": "Para filtrar radiación en la sala de imagen",
+              "correct": false,
+              "feedback": "En la ecografía no interviene radiación ionizante."
+            },
+            {
+              "label": "Para eliminar bolsas de aire en el recorrido",
+              "correct": true,
+              "feedback": "El aire bloquea las ondas de ultrasonido; sin él, la onda entra al cuerpo."
+            },
+            {
+              "label": "Para aumentar la frecuencia del pulso sonoro",
+              "correct": false,
+              "feedback": "El gel no cambia la frecuencia del pulso sonoro."
+            }
+          ],
+          "help": "Recuerda qué hace el aire con las ondas de ultrasonido.",
+          "sourceIds": [
+            "nibib-us"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "multi-select",
+          "role": "practice",
+          "prompt": "Selecciona todas las afirmaciones verdaderas sobre la sombra acústica y el refuerzo.",
+          "options": [
+            {
+              "label": "La sombra ocurre cuando un eco vuelve más fuerte de lo esperado",
+              "correct": false,
+              "feedback": "En la sombra, detrás del reflector regresa una señal mucho más débil."
+            },
+            {
+              "label": "La sombra aparece detrás de reflectores intensos, como aire o hueso",
+              "correct": true,
+              "feedback": "Verdadero: el sonido se refleja o absorbe, por lo que casi nada logra atravesar."
+            },
+            {
+              "label": "El refuerzo aparece detrás de estructuras sólidas y densas",
+              "correct": false,
+              "feedback": "El refuerzo aparece detrás de una estructura llena de líquido, no de un sólido denso."
+            },
+            {
+              "label": "El refuerzo aparece detrás de una estructura llena de líquido",
+              "correct": true,
+              "feedback": "Verdadero: el líquido atenúa poco, haciendo que la región posterior se vea más brillante."
+            },
+            {
+              "label": "Ambos fenómenos provienen de cómo se refleja o atenúa el sonido",
+              "correct": true,
+              "feedback": "Verdadero: ambos son efectos físicos del sonido al atravesar los tejidos."
+            }
+          ],
+          "feedbackCorrect": "Seleccionaste las tres afirmaciones que describen la física de ambos fenómenos.",
+          "feedbackIncorrect": "Vuelve a leer el concepto: sombra detrás de un reflector intenso, refuerzo detrás de líquido, ambos efectos físicos del sonido.",
+          "help": "Pregúntate: ¿detrás de qué pasa poco sonido y detrás de qué pasa con mínima pérdida?",
+          "sourceIds": [
+            "acep-physics"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Evalúa cada afirmación sobre la seguridad en ecografía.",
+          "statements": [
+            {
+              "text": "El principio ALARA limita la exposición a lo necesario para obtener la imagen.",
+              "correct": true,
+              "feedback": "Verdadero: el principio ALARA exige la menor exposición que aporte la información diagnóstica necesaria."
+            },
+            {
+              "text": "Al no usar radiación ionizante, la ecografía no requiere cuidado con tiempo ni potencia.",
+              "correct": false,
+              "feedback": "Falso: la energía del ultrasonido puede calentar levemente los tejidos, así que el tiempo debe limitarse a lo necesario."
+            },
+            {
+              "text": "La energía del ultrasonido puede calentar levemente los tejidos del cuerpo.",
+              "correct": true,
+              "feedback": "Verdadero: el calentamiento tisular leve y la cavitación son efectos biológicos posibles."
+            },
+            {
+              "text": "Se recomienda grabar videos de recuerdo en ecografía sin necesidad médica.",
+              "correct": false,
+              "feedback": "Falso: se desaconseja el uso no médico, como las grabaciones de recuerdo."
+            }
+          ],
+          "feedbackCorrect": "Separaste no usar radiación ionizante de no requerir cuidados de seguridad.",
+          "feedbackIncorrect": "Revisa: no usar radiación ionizante no significa cero efectos biológicos; limita la exposición a lo necesario.",
+          "help": "¿Qué garantiza la ausencia de radiación ionizante y qué no garantiza?",
+          "sourceIds": [
+            "fda-us",
+            "aium-alara",
+            "radiologyinfo-us"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "context": "Durante una práctica simulada, un compañero sugiere mantener el transductor fijo en un punto varios minutos para grabar un video de recuerdo. La solicitud de examen no incluye eso.",
+          "prompt": "¿Cómo respondes en esta situación?",
+          "options": [
+            {
+              "label": "Aceptar, ya que la ecografía no utiliza radiación ionizante",
+              "correct": false,
+              "feedback": "Incluso sin radiación ionizante, siguen siendo posibles un leve calentamiento tisular y la cavitación."
+            },
+            {
+              "label": "Recordarle el principio ALARA y pedir orientación al equipo",
+              "correct": true,
+              "feedback": "El tiempo adicional innecesario va contra ALARA; esa decisión corresponde al equipo clínico."
+            },
+            {
+              "label": "Aceptar si se sube la potencia de salida para nitidez",
+              "correct": false,
+              "feedback": "Subir la potencia de salida va directamente en contra del principio ALARA."
+            },
+            {
+              "label": "Guardar silencio y no decir nada para evitar incomodidad",
+              "correct": false,
+              "feedback": "Callar no resuelve el problema; expresa tu inquietud y pide apoyo al equipo."
+            }
+          ],
+          "help": "¿Qué cubre la solicitud de examen y qué queda fuera de ella?",
+          "sourceIds": [
+            "fda-us",
+            "aium-alara"
+          ],
+          "criticalSafety": true
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "En simulación, la región detrás de una vejiga llena de líquido se ve más brillante que el área contigua. ¿Qué fenómeno físico explica esto?",
+          "options": [
+            {
+              "label": "Sombra acústica, porque el líquido refleja todo",
+              "correct": false,
+              "feedback": "La sombra proviene de un reflector intenso, mientras que el líquido deja pasar el sonido."
+            },
+            {
+              "label": "Un defecto del gel que ilumina el tejido profundo",
+              "correct": false,
+              "feedback": "El gel ecográfico no ilumina regiones profundas."
+            },
+            {
+              "label": "Menor frecuencia iluminando la imagen profunda",
+              "correct": false,
+              "feedback": "La frecuencia por sí sola no explica una banda brillante justo detrás del líquido."
+            },
+            {
+              "label": "Refuerzo posterior, porque el líquido atenúa poco",
+              "correct": true,
+              "feedback": "La baja atenuación en el líquido hace que la región detrás se vea más brillante."
+            }
+          ],
+          "help": "¿El líquido sin ecos atenúa mucho o muy poco el sonido?",
+          "sourceIds": [
+            "acep-physics"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Fenómenos y exposición",
+        "body": "Reconoces la sombra y el refuerzo como efectos físicos del sonido y aplicas el principio ALARA: usar solo la exposición necesaria para una imagen diagnóstica y llevar cualquier duda al equipo.",
+        "line": {
+          "speaker": "lia",
+          "text": "Tú describes un fenómeno físico. Qué hacer con él corresponde al equipo."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Qué exige el principio ALARA en ecografía?",
+          "options": [
+            {
+              "label": "Limitar la exposición a lo necesario para la imagen",
+              "correct": true,
+              "feedback": "Menos de eso pierde calidad diagnóstica; más añade exposición sin beneficio."
+            },
+            {
+              "label": "Reducir el tiempo de exploración hasta cero",
+              "correct": false,
+              "feedback": "Con tiempo cero no hay imagen. ALARA significa lo mínimo necesario."
+            },
+            {
+              "label": "Subir la potencia de salida para terminar antes",
+              "correct": false,
+              "feedback": "Subir la potencia de salida aleja del mínimo necesario."
+            },
+            {
+              "label": "Omitir precauciones porque no hay radiación",
+              "correct": false,
+              "feedback": "El calentamiento tisular leve y la cavitación siguen siendo efectos posibles."
+            }
+          ],
+          "sourceIds": [
+            "fda-us",
+            "aium-alara"
+          ]
+        },
+        {
+          "prompt": "¿Qué aparece detrás de un reflector intenso como el hueso?",
+          "options": [
+            {
+              "label": "Refuerzo acústico posterior",
+              "correct": false,
+              "feedback": "El refuerzo aparece detrás de estructuras llenas de líquido, no de hueso."
+            },
+            {
+              "label": "Un aumento en la frecuencia del sonido",
+              "correct": false,
+              "feedback": "La frecuencia la fija el transductor, no el hueso."
+            },
+            {
+              "label": "Sombra acústica",
+              "correct": true,
+              "feedback": "Casi no pasa sonido, dejando oscura la región posterior."
+            },
+            {
+              "label": "Mayor brillo en el modo B",
+              "correct": false,
+              "feedback": "Detrás de un reflector intenso, la señal que regresa es muy débil."
+            }
+          ],
+          "sourceIds": [
+            "acep-physics"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: detrás de un reflector intenso casi no pasa sonido y aparece ____.",
+          "item": {
+            "prompt": "¿Qué afirmación sobre la seguridad en ecografía es verdadera?",
+            "options": [
+              {
+                "label": "Emite radiación ionizante",
+                "correct": false,
+                "feedback": "La ecografía no utiliza radiación ionizante."
+              },
+              {
+                "label": "Puede calentar levemente los tejidos",
+                "correct": true,
+                "feedback": "Por eso la exposición se limita a lo necesario."
+              },
+              {
+                "label": "El tiempo de exposición no importa",
+                "correct": false,
+                "feedback": "El tiempo de exposición debe limitarse a lo necesario para la imagen."
+              },
+              {
+                "label": "Siempre se recomiendan videos de recuerdo",
+                "correct": false,
+                "feedback": "Se desaconseja la ecografía de recuerdo sin uso médico."
+              }
+            ],
+            "sourceIds": [
+              "fda-us"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Detrás de un quiste lleno de líquido, la imagen se ve más brillante. ¿Cómo se llama este fenómeno?",
+            "options": [
+              {
+                "label": "Sombra acústica",
+                "correct": false,
+                "feedback": "La sombra acústica oscurece la región detrás de una estructura."
+              },
+              {
+                "label": "Efecto Doppler",
+                "correct": false,
+                "feedback": "El Doppler muestra flujo; este fenómeno se debe a baja atenuación."
+              },
+              {
+                "label": "Visualización temporal en modo M",
+                "correct": false,
+                "feedback": "El modo M muestra una sola línea en el tiempo."
+              },
+              {
+                "label": "Refuerzo posterior",
+                "correct": true,
+                "feedback": "La baja atenuación a través del líquido hace que la región posterior se vea más brillante."
+              }
+            ],
+            "sourceIds": [
+              "acep-physics"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "s-us-06",
+      "code": "S-US.06",
+      "title": "Dónde encaja el profesional de imagen",
+      "objective": "Hoy aprenderás a separar las tareas universales de apoyo de lo que confirmas con supervisión y lo que nunca corresponde al estudiante.",
+      "competency": "Separar el apoyo que puede dar el estudiante del alcance que informa supervisión y de la interpretación, que no le corresponde.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de ecografía simulada",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Si el equipo es tan claro de entender, ¿ya puedo realizar el examen?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Entender la física no otorga habilitación profesional. Quién prepara, quién explora y quién firma el informe varía según el servicio."
+          },
+          {
+            "speaker": "pixel",
+            "text": "¿Qué aplica en toda sala de imagen y qué debes preguntar antes de actuar?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Tu papel en el equipo",
+        "body": "El alcance de quien trabaja en ecografía varía según el servicio. En muchos países, un profesional de ecografía u otro profesional de imagen realiza la exploración ecográfica y un radiólogo la interpreta; las normas locales y políticas del servicio definen quién explora y quién firma el informe, con tareas compartidas en el equipo. Por eso preguntas y sigues la política del lugar. Válido en todos lados: preparar sala y equipo, limpiar el transductor, recibir e identificar al paciente, registrar y asistir a quien opera el equipo. Nunca es papel del estudiante: interpretar imágenes, dar resultados al paciente ni decidir conducta clínica. Ante dudas, describe y pregunta.",
+        "keyPoints": [
+          "El alcance de cada función (preparación, exploración, informe) varía según el servicio; pregunta y sigue la política local.",
+          "En todo servicio, el estudiante apoya: preparación de sala, limpieza del transductor, acogida y registro.",
+          "Interpretar, dar resultados y decidir conducta clínica nunca corresponden al estudiante."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "De la lección anterior: ¿qué principio limita la exposición en ecografía a lo necesario para la imagen?",
+          "options": [
+            {
+              "label": "El principio de máxima frecuencia",
+              "correct": false,
+              "feedback": "La máxima frecuencia pierde profundidad y no es un principio de seguridad."
+            },
+            {
+              "label": "El principio ALARA",
+              "correct": true,
+              "feedback": "ALARA exige usar solo la exposición necesaria para obtener una imagen diagnóstica."
+            },
+            {
+              "label": "El principio de gel obligatorio",
+              "correct": false,
+              "feedback": "El gel es un medio de acoplamiento, no un principio de seguridad de exposición."
+            },
+            {
+              "label": "El principio de imagen 3D",
+              "correct": false,
+              "feedback": "No existe tal principio; 3D es solo una opción de visualización."
+            }
+          ],
+          "help": "Piensa en usar la exposición más baja razonablemente alcanzable.",
+          "sourceIds": [
+            "fda-us",
+            "aium-alara"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Evalúa cada afirmación según lo que respalda la fuente.",
+          "statements": [
+            {
+              "text": "Quién prepara, quién explora y quién firma el informe varía según el servicio y las normas locales.",
+              "correct": true,
+              "feedback": "Verdadero: por eso el estudiante pregunta y sigue la política del servicio."
+            },
+            {
+              "text": "En cualquier centro, los estudiantes pueden apoyar en la preparación de sala y limpieza del transductor.",
+              "correct": true,
+              "feedback": "Verdadero: preparar la sala, limpiar, recibir al paciente y registrar aplican en todos lados."
+            },
+            {
+              "text": "Entender la física del ultrasonido por sí solo define quién realiza exámenes en un centro.",
+              "correct": false,
+              "feedback": "Falso: quién realiza exámenes depende de la política del servicio, no del curso; consulta con supervisión."
+            },
+            {
+              "text": "Al notar algo en pantalla, un estudiante puede anotar su propia interpretación.",
+              "correct": false,
+              "feedback": "Falso: la interpretación corresponde al informe; describe lo que viste y pide apoyo al equipo."
+            }
+          ],
+          "feedbackCorrect": "Separaste lo que varía según el servicio de lo que aplica en toda sala.",
+          "feedbackIncorrect": "Revisa: el alcance varía según el servicio, e interpretar imágenes nunca corresponde al estudiante.",
+          "help": "¿La afirmación aplica en todos lados o depende del servicio?",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Clasifica cada elemento en el grupo respaldado por la fuente o el alcance del curso.",
+          "categories": [
+            "Apoyo en preparación",
+            "Nunca es papel del estudiante",
+            "Preguntar al servicio"
+          ],
+          "items": [
+            {
+              "label": "Recordar al paciente que se quite las joyas",
+              "category": "Apoyo en preparación"
+            },
+            {
+              "label": "Preparar la sala y el gel antes de que llegue el paciente",
+              "category": "Apoyo en preparación"
+            },
+            {
+              "label": "Interpretar la imagen ecográfica por tu cuenta",
+              "category": "Nunca es papel del estudiante"
+            },
+            {
+              "label": "Definir quién realiza las exploraciones en cada clínica",
+              "category": "Preguntar al servicio"
+            },
+            {
+              "label": "Decidir si un estudiante puede explorar de forma autónoma",
+              "category": "Preguntar al servicio"
+            }
+          ],
+          "feedbackCorrect": "Separaste el apoyo en preparación, la interpretación fuera de tu papel y lo que debes confirmar con el servicio.",
+          "feedbackIncorrect": "Pregúntate en cada elemento: ¿es apoyo en preparación, algo que nunca hace el estudiante o algo que se pregunta al servicio?",
+          "help": "¿Cada elemento es apoyo en preparación, interpretación o algo por confirmar con supervisión?",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019",
+            "radiologyinfo-us"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "context": "Durante una práctica clínica simulada, la Sra. Marta mira la pantalla y pregunta: \"¿Qué vio? ¿Está todo bien conmigo?\"",
+          "prompt": "¿Cómo respondes en esta situación?",
+          "options": [
+            {
+              "label": "Decirle que todo se ve normal para tranquilizarla",
+              "correct": false,
+              "feedback": "Cualquier opinión informal actúa como un informe, lo cual está fuera de tu papel."
+            },
+            {
+              "label": "Explicar que los resultados los da el equipo y llamarlo",
+              "correct": true,
+              "feedback": "Interpretar y dar resultados no es papel del estudiante; el equipo orienta al paciente."
+            },
+            {
+              "label": "Describir lo que parece un hallazgo en la pantalla",
+              "correct": false,
+              "feedback": "Describir la imagen como opinión clínica es interpretar, lo cual no corresponde al estudiante."
+            },
+            {
+              "label": "Apartar el monitor y no darle ninguna respuesta",
+              "correct": false,
+              "feedback": "El silencio frío no acompaña al paciente; explica con amabilidad y llama al equipo."
+            }
+          ],
+          "help": "¿Quién interpreta el examen y comunica los resultados?",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019"
+          ],
+          "criticalSafety": true
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "En un nuevo centro clínico, no está claro si un estudiante puede hacer una exploración ecográfica solo. ¿Qué debe hacer el estudiante?",
+          "options": [
+            {
+              "label": "Explorar solo, ya que entendió la física",
+              "correct": false,
+              "feedback": "Entender la física no otorga habilitación profesional."
+            },
+            {
+              "label": "Preguntar a un compañero que tampoco lo sabe",
+              "correct": false,
+              "feedback": "Un compañero sin esa información no puede hablar por el servicio."
+            },
+            {
+              "label": "Preguntar al equipo antes de hacer la exploración",
+              "correct": true,
+              "feedback": "Ante la duda, pregunta a supervisión qué entra en tu papel."
+            },
+            {
+              "label": "Esperar en silencio hasta que alguien lo llame",
+              "correct": false,
+              "feedback": "Guardar silencio deja la duda sin resolver; habla y pide apoyo."
+            }
+          ],
+          "help": "¿A quién debes preguntar qué corresponde a tu papel?",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Lo que corresponde al equipo",
+        "body": "Puedes separar el apoyo válido en cualquier sala de lo que confirmas con supervisión y lo que nunca corresponde al estudiante: interpretar y dar resultados. Este curso no otorga habilitación profesional; ante dudas, describe y pregunta al equipo.",
+        "line": {
+          "speaker": "lia",
+          "text": "Saber dónde termina tu papel forma parte de aprender bien."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "En un servicio nuevo, ¿qué tarea cuenta como apoyo del estudiante en cualquier lugar, siguiendo el protocolo local?",
+          "options": [
+            {
+              "label": "Interpretar la imagen para el paciente",
+              "correct": false,
+              "feedback": "Interpretar y dar resultados nunca corresponden al estudiante."
+            },
+            {
+              "label": "Decidir la conducta clínica para el caso",
+              "correct": false,
+              "feedback": "La conducta clínica nunca corresponde al estudiante en ningún servicio."
+            },
+            {
+              "label": "Realizar la exploración ecográfica solo",
+              "correct": false,
+              "feedback": "Quién realiza las exploraciones depende del servicio; pregunta siempre primero."
+            },
+            {
+              "label": "Limpiar el transductor y preparar la sala",
+              "correct": true,
+              "feedback": "Preparar la sala y limpiar, siguiendo el protocolo del lugar, son tareas de apoyo en todos lados."
+            }
+          ],
+          "sourceIds": [
+            "esr-efrs-seguranca-2019"
+          ]
+        },
+        {
+          "prompt": "Un estudiante llega a un servicio donde otro rol realiza las exploraciones respecto a su centro anterior. ¿Qué debe hacer primero?",
+          "options": [
+            {
+              "label": "Repetir lo que hacía en el centro anterior",
+              "correct": false,
+              "feedback": "Cada servicio reparte funciones de forma distinta; lo que aplicaba antes puede no aplicar aquí."
+            },
+            {
+              "label": "Preguntar a supervisión qué abarca su papel allí",
+              "correct": true,
+              "feedback": "Supervisión aclara qué entra dentro del alcance del estudiante en ese servicio."
+            },
+            {
+              "label": "Copiar lo que esté haciendo otro estudiante",
+              "correct": false,
+              "feedback": "Otro estudiante no define las normas del servicio."
+            },
+            {
+              "label": "Decidir según la tarea que parezca más sencilla",
+              "correct": false,
+              "feedback": "Qué tan sencilla parezca una tarea no define el alcance del estudiante."
+            }
+          ],
+          "sourceIds": [
+            "esr-efrs-seguranca-2019"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: cuando no sabes quién realiza la exploración, le ____ a supervisión.",
+          "item": {
+            "prompt": "Cuando tienes dudas sobre qué entra en tu papel durante un examen, ¿cuál es el paso adecuado?",
+            "options": [
+              {
+                "label": "Actuar como creas más conveniente",
+                "correct": false,
+                "feedback": "Actuar por tu cuenta cruza el límite de tu alcance."
+              },
+              {
+                "label": "Esperar a que otra persona lo note",
+                "correct": false,
+                "feedback": "Las dudas deben expresarse en voz alta, no quedar ocultas."
+              },
+              {
+                "label": "Describir la duda y pedir apoyo",
+                "correct": true,
+                "feedback": "Cualquier duda se lleva directamente al equipo."
+              },
+              {
+                "label": "Editar el registro del examen por tu cuenta",
+                "correct": false,
+                "feedback": "Nadie edita un registro sin la intervención del equipo."
+              }
+            ],
+            "sourceIds": [
+              "esr-efrs-seguranca-2019"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "¿Qué elemento es apoyo en preparación en lugar de interpretación?",
+            "options": [
+              {
+                "label": "Recordar al paciente que se quite las joyas",
+                "correct": true,
+                "feedback": "Eso es apoyo en preparación realizado antes de comenzar la exploración."
+              },
+              {
+                "label": "Interpretar la imagen y firmar el informe",
+                "correct": false,
+                "feedback": "Interpretar y firmar informes no son tareas de apoyo del estudiante."
+              },
+              {
+                "label": "Decidir si un estudiante realiza el examen",
+                "correct": false,
+                "feedback": "Esa decisión corresponde al servicio, no al estudiante."
+              },
+              {
+                "label": "Interpretar la imagen para el paciente",
+                "correct": false,
+                "feedback": "La interpretación nunca corresponde al estudiante."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-us"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

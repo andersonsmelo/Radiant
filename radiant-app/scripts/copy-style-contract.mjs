@@ -4,6 +4,8 @@ import { ts, unwrap } from './ast-helpers.mjs';
 
 const COPY_FIELDS = new Set(['title', 'label', 'body', 'eyebrow', 'subtitle', 'description', 'message', 'placeholder', 'accessibilityLabel', 'accessibilityHint', 'prompt', 'explanation', 'phrases']);
 const CLASSES = ['eyebrow', 'dash', 'jargon'];
+// Jargão do português. Em espanhol "jornada" é palavra comum, então os lotes em es ficam fora só desta classe.
+const JARGON_EXEMPT = /^src\/features\/student-checkpoints\/batches\/locales\/es\//;
 const JARGON = /(?<![\p{L}\p{N}_])(?:jornada|elegível|nó(?: liberado)?|checkpoint|configuraç(?:ão|ões))(?![\p{L}\p{N}_])/iu;
 const excludedSource = (file) => /^src\/test\/fixtures\//.test(file) || /(?:^|\/)(?:__tests__|__mocks__|test-utils)(?:\/|$)|\.(?:test|spec|stories)\.[cm]?tsx?$|\.d\.ts$/.test(file);
 const propertyName = (node) => node && (ts.isIdentifier(node) || ts.isStringLiteral(node) || ts.isNumericLiteral(node)) ? node.text : undefined;
@@ -113,7 +115,7 @@ export function scanCopySources(input) {
     const letters = normalized.match(/\p{L}/gu) ?? [];
     if (structural || (letters.length >= 4 && normalized === normalized.toLocaleUpperCase('pt-BR'))) record(node, 'eyebrow', normalized);
     if (/ [—–] /.test(value.replace(/\s+/g, ' '))) record(node, 'dash', normalized);
-    if (JARGON.test(normalized)) record(node, 'jargon', normalized);
+    if (JARGON.test(normalized) && !JARGON_EXEMPT.test(location(node).file)) record(node, 'jargon', normalized);
   }
   function declaration(node) {
     let symbol = checker.getSymbolAtLocation(node);

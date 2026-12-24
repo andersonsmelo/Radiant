@@ -62,6 +62,9 @@ export function readFigureTargets(dir = FIGURES_DIR) {
   }));
 }
 const defaultFigureTargets = readFigureTargets();
+// Vídeos da animação explicativa. Os arquivos (existência, hash e peso) são conferidos no gerador, em `readRtgAnimations`.
+export const ANIMATIONS_FILE = fileURLToPath(new URL('../../content-manifest/rtg-2026/animacoes.json', import.meta.url));
+export const ANIMATIONS = JSON.parse(readFileSync(ANIMATIONS_FILE, 'utf8'));
 
 /**
  * Alvo da aula preso à região que a figura declara. `alvo` nomeia a região; o centro do alvo da aula (o ponto, ou o centro
@@ -158,7 +161,7 @@ export function targetErrors(where, list, { allowed = ['label', 'x', 'y', 'width
   return found;
 }
 
-export function lintUnit(doc, { images = [], figureTargets = defaultFigureTargets, locale = 'pt-BR' } = {}) {
+export function lintUnit(doc, { images = [], figureTargets = defaultFigureTargets, animations = ANIMATIONS, locale = 'pt-BR' } = {}) {
   if (doc === null || typeof doc !== 'object' || Array.isArray(doc)) return ['raiz: o arquivo deve conter um objeto JSON'];
   const errors = [];
   const err = (where, msg) => errors.push(`${where}: ${msg}`);
@@ -356,12 +359,9 @@ export function lintUnit(doc, { images = [], figureTargets = defaultFigureTarget
     'caption-words': `explainer: legenda com mais de ${EXPLAINER_LIMITS.captionWords} palavras`,
     'description-words': `explainer: descrição com mais de ${EXPLAINER_LIMITS.descriptionWords} palavras`,
     'description-repeats-caption': 'explainer: a descrição repete a legenda; descreva o que o desenho mostra para quem não o vê',
-    'diagram-text': 'explainer: o diagrama tem texto ou imagem dentro; o texto vai na legenda, que se traduz',
-    'diagram-loop': 'explainer: o diagrama roda em laço; use camadas no modo once, dirigidas pelos passos',
-    'step-motion': 'explainer: o passo precisa mover exatamente uma camada do diagrama, e terminar diferente de como começou',
   };
   const explainer = (where, item) => {
-    errors.push(...keyErrors(where, item, ['id', 'type', 'role', 'criticalSafety', 'prompt', 'help', 'sourceIds', 'diagramId', 'steps', 'question', 'options']));
+    errors.push(...keyErrors(where, item, ['id', 'type', 'role', 'criticalSafety', 'prompt', 'help', 'sourceIds', 'videoId', 'steps', 'question', 'options']));
     text(`${where}.prompt`, item.prompt, { min: 20, max: 300 });
     const steps = Array.isArray(item.steps) ? item.steps : [];
     steps.forEach((step, i) => {
@@ -369,9 +369,10 @@ export function lintUnit(doc, { images = [], figureTargets = defaultFigureTarget
       text(`${where}.steps[${i}].caption`, step?.caption, { min: 10 });
       text(`${where}.steps[${i}].description`, step?.description, { min: 20 });
     });
-    const diagram = Object.hasOwn(DIAGRAMS, item.diagramId ?? '') ? DIAGRAMS[item.diagramId] : undefined;
-    if (!diagram) err(where, `diagrama fora do registro: ${item.diagramId}`);
-    explainerIssues(steps, diagram).forEach(({ code, step }) => err(step === undefined ? where : `${where}.steps[${step}]`, EXPLAINER_MESSAGE[code]));
+    const video = animations.find((entry) => entry.id === item.videoId);
+    if (!video) err(where, `explainer: vídeo fora do cadastro: ${item.videoId}`);
+    else if (video.pauses.length !== steps.length) err(where, `explainer: ${steps.length} passos para ${video.pauses.length} pausas do vídeo ${video.id}`);
+    explainerIssues(steps).forEach(({ code, step }) => err(step === undefined ? where : `${where}.steps[${step}]`, EXPLAINER_MESSAGE[code]));
     choice(`${where}.question`, { prompt: item.question, options: item.options, sourceIds: item.sourceIds });
   };
   const newFamily = (where, item) => {
@@ -620,7 +621,7 @@ export function lintUnit(doc, { images = [], figureTargets = defaultFigureTarget
   });
   // Base internacional (guia, regra 1.4). Varre o documento inteiro, e não só os campos que as
   // outras réguas leem: campo novo no formato nasce coberto. Identificador e endereço não são texto de aula.
-  const NOT_TEXT = new Set(['id', 'sourceIds', 'url', 'imageId', 'diagramId']);
+  const NOT_TEXT = new Set(['id', 'sourceIds', 'url', 'imageId', 'diagramId', 'videoId']);
   const national = (where, value, options) => {
     if (typeof value === 'string') {
       findNationalReferences(value, options).forEach((found) => err(where, `referência nacional "${found}"; use base internacional (guia, regra 1.4)`));

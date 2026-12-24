@@ -1,0 +1,2301 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m25",
+    "code": "M25",
+    "title": "Cráneo, huesos faciales, equipo portátil y trauma",
+    "summary": "Nombra los huesos, las líneas de referencia y los senos de la cabeza, distingue la radiografía frontal de la lateral y organiza exámenes portátiles y en trauma con el equipo al mando."
+  },
+  "sources": [
+    {
+      "id": "openstax-ap-cranio",
+      "title": "Anatomy and Physiology: The Skull (section 7.2)",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/anatomy-and-physiology/pages/7-2-the-skull",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Libro abierto con licencia restrictiva (CC BY-NC-SA); consultado para hechos, sin reproducción de texto ni de figuras."
+    },
+    {
+      "id": "r101-cranio",
+      "title": "Skull X-Ray Positioning",
+      "publisher": "Radiography 101",
+      "url": "https://radiography101.org/articles/skull-xray-positioning",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página abierta de enseñanza de radiografía; consultada para líneas, planos y criterios de alineación, sin reproducción de texto."
+    },
+    {
+      "id": "wiki-orbitomeatal",
+      "title": "Orbitomeatal line",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Orbitomeatal_line",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página abierta usada solo para confirmar la definición de la línea orbitomeatal junto con una fuente de enseñanza; sin reproducción de texto."
+    },
+    {
+      "id": "r101-movel",
+      "title": "Mobile and Portable Radiography",
+      "publisher": "Radiography 101",
+      "url": "https://radiography101.org/articles/mobile-portable-radiography",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página abierta de enseñanza; consultada para preparación, distancia, quién permanece y aviso en la radiografía portátil, sin reproducción de texto."
+    },
+    {
+      "id": "futureradtech-trauma",
+      "title": "Chapter 12: Trauma Radiography",
+      "publisher": "Future Rad Tech",
+      "url": "https://futureradtech.pages.dev/chapter12.html",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Material de estudio abierto; consultado para collarín, tabla espinal, haz horizontal y aviso antes de la exposición, sin reproducción de texto."
+    },
+    {
+      "id": "exam-prep-trauma",
+      "title": "Trauma, Mobile, Surgical and Special Populations",
+      "publisher": "Open Exam Prep",
+      "url": "https://open-exam-prep.com/study-guides/arrt-radiography/contrast-trauma-mobile/trauma-mobile-surgical-special",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Guía de estudio abierta; consultada para trauma y radiografía portátil, sin reproducción de texto."
+    },
+    {
+      "id": "wiki-seios",
+      "title": "Paranasal sinuses",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Paranasal_sinuses",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página abierta usada solo para la posición de los senos en relación con los ojos, junto con OpenStax; sin reproducción de texto."
+    },
+    {
+      "id": "pmc-espalhamento-movel",
+      "title": "Spatial Scattering Radiation to the Radiological Technologist during Medical Mobile Radiography (Bioengineering, 2023)",
+      "publisher": "Bioengineering (MDPI), vía PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9952711/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Artículo de acceso abierto (CC BY 4.0); consultado para la disminución de la radiación dispersa con la distancia en radiografía portátil, sin reproducción de texto."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m25-01",
+      "code": "M25.01",
+      "title": "Huesos del cráneo y de la cara",
+      "objective": "Hoy aprenderás a nombrar los huesos del cráneo vistos de lado y a separar la bóveda craneal de los huesos faciales.",
+      "competency": "Nombrar siete huesos del cráneo visto en proyección lateral y separar los de la bóveda craneal de los huesos faciales.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Laboratorio de anatomía",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Tomé un modelo de cráneo y, de lado, no logro distinguir dónde termina un hueso y dónde empieza el siguiente."
+          },
+          {
+            "speaker": "caio",
+            "text": "En vista lateral se pueden nombrar unos siete huesos. Cada uno tiene su propio territorio en el costado."
+          },
+          {
+            "speaker": "pixel",
+            "text": "¿Qué tal si empezamos por la bóveda craneal que cubre el cerebro y bajamos luego hasta la cara?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Huesos del cráneo en vista lateral",
+        "body": "En vista lateral, la bóveda craneal muestra el hueso frontal en la frente, el parietal que forma la mayor parte de la zona lateral superior, el temporal en la parte lateral inferior y el occipital atrás. El esfenoides se ve por su ala mayor, delante del temporal y, en este esquema, detrás de la órbita. Los huesos faciales incluyen el maxilar, que sostiene los dientes superiores; el hueso cigomático, el pómulo; y la mandíbula, que sostiene los dientes inferiores y tiene una rama mandibular que asciende atrás.",
+        "keyPoints": [
+          "Bóveda craneal: frontal, parietal, temporal, occipital y esfenoides.",
+          "Huesos faciales: maxilar, hueso cigomático y mandíbula.",
+          "En vista lateral, el esfenoides muestra su ala mayor."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recuerda la unidad M08. ¿Cuál es el único hueso móvil del cráneo?",
+          "options": [
+            {
+              "label": "El maxilar",
+              "correct": false,
+              "feedback": "El maxilar es fijo: sostiene los dientes superiores y forma parte de los huesos faciales inmóviles."
+            },
+            {
+              "label": "El temporal",
+              "correct": false,
+              "feedback": "El hueso temporal es fijo y forma parte de la bóveda craneal en el costado de la cabeza."
+            },
+            {
+              "label": "La mandíbula",
+              "correct": true,
+              "feedback": "Sí: la mandíbula es el hueso móvil del cráneo, y por eso permite abrir y cerrar la boca."
+            },
+            {
+              "label": "El occipital",
+              "correct": false,
+              "feedback": "El hueso occipital es fijo y cierra la parte posterior de la bóveda craneal."
+            }
+          ],
+          "help": "Piensa en qué hueso se mueve cuando abres y cierras la boca.",
+          "sourceIds": [
+            "openstax-ap-cranio"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Etiqueta seis huesos del cráneo en vista lateral, con la cara mirando a la izquierda, tocando la ficha y el punto.",
+          "diagramId": "cranio-de-perfil-ossos",
+          "points": [
+            {
+              "label": "Frontal",
+              "x": 0.325,
+              "y": 0.242,
+              "where": "parte alta anterior, sobre la cavidad ocular",
+              "alvo": "Frontal"
+            },
+            {
+              "label": "Parietal",
+              "x": 0.594,
+              "y": 0.2,
+              "where": "centro superior de la bóveda, la zona más amplia",
+              "alvo": "Parietal"
+            },
+            {
+              "label": "Occipital",
+              "x": 0.75,
+              "y": 0.6,
+              "where": "parte posterior, la curva que cierra la bóveda",
+              "alvo": "Occipital"
+            },
+            {
+              "label": "Temporal",
+              "x": 0.5,
+              "y": 0.47,
+              "where": "bajo la parte alta, junto a la abertura del oído",
+              "alvo": "Temporal"
+            },
+            {
+              "label": "Maxilar",
+              "x": 0.22,
+              "y": 0.63,
+              "where": "bajo la cavidad ocular, sostiene los dientes superiores",
+              "alvo": "Maxila"
+            },
+            {
+              "label": "Mandíbula",
+              "x": 0.28,
+              "y": 0.85,
+              "where": "abajo, el hueso oscuro que sostiene los dientes inferiores",
+              "alvo": "Mandíbula"
+            }
+          ],
+          "feedbackCorrect": "Exacto: cada hueso ocupa su propio territorio en la vista lateral, de la frente al mentón.",
+          "feedbackIncorrect": "Uno o más huesos quedaron fuera de lugar: repasa la ubicación de cada uno desde lo alto de la bóveda hasta los dientes.",
+          "help": "Recorre el diagrama de arriba hacia abajo y de adelante hacia atrás.",
+          "sourceIds": [
+            "openstax-ap-cranio"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Clasifica cada hueso en el grupo al que pertenece.",
+          "categories": [
+            "Bóveda craneal",
+            "Huesos faciales"
+          ],
+          "items": [
+            {
+              "label": "Parietal",
+              "category": "Bóveda craneal"
+            },
+            {
+              "label": "Maxilar",
+              "category": "Huesos faciales"
+            },
+            {
+              "label": "Temporal",
+              "category": "Bóveda craneal"
+            },
+            {
+              "label": "Cigomático",
+              "category": "Huesos faciales"
+            },
+            {
+              "label": "Esfenoides",
+              "category": "Bóveda craneal"
+            },
+            {
+              "label": "Mandíbula",
+              "category": "Huesos faciales"
+            }
+          ],
+          "feedbackCorrect": "Separaste los huesos que cubren el cerebro de los que dan forma a la cara.",
+          "feedbackIncorrect": "Para cada hueso, pregúntate si cubre el cerebro o si forma el pómulo, el mentón y la región de los dientes.",
+          "help": "Los huesos faciales sostienen los dientes y forman el pómulo y el mentón.",
+          "sourceIds": [
+            "openstax-ap-cranio"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "Duda quiere señalar los dos huesos que sostienen los dientes. Toca ambos.",
+          "diagramId": "cranio-de-perfil-ossos",
+          "regions": [
+            {
+              "label": "Frontal",
+              "x": 0.2625,
+              "y": 0.15,
+              "width": 0.125,
+              "height": 0.1833,
+              "alvo": "Frontal"
+            },
+            {
+              "label": "Maxilar",
+              "x": 0.18,
+              "y": 0.57,
+              "width": 0.1,
+              "height": 0.13,
+              "correct": true,
+              "alvo": "Maxila"
+            },
+            {
+              "label": "Occipital",
+              "x": 0.7,
+              "y": 0.57,
+              "width": 0.09,
+              "height": 0.09,
+              "alvo": "Occipital"
+            },
+            {
+              "label": "Mandíbula",
+              "x": 0.2,
+              "y": 0.82,
+              "width": 0.2,
+              "height": 0.1,
+              "correct": true,
+              "alvo": "Mandíbula"
+            },
+            {
+              "label": "Temporal",
+              "x": 0.42,
+              "y": 0.4,
+              "width": 0.16,
+              "height": 0.14,
+              "alvo": "Temporal"
+            }
+          ],
+          "feedbackCorrect": "Sí: el maxilar sostiene los dientes superiores y la mandíbula sostiene los inferiores.",
+          "feedbackIncorrect": "Esos huesos no sostienen dientes: busca los huesos superior e inferior que llevan una hilera de dientes.",
+          "help": "Busca una hilera de dientes arriba y otra abajo.",
+          "sourceIds": [
+            "openstax-ap-cranio"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "Duda arma un modelo de cráneo y hace cuatro afirmaciones. Juzga cada una.",
+          "statements": [
+            {
+              "text": "De lado, el esfenoides muestra su ala mayor delante del temporal.",
+              "correct": true,
+              "feedback": "Verdadero: la parte del esfenoides claramente visible en el costado del cráneo es su ala mayor, delante del temporal."
+            },
+            {
+              "text": "El hueso parietal está en la parte lateral inferior, debajo del temporal.",
+              "correct": false,
+              "feedback": "Falso: el parietal forma la parte lateral superior de la bóveda y el temporal queda debajo."
+            },
+            {
+              "text": "El hueso cigomático, o pómulo, pertenece a los huesos faciales.",
+              "correct": true,
+              "feedback": "Verdadero: el hueso cigomático forma el pómulo y pertenece a los huesos faciales, no a la bóveda craneal."
+            },
+            {
+              "text": "La mandíbula es un hueso facial y sostiene los dientes inferiores.",
+              "correct": true,
+              "feedback": "Verdadero: la mandíbula pertenece a la cara y sostiene los dientes inferiores."
+            }
+          ],
+          "feedbackCorrect": "Separaste las descripciones precisas de las que estaban intercambiadas en el modelo.",
+          "feedbackIncorrect": "Vuelve a leer el concepto: cada hueso tiene una ubicación y un grupo específicos, y algunos se intercambiaron.",
+          "help": "Pregúntate dónde se ubica cada hueso en el costado y si cubre el cerebro.",
+          "sourceIds": [
+            "openstax-ap-cranio"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Siete huesos, dos grupos",
+        "body": "Ya nombras los huesos del cráneo en vista lateral y separas la bóveda craneal de los huesos faciales.",
+        "line": {
+          "speaker": "lia",
+          "text": "Ahora el costado del cráneo tiene nombre, hueso por hueso."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Qué hueso forma la parte posterior de la bóveda craneal en vista lateral?",
+          "options": [
+            {
+              "label": "El occipital",
+              "correct": true,
+              "feedback": "Sí: el hueso occipital cierra la bóveda craneal en la parte posterior."
+            },
+            {
+              "label": "El frontal",
+              "correct": false,
+              "feedback": "El hueso frontal está en la frente, en la parte anterior de la bóveda craneal."
+            },
+            {
+              "label": "El cigomático",
+              "correct": false,
+              "feedback": "El hueso cigomático es un hueso facial que forma el pómulo."
+            },
+            {
+              "label": "La mandíbula",
+              "correct": false,
+              "feedback": "La mandíbula es el hueso facial móvil situado en la parte inferior."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-cranio"
+          ]
+        },
+        {
+          "prompt": "¿Cuál de estos huesos pertenece a la cara?",
+          "options": [
+            {
+              "label": "El temporal",
+              "correct": false,
+              "feedback": "El temporal pertenece a la bóveda craneal, en la parte lateral inferior."
+            },
+            {
+              "label": "El maxilar",
+              "correct": true,
+              "feedback": "Sí: el maxilar sostiene los dientes superiores y pertenece a los huesos faciales."
+            },
+            {
+              "label": "El esfenoides",
+              "correct": false,
+              "feedback": "El esfenoides pertenece a la bóveda craneal; de lado se observa su ala mayor."
+            },
+            {
+              "label": "El parietal",
+              "correct": false,
+              "feedback": "El parietal pertenece a la bóveda craneal, en la parte lateral superior."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-cranio"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: el hueso que forma la frente es el...",
+          "item": {
+            "id": "g",
+            "type": "multiple-choice",
+            "role": null,
+            "prompt": "¿Qué hueso forma la frente?",
+            "options": [
+              {
+                "label": "El occipital",
+                "correct": false,
+                "feedback": "El occipital está en la parte posterior, no en la frente."
+              },
+              {
+                "label": "El temporal",
+                "correct": false,
+                "feedback": "El temporal está en la parte lateral inferior de la cabeza."
+              },
+              {
+                "label": "El maxilar",
+                "correct": false,
+                "feedback": "El maxilar es un hueso facial que sostiene los dientes superiores."
+              },
+              {
+                "label": "El frontal",
+                "correct": true,
+                "feedback": "Sí: el hueso frontal forma la frente en la parte anterior de la bóveda craneal."
+              }
+            ],
+            "help": "",
+            "sourceIds": [
+              "openstax-ap-cranio"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "id": "t",
+            "type": "multiple-choice",
+            "role": null,
+            "prompt": "Caio retira la mandíbula del modelo de cráneo. ¿Qué hueso sigue sosteniendo los dientes que quedan?",
+            "options": [
+              {
+                "label": "El frontal",
+                "correct": false,
+                "feedback": "El frontal cubre el cerebro y no sostiene dientes."
+              },
+              {
+                "label": "El maxilar",
+                "correct": true,
+                "feedback": "Sí: sin la mandíbula, quedan los dientes superiores sujetos en el maxilar."
+              },
+              {
+                "label": "El cigomático",
+                "correct": false,
+                "feedback": "El hueso cigomático forma el pómulo y no sostiene dientes."
+              },
+              {
+                "label": "El parietal",
+                "correct": false,
+                "feedback": "El parietal forma la bóveda superior y no sostiene dientes."
+              }
+            ],
+            "help": "",
+            "sourceIds": [
+              "openstax-ap-cranio"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m25-02",
+      "code": "M25.02",
+      "title": "Líneas y planos de referencia de la cabeza",
+      "objective": "Hoy aprenderás a nombrar las líneas y los planos de referencia que se usan para alinear la cabeza.",
+      "competency": "Nombrar las líneas orbitomeatal, infraorbitomeatal e interpupilar y el plano sagital medio, y explicar para qué sirve cada referencia.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de posicionamiento simulada",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "La cabeza del maniquí de posicionamiento se ve algo torcida y no sé qué usar como guía."
+          },
+          {
+            "speaker": "caio",
+            "text": "Hay líneas imaginarias en la cabeza que organizan todo. Cada una responde a una pregunta concreta."
+          },
+          {
+            "speaker": "pixel",
+            "text": "¿Qué preguntas? Vamos a recorrerlas línea por línea."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Cuatro referencias para alinear la cabeza",
+        "body": "La línea orbitomeatal (LOM) va del canto externo del ojo al centro del meato acústico externo. La línea infraorbitomeatal (LIOM) va del borde orbitario inferior al mismo meato. La línea interpupilar (LIP) une las pupilas; el plano sagital medio divide la cabeza en derecha e izquierda. En una proyección lateral, ese plano queda paralelo al receptor, la LIP queda perpendicular para la inclinación y la LIOM ajusta flexión o extensión. En una PA, la LOM queda perpendicular.",
+        "keyPoints": [
+          "Línea orbitomeatal (LOM): del canto externo del ojo al meato.",
+          "Línea infraorbitomeatal (LIOM): del borde orbitario inferior al meato.",
+          "La línea interpupilar (LIP) une las pupilas; el plano sagital medio separa derecha e izquierda."
+        ],
+        "visual": "linhas-do-cranio"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recuerda la lección anterior. ¿Qué hueso forma la mayor parte de la zona lateral superior de la bóveda craneal?",
+          "options": [
+            {
+              "label": "El temporal",
+              "correct": false,
+              "feedback": "El temporal se ubica más abajo, en la parte lateral inferior."
+            },
+            {
+              "label": "El occipital",
+              "correct": false,
+              "feedback": "El occipital está atrás, no en la parte lateral superior."
+            },
+            {
+              "label": "El frontal",
+              "correct": false,
+              "feedback": "El frontal forma la frente, en la parte anterior."
+            },
+            {
+              "label": "El parietal",
+              "correct": true,
+              "feedback": "Sí: el parietal forma la mayor parte de la zona lateral superior de la bóveda craneal."
+            }
+          ],
+          "help": "Está justo encima del hueso temporal.",
+          "sourceIds": [
+            "openstax-ap-cranio"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Etiqueta tres referencias de la cabeza tocando la ficha y el punto. A la izquierda está la vista lateral y a la derecha, la frontal.",
+          "diagramId": "linhas-do-cranio",
+          "points": [
+            {
+              "label": "Meato acústico externo",
+              "x": 0.333,
+              "y": 0.583,
+              "where": "en la vista lateral, el pequeño anillo donde convergen",
+              "alvo": "Meato acústico externo"
+            },
+            {
+              "label": "Línea interpupilar",
+              "x": 0.8803,
+              "y": 0.4813,
+              "where": "en la vista frontal, la marca horizontal por las órbitas",
+              "alvo": "Linha interpupilar"
+            },
+            {
+              "label": "Plano sagital medio",
+              "x": 0.8038,
+              "y": 0.2083,
+              "where": "en la vista frontal, la marca vertical discontinua arriba",
+              "alvo": "Plano sagital mediano"
+            }
+          ],
+          "distractors": [
+            "Plano coronal"
+          ],
+          "feedbackCorrect": "Exacto: dos líneas terminan en el mismo meato, una une las pupilas y un plano divide la cabeza por la mitad.",
+          "feedbackIncorrect": "Una o más referencias quedaron fuera de lugar: recuerda dónde se juntan las dos líneas laterales y qué une cada referencia frontal.",
+          "help": "Ambas líneas laterales terminan en el mismo punto junto al oído.",
+          "sourceIds": [
+            "r101-cranio",
+            "wiki-orbitomeatal"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada referencia de la cabeza con su uso durante la alineación.",
+          "pairs": [
+            {
+              "left": "Línea interpupilar",
+              "right": "Perpendicular al receptor en una proyección lateral"
+            },
+            {
+              "left": "Plano sagital medio",
+              "right": "Paralelo al receptor en una proyección lateral"
+            },
+            {
+              "left": "Línea orbitomeatal",
+              "right": "Perpendicular al receptor en una proyección PA"
+            },
+            {
+              "left": "Línea infraorbitomeatal",
+              "right": "Se ajusta en la lateral flexionando o extendiendo la cabeza"
+            }
+          ],
+          "feedbackCorrect": "Relacionaste cada referencia con su función al alinear la cabeza.",
+          "feedbackIncorrect": "Vuelve a leer el concepto: cada referencia queda perpendicular, paralela o ajustada de una forma específica.",
+          "help": "Empieza por la línea que conecta las pupilas.",
+          "sourceIds": [
+            "r101-cranio"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Juzga cada afirmación sobre las líneas y los planos de referencia de la cabeza.",
+          "statements": [
+            {
+              "text": "La línea infraorbitomeatal parte de un punto más bajo que la orbitomeatal.",
+              "correct": true,
+              "feedback": "Verdadero: la línea infraorbitomeatal parte del borde orbitario inferior, más abajo que el canto externo del ojo que usa la orbitomeatal."
+            },
+            {
+              "text": "La línea interpupilar va del canto externo del ojo al meato acústico externo.",
+              "correct": false,
+              "feedback": "Falso: la línea orbitomeatal conecta el canto externo del ojo con el meato; la interpupilar une las pupilas."
+            },
+            {
+              "text": "El plano sagital medio divide la cabeza en mitad derecha y mitad izquierda.",
+              "correct": true,
+              "feedback": "Verdadero: el plano sagital medio separa el lado derecho del izquierdo."
+            },
+            {
+              "text": "La línea orbitomeatal parte del borde orbitario inferior.",
+              "correct": false,
+              "feedback": "Falso: la línea infraorbitomeatal parte del borde orbitario inferior; la orbitomeatal parte del canto externo del ojo."
+            }
+          ],
+          "feedbackCorrect": "Separaste lo que conecta cada línea de lo que divide el plano.",
+          "feedbackIncorrect": "Repasa dónde empieza y dónde termina cada línea.",
+          "help": "Imagina los puntos de inicio y final de cada línea.",
+          "sourceIds": [
+            "r101-cranio",
+            "wiki-orbitomeatal"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "conversation",
+          "role": "transfer",
+          "speaker": "caio",
+          "prompt": "Caio está alineando la cabeza del maniquí de posicionamiento para una proyección lateral y te pide ayuda para verificarla.",
+          "turns": [
+            {
+              "line": "La cabeza del maniquí parece inclinada hacia el hombro. ¿Qué referencia verifico primero?",
+              "options": [
+                {
+                  "label": "El plano sagital medio, que en una proyección lateral queda perpendicular al receptor.",
+                  "correct": false,
+                  "reply": "Bien, entonces miraré usando ese plano. Déjame revisar."
+                },
+                {
+                  "label": "La línea interpupilar, que queda perpendicular en una lateral.",
+                  "correct": true,
+                  "reply": "Entendido, verificaré la línea que une las pupilas."
+                },
+                {
+                  "label": "La línea orbitomeatal, que en una proyección lateral queda perpendicular al receptor.",
+                  "correct": false,
+                  "reply": "De acuerdo, entonces me guiaré por la línea del canto externo del ojo."
+                }
+              ]
+            },
+            {
+              "line": "Inclinación verificada. Ahora, ¿qué referencia debe quedar paralela al receptor en una lateral?",
+              "options": [
+                {
+                  "label": "El plano sagital medio, paralelo al receptor.",
+                  "correct": true,
+                  "reply": "Perfecto, alinearé el plano que divide la cabeza por la mitad."
+                },
+                {
+                  "label": "La línea interpupilar otra vez, ahora colocada paralela al receptor.",
+                  "correct": false,
+                  "reply": "Entonces giraré la cabeza hasta que esa línea quede paralela."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "Exacto: la línea interpupilar perpendicular verifica la inclinación, y el plano sagital medio queda paralelo al receptor.",
+          "feedbackIncorrect": "Repasa ambas verificaciones: en una proyección lateral, una referencia queda perpendicular al receptor y la otra queda paralela.",
+          "help": "Una referencia verifica la inclinación; la otra es el plano que queda paralelo.",
+          "sourceIds": [
+            "r101-cranio"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Referencias que organizan la cabeza",
+        "body": "Ya nombras las líneas y los planos de referencia de la cabeza, indicas dónde empieza cada línea y explicas qué verifica cada una.",
+        "line": {
+          "speaker": "lia",
+          "text": "Cuando sabes nombrar las referencias, alineas la cabeza sin adivinar."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Qué línea va del canto externo del ojo al centro del meato acústico externo?",
+          "options": [
+            {
+              "label": "La línea interpupilar",
+              "correct": false,
+              "feedback": "La línea interpupilar conecta ambas pupilas y no llega al meato."
+            },
+            {
+              "label": "La línea infraorbitomeatal",
+              "correct": false,
+              "feedback": "La línea infraorbitomeatal parte del borde orbitario inferior, no del canto externo del ojo."
+            },
+            {
+              "label": "La línea orbitomeatal",
+              "correct": true,
+              "feedback": "Sí: parte del canto externo del ojo y llega al meato acústico externo."
+            },
+            {
+              "label": "El plano sagital medio",
+              "correct": false,
+              "feedback": "El plano sagital medio divide la cabeza en derecha e izquierda y no es una línea entre dos puntos."
+            }
+          ],
+          "sourceIds": [
+            "r101-cranio",
+            "wiki-orbitomeatal"
+          ]
+        },
+        {
+          "prompt": "¿Qué referencia conecta ambas pupilas?",
+          "options": [
+            {
+              "label": "La línea orbitomeatal",
+              "correct": false,
+              "feedback": "La línea orbitomeatal va del canto externo del ojo al meato."
+            },
+            {
+              "label": "El plano sagital medio",
+              "correct": false,
+              "feedback": "El plano sagital medio divide la cabeza por la mitad y no une las pupilas."
+            },
+            {
+              "label": "La línea infraorbitomeatal",
+              "correct": false,
+              "feedback": "La línea infraorbitomeatal va del borde orbitario inferior al meato."
+            },
+            {
+              "label": "La línea interpupilar",
+              "correct": true,
+              "feedback": "Sí: la línea interpupilar conecta ambas pupilas."
+            }
+          ],
+          "sourceIds": [
+            "r101-cranio"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: el plano que divide la cabeza en derecha e izquierda es el...",
+          "item": {
+            "id": "g",
+            "type": "multiple-choice",
+            "role": null,
+            "prompt": "¿Qué plano divide la cabeza en mitad derecha y mitad izquierda?",
+            "options": [
+              {
+                "label": "El plano sagital medio",
+                "correct": true,
+                "feedback": "Sí: el plano sagital medio separa derecha e izquierda."
+              },
+              {
+                "label": "El plano coronal",
+                "correct": false,
+                "feedback": "El plano coronal separa la parte anterior de la posterior."
+              },
+              {
+                "label": "El plano axial",
+                "correct": false,
+                "feedback": "El plano axial separa la parte superior de la inferior."
+              },
+              {
+                "label": "La línea interpupilar",
+                "correct": false,
+                "feedback": "La línea interpupilar une las pupilas y es una línea, no un plano."
+              }
+            ],
+            "help": "",
+            "sourceIds": [
+              "r101-cranio"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "id": "t",
+            "type": "multiple-choice",
+            "role": null,
+            "prompt": "Caio describe una línea que parte del borde orbitario inferior y llega al meato. ¿Qué línea está nombrando?",
+            "options": [
+              {
+                "label": "La línea orbitomeatal",
+                "correct": false,
+                "feedback": "La línea orbitomeatal parte del canto externo del ojo."
+              },
+              {
+                "label": "La línea interpupilar",
+                "correct": false,
+                "feedback": "La línea interpupilar une las pupilas y no llega al meato."
+              },
+              {
+                "label": "La línea infraorbitomeatal",
+                "correct": true,
+                "feedback": "Sí: la línea infraorbitomeatal parte del borde orbitario inferior."
+              },
+              {
+                "label": "El plano sagital medio",
+                "correct": false,
+                "feedback": "El plano sagital medio divide la cabeza y no es una línea."
+              }
+            ],
+            "help": "",
+            "sourceIds": [
+              "r101-cranio",
+              "wiki-orbitomeatal"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m25-03",
+      "code": "M25.03",
+      "title": "Cráneo frontal o lateral",
+      "objective": "Hoy aprenderás a reconocer una radiografía de cráneo frontal o lateral y a verificar la alineación en una lateral.",
+      "competency": "Reconocer la proyección de una radiografía de cráneo y verificar, por descripción, la inclinación y la rotación en la proyección lateral.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de revisión de imágenes",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Llegó una radiografía de cráneo sin la etiqueta de proyección. ¿Cómo sé si es frontal o lateral?"
+          },
+          {
+            "speaker": "caio",
+            "text": "El propio cráneo te lo dice, en cuanto sabes qué observar."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Busquemos las pistas que cambian de una proyección a la otra."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Pistas de la vista frontal y de la lateral",
+        "body": "De frente, en una PA, el cráneo se ve simétrico: la línea media queda en el centro y los bordes laterales de las órbitas están a la misma distancia de los bordes del cráneo. En una proyección lateral, la cara gira hacia un lado y ambas mitades se superponen. Para verificar la lateral, observa dos pares: los techos de las órbitas superpuestos indican ausencia de inclinación, y las ramas mandibulares superpuestas indican ausencia de rotación. Un par separado señala ese error concreto de posicionamiento. Tú describes lo que ves y lo llevas a tu supervisión sin interpretar la imagen.",
+        "keyPoints": [
+          "PA: simétrico, línea media centrada, órbitas equidistantes de los bordes del cráneo.",
+          "Lateral: cara vuelta hacia un lado, ambas mitades superpuestas.",
+          "Techos de las órbitas superpuestos: sin inclinación. Ramas mandibulares superpuestas: sin rotación."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recuerda la lección anterior. En una proyección lateral, ¿qué referencia de la cabeza queda paralela al receptor?",
+          "options": [
+            {
+              "label": "El plano sagital medio",
+              "correct": true,
+              "feedback": "Sí: en una proyección lateral, el plano sagital medio queda paralelo al receptor."
+            },
+            {
+              "label": "La línea interpupilar",
+              "correct": false,
+              "feedback": "En una proyección lateral, la línea interpupilar queda perpendicular al receptor, no paralela."
+            },
+            {
+              "label": "La línea orbitomeatal",
+              "correct": false,
+              "feedback": "La línea orbitomeatal se mantiene perpendicular al receptor en una proyección PA."
+            },
+            {
+              "label": "El plano coronal",
+              "correct": false,
+              "feedback": "El plano coronal no era una de las referencias de alineación de la cabeza en la lección anterior."
+            }
+          ],
+          "help": "Es el plano que divide la cabeza en derecha e izquierda.",
+          "sourceIds": [
+            "r101-cranio"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "Esta radiografía de cráneo es una proyección lateral. Toca la mitad de la imagen hacia donde apunta la cara.",
+          "imageId": "image:rtg-2026:m25:cranio-perfil-01",
+          "regions": [
+            {
+              "label": "Mitad izquierda de la imagen",
+              "x": 0,
+              "y": 0.04,
+              "width": 0.46,
+              "height": 0.74,
+              "correct": true
+            },
+            {
+              "label": "Mitad derecha de la imagen",
+              "x": 0.54,
+              "y": 0.04,
+              "width": 0.46,
+              "height": 0.74
+            },
+            {
+              "label": "Marcador de lado, abajo a la derecha",
+              "x": 0.83,
+              "y": 0.81,
+              "width": 0.16,
+              "height": 0.16
+            }
+          ],
+          "feedbackCorrect": "Sí: en esta proyección lateral, la cara apunta hacia la mitad izquierda de la imagen.",
+          "feedbackIncorrect": "Busca hacia dónde apunta la cara: en una vista lateral, la cabeza aparece de lado con la cara vuelta hacia una mitad.",
+          "help": "Imagina hacia qué lado miraría una persona vista de costado.",
+          "sourceIds": [
+            "r101-cranio"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Clasifica cada pista de una radiografía de cráneo según la proyección que sugiere.",
+          "categories": [
+            "Cráneo lateral",
+            "Cráneo frontal (PA)"
+          ],
+          "items": [
+            {
+              "label": "Cara vuelta hacia un lado de la imagen",
+              "category": "Cráneo lateral"
+            },
+            {
+              "label": "Línea media centrada, mitades simétricas",
+              "category": "Cráneo frontal (PA)"
+            },
+            {
+              "label": "Ambas mitades del cráneo superpuestas",
+              "category": "Cráneo lateral"
+            },
+            {
+              "label": "Bordes laterales de las órbitas equidistantes de los bordes",
+              "category": "Cráneo frontal (PA)"
+            },
+            {
+              "label": "Ramas mandibulares superpuestas una sobre otra",
+              "category": "Cráneo lateral"
+            }
+          ],
+          "feedbackCorrect": "Separaste las pistas de cada proyección: superposición en una, simetría en la otra.",
+          "feedbackIncorrect": "Para cada pista, pregúntate si muestra mitades superpuestas o mitades simétricas alrededor del centro.",
+          "help": "De lado las mitades se superponen; de frente quedan a ambos lados del centro.",
+          "sourceIds": [
+            "r101-cranio"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Juzga cada afirmación sobre la verificación de una radiografía lateral de cráneo.",
+          "statements": [
+            {
+              "text": "Los techos de las órbitas superpuestos indican ausencia de inclinación.",
+              "correct": true,
+              "feedback": "Verdadero: cuando los techos de las órbitas se superponen, la cabeza no está inclinada."
+            },
+            {
+              "text": "Las ramas mandibulares superpuestas indican rotación de la cabeza.",
+              "correct": false,
+              "feedback": "Falso: las ramas superpuestas indican ausencia de rotación; cuando están separadas señalan rotación."
+            },
+            {
+              "text": "Las ramas mandibulares superpuestas indican ausencia de rotación.",
+              "correct": true,
+              "feedback": "Verdadero: las ramas mandibulares superpuestas muestran que la cabeza no está rotada."
+            },
+            {
+              "text": "Los techos de las órbitas superpuestos indican rotación de la cabeza.",
+              "correct": false,
+              "feedback": "Falso: los techos de las órbitas superpuestos muestran ausencia de inclinación, no rotación."
+            }
+          ],
+          "feedbackCorrect": "Asociaste cada par superpuesto con el error de posicionamiento que verifica.",
+          "feedbackIncorrect": "Vuelve a leer el concepto: el par de las órbitas verifica la inclinación y el par mandibular verifica la rotación.",
+          "help": "Un par verifica la inclinación y el otro verifica la rotación.",
+          "sourceIds": [
+            "r101-cranio"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "cloze",
+          "role": "transfer",
+          "prompt": "Completa la descripción de una imagen lateral de cráneo.",
+          "text": "Los techos de las órbitas están superpuestos, pero las ramas mandibulares se ven separadas: la cabeza está {{1}}.",
+          "answers": [
+            "rotada"
+          ],
+          "distractors": [
+            "inclinada",
+            "elevada",
+            "retraída"
+          ],
+          "feedbackCorrect": "Sí: las ramas mandibulares separadas señalan rotación aunque los techos de las órbitas estén superpuestos.",
+          "feedbackIncorrect": "Revisa qué par está separado: el par mandibular verifica la rotación, mientras que el par orbitario verifica la inclinación.",
+          "help": "¿Qué par aparece separado, los techos de las órbitas o las ramas mandibulares?",
+          "sourceIds": [
+            "r101-cranio"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Frontal, lateral y alineación",
+        "body": "Ya distingues la radiografía frontal de la lateral de cráneo y verificas por descripción la inclinación y la rotación en una lateral.",
+        "line": {
+          "speaker": "caio",
+          "text": "Describe lo que ves y llévalo a tu supervisión: interpretar corresponde a quien está habilitado para ello."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Una radiografía de cráneo muestra ambas mitades superpuestas y la cara vuelta hacia un lado. ¿Qué proyección sugiere?",
+          "options": [
+            {
+              "label": "Frontal, proyección PA",
+              "correct": false,
+              "feedback": "En una vista frontal, ambas mitades se ven simétricas a ambos lados de la línea media."
+            },
+            {
+              "label": "Lateral, de lado a lado",
+              "correct": true,
+              "feedback": "Sí: las mitades superpuestas y la cara vuelta hacia un lado sugieren una proyección lateral."
+            },
+            {
+              "label": "Frontal, con la cabeza rotada",
+              "correct": false,
+              "feedback": "Una PA rotada pierde simetría, pero no superpone ambas mitades ni gira la cara de lado."
+            },
+            {
+              "label": "Imposible saberlo sin etiqueta",
+              "correct": false,
+              "feedback": "La propia imagen da pistas claras: la superposición señala una proyección lateral."
+            }
+          ],
+          "sourceIds": [
+            "r101-cranio"
+          ]
+        },
+        {
+          "prompt": "En la descripción de una lateral, los techos de las órbitas aparecen separados, uno sobre otro. ¿Qué indica esto?",
+          "options": [
+            {
+              "label": "Ausencia de rotación de la cabeza",
+              "correct": false,
+              "feedback": "La rotación se verifica en las ramas mandibulares, no en los techos de las órbitas."
+            },
+            {
+              "label": "Cabeza rotada",
+              "correct": false,
+              "feedback": "La rotación se manifiesta como ramas mandibulares separadas, no techos de las órbitas separados."
+            },
+            {
+              "label": "Cabeza inclinada",
+              "correct": true,
+              "feedback": "Sí: los techos de las órbitas fuera de superposición indican inclinación de la cabeza."
+            },
+            {
+              "label": "Ausencia de inclinación de la cabeza",
+              "correct": false,
+              "feedback": "Sin inclinación, los techos de las órbitas estarían superpuestos uno directamente sobre el otro."
+            }
+          ],
+          "sourceIds": [
+            "r101-cranio"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: los techos de las órbitas superpuestos indican...",
+          "item": {
+            "id": "g",
+            "type": "multiple-choice",
+            "role": null,
+            "prompt": "En la descripción de una lateral, los techos de las órbitas están superpuestos. ¿Qué indica esto?",
+            "options": [
+              {
+                "label": "Cabeza sin rotación",
+                "correct": false,
+                "feedback": "La rotación se verifica con las ramas mandibulares, no con los techos de las órbitas."
+              },
+              {
+                "label": "Cabeza sin inclinación",
+                "correct": true,
+                "feedback": "Sí: los techos de las órbitas superpuestos indican ausencia de inclinación."
+              },
+              {
+                "label": "Cabeza rotada",
+                "correct": false,
+                "feedback": "Una cabeza rotada muestra ramas mandibulares separadas."
+              },
+              {
+                "label": "Cabeza flexionada",
+                "correct": false,
+                "feedback": "La flexión no es lo que verifica el par de techos de las órbitas en esta lección."
+              }
+            ],
+            "help": "",
+            "sourceIds": [
+              "r101-cranio"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "id": "t",
+            "type": "multiple-choice",
+            "role": null,
+            "prompt": "La descripción de una imagen dice: línea media centrada y ambas órbitas simétricas. ¿Qué proyección sugiere?",
+            "options": [
+              {
+                "label": "Frontal, proyección PA",
+                "correct": true,
+                "feedback": "Sí: una línea media centrada y mitades simétricas sugieren una proyección frontal."
+              },
+              {
+                "label": "Lateral, con la cara de costado",
+                "correct": false,
+                "feedback": "En una proyección lateral, la cara gira hacia un lado y ambas mitades se superponen."
+              },
+              {
+                "label": "Lateral, con inclinación de la cabeza",
+                "correct": false,
+                "feedback": "La inclinación es una verificación de la proyección lateral y no produce simetría central."
+              },
+              {
+                "label": "Lateral, con rotación de la cabeza",
+                "correct": false,
+                "feedback": "La rotación es una verificación de la proyección lateral y no crea simetría derecha-izquierda."
+              }
+            ],
+            "help": "",
+            "sourceIds": [
+              "r101-cranio"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m25-04",
+      "code": "M25.04",
+      "title": "Senos paranasales y órbitas",
+      "objective": "Hoy aprenderás a localizar los cuatro grupos de senos paranasales y las órbitas.",
+      "competency": "Localizar los senos frontal, etmoidal, maxilar y esfenoidal y la órbita en un esquema.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de estudio",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Cuando una solicitud de examen menciona senos paranasales, ni siquiera sé dónde mirar."
+          },
+          {
+            "speaker": "caio",
+            "text": "Son cuatro grupos y cada uno lleva el nombre del hueso donde se aloja."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Puedes ubicar los cuatro por posición, de adelante hacia atrás."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Cuatro grupos de senos",
+        "body": "Los senos paranasales son cavidades dentro de huesos del cráneo. El seno frontal está en el hueso frontal, sobre las cejas. Los senos etmoidales son celdillas del etmoides, junto a la nariz. Los senos maxilares están bajo las órbitas y son los más grandes. El seno esfenoidal está en la línea media, dentro del esfenoides, detrás de los ojos. La órbita es la cavidad ósea ocular. En el corte lateral, el frontal es azul y el esfenoidal es ámbar.",
+        "keyPoints": [
+          "Frontal, etmoidal, maxilar y esfenoidal.",
+          "El frontal está sobre los ojos; el esfenoidal queda detrás, el más posterior.",
+          "Senos maxilares: debajo de las órbitas, el grupo más grande."
+        ],
+        "visual": "seios-da-face"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recuerda la lección 1. ¿Qué hueso facial sostiene los dientes superiores?",
+          "options": [
+            {
+              "label": "El frontal",
+              "correct": false,
+              "feedback": "El frontal forma la frente y pertenece a la bóveda craneal."
+            },
+            {
+              "label": "El maxilar",
+              "correct": true,
+              "feedback": "Sí: el maxilar sostiene los dientes superiores y da nombre al seno que aloja."
+            },
+            {
+              "label": "La mandíbula",
+              "correct": false,
+              "feedback": "La mandíbula sostiene los dientes inferiores."
+            },
+            {
+              "label": "El cigomático",
+              "correct": false,
+              "feedback": "El hueso cigomático forma el pómulo y no sostiene dientes."
+            }
+          ],
+          "help": "Es el hueso superior de los dientes, que no se mueve.",
+          "sourceIds": [
+            "openstax-ap-cranio"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Etiqueta tres partes del diagrama facial frontal tocando la ficha y el punto.",
+          "diagramId": "seios-da-face-frente",
+          "points": [
+            {
+              "label": "Seno frontal",
+              "alvo": "Seio frontal",
+              "x": 0.383,
+              "y": 0.281,
+              "where": "vista frontal, el lóbulo azul superior sobre el ojo"
+            },
+            {
+              "label": "Seno etmoidal",
+              "alvo": "Seio etmoidal",
+              "x": 0.365,
+              "y": 0.565,
+              "where": "vista frontal, las celdillas cian junto a la nariz y el ojo"
+            },
+            {
+              "label": "Seno maxilar",
+              "alvo": "Seio maxilar",
+              "x": 0.344,
+              "y": 0.785,
+              "where": "vista frontal, la masa azul inferior debajo del ojo"
+            }
+          ],
+          "feedbackCorrect": "Exacto: encontraste los tres grupos de senos visibles desde el frente.",
+          "feedbackIncorrect": "Uno o más puntos quedaron fuera de lugar: repasa dónde se ubica cada grupo de arriba hacia abajo.",
+          "help": "Empieza por el grupo situado arriba, sobre los ojos.",
+          "sourceIds": [
+            "openstax-ap-cranio",
+            "wiki-seios"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "cloze",
+          "role": "practice",
+          "prompt": "Completa la frase usando palabras del banco.",
+          "text": "El seno {{1}} está sobre los ojos y el seno {{2}} es el más grande de los cuatro.",
+          "answers": [
+            "frontal",
+            "maxilar"
+          ],
+          "distractors": [
+            "etmoidal",
+            "esfenoidal"
+          ],
+          "feedbackCorrect": "Sí: el seno frontal está sobre los ojos, en el hueso frontal, y el maxilar, debajo de las órbitas, es el más grande.",
+          "feedbackIncorrect": "Piensa qué grupo se aloja en el hueso de la frente y cuál está debajo de las órbitas siendo el más grande de los cuatro.",
+          "help": "Uno está sobre las cejas y el otro debajo de las órbitas.",
+          "sourceIds": [
+            "openstax-ap-cranio",
+            "wiki-seios"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Juzga cada afirmación sobre los senos paranasales.",
+          "statements": [
+            {
+              "text": "El seno esfenoidal se ubica en la línea media, dentro del cuerpo del esfenoides.",
+              "correct": true,
+              "feedback": "Verdadero: se sitúa en el centro, dentro del cuerpo del esfenoides, detrás de los ojos."
+            },
+            {
+              "text": "Los senos maxilares son los más pequeños de los cuatro grupos de senos.",
+              "correct": false,
+              "feedback": "Falso: los senos maxilares, ubicados debajo de las órbitas, son los más grandes de los cuatro."
+            },
+            {
+              "text": "Los senos etmoidales son pequeñas celdillas a cada lado del etmoides.",
+              "correct": true,
+              "feedback": "Verdadero: el grupo etmoidal consta de varias celdillas pequeñas en lugar de una sola cavidad."
+            },
+            {
+              "text": "El seno frontal está dentro del maxilar, debajo de las órbitas.",
+              "correct": false,
+              "feedback": "Falso: el seno frontal se aloja dentro del hueso frontal, sobre las cejas."
+            }
+          ],
+          "feedbackCorrect": "Separaste las afirmaciones precisas de los grupos intercambiados.",
+          "feedbackIncorrect": "Vuelve a leer el concepto: cada grupo tiene su hueso, su ubicación y su tamaño.",
+          "help": "Relaciona cada grupo de senos con su hueso y posición.",
+          "sourceIds": [
+            "openstax-ap-cranio"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "hotspot",
+          "role": "transfer",
+          "prompt": "Una solicitud de senos paranasales se enfoca en el grupo más grande de los cuatro. Duda quiere ver dónde está: toca uno en la vista frontal.",
+          "diagramId": "seios-da-face-frente",
+          "regions": [
+            {
+              "label": "Seno frontal",
+              "alvo": "Seio frontal",
+              "x": 0.2,
+              "y": 0.12,
+              "width": 0.22,
+              "height": 0.21
+            },
+            {
+              "label": "Seno etmoidal",
+              "alvo": "Seio etmoidal",
+              "x": 0.27,
+              "y": 0.335,
+              "width": 0.12,
+              "height": 0.2
+            },
+            {
+              "label": "Seno maxilar",
+              "alvo": "Seio maxilar",
+              "x": 0.2,
+              "y": 0.56,
+              "width": 0.27,
+              "height": 0.29,
+              "correct": true
+            }
+          ],
+          "feedbackCorrect": "Sí: los senos maxilares se encuentran debajo de las órbitas y son el grupo más grande de los cuatro.",
+          "feedbackIncorrect": "Ese grupo no es el más grande: recuerda cuál es el de mayor tamaño y dónde se ubica respecto a las órbitas.",
+          "help": "Recuerda cuál de los cuatro grupos señala el concepto como el más grande.",
+          "sourceIds": [
+            "openstax-ap-cranio"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "El mapa de los senos",
+        "body": "Ya localizas los senos frontal, etmoidal, maxilar y esfenoidal y la órbita en un esquema, de adelante hacia atrás.",
+        "line": {
+          "speaker": "lia",
+          "text": "Saber dónde se ubica cada seno ya te ayuda a ver qué cubre una solicitud de examen."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Qué grupo de senos se ubica dentro del hueso frontal, sobre las cejas?",
+          "options": [
+            {
+              "label": "Los senos etmoidales",
+              "correct": false,
+              "feedback": "Los senos etmoidales se ubican a cada lado del etmoides, no sobre las cejas."
+            },
+            {
+              "label": "Los senos maxilares",
+              "correct": false,
+              "feedback": "Los senos maxilares se encuentran debajo de las órbitas."
+            },
+            {
+              "label": "El seno esfenoidal",
+              "correct": false,
+              "feedback": "El seno esfenoidal está detrás de los ojos, dentro del cuerpo del esfenoides."
+            },
+            {
+              "label": "El seno frontal",
+              "correct": true,
+              "feedback": "Sí: el seno frontal se aloja dentro del hueso frontal."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-cranio"
+          ]
+        },
+        {
+          "prompt": "¿De qué estructura es cavidad ósea la órbita?",
+          "options": [
+            {
+              "label": "Del ojo",
+              "correct": true,
+              "feedback": "Sí: la órbita es la cavidad ósea que aloja el ojo."
+            },
+            {
+              "label": "Del oído",
+              "correct": false,
+              "feedback": "El oído se abre en el meato acústico externo, no en una órbita."
+            },
+            {
+              "label": "De la nariz",
+              "correct": false,
+              "feedback": "La nariz tiene su propia abertura; la órbita corresponde al ojo."
+            },
+            {
+              "label": "De la lengua",
+              "correct": false,
+              "feedback": "La lengua está en la boca y no tiene relación con la órbita."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-cranio"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: el seno que está detrás de los ojos, en la línea media, se aloja dentro del hueso...",
+          "item": {
+            "id": "g",
+            "type": "multiple-choice",
+            "role": null,
+            "prompt": "¿Dentro de qué hueso se aloja el seno esfenoidal?",
+            "options": [
+              {
+                "label": "Del frontal",
+                "correct": false,
+                "feedback": "El hueso frontal aloja el seno frontal."
+              },
+              {
+                "label": "Del etmoides",
+                "correct": false,
+                "feedback": "El hueso etmoides aloja las celdillas etmoidales."
+              },
+              {
+                "label": "Del esfenoides",
+                "correct": true,
+                "feedback": "Sí: el seno esfenoidal se aloja dentro del cuerpo del esfenoides."
+              },
+              {
+                "label": "Del maxilar",
+                "correct": false,
+                "feedback": "El maxilar aloja el seno maxilar."
+              }
+            ],
+            "help": "",
+            "sourceIds": [
+              "openstax-ap-cranio"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "id": "t",
+            "type": "multiple-choice",
+            "role": null,
+            "prompt": "En el diagrama frontal, las pequeñas celdillas alineadas entre ambas órbitas junto a la línea media pertenecen a ¿qué grupo?",
+            "options": [
+              {
+                "label": "Etmoidal",
+                "correct": true,
+                "feedback": "Sí: las pequeñas celdillas alineadas junto a la línea media son los senos etmoidales."
+              },
+              {
+                "label": "Frontal",
+                "correct": false,
+                "feedback": "El seno frontal se ubica encima de las órbitas."
+              },
+              {
+                "label": "Maxilar",
+                "correct": false,
+                "feedback": "Los senos maxilares se ubican debajo de las órbitas."
+              },
+              {
+                "label": "Esfenoidal",
+                "correct": false,
+                "feedback": "El seno esfenoidal está en la línea media detrás de los ojos, dentro del esfenoides."
+              }
+            ],
+            "help": "",
+            "sourceIds": [
+              "openstax-ap-cranio",
+              "wiki-seios"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m25-05",
+      "code": "M25.05",
+      "title": "Radiografía portátil junto a la cama",
+      "objective": "Hoy aprenderás a organizar una radiografía portátil: quién se aleja, alineación, dónde te ubicas y el aviso de exposición.",
+      "competency": "Organizar el examen con equipo portátil de rayos X: alejar a quien no necesita quedarse, alinear tubo y detector, colimar, alejarse y avisar.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Unidad de hospitalización simulada",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "name": "Sr. Jorge",
+            "text": "Disculpe, ¿ese equipo de rayos X va a venir hasta la cama de mi vecino? Yo no puedo salir de la mía."
+          },
+          {
+            "speaker": "caio",
+            "text": "Así es, y sin sala de imagen ni pared blindada. Aquí, la protección depende de la rutina de quien realiza el examen."
+          },
+          {
+            "speaker": "pixel",
+            "text": "¿Por dónde empiezas cuando el examen va hasta el paciente?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Junto a la cama, tú organizas la protección",
+        "body": "Junto a la cama no hay sala de imagen ni pared blindada. Primero, pide a los visitantes y al personal sin función que se alejen; quien deba permanecer cerca usa la protección definida por el protocolo del servicio. Quien no puede salir queda lo más lejos posible, con el haz apuntado hacia otro lado. Luego coloca el detector detrás del paciente y alinea el tubo. Colima el campo a la región solicitada. Aléjate del equipo y del haz usando la protección requerida: unos 2 m es una distancia habitual, según el protocolo del servicio. Por último, verifica que nadie esté en el haz y anuncia la exposición.",
+        "keyPoints": [
+          "Pide que se aleje quien no tiene función; protege a quien no puede salir.",
+          "Coloca el detector detrás del paciente, alineado con el tubo.",
+          "Verifica que nadie esté en el haz y solo entonces anuncia la exposición."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recuerda la unidad M08. Para una radiografía portátil de tórax en AP, ¿cómo se posiciona al paciente si no puede ponerse de pie?",
+          "options": [
+            {
+              "label": "En decúbito prono con el pecho apoyado contra el receptor",
+              "correct": false,
+              "feedback": "En decúbito prono el pecho queda contra el receptor como en una PA; en AP es la espalda la que se apoya."
+            },
+            {
+              "label": "De pie con apoyo y los brazos elevados sobre la cabeza",
+              "correct": false,
+              "feedback": "Este paciente no puede ponerse de pie, y los brazos elevados corresponden a una proyección lateral."
+            },
+            {
+              "label": "Sentado lo más erguido posible, con la espalda en el receptor",
+              "correct": true,
+              "feedback": "Sí: sentado lo más erguido que su condición permita, con la espalda apoyada en el receptor."
+            },
+            {
+              "label": "Acostado de lado con el haz cruzando de un lado al otro",
+              "correct": false,
+              "feedback": "Un haz de lado a lado corresponde a una proyección lateral, no a una AP."
+            }
+          ],
+          "help": "Piensa en lo que el paciente puede hacer de forma segura y dónde queda su espalda.",
+          "sourceIds": [
+            "r101-movel",
+            "exam-prep-trauma"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Antes de una exposición portátil, clasifica a cada persona según lo que indica el concepto.",
+          "categories": [
+            "Se aleja de la zona",
+            "Permanece, con protección"
+          ],
+          "items": [
+            {
+              "label": "Familiar que está de visita con el paciente",
+              "category": "Se aleja de la zona"
+            },
+            {
+              "label": "Miembro del personal de paso sin función en el examen",
+              "category": "Se aleja de la zona"
+            },
+            {
+              "label": "Miembro del personal que debe quedar cerca de la cama",
+              "category": "Permanece, con protección"
+            },
+            {
+              "label": "Paciente de la cama vecina que no puede salir",
+              "category": "Permanece, con protección"
+            }
+          ],
+          "feedbackCorrect": "Separaste a quien se aleja de quien permanece con protección: el protocolo del servicio define el blindaje para cada persona.",
+          "feedbackIncorrect": "Pregúntate por cada persona si tiene función o no puede salir: solo quienes permanecen necesitan protección.",
+          "help": "Quien tiene función o no puede salir permanece; los demás se alejan.",
+          "sourceIds": [
+            "r101-movel"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena los pasos del examen junto a la cama según lo enseñado en esta lección.",
+          "items": [
+            "Pedir a visitantes y personal sin función que se alejen",
+            "Colocar el detector detrás del paciente y alinear el tubo",
+            "Colimar el campo a la región solicitada",
+            "Alejarse del equipo y del haz con protección",
+            "Verificar que nadie esté en el haz y anunciar la exposición"
+          ],
+          "feedbackCorrect": "En orden: alejar a quien no tiene función, alinear, colimar, retroceder y solo entonces anunciar la exposición.",
+          "feedbackIncorrect": "Vuelve a leer el concepto: la verificación final y el aviso van al final, y la colimación ocurre antes de alejarte.",
+          "help": "El aviso llega justo después de confirmar que nadie está en el haz.",
+          "sourceIds": [
+            "r101-movel"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "risk-hunt",
+          "role": "safety",
+          "criticalSafety": true,
+          "prompt": "Toca todos los riesgos de seguridad que detectes junto a la cama en el momento de la exposición.",
+          "diagramId": "raio-x-movel-no-leito",
+          "regions": [
+            {
+              "label": "Tubo alineado con el detector",
+              "x": 0.5969,
+              "y": 0.425,
+              "width": 0.0953,
+              "height": 0.0854,
+              "risk": false,
+              "feedback": "El tubo apunta a la región solicitada y al detector detrás del paciente: es la disposición esperada, no un riesgo.",
+              "alvo": "Tubo alinhado com o detector"
+            },
+            {
+              "label": "Persona sin delantal en la cabecera",
+              "x": 0.2625,
+              "y": 0.3958,
+              "width": 0.0969,
+              "height": 0.3812,
+              "risk": true,
+              "feedback": "Esta persona está cerca del paciente sin protección, y las líneas discontinuas muestran que le llega radiación dispersa. Sin función, debe alejarse antes de exponer.",
+              "alvo": "Pessoa sem avental junto à cabeceira"
+            },
+            {
+              "label": "Operador con delantal tras el equipo",
+              "x": 0.8641,
+              "y": 0.3167,
+              "width": 0.1094,
+              "height": 0.3833,
+              "risk": false,
+              "feedback": "Lejos del equipo y del haz, con la protección exigida por el servicio, es donde debe estar el operador; unos 2 m es habitual según el protocolo.",
+              "alvo": "Operador de avental atrás do aparelho"
+            },
+            {
+              "label": "Cama vecina en la dirección del haz",
+              "x": 0,
+              "y": 0.3063,
+              "width": 0.2172,
+              "height": 0.3083,
+              "risk": true,
+              "feedback": "El paciente de la cama vecina no puede salir: pide apoyo al equipo para dar distancia, desviar el haz y usar barrera si lo exige el protocolo del servicio.",
+              "alvo": "Leito vizinho, no sentido do feixe"
+            },
+            {
+              "label": "Detector detrás del paciente",
+              "x": 0.4319,
+              "y": 0.425,
+              "width": 0.08,
+              "height": 0.1521,
+              "risk": false,
+              "feedback": "El detector detrás del paciente, alineado con el tubo, forma parte de la disposición esperada y no es un riesgo.",
+              "alvo": "Detector atrás do paciente"
+            }
+          ],
+          "feedbackCorrect": "Exacto: detectaste quién está demasiado cerca o en la trayectoria del haz y dejaste intacta la disposición adecuada.",
+          "feedbackIncorrect": "Revisa la escena: faltó señalar a alguien demasiado cerca o en la dirección del haz, o tocaste parte de la disposición adecuada.",
+          "help": "Busca a alguien de pie cerca del paciente sin necesidad o en la dirección hacia donde apunta el haz.",
+          "sourceIds": [
+            "r101-movel",
+            "pmc-espalhamento-movel"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "conversation",
+          "role": "transfer",
+          "speaker": "paciente",
+          "name": "Sr. Jorge",
+          "prompt": "El Sr. Jorge está en la cama vecina junto con su hija. Conduce la conversación antes del examen del vecino.",
+          "turns": [
+            {
+              "line": "Van a hacer una radiografía en la cama de al lado y no puedo salir de la mía. ¿Qué cambia para mí?",
+              "options": [
+                {
+                  "label": "No se preocupe, el haz nunca llega a la cama vecina en ningún caso.",
+                  "correct": false,
+                  "reply": "Ah, entonces supongo que no tengo que preocuparme por nada."
+                },
+                {
+                  "label": "Pido apoyo al equipo: desviamos el haz y usted queda lejos.",
+                  "correct": true,
+                  "reply": "Entiendo, entonces el equipo cuidará la posición del aparato."
+                },
+                {
+                  "label": "Usted recibirá la misma exposición que su vecino, sin ninguna diferencia.",
+                  "correct": false,
+                  "reply": "Eso me pone nervioso. ¿Qué hacemos ahora entonces?"
+                }
+              ]
+            },
+            {
+              "line": "Mi hija está sentada aquí conmigo. ¿Ella también tiene que salir?",
+              "options": [
+                {
+                  "label": "Sí, le pido que se aleje y le aviso al terminar.",
+                  "correct": true,
+                  "reply": "De acuerdo, ella esperará afuera hasta que usted nos avise."
+                },
+                {
+                  "label": "No, puede quedarse a su lado mientras le dé la espalda al equipo.",
+                  "correct": false,
+                  "reply": "Está bien, entonces se quedará aquí dándole la espalda al equipo."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "Exacto: explicaste cómo protegemos a quien no puede salir y pediste que la visitante sin función se alejara.",
+          "feedbackIncorrect": "Repasa la conversación: quien no puede salir se protege con apoyo del equipo, mientras que quien no tiene función se aleja.",
+          "help": "Quien no puede salir y una visitante sin función reciben cuidados distintos.",
+          "sourceIds": [
+            "r101-movel"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "De la cama al aviso",
+        "body": "Ya organizas un examen portátil: alejas a quien no tiene función, proteges a quien no puede salir, alineas, colimas, retrocedes y anuncias antes de exponer.",
+        "line": {
+          "speaker": "caio",
+          "text": "Sin sala blindada, tu rutina es tu barrera."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Antes de exponer junto a la cama, ¿cuál es tu última verificación?",
+          "options": [
+            {
+              "label": "Que el campo esté abierto lo más amplio posible",
+              "correct": false,
+              "feedback": "Un campo abierto expone tejido innecesariamente; el haz debe colimarse a la región solicitada."
+            },
+            {
+              "label": "Que el detector siga dentro de su funda de transporte",
+              "correct": false,
+              "feedback": "El detector debe colocarse detrás del paciente, no guardado en su funda."
+            },
+            {
+              "label": "Que nadie esté en el haz y anunciar la exposición",
+              "correct": true,
+              "feedback": "Sí: la última verificación es confirmar que el haz esté libre y luego hacer el aviso."
+            },
+            {
+              "label": "Que los visitantes estén reunidos alrededor de la cama",
+              "correct": false,
+              "feedback": "Los visitantes sin función se alejan en lugar de reunirse alrededor de la cama."
+            }
+          ],
+          "sourceIds": [
+            "r101-movel"
+          ]
+        },
+        {
+          "prompt": "¿Dónde se ubica el operador durante una exposición portátil?",
+          "options": [
+            {
+              "label": "Lejos del equipo y fuera del haz",
+              "correct": true,
+              "feedback": "Sí: lejos del equipo y fuera del haz, con la protección y la distancia definidas por el protocolo del servicio."
+            },
+            {
+              "label": "Justo junto al tubo para ver el campo de cerca",
+              "correct": false,
+              "feedback": "Ubicarse junto al tubo deja al operador cerca de la fuente, lo contrario de una práctica segura."
+            },
+            {
+              "label": "Detrás del detector para sostenerlo firme en su lugar",
+              "correct": false,
+              "feedback": "Colocarse detrás del detector ubica al operador directamente en la trayectoria del haz."
+            },
+            {
+              "label": "Junto a la cama con una mano en el hombro del paciente",
+              "correct": false,
+              "feedback": "Permanecer junto a la cama mantiene al operador cerca del haz y de la radiación dispersa."
+            }
+          ],
+          "sourceIds": [
+            "r101-movel",
+            "pmc-espalhamento-movel"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: quien no necesita quedarse cerca de la cama...",
+          "item": {
+            "id": "g",
+            "type": "multiple-choice",
+            "role": null,
+            "prompt": "¿Qué les pides a los visitantes antes de exponer junto a la cama?",
+            "options": [
+              {
+                "label": "Que sostengan el detector firme en su lugar",
+                "correct": false,
+                "feedback": "Sostener el detector expone a quien lo sujeta, algo que se evita."
+              },
+              {
+                "label": "Que se alejen de la zona durante la exposición",
+                "correct": true,
+                "feedback": "Sí: toda persona sin función se aleja de la zona durante la exposición."
+              },
+              {
+                "label": "Que se ubiquen junto al tubo de rayos X",
+                "correct": false,
+                "feedback": "Permanecer junto al tubo aumenta la exposición a la radiación."
+              },
+              {
+                "label": "Que se coloquen directamente detrás del detector",
+                "correct": false,
+                "feedback": "Detrás del detector quedan en la trayectoria del haz primario."
+              }
+            ],
+            "help": "",
+            "sourceIds": [
+              "r101-movel"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "id": "t",
+            "type": "multiple-choice",
+            "role": null,
+            "prompt": "Un paciente de la cama vecina no puede salir. ¿Qué debe hacer el estudiante?",
+            "options": [
+              {
+                "label": "Nada, porque un paciente vecino no corre ningún riesgo",
+                "correct": false,
+                "feedback": "Quien no puede salir sigue necesitando protección: distancia y desviar el haz."
+              },
+              {
+                "label": "Pedirle que se dé la vuelta dando la espalda al tubo",
+                "correct": false,
+                "feedback": "Dar la espalda no es una medida de la lección: usa distancia, dirección del haz y barrera si el protocolo lo indica."
+              },
+              {
+                "label": "Apresurar la exposición sin avisar al personal de la unidad",
+                "correct": false,
+                "feedback": "Apresurarse no protege a nadie y el personal asistencial debe ser avisado."
+              },
+              {
+                "label": "Pedir apoyo al equipo: desviar el haz y dar distancia",
+                "correct": true,
+                "feedback": "Sí: se desvía el haz, se da la mayor distancia posible y el equipo decide cualquier barrera adicional."
+              }
+            ],
+            "help": "",
+            "sourceIds": [
+              "r101-movel"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m25-06",
+      "code": "M25.06",
+      "title": "Trauma: obtener la imagen sin mover",
+      "objective": "Hoy aprenderás a preparar la adquisición manteniendo el collarín y la tabla espinal en su lugar con el equipo al mando.",
+      "competency": "Describir la disposición con haz horizontal en trauma, mantener collarín cervical y tabla espinal en su lugar y avisar al equipo antes de exponer.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de trauma simulada",
+        "lines": [
+          {
+            "speaker": "lia",
+            "text": "Llegó un paciente de trauma sobre tabla espinal y con collarín cervical. El equipo médico coordina la atención."
+          },
+          {
+            "speaker": "duda",
+            "text": "¿Ayudo a girar al paciente para que la imagen salga más nítida?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Antes de tocar nada, pregúntate quién toma esa decisión."
+          },
+          {
+            "speaker": "pixel",
+            "text": "¿Cuál es tu papel en esta escena, Duda?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Mover el equipo, no al paciente",
+        "body": "En trauma, el equipo médico coordina la atención y decide cuándo se puede mover al paciente. El collarín cervical y la tabla espinal permanecen en su lugar: no los retiras, y la imagen se adquiere a través de ellos. En lugar de girar al paciente, mueves el equipo: el tubo va de un lado con haz horizontal y el detector vertical va del otro, junto al hombro. El esquema muestra al paciente en decúbito supino en perspectiva: el collarín es el anillo claro alrededor del cuello y la tabla espinal está debajo. Antes de exponer, avisa en voz alta para que quien no sea indispensable se aleje.",
+        "keyPoints": [
+          "El equipo decide cuándo se puede mover al paciente.",
+          "El collarín cervical y la tabla espinal permanecen en su lugar.",
+          "Mueve el tubo y el detector, no al paciente."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recuerda la lección anterior. ¿Cómo se protege al paciente de una cama vecina que no puede salir?",
+          "options": [
+            {
+              "label": "Recibe un aviso y le da la espalda al tubo",
+              "correct": false,
+              "feedback": "Dar la espalda no es una medida de la lección; la protección se basa en la distancia y la dirección del haz."
+            },
+            {
+              "label": "El vecino sale solo de la habitación sin ayuda",
+              "correct": false,
+              "feedback": "Un paciente que no puede salir no se traslada solo; el cuidado se coordina con el equipo."
+            },
+            {
+              "label": "No cambia nada porque el haz es demasiado pequeño",
+              "correct": false,
+              "feedback": "Quien no puede salir sigue necesitando protección: desviar el haz y mantener la máxima distancia."
+            },
+            {
+              "label": "Desviar el haz y mantenerlo lo más lejos posible",
+              "correct": true,
+              "feedback": "Sí: se apunta el haz hacia otro lado y se mantiene la mayor distancia posible, con apoyo del equipo."
+            }
+          ],
+          "help": "Piensa en la dirección del haz y la distancia.",
+          "sourceIds": [
+            "r101-movel"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "En el esquema, el paciente está en decúbito supino sobre una tabla espinal con collarín cervical. Toca la parte que recibe el haz horizontal tras cruzar el cuello.",
+          "diagramId": "trauma-raio-horizontal",
+          "regions": [
+            {
+              "label": "Collarín cervical",
+              "x": 0.2281,
+              "y": 0.4479,
+              "width": 0.0828,
+              "height": 0.1125,
+              "alvo": "Colar cervical"
+            },
+            {
+              "label": "Tubo de rayos X",
+              "x": 0.5469,
+              "y": 0.5625,
+              "width": 0.2141,
+              "height": 0.2,
+              "alvo": "Tubo"
+            },
+            {
+              "label": "Haz horizontal",
+              "x": 0.3972,
+              "y": 0.5104,
+              "width": 0.1351,
+              "height": 0.1518,
+              "alvo": "Feixe horizontal"
+            },
+            {
+              "label": "Detector vertical",
+              "x": 0.0437,
+              "y": 0.2292,
+              "width": 0.1266,
+              "height": 0.3812,
+              "correct": true,
+              "alvo": "Detector em pé"
+            }
+          ],
+          "feedbackCorrect": "Sí: el detector vertical queda en el lado opuesto al tubo y recibe el haz horizontal.",
+          "feedbackIncorrect": "Esa parte no recibe el haz después del cuello: busca el elemento vertical al otro lado del paciente.",
+          "help": "El haz sale del tubo; mira qué lo capta en el lado opuesto.",
+          "sourceIds": [
+            "futureradtech-trauma",
+            "exam-prep-trauma"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada elemento de la disposición en trauma con lo que sucede con él.",
+          "pairs": [
+            {
+              "left": "Collarín cervical",
+              "right": "Permanece en su lugar hasta que el equipo decida"
+            },
+            {
+              "left": "Tabla espinal",
+              "right": "Se mantiene debajo del paciente durante la adquisición"
+            },
+            {
+              "left": "Tubo de rayos X",
+              "right": "Se ubica a un lado con haz horizontal"
+            },
+            {
+              "left": "Detector vertical",
+              "right": "Se coloca en el lado opuesto para recibir el haz"
+            }
+          ],
+          "feedbackCorrect": "Relacionaste cada parte con su función: el paciente permanece quieto mientras se mueve el equipo.",
+          "feedbackIncorrect": "Vuelve a leer el concepto: collarín y tabla espinal permanecen en su lugar, mientras el tubo y el detector se ajustan.",
+          "help": "¿Qué elementos permanecen inmóviles y cuáles se mueven?",
+          "sourceIds": [
+            "futureradtech-trauma",
+            "exam-prep-trauma"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "conversation",
+          "role": "safety",
+          "criticalSafety": true,
+          "speaker": "duda",
+          "prompt": "Duda está nerviosa en la sala de trauma. Conduce la conversación con cuidado.",
+          "turns": [
+            {
+              "line": "El paciente lleva collarín y la imagen podría verse más clara sin él. ¿Se lo quito?",
+              "options": [
+                {
+                  "label": "Quítalo solo un momento y vuélvelo a poner antes de exponer.",
+                  "correct": false,
+                  "reply": "Bien, lo quitaré rápido y enseguida se lo vuelvo a colocar."
+                },
+                {
+                  "label": "No: el collarín se queda, y el equipo decide sobre él.",
+                  "correct": true,
+                  "reply": "Entendido, el collarín se queda donde está."
+                },
+                {
+                  "label": "Aflójalo solo un poco para que el cuello se distinga con mayor claridad.",
+                  "correct": false,
+                  "reply": "De acuerdo, entonces lo aflojaré apenas un poquito."
+                }
+              ]
+            },
+            {
+              "line": "¿Y si su postura estorba para poner el detector? ¿Giro un poco al paciente?",
+              "options": [
+                {
+                  "label": "Gíralo despacio, solo un poco, y que el equipo revise luego para ahorrar tiempo.",
+                  "correct": false,
+                  "reply": "Está bien, entonces lo giraré despacio."
+                },
+                {
+                  "label": "Pídele al paciente que acomode su propia postura si siente que puede moverse.",
+                  "correct": false,
+                  "reply": "Bueno, entonces le pediré que se acomode un poco."
+                },
+                {
+                  "label": "No lo giramos: avisamos al equipo y movemos tubo y detector.",
+                  "correct": true,
+                  "reply": "De acuerdo, aviso al equipo y muevo el equipamiento."
+                }
+              ]
+            },
+            {
+              "line": "Y justo antes de exponer, ¿qué hacemos?",
+              "options": [
+                {
+                  "label": "Avisamos en voz alta para que se aleje quien no sea necesario.",
+                  "correct": true,
+                  "reply": "De acuerdo, lo anunciaré en voz alta para toda la sala."
+                },
+                {
+                  "label": "Exponemos de inmediato porque el equipo ya está alrededor de la camilla.",
+                  "correct": false,
+                  "reply": "Entonces expondré ahora mismo."
+                },
+                {
+                  "label": "Esperamos silencio absoluto en toda la sala sin avisar a nadie más.",
+                  "correct": false,
+                  "reply": "Bueno, entonces esperaré a que todos guarden silencio."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "Exacto: el collarín y el movimiento del paciente corresponden al equipo, mientras tú ajustas el equipamiento y avisas antes de exponer.",
+          "feedbackIncorrect": "Repasa los tres puntos: retirar el collarín, mover al paciente y coordinar el aviso se manejan con el equipo, nunca improvisando solo.",
+          "help": "En trauma, el equipo médico decide si se mueve al paciente.",
+          "sourceIds": [
+            "futureradtech-trauma",
+            "exam-prep-trauma"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "categorize",
+          "role": "transfer",
+          "prompt": "Clasifica cada acción de la sala de trauma: ¿te corresponde en simulación supervisada o corresponde al equipo?",
+          "categories": [
+            "Rol del estudiante",
+            "Rol del equipo"
+          ],
+          "items": [
+            {
+              "label": "Avisar en voz alta antes de la exposición",
+              "category": "Rol del estudiante"
+            },
+            {
+              "label": "Preparar tubo y detector manteniendo quieto al paciente",
+              "category": "Rol del estudiante"
+            },
+            {
+              "label": "Retirar el collarín cervical",
+              "category": "Rol del equipo"
+            },
+            {
+              "label": "Decidir cuándo se puede mover al paciente",
+              "category": "Rol del equipo"
+            }
+          ],
+          "feedbackCorrect": "Separaste las acciones que preparan la imagen de las decisiones sobre mover al paciente.",
+          "feedbackIncorrect": "Pregúntate por cada acción si prepara el equipo o toma una decisión sobre el cuerpo del paciente.",
+          "help": "Las decisiones sobre el cuerpo del paciente no corresponden al estudiante.",
+          "sourceIds": [
+            "futureradtech-trauma",
+            "exam-prep-trauma"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Imagen sin mover",
+        "body": "Ya preparas una disposición con haz horizontal sin mover al paciente, mantienes collarín y tabla espinal en su lugar y avisas antes de exponer con el equipo al mando.",
+        "line": {
+          "speaker": "lia",
+          "text": "En trauma, el paciente permanece quieto y el equipo lleva el mando."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "En un examen de trauma con collarín cervical y tabla espinal, ¿qué haces con el collarín?",
+          "options": [
+            {
+              "label": "Lo retiras solo durante la exposición y lo recolocas",
+              "correct": false,
+              "feedback": "Retirar el collarín, aunque sea un momento, no es decisión del estudiante."
+            },
+            {
+              "label": "Lo dejas puesto; el equipo decide si se retira",
+              "correct": true,
+              "feedback": "Sí: el collarín permanece en su lugar y el equipo decide cuándo puede retirarse."
+            },
+            {
+              "label": "Lo aflojas para que la imagen salga más nítida",
+              "correct": false,
+              "feedback": "Aflojar el collarín también altera la inmovilización, lo que corresponde al equipo."
+            },
+            {
+              "label": "Lo retiras si el paciente parece tranquilo",
+              "correct": false,
+              "feedback": "Que el paciente esté tranquilo no autoriza a un estudiante a retirar el collarín cervical."
+            }
+          ],
+          "sourceIds": [
+            "futureradtech-trauma",
+            "exam-prep-trauma"
+          ]
+        },
+        {
+          "prompt": "Para adquirir la imagen sin girar al paciente, ¿cómo se dispone el equipo?",
+          "options": [
+            {
+              "label": "Paciente de lado, tubo arriba y detector bajo la tabla",
+              "correct": false,
+              "feedback": "Girar al paciente es precisamente lo que evita la disposición con haz horizontal."
+            },
+            {
+              "label": "Tubo arriba y detector vertical junto a la cabeza",
+              "correct": false,
+              "feedback": "Un tubo arriba no produce un haz horizontal, así que un detector vertical no lo captaría."
+            },
+            {
+              "label": "Paciente de pie con el detector detrás de la espalda",
+              "correct": false,
+              "feedback": "En trauma, el paciente permanece en decúbito supino sobre la tabla espinal, no de pie."
+            },
+            {
+              "label": "Tubo a un lado en horizontal y detector vertical al otro",
+              "correct": true,
+              "feedback": "Sí: el equipamiento se acomoda alrededor del paciente inmóvil."
+            }
+          ],
+          "sourceIds": [
+            "futureradtech-trauma",
+            "exam-prep-trauma"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: quienes deciden cuándo puede moverse un paciente de trauma son...",
+          "item": {
+            "id": "g",
+            "type": "multiple-choice",
+            "role": null,
+            "prompt": "¿Quién decide cuándo se puede mover a un paciente de trauma?",
+            "options": [
+              {
+                "label": "El estudiante, si el paciente parece estable",
+                "correct": false,
+                "feedback": "El estudiante nunca decide cuándo mover a un paciente de trauma."
+              },
+              {
+                "label": "El propio paciente, si dice que puede hacerlo",
+                "correct": false,
+                "feedback": "Un paciente de trauma no decide por su cuenta cuándo es seguro moverse."
+              },
+              {
+                "label": "El equipo médico que coordina la atención",
+                "correct": true,
+                "feedback": "Sí: el equipo médico decide cuándo puede moverse al paciente."
+              },
+              {
+                "label": "Quien esté más cerca de la tabla espinal",
+                "correct": false,
+                "feedback": "Estar más cerca de la tabla espinal no otorga autoridad para mover al paciente."
+              }
+            ],
+            "help": "",
+            "sourceIds": [
+              "futureradtech-trauma"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "id": "t",
+            "type": "multiple-choice",
+            "role": null,
+            "prompt": "El detector vertical está frente al tubo, pero la alineación quedó un poco desviada. ¿Qué mueves?",
+            "options": [
+              {
+                "label": "El equipo, no al paciente",
+                "correct": true,
+                "feedback": "Sí: ajustas el equipamiento manteniendo quieto al paciente."
+              },
+              {
+                "label": "Al paciente, solo un poco",
+                "correct": false,
+                "feedback": "Mover al paciente requiere la decisión del equipo médico."
+              },
+              {
+                "label": "El collarín, para enderezar la cabeza",
+                "correct": false,
+                "feedback": "El collarín permanece en su lugar: el equipo médico decide sobre él."
+              },
+              {
+                "label": "La tabla espinal, para mejorar la alineación",
+                "correct": false,
+                "feedback": "La tabla espinal permanece inmóvil debajo del paciente durante la adquisición."
+              }
+            ],
+            "help": "",
+            "sourceIds": [
+              "futureradtech-trauma",
+              "exam-prep-trauma"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

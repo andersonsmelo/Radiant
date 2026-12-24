@@ -13,7 +13,9 @@ import {
     cancelAnimation,
     interpolate,
     interpolateColor,
+    runOnJS,
     useAnimatedProps,
+    useAnimatedReaction,
     useAnimatedStyle,
     useDerivedValue,
     useSharedValue,
@@ -25,6 +27,7 @@ import {
     type DerivedValue,
     type SharedValue,
 } from 'react-native-reanimated';
+import { useVideo } from '@shopify/react-native-skia';
 import { G, Path } from 'react-native-svg';
 import { useReducedMotionPreference, useReducedMotionPreferenceState } from './accessibility/useReducedMotionPreference';
 import { useScreenFocused } from './useScreenFocused';
@@ -1064,32 +1067,48 @@ export function useLoopProgress(periodMs: number | undefined, playing: boolean):
     return clock;
 }
 
-/** Duração de um passo da animação explicativa: um movimento só, lento o bastante para acompanhar com os olhos. */
-const DIAGRAM_STEP_MS = 1400;
-
-/** O trecho do relógio que o passo percorre; `play` muda para repetir o mesmo trecho. */
-export type DiagramSegment = { from: number; to: number; play?: number };
+/** O trecho do vídeo que a etapa percorre, em ms. `play` muda a cada pedido de tocar; `null` deixa o vídeo parado em `toMs`. */
+export type VideoStep = { fromMs: number; toMs: number; play: number | null };
 
 /**
- * Relógio de um passo: vai de `from` a `to` uma vez e para lá. Com "reduzir
- * movimento" fica em `to`; enquanto a preferência não responde, em `from`.
+ * Toca um trecho do vídeo mudo da animação explicativa e para. `ready` é falso
+ * enquanto o vídeo não abriu (e para sempre, se não abrir). `moving` cai quando o
+ * trecho acaba: quem chama mostra então o quadro parado da pausa.
+ * O relógio é o do `useVideo`, que anda à parte do tocador nativo; por isso `toMs`
+ * fica dentro da pausa, onde nada se move, e não no primeiro quadro dela.
  */
-export function useStepProgress(segment: DiagramSegment | undefined): SharedValue<number> {
-    const { reducedMotionEnabled, resolved } = useReducedMotionPreferenceState();
-    const from = segment?.from ?? 0;
-    const to = segment?.to ?? 0;
-    const play = segment?.play;
-    const clock = useSharedValue(from);
+export function useStepVideo(source: string | null, { fromMs, toMs, play }: VideoStep) {
+    const paused = useSharedValue(true);
+    const seek = useSharedValue<number | null>(null);
+    const stopAt = useSharedValue(0);
+    const playing = useSharedValue<number | null>(null);
+    const [stopped, setStopped] = useState<number | null>(null);
+    const { currentFrame, currentTime, duration: videoMs } = useVideo(source, { paused, seek, looping: false, volume: 0 });
+    const ready = videoMs > 0;
 
     useEffect(() => {
-        cancelAnimation(clock);
-        clock.value = reducedMotionEnabled ? to : from;
-        if (reducedMotionEnabled || !resolved || from === to) return undefined;
-        clock.value = withTiming(to, { duration: DIAGRAM_STEP_MS, easing: ReanimatedEasing.bezier(0.45, 0, 0.55, 1) });
-        return () => cancelAnimation(clock);
-    }, [clock, from, to, play, reducedMotionEnabled, resolved]);
+        if (!ready) return undefined;
+        // Sem tocar, o tocador espera na pausa mostrada: o próximo trecho não começa por um quadro de outra etapa.
+        seek.value = play === null ? toMs : fromMs;
+        if (play === null) return undefined;
+        currentFrame.value = null;
+        currentTime.value = fromMs;
+        stopAt.value = toMs;
+        playing.value = play;
+        paused.value = false;
+        return () => { paused.value = true; };
+    }, [ready, fromMs, toMs, play, currentFrame, currentTime, paused, playing, seek, stopAt]);
 
-    return clock;
+    useAnimatedReaction(
+        () => !paused.value && currentTime.value >= stopAt.value,
+        (reached) => {
+            if (!reached) return;
+            paused.value = true;
+            runOnJS(setStopped)(playing.value);
+        },
+    );
+
+    return { frame: currentFrame, moving: ready && play !== null && stopped !== play };
 }
 
 /**

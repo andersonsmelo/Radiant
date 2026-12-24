@@ -331,15 +331,14 @@ export type BlitzPayload = {
 };
 
 /**
- * Animação explicativa: os passos dividem o relógio do diagrama em partes iguais
- * (`explainerSteps.ts`), um movimento por passo, com a legenda visível e a descrição
- * que o leitor de tela ouve. A `question` aparece no último passo, e a resposta é
- * o id da alternativa, como na múltipla escolha.
+ * Animação explicativa: um vídeo mudo com uma pausa por passo (`RTG_ANIMATIONS`),
+ * a legenda visível e a descrição que o leitor de tela ouve. A `question` aparece no
+ * último passo, e a resposta é o id da alternativa, como na múltipla escolha.
  */
 export type ExplainerPayload = {
     prompt: string;
-    /** Identificador de um diagrama em código (`DIAGRAM_IDS`). */
-    diagramId: string;
+    /** Identificador de um vídeo do cadastro (content-manifest/rtg-2026/animacoes.json). */
+    videoId: string;
     steps: { id: string; caption: string; description: string }[];
     question: string;
     options: ChoiceOption[];
@@ -737,8 +736,8 @@ function validateInteraction(issues: ValidationIssue[], interaction: LearningInt
             break;
         }
         case 'explainer': {
-            const { diagramId, steps, question, options, correctOptionId } = interaction.payload;
-            if (!isFilled(diagramId) || !isFilled(question) || !Array.isArray(steps)
+            const { videoId, steps, question, options, correctOptionId } = interaction.payload;
+            if (!isFilled(videoId) || !isFilled(question) || !Array.isArray(steps)
                 || steps.length < EXPLAINER_LIMITS.minSteps || steps.length > EXPLAINER_LIMITS.maxSteps
                 || steps.some(step => !isFilled(step?.id) || !isFilled(step?.caption) || !isFilled(step?.description))
                 || new Set(steps.map(step => step.id)).size !== steps.length) {

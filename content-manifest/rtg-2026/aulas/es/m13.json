@@ -1,0 +1,2077 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m13",
+    "code": "M13",
+    "title": "Medicina nuclear, radioterapia e intervencionista",
+    "summary": "Panorama de medicina nuclear, radioterapia y radiología intervencionista: origen de la radiación, flujo de trabajo, funciones del equipo, protección y cuándo pedir apoyo."
+  },
+  "sources": [
+    {
+      "id": "nibib-medicina-nuclear",
+      "title": "Nuclear Medicine",
+      "publisher": "NIBIB/NIH",
+      "url": "https://www.nibib.nih.gov/science-education/science-topics/nuclear-medicine",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional del NIH; consultada sobre el origen de la señal, radiofármacos, gammacámara y PET, con redacción propia."
+    },
+    {
+      "id": "radiologyinfo-medicina-nuclear",
+      "title": "General Nuclear Medicine",
+      "publisher": "RadiologyInfo.org (RSNA y ACR)",
+      "url": "https://www.radiologyinfo.org/en/info/gennuclear",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional para pacientes; consultada sobre las etapas del examen, la función de la gammacámara y las indicaciones al alta, con redacción propia."
+    },
+    {
+      "id": "cdc-contaminacao-exposicao",
+      "title": "Radiation Contamination Versus Exposure",
+      "publisher": "CDC",
+      "url": "https://www.cdc.gov/radiation-emergencies/infographic/contamination-versus-exposure.html",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional del gobierno de Estados Unidos; consultada para la distinción entre exposición y contaminación, con redacción propia."
+    },
+    {
+      "id": "radiologyinfo-teleterapia",
+      "title": "External Beam Therapy (EBT)",
+      "publisher": "RadiologyInfo.org (RSNA y ACR)",
+      "url": "https://www.radiologyinfo.org/en/info/ebt",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional para pacientes; consultada sobre las funciones del equipo, la simulación y la verificación de posición antes del tratamiento, con redacción propia."
+    },
+    {
+      "id": "radiologyinfo-igrt",
+      "title": "Image-guided Radiation Therapy (IGRT)",
+      "publisher": "RadiologyInfo.org (RSNA y ACR)",
+      "url": "https://www.radiologyinfo.org/en/info/igrt",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional para pacientes; consultada sobre la comparación entre las imágenes del día y las imágenes de referencia, con redacción propia."
+    },
+    {
+      "id": "nci-radioterapia-externa",
+      "title": "External Beam Radiation Therapy for Cancer",
+      "publisher": "Instituto Nacional del Cáncer (NIH)",
+      "url": "https://www.cancer.gov/about-cancer/treatment/types/radiation-therapy/external-beam",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional del NIH; consultada sobre simulación, marcas en la piel, dispositivos de inmovilización y vigilancia del paciente durante la sesión, con redacción propia."
+    },
+    {
+      "id": "radiologyinfo-angiografia",
+      "title": "Catheter Angiography",
+      "publisher": "RadiologyInfo.org (RSNA y ACR)",
+      "url": "https://www.radiologyinfo.org/en/info/angiocath",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional para pacientes; consultada sobre los equipos de la sala, la fluoroscopia, los medios de contraste y las funciones en el procedimiento, con redacción propia."
+    },
+    {
+      "id": "kjp-seguranca-radiacao",
+      "title": "Radiation safety for pain physicians: principles and recommendations",
+      "publisher": "The Korean Journal of Pain, 2022;35(2):129-139 (PubMed Central)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8977205",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Artículo de acceso abierto bajo licencia CC BY-NC 4.0; consultado para datos sobre radiación dispersa, barreras y distancia en fluoroscopia, con redacción propia."
+    },
+    {
+      "id": "iaea-ssg46-2018",
+      "title": "Radiation Protection and Safety in Medical Uses of Ionizing Radiation (IAEA Safety Standards Series No. SSG-46)",
+      "publisher": "Organismo Internacional de Energía Atómica (OIEA)",
+      "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/PUB1775_web.pdf",
+      "accessedAt": "2026-11-18",
+      "use": "factual-reference",
+      "licenseNote": "Guía de seguridad para radiología, medicina nuclear y radioterapia: funciones, acompañantes, equipo de protección, vigilancia, señalización, calidad y desechos; consulta factual, sin reproducción de texto."
+    },
+    {
+      "id": "iaea-gsr-part3-2014",
+      "title": "Radiation Protection and Safety of Radiation Sources: International Basic Safety Standards (IAEA Safety Standards Series No. GSR Part 3)",
+      "publisher": "Organismo Internacional de Energía Atómica (OIEA)",
+      "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1578_web-57265295.pdf",
+      "accessedAt": "2026-11-18",
+      "use": "factual-reference",
+      "licenseNote": "Requisitos de protección (justificación, optimización, límites, exposición médica, embarazo, zona controlada y vigilancia); consulta factual, sin reproducción de texto."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m13-01",
+      "code": "M13.01",
+      "title": "Cómo funciona la medicina nuclear",
+      "objective": "Hoy aprenderás a identificar de dónde proviene la señal en medicina nuclear y a ordenar las etapas de una visita.",
+      "competency": "Distinguir el origen de la señal y las etapas del servicio de medicina nuclear.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Recepción de medicina nuclear",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "La gammacámara se acerca mucho al paciente y no hay tubo de rayos X. ¿De dónde sale la radiación que forma la imagen?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Buena pregunta. Fíjate también en el orden aquí: primero la inyección, luego una espera y después la adquisición."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Guarda la pregunta de Duda: ¿de dónde viene la radiación y qué equipo la detecta?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "La señal proviene del interior",
+        "body": "En radiografía y TC, el tubo emite rayos X y el detector registra lo que atraviesa el cuerpo. En medicina nuclear (MN), el paciente recibe un radiofármaco, por lo general por vía intravenosa: una molécula marcada con un átomo radiactivo. Se concentra en la región de interés y emite radiación gamma desde el interior del cuerpo. La gammacámara solo detecta esa energía y la convierte en imagen; no emite radiación. El flujo incluye verificar la identidad, administración por personal habilitado, tiempo de captación, adquisición e indicaciones al alta. Con el tiempo, el material decae y se elimina; beber líquidos facilita su eliminación.",
+        "keyPoints": [
+          "En radiografía la fuente es el tubo; en medicina nuclear, el radiofármaco en el paciente.",
+          "La gammacámara detecta radiación, no la emite.",
+          "Entre la administración y la imagen existe un tiempo de captación."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la cadena de la radiografía que estudiaste antes, ¿de dónde proviene la radiación que forma la imagen?",
+          "options": [
+            {
+              "label": "Del detector, que emite y registra la radiación",
+              "correct": false,
+              "feedback": "El detector solo registra lo que llega hasta él. Piensa en qué componente produce el haz del otro lado del paciente."
+            },
+            {
+              "label": "Del tubo de rayos X, fuera del paciente",
+              "correct": true,
+              "feedback": "Exacto. El tubo es la fuente y el detector registra lo que atraviesa el cuerpo. Tenlo presente para comparar."
+            },
+            {
+              "label": "Del cuerpo del paciente, que emite radiación por sí solo",
+              "correct": false,
+              "feedback": "En radiografía el cuerpo atenúa un haz externo. Sigue el haz hasta su origen."
+            },
+            {
+              "label": "De la mesa de examen, calentada por el generador",
+              "correct": false,
+              "feedback": "La mesa solo sostiene al paciente. Empieza por el componente que produce el haz."
+            }
+          ],
+          "help": "Piensa en qué produce el haz antes de que llegue al paciente.",
+          "sourceIds": [
+            "radiologyinfo-angiografia",
+            "kjp-seguranca-radiacao"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada elemento de un examen de medicina nuclear con su función.",
+          "pairs": [
+            {
+              "left": "Radiofármaco",
+              "right": "Emite radiación gamma desde el interior del cuerpo"
+            },
+            {
+              "left": "Gammacámara",
+              "right": "Detecta la radiación y la convierte en imagen"
+            },
+            {
+              "left": "Tiempo de captación",
+              "right": "Permite que el radiofármaco se acumule en la región"
+            },
+            {
+              "left": "Líquidos tras el examen",
+              "right": "Ayudan al cuerpo a eliminar el material"
+            }
+          ],
+          "feedbackCorrect": "El radiofármaco emite y la gammacámara detecta. La espera permite la captación y los líquidos facilitan la eliminación.",
+          "feedbackIncorrect": "Empieza por la fuente dentro del cuerpo y el equipo que detecta su radiación.",
+          "help": "Empareja primero la fuente y el detector. Luego piensa en cuándo actúan los otros dos.",
+          "sourceIds": [
+            "nibib-medicina-nuclear",
+            "radiologyinfo-medicina-nuclear"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena las etapas de una visita de medicina nuclear según lo enseñado en esta lección.",
+          "items": [
+            "Verificar la identidad del paciente",
+            "Un profesional habilitado administra el radiofármaco",
+            "El paciente espera durante el tiempo de captación",
+            "La gammacámara adquiere las imágenes",
+            "El paciente recibe las indicaciones al alta"
+          ],
+          "feedbackCorrect": "Verificar identidad, administrar, esperar, adquirir y orientar. El material necesita tiempo para acumularse antes de la imagen.",
+          "feedbackIncorrect": "Verifica la identidad antes de administrar y respeta el tiempo de captación antes de adquirir las imágenes.",
+          "help": "Pregúntate qué debe haber ocurrido antes de cada paso.",
+          "sourceIds": [
+            "radiologyinfo-medicina-nuclear",
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "El Sr. Jorge está recostado bajo la gammacámara 40 minutos después de su inyección. El detector se acerca mucho a su pecho y le pregunta a Caio: \"¿Voy a recibir mucha radiación porque esta máquina esté tan cerca?\".",
+          "prompt": "¿Qué explicación corresponde a lo que aprendiste?",
+          "options": [
+            {
+              "label": "La cámara emite un haz débil como un tubo de rayos X",
+              "correct": false,
+              "feedback": "Eso describe un tubo de rayos X. Piensa si aquí la cámara emite radiación o la detecta."
+            },
+            {
+              "label": "La cámara emite rayos gamma y registra lo que rebota",
+              "correct": false,
+              "feedback": "La gammacámara es un detector. Rastrea hasta su origen la radiación que registra."
+            },
+            {
+              "label": "La cámara solo capta la radiación del material recibido",
+              "correct": true,
+              "feedback": "Exacto. La gammacámara usa la energía del radiofármaco para formar la imagen; acercarla no añade radiación."
+            },
+            {
+              "label": "En este examen no hay radiación, así que no se preocupe",
+              "correct": false,
+              "feedback": "Sí hay radiación procedente del material administrado. Tranquilizar al paciente requiere darle información exacta."
+            }
+          ],
+          "help": "Piensa de dónde proviene la radiación y qué función cumple la gammacámara.",
+          "sourceIds": [
+            "radiologyinfo-medicina-nuclear",
+            "nibib-medicina-nuclear"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Una compañera pregunta: \"Al paciente le pusieron una inyección y le pidieron esperar dos horas. ¿Se dañó el equipo?\". ¿Qué explica esa espera?",
+          "options": [
+            {
+              "label": "Es parte del examen para que el material se acumule",
+              "correct": true,
+              "feedback": "Exacto. El protocolo fija un tiempo de captación entre la administración y la imagen, que varía según el estudio."
+            },
+            {
+              "label": "El tubo de rayos X debe calentarse antes de emitir",
+              "correct": false,
+              "feedback": "Aquí ningún tubo de rayos X produce la señal. Revisa de dónde proviene la señal en medicina nuclear."
+            },
+            {
+              "label": "La radiación de la sala debe disiparse antes de la imagen",
+              "correct": false,
+              "feedback": "La espera responde a lo que ocurre con el material dentro del cuerpo del paciente. Repasa qué sucede en ese intervalo."
+            },
+            {
+              "label": "El retraso indica un fallo y hay que reprogramar el examen",
+              "correct": false,
+              "feedback": "La espera forma parte rutinaria de este examen. Repasa la secuencia enseñada en la lección."
+            }
+          ],
+          "help": "Piensa en qué debe ocurrir dentro del cuerpo antes de adquirir las imágenes.",
+          "sourceIds": [
+            "radiologyinfo-medicina-nuclear"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "La fuente y el detector",
+        "body": "En medicina nuclear, la señal proviene del interior del paciente y la gammacámara la detecta. Ahora puedes ordenar el flujo desde la verificación de identidad hasta las indicaciones al alta.",
+        "line": {
+          "speaker": "caio",
+          "text": "Cuando entres en una sala nueva, empieza preguntándote de dónde sale la radiación."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Duda compara dos salas: la TC tiene un tubo giratorio y la gammacámara no tiene tubo. ¿De dónde sale la radiación durante la adquisición en medicina nuclear?",
+          "options": [
+            {
+              "label": "Del paciente que recibió el radiofármaco",
+              "correct": true,
+              "feedback": "Así es. El material emite desde el interior del cuerpo y la gammacámara detecta esa radiación."
+            },
+            {
+              "label": "Del interior de la gammacámara, detrás del detector",
+              "correct": false,
+              "feedback": "La gammacámara solo detecta la radiación para formar la imagen. Piensa en su origen."
+            },
+            {
+              "label": "De un tubo de rayos X integrado en la mesa de examen",
+              "correct": false,
+              "feedback": "Ningún tubo de rayos X produce esta imagen. Rastrea la señal hasta su fuente."
+            },
+            {
+              "label": "De detrás del blindaje de las paredes de la sala",
+              "correct": false,
+              "feedback": "El blindaje limita hasta dónde llega la radiación, no la genera. Busca la fuente de la señal."
+            }
+          ],
+          "sourceIds": [
+            "nibib-medicina-nuclear",
+            "radiologyinfo-medicina-nuclear"
+          ]
+        },
+        {
+          "prompt": "Un paciente ya identificado acaba de recibir el radiofármaco. ¿Qué sigue en el flujo enseñado aquí?",
+          "options": [
+            {
+              "label": "Recibir las indicaciones al alta y retirarse",
+              "correct": false,
+              "feedback": "Las indicaciones al alta llegan al final. Todavía faltan dos pasos antes."
+            },
+            {
+              "label": "Verificar la identidad y repetir la administración",
+              "correct": false,
+              "feedback": "La administración no se repite por rutina. Piensa qué sigue después en la secuencia."
+            },
+            {
+              "label": "Esperar a que el material se acumule en la región",
+              "correct": true,
+              "feedback": "Exacto. El paciente cumple el tiempo de captación antes de que la gammacámara adquiera las imágenes."
+            },
+            {
+              "label": "Pasar de inmediato a la gammacámara sin esperar",
+              "correct": false,
+              "feedback": "El flujo enseñado aquí incluye un intervalo antes de la imagen. Piensa para qué sirve."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-medicina-nuclear"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la idea: en medicina nuclear, la gammacámara detecta la radiación emitida por...",
+          "item": {
+            "prompt": "¿Qué hace la gammacámara durante la adquisición de imágenes?",
+            "options": [
+              {
+                "label": "Envía rayos gamma hacia el paciente",
+                "correct": false,
+                "feedback": "El material dentro del cuerpo emite la radiación. La cámara la recibe."
+              },
+              {
+                "label": "Calienta el radiofármaco para que pueda emitir",
+                "correct": false,
+                "feedback": "El material emite por sí solo sin calentarse. Repasa el papel de la gammacámara."
+              },
+              {
+                "label": "Administra el material mientras toma las imágenes",
+                "correct": false,
+                "feedback": "Un profesional habilitado administra el material antes de la imagen. La cámara registra la señal."
+              },
+              {
+                "label": "Detecta la radiación que proviene del paciente",
+                "correct": true,
+                "feedback": "Exacto. Aprovecha la energía emitida por el radiofármaco para formar la imagen."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-medicina-nuclear"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En un estudio PET, el paciente también recibe material radiactivo antes de pasar al equipo. ¿Qué tiene en común la PET con el examen de gammacámara de esta lección?",
+            "options": [
+              {
+                "label": "El equipo también emite desde un tubo de rayos X",
+                "correct": false,
+                "feedback": "Ninguno de los dos usa el haz de un tubo para formar esa imagen. Piensa en el origen de la señal."
+              },
+              {
+                "label": "La señal también proviene del interior del paciente",
+                "correct": true,
+                "feedback": "Exacto. Tanto en PET como en gammacámara, el material administrado emite y los detectores registran la señal."
+              },
+              {
+                "label": "La imagen también se toma antes de la administración",
+                "correct": false,
+                "feedback": "El material debe estar dentro del cuerpo para generar señal. Revisa el orden de los pasos."
+              },
+              {
+                "label": "El detector también actúa como fuente de radiación",
+                "correct": false,
+                "feedback": "El detector registra la señal. Repasa qué emite la radiación en este procedimiento."
+              }
+            ],
+            "sourceIds": [
+              "nibib-medicina-nuclear"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Dos esquemas lado a lado: tubo emitiendo a través del paciente hasta el detector, y paciente emitiendo hacia la gammacámara",
+        "Línea de tiempo con las cinco etapas del servicio, destacando el tiempo de captación"
+      ]
+    },
+    {
+      "id": "m13-02",
+      "code": "M13.02",
+      "title": "Protección y vigilancia en medicina nuclear",
+      "objective": "Hoy aprenderás a distinguir exposición de contaminación y a saber cuándo detenerte y llamar al responsable de protección radiológica.",
+      "competency": "Reconocer contaminación, registro y necesidad de apoyo en medicina nuclear.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Pasillo de medicina nuclear al final del turno",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "Antes de salir de la zona controlada, paso el monitor por mis manos, la bata y la mesa de trabajo. Lo hago también ante cualquier sospecha y registro el resultado."
+          },
+          {
+            "speaker": "duda",
+            "text": "Pero usaste guantes todo el tiempo, y en la sala de rayos X nadie hace eso. ¿Por qué aquí es distinto?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Empieza separando dos cosas: la radiación que llega hasta ti y el material radiactivo que acaba donde no debe."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Exposición y contaminación",
+        "body": "La exposición ocurre cuando la radiación alcanza el cuerpo, como en una radiografía. La contaminación significa que hay material radiactivo donde no debe estar: en piel, ropa, superficies o dentro del cuerpo. Una gota de radiofármaco fuera de lugar ya es contaminación. Las guías internacionales indican guantes desechables, bata de manga larga y una sala de espera separada para pacientes inyectados. El personal vigila y registra controles de personas, ropa y superficies al salir de la zona controlada y ante toda sospecha. Como estudiante, detente, describe lo visto y llama al responsable de protección radiológica; deja la limpieza al personal habilitado.",
+        "keyPoints": [
+          "Exposición: radiación que llega al cuerpo. Contaminación: material radiactivo fuera de lugar.",
+          "Vigila con el monitor al salir de la zona controlada y ante cualquier sospecha, registrando siempre el resultado.",
+          "Si sospechas contaminación, no toques, avisa a los demás y llama al responsable de protección radiológica."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la lección anterior, ¿dónde quedaba la fuente de radiación después de administrar el radiofármaco?",
+          "options": [
+            {
+              "label": "En la gammacámara, que emite la señal",
+              "correct": false,
+              "feedback": "La gammacámara detecta la señal. Piensa qué emite después de la administración."
+            },
+            {
+              "label": "En la jeringa vacía, que ya no tiene actividad",
+              "correct": false,
+              "feedback": "El material que genera la imagen está en otro lugar tras la administración. Rastrea adónde fue."
+            },
+            {
+              "label": "En el monitor que muestra las imágenes",
+              "correct": false,
+              "feedback": "El monitor solo muestra imágenes. Repasa dónde se origina la señal en esta modalidad."
+            },
+            {
+              "label": "En el paciente, que pasa a emitir radiación",
+              "correct": true,
+              "feedback": "Exacto. Por eso los pacientes que recibieron un radiofármaco suelen usar sala de espera y baño separados."
+            }
+          ],
+          "help": "Piensa de dónde proviene la señal en medicina nuclear frente a la radiografía.",
+          "sourceIds": [
+            "nibib-medicina-nuclear",
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada medida de protección radiológica con la función que cumple.",
+          "pairs": [
+            {
+              "left": "Guantes y bata de manga larga",
+              "right": "Evitan que el material toque la piel o la ropa"
+            },
+            {
+              "left": "Monitor de contaminación",
+              "right": "Verifica cuerpo, ropa y superficies de trabajo"
+            },
+            {
+              "left": "Registro de vigilancia",
+              "right": "Guarda las lecturas para consultarlas después"
+            },
+            {
+              "left": "Sala de espera exclusiva",
+              "right": "Separa del público al paciente que recibió el radiofármaco"
+            }
+          ],
+          "feedbackCorrect": "Estas medidas aportan barrera, verificación, registro y separación.",
+          "feedbackIncorrect": "Una medida evita contacto, otra verifica, otra conserva el dato y otra separa personas.",
+          "help": "Pregúntate qué hace cada medida: ¿impide contacto, verifica, registra o separa?",
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "Duda estuvo unos dos minutos junto a un paciente que recibió un radiofármaco en la sala de espera exclusiva, sin tocar nada. Más tarde le preocupa haberse contaminado y pregunta si debe lavar su ropa.",
+          "prompt": "¿Cómo clasifica la lección lo que le ocurrió a Duda?",
+          "options": [
+            {
+              "label": "Exposición a la radiación, sin transferencia de material",
+              "correct": true,
+              "feedback": "Exacto. La contaminación exige transferencia de material radiactivo. Sus dudas sobre exposición puede consultarlas con el responsable de protección radiológica."
+            },
+            {
+              "label": "Contaminación externa porque la radiación se pegó a su ropa",
+              "correct": false,
+              "feedback": "La contaminación externa exige material radiactivo sobre piel o ropa. Piensa si hubo contacto con material."
+            },
+            {
+              "label": "Contaminación interna por respirar radiación gamma",
+              "correct": false,
+              "feedback": "La contaminación interna requiere ingreso de material al cuerpo, al tragarlo o inhalarlo. Estar cerca no transfiere material."
+            },
+            {
+              "label": "Ninguna, porque el paciente inyectado no emite radiación",
+              "correct": false,
+              "feedback": "El paciente sí emite radiación tras la administración. Repasa qué actúa como fuente aquí."
+            }
+          ],
+          "help": "Piensa si en algún momento el material radiactivo pudo llegar hasta ella.",
+          "sourceIds": [
+            "cdc-contaminacao-exposicao"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "En una simulación acompañas a Caio por el servicio. Al pasar por la sala de administración vacía, ves una gota de líquido en el piso cerca de la mesa con jeringas con protector blindado. Una persona del equipo de limpieza avanza por el pasillo con su carro.",
+          "prompt": "¿Cuál es tu siguiente paso?",
+          "options": [
+            {
+              "label": "Secarla con papel absorbente para que nadie resbale",
+              "correct": false,
+              "feedback": "Secarla podría esparcir el material y contaminarte. Como estudiante, detente y pide ayuda."
+            },
+            {
+              "label": "No tocarla, avisar y llamar al responsable de protección",
+              "correct": true,
+              "feedback": "Exacto. Puede ser contaminación. Evita que alguien la pise y llama al responsable de protección radiológica, quien medirá y decidirá."
+            },
+            {
+              "label": "Rodearla con cuidado y seguir con la actividad del día",
+              "correct": false,
+              "feedback": "Seguir de largo deja el riesgo para la siguiente persona. Piensa a quién se debe avisar ante sospecha de contaminación."
+            },
+            {
+              "label": "Pedir al personal de limpieza que lave el piso con agua",
+              "correct": false,
+              "feedback": "Lavar el piso podría extender el material y exponer a un compañero. Avisa primero al responsable de protección radiológica."
+            }
+          ],
+          "help": "No sabes qué líquido es. ¿Quién tiene el instrumento y la responsabilidad para verificarlo?",
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "cdc-contaminacao-exposicao"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "El personal cubre el piso y la cama con material absorbente de reverso plástico para un paciente hospitalizado en terapia con radiofármaco. ¿Qué principio explica esa medida?",
+          "options": [
+            {
+              "label": "El plástico bloquea la radiación gamma del paciente",
+              "correct": false,
+              "feedback": "El plástico fino no sirve de blindaje contra radiación gamma. Piensa qué impide que esa cubierta alcance la superficie."
+            },
+            {
+              "label": "El plástico reduce la actividad del radiofármaco",
+              "correct": false,
+              "feedback": "Cubrir una superficie no cambia la actividad del material. ¿Qué evita que llegue al piso?"
+            },
+            {
+              "label": "La barrera evita que el material llegue al piso",
+              "correct": true,
+              "feedback": "Exacto. La cubierta desechable retiene salpicaduras antes de que toquen el piso o la cama. Igual se vigila la habitación antes del siguiente paciente."
+            },
+            {
+              "label": "El plástico hace innecesario vigilar la habitación",
+              "correct": false,
+              "feedback": "El personal sigue vigilando la habitación tras el alta. La barrera solo facilita retirar cualquier contaminación."
+            }
+          ],
+          "help": "Piensa si la barrera actúa contra la radiación o contra el material que cae en una superficie.",
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Radiación y material radiactivo",
+        "body": "Ahora puedes distinguir exposición de contaminación, explicar las barreras y los registros de vigilancia, y actuar ante una sospecha: no tocar la zona, avisar a los demás y llamar al responsable de protección radiológica.",
+        "line": {
+          "speaker": "lia",
+          "text": "Lo que dejas registrado permite a la siguiente persona rastrear adónde fue el material."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Caio termina su turno sin ningún incidente. ¿La rutina del servicio sigue exigiendo verificar sus manos, su bata y la mesa de trabajo?",
+          "options": [
+            {
+              "label": "No, la vigilancia solo se hace si hay sospecha",
+              "correct": false,
+              "feedback": "La sospecha es un motivo para vigilar, no el único. Recuerda qué exige la rutina al salir de la zona."
+            },
+            {
+              "label": "Sí, vigilar y registrar el resultado al salir de la zona",
+              "correct": true,
+              "feedback": "Así es. El personal verifica personas, ropa y superficies al salir de la zona controlada y ante cualquier sospecha, registrando cada resultado."
+            },
+            {
+              "label": "No, el dosímetro personal ya detecta la contaminación",
+              "correct": false,
+              "feedback": "El dosímetro registra la dosis del trabajador. La vigilancia con monitor busca material radiactivo en superficies."
+            },
+            {
+              "label": "Sí, pero solo registrando resultados anormales",
+              "correct": false,
+              "feedback": "Registra cada resultado para que el equipo pueda rastrear lo ocurrido después."
+            }
+          ],
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "prompt": "Una estudiante siente que le salpicó líquido en la manga de la bata cerca de la mesa de trabajo. Nadie lo vio. ¿Qué debe hacer?",
+          "options": [
+            {
+              "label": "Enjuagar la manga en el lavabo más cercano y seguir",
+              "correct": false,
+              "feedback": "Enjuagar puede esparcir el material y borrar evidencia. Informa la sospecha de contaminación."
+            },
+            {
+              "label": "Esperar al final del turno a ver si suena el monitor",
+              "correct": false,
+              "feedback": "Esperar puede trasladar el material por el servicio. La vigilancia se realiza ante cualquier sospecha."
+            },
+            {
+              "label": "Cambiarse de bata sin decir nada porque fue una gota",
+              "correct": false,
+              "feedback": "Una cantidad pequeña también contamina. Sin aviso no hay registro ni verificación posterior."
+            },
+            {
+              "label": "Detenerse y avisar al responsable de protección radiológica",
+              "correct": true,
+              "feedback": "Exacto. El responsable de protección radiológica puede comprobar la sospecha con el monitor adecuado e indicar cómo proceder."
+            }
+          ],
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la idea: la contaminación ocurre cuando el material radiactivo...",
+          "item": {
+            "prompt": "¿Cuál de estas situaciones corresponde a contaminación radiactiva?",
+            "options": [
+              {
+                "label": "Una gota de radiofármaco sobre un guante",
+                "correct": true,
+                "feedback": "Exacto. Hay material radiactivo depositado en una superficie donde no debería estar."
+              },
+              {
+                "label": "Un minuto junto a un paciente que recibió un radiofármaco",
+                "correct": false,
+                "feedback": "Allí llega radiación, pero sin transferencia de material se trata de exposición."
+              },
+              {
+                "label": "Recibir una radiografía portátil de tórax en la cama",
+                "correct": false,
+                "feedback": "El haz expone al paciente a radiación sin administrar ningún material radiactivo."
+              },
+              {
+                "label": "Caminar frente a la puerta de la sala de imagen",
+                "correct": false,
+                "feedback": "Pasar cerca de la sala no deposita material en nadie. Piensa qué define la contaminación."
+              }
+            ],
+            "sourceIds": [
+              "cdc-contaminacao-exposicao"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Un paquete con fuentes radiactivas llega dañado. Al recibirlo, el personal pasa el monitor por el exterior del paquete. ¿Qué busca esa verificación?",
+            "options": [
+              {
+                "label": "La dosis programada para cada paciente ese día",
+                "correct": false,
+                "feedback": "Un profesional habilitado comprueba la actividad para cada paciente en otro paso. Esta vigilancia es sobre el paquete."
+              },
+              {
+                "label": "Si el dosímetro del mensajero sigue vigente",
+                "correct": false,
+                "feedback": "Esta verificación apunta al paquete. Piensa qué puede haber en su superficie exterior."
+              },
+              {
+                "label": "Contaminación en la superficie exterior del paquete",
+                "correct": true,
+                "feedback": "Exacto. Material en el exterior podría pasar a las manos de quien recibe o a la mesa de trabajo. El resultado se registra."
+              },
+              {
+                "label": "El nombre del médico que solicitó los exámenes",
+                "correct": false,
+                "feedback": "La solicitud se verifica antes de administrar. Esta vigilancia forma parte de la recepción del paquete."
+              }
+            ],
+            "sourceIds": [
+              "iaea-ssg46-2018"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Dos siluetas: una recibiendo flechas de energía (exposición) y otra con puntos de material en la ropa y la piel (contaminación)",
+        "Plano simplificado del servicio con sala de espera exclusiva, sala de administración y punto de vigilancia a la salida"
+      ]
+    },
+    {
+      "id": "m13-03",
+      "code": "M13.03",
+      "title": "La radioterapia en el cuidado oncológico",
+      "objective": "Hoy aprenderás a relacionar el propósito de la radioterapia con la función de cada integrante del equipo y las verificaciones previas a cada sesión.",
+      "competency": "Relacionar finalidad, equipo y verificaciones de la radioterapia en el cuidado oncológico.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de espera de radioterapia",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "name": "Sra. Marta",
+            "text": "Hoy es mi décima sesión. Vengo todos los días de lunes a viernes. ¿Esa máquina no toma imágenes?"
+          },
+          {
+            "speaker": "duda",
+            "text": "Yo también pensé que era un examen de imagen. ¿Qué hace aquí la radiación?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Guarda esa pregunta y fíjate cuántas personas verifican lo mismo antes de encender el equipo."
+          }
+        ]
+      },
+      "concept": {
+        "title": "La radiación como tratamiento",
+        "body": "En radioterapia (RT), la radiación ionizante trata al paciente: destruye células tumorales o frena su multiplicación para curar, controlar la enfermedad o aliviar síntomas. En la radioterapia de haz externo, el equipo está fuera del cuerpo y las sesiones suelen ser diarias de lunes a viernes. En la braquiterapia, la fuente se coloca en la zona tratada o cerca de ella. El oncólogo radioterápico prescribe el tratamiento. Los físicos médicos calculan la dosis y controlan la calidad del equipo. El profesional de radioterapia posiciona al paciente y opera el equipo. Enfermería orienta los cuidados. Antes de cada sesión, marcas en la piel verifican la posición planeada.",
+        "keyPoints": [
+          "El diagnóstico por imagen usa radiación para ver; la radioterapia la usa para tratar.",
+          "El equipo divide funciones para prescribir, calcular la dosis y posicionar.",
+          "El equipo verifica el posicionamiento antes de cada sesión de tratamiento."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En los exámenes de imagen que estudiaste hasta ahora, ¿cómo orienta la protección radiológica la dosis al paciente?",
+          "options": [
+            {
+              "label": "Usar la dosis más alta posible para mayor nitidez",
+              "correct": false,
+              "feedback": "Más dosis no es el objetivo. Repasa el principio de optimización visto anteriormente."
+            },
+            {
+              "label": "Usar la misma dosis fija para todos los pacientes",
+              "correct": false,
+              "feedback": "La exposición depende del examen y del paciente. Piensa en lo aprendido sobre optimización."
+            },
+            {
+              "label": "Usar la dosis mínima que cumpla la calidad de imagen",
+              "correct": true,
+              "feedback": "Exacto. En diagnóstico por imagen se busca la menor exposición que ofrezca la imagen necesaria. Compáralo con el propósito de hoy."
+            },
+            {
+              "label": "No usar dosis, porque la imagen no entrega radiación",
+              "correct": false,
+              "feedback": "Los exámenes con rayos X sí entregan dosis. Repasa por qué conviene optimizar la exposición."
+            }
+          ],
+          "help": "Piensa qué debe lograr la radiación en un examen diagnóstico.",
+          "sourceIds": [
+            "iaea-gsr-part3-2014"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona a cada integrante del equipo de radioterapia con la función descrita en la lección.",
+          "pairs": [
+            {
+              "left": "Oncólogo radioterápico",
+              "right": "Define el tratamiento y prescribe la dosis"
+            },
+            {
+              "left": "Físico médico",
+              "right": "Calcula la dosis y verifica la calidad del equipo"
+            },
+            {
+              "left": "Profesional de radioterapia",
+              "right": "Posiciona al paciente y opera el equipo"
+            },
+            {
+              "left": "Equipo de enfermería",
+              "right": "Orienta los cuidados del paciente durante el tratamiento"
+            }
+          ],
+          "feedbackCorrect": "Prescribir, calcular, posicionar y orientar cuidados son funciones distintas que se verifican y apoyan entre sí.",
+          "feedbackIncorrect": "Piensa quién decide el tratamiento, quién calcula la dosis y quién posiciona al paciente.",
+          "help": "Empieza por quien prescribe el tratamiento y luego ubica a quien convierte esa prescripción en cálculo de dosis.",
+          "sourceIds": [
+            "radiologyinfo-teleterapia"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "multiple-choice",
+          "role": "practice",
+          "prompt": "La historia clínica ficticia del Sr. Jorge indica radioterapia para reducir un tumor doloroso, sin expectativa de curación. ¿Qué propósito del tratamiento ilustra este caso?",
+          "options": [
+            {
+              "label": "Obtener imágenes para seguir el tumor durante la sesión",
+              "correct": false,
+              "feedback": "El haz de tratamiento actúa sobre las células tumorales. Piensa qué busca lograr el equipo."
+            },
+            {
+              "label": "Aliviar síntomas y mejorar la calidad de vida",
+              "correct": true,
+              "feedback": "Exacto. Cuando la curación no es posible, la radioterapia puede reducir el tumor y aliviar el dolor y otros síntomas."
+            },
+            {
+              "label": "Curar la enfermedad, porque toda radioterapia busca curar",
+              "correct": false,
+              "feedback": "El tratamiento puede tener distintos propósitos. Repasa los objetivos citados en esta lección."
+            },
+            {
+              "label": "Medir la radiación que emite el propio tumor",
+              "correct": false,
+              "feedback": "El tumor no es la fuente de radiación. Piensa qué hace la radioterapia en las células tumorales."
+            }
+          ],
+          "help": "La historia clínica describe qué espera lograr el tratamiento. Busca el propósito que encaja.",
+          "sourceIds": [
+            "radiologyinfo-teleterapia"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "En una simulación observas el posicionamiento de la Sra. Marta para su sesión de hoy. Las marcas en la piel de un lado casi se borraron y llamaron al profesional de radioterapia a la sala de control. La Sra. Marta dice: \"Alinéeme como pueda, es solo por hoy\".",
+          "prompt": "¿Qué haces a continuación?",
+          "options": [
+            {
+              "label": "Remarcar las líneas con bolígrafo para no retrasar el turno",
+              "correct": false,
+              "feedback": "Redibujar una marca por tu cuenta puede fijar una posición errónea. Quien responde por el posicionamiento debe verificarlo."
+            },
+            {
+              "label": "Usar la marca aún visible y completar el posicionamiento",
+              "correct": false,
+              "feedback": "Una referencia incompleta vuelve incierto el posicionamiento. Repasa qué debe verificarse antes del tratamiento."
+            },
+            {
+              "label": "Pedir a la Sra. Marta que señale dónde estaba la marca",
+              "correct": false,
+              "feedback": "La memoria del paciente no sustituye la referencia del plan. Lleva la duda al profesional de radioterapia."
+            },
+            {
+              "label": "Detenerte y avisar al profesional antes de cualquier ajuste",
+              "correct": true,
+              "feedback": "Exacto. Las marcas guían la posición en cada sesión. Si se borraron, el equipo de tratamiento verifica y decide cómo proceder."
+            }
+          ],
+          "help": "Piensa para qué sirven las marcas y quién verifica la posición antes de encender el haz.",
+          "sourceIds": [
+            "nci-radioterapia-externa"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "En braquiterapia, el físico médico usa una imagen para calcular la dosis tras colocar el aplicador y el médico verifica antes de iniciar el tratamiento. ¿Qué principio ilustra esto?",
+          "options": [
+            {
+              "label": "Quien calcula y quien prescribe verifican antes de aplicar",
+              "correct": true,
+              "feedback": "Exacto. También en braquiterapia más de un profesional verifica la dosis antes de administrarla."
+            },
+            {
+              "label": "La radiación terapéutica sirve para fotografiar el aplicador",
+              "correct": false,
+              "feedback": "La imagen apoya el cálculo de dosis. Repasa cuál es el propósito de la radiación de tratamiento."
+            },
+            {
+              "label": "Quien posiciona al paciente decide la dosis por su cuenta",
+              "correct": false,
+              "feedback": "Las decisiones de dosis involucran funciones separadas. Repasa quién prescribe y quién calcula."
+            },
+            {
+              "label": "La dosis solo debe verificarse en la primera sesión",
+              "correct": false,
+              "feedback": "El posicionamiento y el plan se verifican antes de cada sesión. Repasa el último punto del concepto."
+            }
+          ],
+          "help": "Observa cuántos profesionales intervienen y qué hace cada uno con la dosis.",
+          "sourceIds": [
+            "nci-radioterapia-externa"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Un haz con propósito terapéutico",
+        "body": "Ahora puedes explicar qué hace la radiación en radioterapia, identificar el papel de cada integrante del equipo y explicar por qué se verifica el posicionamiento antes de cada sesión.",
+        "line": {
+          "speaker": "lia",
+          "text": "La radioterapia es trabajo en equipo. Si algo no coincide, pregunta quién necesita saberlo ahora mismo."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Duda ve funcionar el equipo de radioterapia unos minutos, pero no aparece ninguna imagen del tumor. ¿Por qué es lo esperado?",
+          "options": [
+            {
+              "label": "El detector del equipo estaba averiado ese día",
+              "correct": false,
+              "feedback": "El equipo funciona según lo previsto. Piensa para qué se usa el haz de tratamiento."
+            },
+            {
+              "label": "La imagen solo aparece al terminar la última sesión",
+              "correct": false,
+              "feedback": "La sesión de tratamiento no crea una imagen para ver después. Repasa la finalidad del haz."
+            },
+            {
+              "label": "El tumor absorbió toda la radiación y borró la imagen",
+              "correct": false,
+              "feedback": "El haz de tratamiento no busca registrar una imagen. Repasa qué efecto produce en las células tumorales."
+            },
+            {
+              "label": "La radiación se está usando para tratar el tumor",
+              "correct": true,
+              "feedback": "Exacto. El haz utilizado en la sesión actúa sobre las células del tumor."
+            }
+          ],
+          "sourceIds": [
+            "nci-radioterapia-externa"
+          ]
+        },
+        {
+          "prompt": "En la simulación surge una duda sobre el cálculo de dosis de un plan de tratamiento. ¿A quién corresponde calcular la dosis?",
+          "options": [
+            {
+              "label": "A los físicos médicos",
+              "correct": true,
+              "feedback": "Exacto. Los físicos médicos calculan la dosis conforme a la prescripción y verifican la calidad del equipo."
+            },
+            {
+              "label": "Al equipo de enfermería",
+              "correct": false,
+              "feedback": "Enfermería orienta los cuidados del paciente. Piensa quién convierte la prescripción en cálculo de dosis."
+            },
+            {
+              "label": "A quien posiciona al paciente",
+              "correct": false,
+              "feedback": "El profesional de radioterapia opera el equipo y observa al paciente; el cálculo pertenece a otra función."
+            },
+            {
+              "label": "Al oncólogo radioterápico",
+              "correct": false,
+              "feedback": "El oncólogo radioterápico define el tratamiento y prescribe la dosis. El cálculo es un paso distinto."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-teleterapia"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la idea: el diagnóstico por imagen usa radiación para ver; la radioterapia la usa para...",
+          "item": {
+            "prompt": "¿Cuál es el propósito de la radiación durante una sesión de tratamiento?",
+            "options": [
+              {
+                "label": "Producir una imagen nítida del tumor para el informe",
+                "correct": false,
+                "feedback": "Las imágenes para informes pertenecen al diagnóstico. Piensa qué hace el haz cuando el fin es tratar."
+              },
+              {
+                "label": "Destruir células tumorales o frenar su multiplicación",
+                "correct": true,
+                "feedback": "Exacto. Ese efecto celular permite curar la enfermedad, controlarla o aliviar síntomas."
+              },
+              {
+                "label": "Medir cuánto radiofármaco se acumuló en el tumor",
+                "correct": false,
+                "feedback": "Eso describe la medicina nuclear. La radioterapia de haz externo no utiliza radiofármacos."
+              },
+              {
+                "label": "Calentar la piel para preparar la zona para cirugía",
+                "correct": false,
+                "feedback": "La radioterapia actúa sobre las células tumorales, no mediante calentamiento de la piel."
+              }
+            ],
+            "sourceIds": [
+              "nci-radioterapia-externa"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "La Sra. Marta recibió una tarjeta con su equipo, médico, fechas y horarios. Llega sin ella tras faltar a dos sesiones. ¿Qué corresponde a tu papel en la simulación?",
+            "options": [
+              {
+                "label": "Atenderla en el primer equipo de tratamiento libre",
+                "correct": false,
+                "feedback": "Su equipo y horario forman parte del plan. Pregunta quién verifica la programación."
+              },
+              {
+                "label": "Decirle que faltar a dos sesiones no afecta el tratamiento",
+                "correct": false,
+                "feedback": "Las ausencias pueden afectar el tratamiento. Deja que el equipo terapéutico evalúe su impacto."
+              },
+              {
+                "label": "Pedir al equipo que verifique su calendario de sesiones",
+                "correct": true,
+                "feedback": "Exacto. El equipo evalúa las sesiones perdidas y actualiza el calendario. Describe lo ocurrido y pide apoyo."
+              },
+              {
+                "label": "Sugerir dos sesiones el mismo día para compensar",
+                "correct": false,
+                "feedback": "El oncólogo radioterápico decide si modifica el esquema. Mantente dentro de tu papel."
+              }
+            ],
+            "sourceIds": [
+              "nci-radioterapia-externa"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Cuadro comparativo entre diagnóstico (radiación para ver) y radioterapia (radiación para tratar)",
+        "Flujo del equipo: prescripción, cálculo, posicionamiento y orientación, con flechas de verificación entre ellos"
+      ]
+    },
+    {
+      "id": "m13-04",
+      "code": "M13.04",
+      "title": "Simulación y posicionamiento en radioterapia",
+      "objective": "Hoy aprenderás a distinguir las imágenes que verifican la posición del paciente del haz que administra el tratamiento.",
+      "competency": "Distinguir imagen de verificación de posicionamiento y administración del tratamiento en radioterapia externa.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de simulación por TC",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "¿Una TC en radioterapia? Pensé que aquí no hacían exámenes de imagen."
+          },
+          {
+            "speaker": "caio",
+            "text": "Estas imágenes ayudan a todo el equipo a saber cómo posicionar a la Sra. Marta en cada sesión. No son para emitir un informe diagnóstico."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Entonces la pregunta de hoy es: ¿qué puede decirnos esta imagen y qué no puede decirnos?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Imágenes para verificar posición, haz para tratar",
+        "body": "Antes de la primera sesión se realiza una simulación: el equipo define la posición de tratamiento, prepara dispositivos de inmovilización como una máscara, marca la piel y toma una TC en esa posición. Esas imágenes sirven de referencia para planificar. Cada día se usan las mismas marcas, dispositivos y láseres de alineación para posicionar al paciente. Antes de administrar la dosis, una imagen de verificación de posicionamiento se compara con la referencia; si difiere, se ajusta y se verifica de nuevo. Luego el operador sale de la sala y activa el haz terapéutico. Esa imagen verifica posición; no diagnostica ni trata.",
+        "keyPoints": [
+          "La simulación define y registra la posición de tratamiento.",
+          "La imagen de verificación de posicionamiento compara la posición del día con la referencia.",
+          "El tratamiento comienza una vez verificada la posición."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la lección anterior, ¿qué repetía el equipo de radioterapia antes de cada sesión?",
+          "options": [
+            {
+              "label": "Verificar la posición de tratamiento planeada",
+              "correct": true,
+              "feedback": "Así es. Hoy verás cómo se verifica esa posición, desde la simulación hasta la imagen tomada el día del tratamiento."
+            },
+            {
+              "label": "Prescribir una dosis nueva cada día de tratamiento",
+              "correct": false,
+              "feedback": "El oncólogo radioterápico define la prescripción al inicio. Piensa qué se repite cada día."
+            },
+            {
+              "label": "Recalcular todo el plan de tratamiento completo",
+              "correct": false,
+              "feedback": "Física médica calcula la dosis durante la planificación. Repasa qué ocurre en cada sesión."
+            },
+            {
+              "label": "Elegir un equipo distinto para cada sesión",
+              "correct": false,
+              "feedback": "El equipo forma parte del plan. Revisa el último punto de la lección anterior."
+            }
+          ],
+          "help": "Piensa qué debe mantenerse igual de una sesión a la siguiente.",
+          "sourceIds": [
+            "radiologyinfo-teleterapia"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena los pasos del paciente en radioterapia de haz externo según lo enseñado en esta lección.",
+          "items": [
+            "Simulación para definir posición, dispositivos y marcas",
+            "TC de planificación en la posición de tratamiento",
+            "Reposicionamiento diario con marcas y láseres",
+            "Imagen de verificación de posicionamiento comparada",
+            "Administración del haz de tratamiento"
+          ],
+          "feedbackCorrect": "Esa es la secuencia: simular, planificar, reposicionar, verificar y luego tratar.",
+          "feedbackIncorrect": "Revisa el orden. La simulación establece la referencia y el haz terapéutico llega tras comparar la imagen del día.",
+          "help": "Ubica primero el paso que crea la referencia y el paso que depende de todos los demás.",
+          "sourceIds": [
+            "radiologyinfo-teleterapia",
+            "radiologyinfo-igrt"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada recurso usado en radioterapia de haz externo con su función.",
+          "pairs": [
+            {
+              "left": "Máscara o molde",
+              "right": "Limita el movimiento durante el tratamiento"
+            },
+            {
+              "left": "Marcas en la piel",
+              "right": "Guían la alineación cada día"
+            },
+            {
+              "left": "Imágenes de simulación",
+              "right": "Sirven de referencia para planificar el tratamiento"
+            },
+            {
+              "left": "Imagen del día de sesión",
+              "right": "Muestra si la posición coincide con la referencia"
+            }
+          ],
+          "feedbackCorrect": "Inmovilizar, alinear, establecer referencia y verificar: cada recurso cumple un papel distinto en el posicionamiento.",
+          "feedbackIncorrect": "Repasa el concepto: dos recursos ayudan a mantener la posición y los dos tipos de imágenes cumplen fines distintos.",
+          "help": "Distingue qué inmoviliza al paciente, qué guía la alineación y qué hace cada imagen.",
+          "sourceIds": [
+            "radiologyinfo-teleterapia",
+            "nci-radioterapia-externa",
+            "radiologyinfo-igrt"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "El Sr. Jorge está recostado en la mesa de tratamiento con los dispositivos de inmovilización colocados. El equipo toma una imagen y el personal la superpone a la de simulación. Él pregunta: \"¿Ya me están aplicando el tratamiento o es otro examen para ver cómo sigue el tumor?\".",
+          "prompt": "¿Qué respuesta describe correctamente lo que ocurre en ese momento?",
+          "options": [
+            {
+              "label": "Con esta imagen ya está recibiendo la dosis de hoy",
+              "correct": false,
+              "feedback": "El haz de tratamiento administra la dosis del día en un paso posterior. Repasa la secuencia."
+            },
+            {
+              "label": "Estamos verificando su posición antes del tratamiento",
+              "correct": true,
+              "feedback": "Así es. El equipo compara la imagen del día con la referencia y activa el haz terapéutico después de esa verificación."
+            },
+            {
+              "label": "Estamos comprobando si el tumor se está reduciendo",
+              "correct": false,
+              "feedback": "Esta imagen no sirve para diagnosticar ni evaluar la respuesta tumoral. Repasa qué pregunta responde."
+            },
+            {
+              "label": "Estamos probando el equipo, sin relación con usted",
+              "correct": false,
+              "feedback": "La imagen muestra la posición del paciente ese día. Piensa qué aprende el equipo al comparar ambas imágenes."
+            }
+          ],
+          "help": "Fíjate en qué hace el equipo con la imagen en pantalla.",
+          "sourceIds": [
+            "radiologyinfo-igrt",
+            "radiologyinfo-teleterapia"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "En otra clínica ficticia, la imagen del día muestra que la paciente está desplazada respecto a la referencia. La agenda lleva retraso y alguien en la sala de control dice: \"Trátala igual, casi no se movió\".",
+          "prompt": "Según la lección, ¿qué hace el equipo antes de administrar la dosis?",
+          "options": [
+            {
+              "label": "Administrar la dosis y anotar el desvío al final del día",
+              "correct": false,
+              "feedback": "Anotar el desvío después no corrige la posición. Repasa qué hace el equipo antes del tratamiento si las imágenes difieren."
+            },
+            {
+              "label": "Repetir todo el proceso de planificación del tratamiento",
+              "correct": false,
+              "feedback": "Un desvío el día de la sesión se corrige reposicionando. Rehacer el plan es otra decisión del equipo médico y de física médica."
+            },
+            {
+              "label": "Prolongar el tiempo del haz para compensar el desvío",
+              "correct": false,
+              "feedback": "Un haz más prolongado altera la dosis. Piensa qué buscaba verificar la imagen del día."
+            },
+            {
+              "label": "Ajustar la posición y verificarla con una nueva imagen",
+              "correct": true,
+              "feedback": "Así es. Si la posición difiere de la referencia, el equipo ajusta y toma otra imagen antes de administrar la dosis."
+            }
+          ],
+          "help": "¿Qué resuelve la diferencia que el equipo observó en la imagen del día?",
+          "sourceIds": [
+            "radiologyinfo-igrt"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Primero verificar, después tratar",
+        "body": "Ahora puedes distinguir los tres momentos: la simulación crea la referencia, la imagen de verificación de posicionamiento comprueba la posición del día y el tratamiento inicia tras esa verificación.",
+        "line": {
+          "speaker": "caio",
+          "text": "La verificación de posición siempre va primero, incluso en un día apresurado. Si las imágenes no coinciden, detente y revisa."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Duda ve una TC anotada como \"simulación\" en la agenda de radioterapia. ¿Para qué usa el equipo esas imágenes?",
+          "options": [
+            {
+              "label": "Para emitir el informe diagnóstico sobre el tumor",
+              "correct": false,
+              "feedback": "Esta TC no se usa para emitir un informe diagnóstico. Repasa el propósito de la simulación."
+            },
+            {
+              "label": "Para administrar la primera dosis del tratamiento",
+              "correct": false,
+              "feedback": "La simulación no entrega tratamiento. Repasa en qué paso se utiliza el haz terapéutico."
+            },
+            {
+              "label": "Como referencia para el posicionamiento y la planificación",
+              "correct": true,
+              "feedback": "Así es. La simulación por TC registra al paciente en posición de tratamiento y sirve de referencia para planificar."
+            },
+            {
+              "label": "Para medir contaminación radiactiva en la piel",
+              "correct": false,
+              "feedback": "La contaminación corresponde a medicina nuclear. Aquí las imágenes documentan la posición del paciente."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-teleterapia",
+            "radiologyinfo-igrt"
+          ]
+        },
+        {
+          "prompt": "El día de la sesión, ¿cuándo puede el equipo activar el haz de tratamiento?",
+          "options": [
+            {
+              "label": "Apenas el paciente se recuesta en la mesa de tratamiento",
+              "correct": false,
+              "feedback": "Recostarse en la mesa es solo el inicio del posicionamiento. Repasa qué ocurre antes de encender el haz."
+            },
+            {
+              "label": "Tras confirmar con la imagen del día la posición planeada",
+              "correct": true,
+              "feedback": "Así es. El equipo verifica primero la posición y luego administra el tratamiento con el operador fuera de la sala."
+            },
+            {
+              "label": "Antes de posicionar al paciente para ahorrar tiempo",
+              "correct": false,
+              "feedback": "Hay que posicionar al paciente antes de tener algo que verificar. Repasa la secuencia de pasos."
+            },
+            {
+              "label": "Mientras el equipo aún ajusta los inmovilizadores",
+              "correct": false,
+              "feedback": "Durante los ajustes el personal sigue dentro de la sala y la posición aún no se ha verificado. Repasa el orden."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-teleterapia",
+            "radiologyinfo-igrt"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la idea: la imagen de verificación de posicionamiento indica al equipo si el paciente está en la...",
+          "item": {
+            "prompt": "¿Qué ayuda a comparar la imagen de verificación de posicionamiento?",
+            "options": [
+              {
+                "label": "La dosis de hoy con la dosis de la sesión de ayer",
+                "correct": false,
+                "feedback": "Esa imagen no mide dosis. Repasa qué pregunta responde."
+              },
+              {
+                "label": "La imagen actual del tumor con el informe previo",
+                "correct": false,
+                "feedback": "Seguir el tumor a lo largo del tiempo requiere diagnóstico por imagen. Esta comparación verifica posición."
+              },
+              {
+                "label": "La posición de hoy con la referencia de la simulación",
+                "correct": true,
+                "feedback": "Así es. Si coinciden, sigue el tratamiento; si difieren, el equipo ajusta y vuelve a verificar."
+              },
+              {
+                "label": "El equipo de hoy con el usado la semana anterior",
+                "correct": false,
+                "feedback": "El equipo verifica cómo está posicionado el paciente. Repasa qué muestran ambas imágenes."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-igrt"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Para un tratamiento en la cabeza, el paciente usa una máscara fijada a la mesa. Un día la máscara se nota floja. ¿Qué pone en duda esa observación?",
+            "options": [
+              {
+                "label": "Si la posición de hoy coincide con la de la simulación",
+                "correct": true,
+                "feedback": "Así es. La máscara ayuda a reproducir la posición. Avisa al equipo que está floja antes de verificar con imagen."
+              },
+              {
+                "label": "Si el paciente todavía necesita recibir el tratamiento",
+                "correct": false,
+                "feedback": "El oncólogo radioterápico define la indicación del tratamiento. El ajuste de la máscara no cambia esa indicación."
+              },
+              {
+                "label": "Si la prescripción debería indicar una dosis menor",
+                "correct": false,
+                "feedback": "El dispositivo de inmovilización no determina la dosis. Repasa para qué sirve la máscara."
+              },
+              {
+                "label": "Si la TC de simulación utilizó medio de contraste",
+                "correct": false,
+                "feedback": "El uso de contraste no tiene relación con que la máscara esté floja. Repasa el propósito del inmovilizador."
+              }
+            ],
+            "sourceIds": [
+              "nci-radioterapia-externa",
+              "radiologyinfo-teleterapia"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Línea de tiempo con simulación, planificación y el ciclo diario: reposicionar, verificar y tratar",
+        "Dos imágenes superpuestas, la referencia y la del día, con un pequeño desplazamiento destacado"
+      ]
+    },
+    {
+      "id": "m13-05",
+      "code": "M13.05",
+      "title": "Dentro de la sala de radiología intervencionista",
+      "objective": "Hoy aprenderás a reconocer los equipos de la sala de radiología intervencionista, el blindaje que usa el personal y cuándo avisar.",
+      "competency": "Reconocer equipos, barreras y soporte técnico en la sala de radiología intervencionista.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de radiología intervencionista antes del procedimiento",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "Buena parte del equipo permanece junto al paciente mientras el haz está activo. No podemos esperar fuera de la sala."
+          },
+          {
+            "speaker": "duda",
+            "text": "Eso explica el delantal plomado. Pero el haz apunta al paciente, no hacia nosotros."
+          },
+          {
+            "speaker": "lia",
+            "text": "Cierto. Entonces, ¿de dónde viene la radiación que llega al equipo? Recuerda la radiación dispersa."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Imagen en vivo con el equipo en la sala",
+        "body": "En radiología intervencionista, un médico guía un catéter por los vasos sanguíneos mediante fluoroscopia, que genera imágenes de rayos X en tiempo real. La sala reúne mesa, tubo de rayos X, detector, monitores, catéteres y medios de contraste para visualizar los vasos. El médico realiza el procedimiento invasivo; el profesional de imagen diagnóstica dirige el haz y registra imágenes. El personal permanece en la sala y recibe radiación dispersa del paciente, mayor del lado del tubo. Según el protocolo, se combinan delantal plomado, protector de tiroides, gafas plomadas, mampara suspendida del techo y distancia. En esta zona controlada solo ingresa personal esencial con dosímetro.",
+        "keyPoints": [
+          "El paciente es la principal fuente de radiación dispersa para el personal.",
+          "Combina delantal plomado, protector de tiroides, gafas plomadas, mampara suspendida y distancia.",
+          "Solo el personal esencial entra en una zona controlada."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Aprendiste que parte del haz cambia de dirección al interactuar con el cuerpo. ¿Hacia dónde va esa radiación dispersa?",
+          "options": [
+            {
+              "label": "Solo hacia adelante, en dirección al detector",
+              "correct": false,
+              "feedback": "La radiación dispersa puede salir fuera de la trayectoria del haz. Repasa la lección de atenuación y dispersión."
+            },
+            {
+              "label": "Solo hacia atrás, de vuelta al tubo de rayos X",
+              "correct": false,
+              "feedback": "La dispersión también viaja en otras direcciones. Repasa cómo se distribuye."
+            },
+            {
+              "label": "A ninguna parte, porque toda se absorbe en el cuerpo",
+              "correct": false,
+              "feedback": "Parte del haz se absorbe y parte se dispersa por la sala. Repasa la lección sobre dispersión."
+            },
+            {
+              "label": "En todas direcciones, incluso hacia el personal",
+              "correct": true,
+              "feedback": "Así es. La radiación se dispersa desde el paciente en todas direcciones, y en esta sala el equipo está justo a su lado."
+            }
+          ],
+          "help": "Piensa por qué el personal necesita protección aunque esté fuera del haz primario.",
+          "sourceIds": [
+            "kjp-seguranca-radiacao"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada elemento de la sala de radiología intervencionista con su función.",
+          "pairs": [
+            {
+              "left": "Tubo de rayos X",
+              "right": "Emite el haz que atraviesa al paciente"
+            },
+            {
+              "left": "Detector",
+              "right": "Recibe el haz y genera imágenes en tiempo real"
+            },
+            {
+              "left": "Monitor",
+              "right": "Muestra las imágenes para guiar el procedimiento"
+            },
+            {
+              "left": "Medios de contraste",
+              "right": "Hacen visibles los vasos sanguíneos en la imagen"
+            }
+          ],
+          "feedbackCorrect": "Emisión, detección, visualización y realce forman la cadena de fluoroscopia dentro de la sala.",
+          "feedbackIncorrect": "Repasa la cadena de imagen: un elemento emite, otro recibe, otro muestra y otro hace visibles los vasos.",
+          "help": "Sigue el haz desde donde nace hasta lo que aparece en pantalla.",
+          "sourceIds": [
+            "radiologyinfo-angiografia"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "multiple-choice",
+          "role": "practice",
+          "prompt": "El tubo está a un lado del paciente y el detector al otro. Según la lección, ¿en qué lado recibe el personal mayor radiación dispersa?",
+          "options": [
+            {
+              "label": "Del lado del detector de imagen",
+              "correct": false,
+              "feedback": "Del lado del detector la dispersión es menor. Repasa qué dice el concepto sobre el lado del tubo."
+            },
+            {
+              "label": "Igual en ambos lados de la mesa",
+              "correct": false,
+              "feedback": "La radiación dispersa no se distribuye por igual. Repasa dónde es más intensa."
+            },
+            {
+              "label": "Del lado del tubo de rayos X",
+              "correct": true,
+              "feedback": "Así es. La dispersión es mayor cerca del tubo, por lo que quien trabaja de ese lado recibe más que del lado opuesto."
+            },
+            {
+              "label": "Detrás de los monitores de la sala",
+              "correct": false,
+              "feedback": "La ubicación de los monitores no define dónde es más intensa la dispersión. Revisa la posición del tubo."
+            }
+          ],
+          "help": "Piensa qué lado del paciente recibe el haz en primer lugar.",
+          "sourceIds": [
+            "kjp-seguranca-radiacao"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "En una simulación llevas delantal plomado y protector de tiroides mientras observas un procedimiento desde el punto asignado por la Profa. Lia. Con la fluoroscopia activa, un compañero de otro servicio entra sin delantal a dejar insumos y se detiene junto a la mesa.",
+          "prompt": "¿Qué haces en ese momento?",
+          "options": [
+            {
+              "label": "Avisar de inmediato al equipo que ingresó un compañero",
+              "correct": true,
+              "feedback": "Así es. El equipo puede pausar la exposición y orientar al compañero. Avisa de inmediato porque la sala es una zona controlada."
+            },
+            {
+              "label": "Darle tu delantal plomado y quedarte sin protección",
+              "correct": false,
+              "feedback": "Quitarte tu protección crea un segundo problema. Piensa quién puede pausar la exposición y dar indicaciones."
+            },
+            {
+              "label": "Esperar a que termine el procedimiento para comentarlo",
+              "correct": false,
+              "feedback": "Mientras tanto el compañero seguiría recibiendo radiación dispersa. Repasa cuándo informar un problema de seguridad."
+            },
+            {
+              "label": "Salir en silencio de la sala para no interrumpir al equipo",
+              "correct": false,
+              "feedback": "Salir de la sala no protege al compañero y el equipo sigue sin enterarse. Repasa qué hacer al detectar un riesgo."
+            }
+          ],
+          "help": "¿Qué necesita saber en este instante quien controla el haz?",
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "kjp-seguranca-radiacao"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "Se lleva un arco en C portátil al quirófano para una cirugía ortopédica. Parte del personal quirúrgico nunca ha trabajado con uno y pregunta si allí también rigen las reglas de la sala de radiología intervencionista.",
+          "prompt": "¿Qué principio de esta lección también se aplica allí?",
+          "options": [
+            {
+              "label": "La fluoroscopia portátil no genera dispersión en la sala",
+              "correct": false,
+              "feedback": "El paciente es la fuente de dispersión con ambos tipos de equipo. Repasa de dónde proviene la exposición del personal."
+            },
+            {
+              "label": "El paciente dispersa radiación: usa blindaje y distancia",
+              "correct": true,
+              "feedback": "Así es. Quienes están cerca del paciente reciben dispersión durante la fluoroscopia. Aplican las mismas protecciones según el protocolo."
+            },
+            {
+              "label": "El delantal plomado es opcional fuera de intervencionista",
+              "correct": false,
+              "feedback": "La protección acompaña a la exposición donde ocurra. Repasa las medidas de protección de la lección."
+            },
+            {
+              "label": "Solo quien opera el equipo recibe radiación dispersa",
+              "correct": false,
+              "feedback": "La radiación dispersa alcanza a todas las personas cercanas. Repasa en qué direcciones viaja."
+            }
+          ],
+          "help": "Cambió la sala. Piensa si también cambió la fuente de exposición del personal.",
+          "sourceIds": [
+            "kjp-seguranca-radiacao",
+            "iaea-ssg46-2018"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Mantener la protección en la sala",
+        "body": "Ahora puedes nombrar los equipos de una sala de radiología intervencionista, explicar por qué el personal recibe radiación dispersa y listar las medidas de protección que se combinan. También sabes avisar de inmediato si alguien entra sin autorización.",
+        "line": {
+          "speaker": "caio",
+          "text": "Antes de entrar me hago tres preguntas: ¿necesito estar aquí?, ¿tengo protección?, ¿sé dónde ubicarme? Si falta un sí, me quedo fuera."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Durante la fluoroscopia, el haz apunta al paciente. ¿De dónde proviene la mayor parte de la radiación que llega al personal?",
+          "options": [
+            {
+              "label": "De la radiación dispersa del paciente",
+              "correct": true,
+              "feedback": "Así es. La radiación dispersada por el paciente y la mesa es la principal fuente de exposición del personal."
+            },
+            {
+              "label": "Del monitor que muestra las imágenes",
+              "correct": false,
+              "feedback": "El monitor solo muestra imágenes en tiempo real. Repasa qué ocurre cuando el haz interactúa con el cuerpo."
+            },
+            {
+              "label": "Del medio de contraste inyectado por el catéter",
+              "correct": false,
+              "feedback": "El contraste ayuda a visualizar los vasos. Repasa qué expone realmente al equipo a la radiación."
+            },
+            {
+              "label": "Del detector, que devuelve el haz hacia atrás",
+              "correct": false,
+              "feedback": "El detector recibe el haz. Repasa el origen de la radiación dispersa."
+            }
+          ],
+          "sourceIds": [
+            "kjp-seguranca-radiacao"
+          ]
+        },
+        {
+          "prompt": "¿Qué grupo incluye solo elementos de blindaje para el personal mencionados en la lección?",
+          "options": [
+            {
+              "label": "Gorro, mascarilla, cubrezapatos y guantes de látex",
+              "correct": false,
+              "feedback": "Esos elementos cumplen otra función y no bloquean rayos X. Repasa los blindajes plomados de la lección."
+            },
+            {
+              "label": "Catéter, medio de contraste, monitor y mesa de examen",
+              "correct": false,
+              "feedback": "Esos elementos pertenecen al procedimiento. Repasa qué elementos blindan al equipo."
+            },
+            {
+              "label": "Delantal, protector de tiroides, gafas y mampara suspendida",
+              "correct": true,
+              "feedback": "Así es. Colocan una barrera entre la dispersión y el cuerpo, y se combinan con la distancia."
+            },
+            {
+              "label": "Dosímetro, credencial, historia clínica y registro de sala",
+              "correct": false,
+              "feedback": "El dosímetro mide la dosis sin reducirla. Repasa las barreras entre la radiación y el cuerpo."
+            }
+          ],
+          "sourceIds": [
+            "kjp-seguranca-radiacao",
+            "iaea-ssg46-2018"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la idea: en la sala intervencionista, el haz apunta al paciente y el personal recibe la radiación que el paciente...",
+          "item": {
+            "prompt": "¿Por qué el personal usa delantal plomado si el haz no apunta hacia ellos?",
+            "options": [
+              {
+                "label": "Porque el delantal mantiene limpia el área de trabajo",
+                "correct": false,
+                "feedback": "El delantal plomado ofrece blindaje contra la radiación. Repasa de dónde viene la exposición del personal."
+              },
+              {
+                "label": "Porque el detector emite radiación hacia atrás",
+                "correct": false,
+                "feedback": "El detector no emite el haz. Repasa qué ocurre cuando el haz llega al paciente."
+              },
+              {
+                "label": "Porque el contraste vuelve radiactivo al personal",
+                "correct": false,
+                "feedback": "El contraste hace visibles los vasos en la imagen. Repasa qué causa la exposición del personal."
+              },
+              {
+                "label": "Porque el paciente dispersa radiación hacia la sala",
+                "correct": true,
+                "feedback": "Así es. El delantal protege a quienes están junto a la mesa frente a la radiación dispersa."
+              }
+            ],
+            "sourceIds": [
+              "kjp-seguranca-radiacao",
+              "iaea-ssg46-2018"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Durante un procedimiento largo, una compañera da dos pasos atrás desde la mesa cuando no se requiere su presencia. ¿Qué medida de protección usa?",
+            "options": [
+              {
+                "label": "La mampara suspendida del techo",
+                "correct": false,
+                "feedback": "La mampara es una barrera física. Repasa qué medida usa al alejarse de la mesa."
+              },
+              {
+                "label": "La distancia respecto al paciente",
+                "correct": true,
+                "feedback": "Así es. La radiación disminuye con rapidez al alejarse de la fuente de dispersión, sin necesitar equipo adicional."
+              },
+              {
+                "label": "El protector de tiroides",
+                "correct": false,
+                "feedback": "El protector sigue en su cuello esté donde esté. Fíjate qué cambia al dar pasos atrás."
+              },
+              {
+                "label": "El dosímetro personal",
+                "correct": false,
+                "feedback": "El dosímetro mide la exposición. Repasa qué modifica dar pasos atrás sobre la exposición misma."
+              }
+            ],
+            "sourceIds": [
+              "kjp-seguranca-radiacao"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Plano de la sala con mesa, tubo, detector, monitores y mampara suspendida, con flechas de dispersión saliendo del paciente",
+        "Figura del equipo con delantal plomado, protector de tiroides, gafas plomadas y dosímetro identificados"
+      ]
+    },
+    {
+      "id": "m13-06",
+      "code": "M13.06",
+      "title": "Elegir el siguiente paso seguro",
+      "objective": "Hoy aprenderás a comparar las tres modalidades según el origen de la radiación, qué verificar y a quién llamar.",
+      "competency": "Distinguir funciones y verificaciones entre medicina nuclear, radioterapia y radiología intervencionista.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de estudio al final de la rotación",
+        "lines": [
+          {
+            "speaker": "pixel",
+            "text": "Tres servicios en una semana. Si te dejara en un pasillo sin letreros, ¿cómo sabrías en cuál estás?"
+          },
+          {
+            "speaker": "duda",
+            "text": "Empezaría preguntando de dónde sale la radiación en esa sala. Hasta ahí llego."
+          },
+          {
+            "speaker": "lia",
+            "text": "Buen comienzo. Suma dos preguntas más: qué verifican allí y a quién llamas."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Tres preguntas para cualquier servicio",
+        "body": "¿Dónde está la fuente? En medicina nuclear, en el paciente tras recibir el radiofármaco; en radioterapia de haz externo, en el equipo de tratamiento; en radiología intervencionista, en el tubo, con dispersión en la sala. ¿Qué se verifica? En medicina nuclear, identidad, registros y contaminación; en radioterapia, la posición frente a la referencia; en intervencionista, blindaje y acceso. ¿A quién llamar? Al responsable del servicio y al responsable de protección radiológica. Las tareas del profesional de imagen varían por país y centro, y cada servicio define funciones. Como estudiante supervisado, no administras radiofármacos, no planificas ni entregas dosis ni realizas procedimientos invasivos.",
+        "keyPoints": [
+          "¿Está la fuente en el paciente, en el equipo de tratamiento o en el tubo?",
+          "¿Qué se verifica primero: registros, posición o blindaje?",
+          "Ante la duda: detente, describe lo ocurrido y llama al responsable."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la lección sobre protección en medicina nuclear, ¿qué distinguía la contaminación de la exposición?",
+          "options": [
+            {
+              "label": "La contaminación siempre implica una dosis más alta",
+              "correct": false,
+              "feedback": "La dosis por sí sola no indica si hay contaminación. Repasa qué debe estar presente para que haya contaminación."
+            },
+            {
+              "label": "La contaminación implica material fuera de lugar",
+              "correct": true,
+              "feedback": "Así es. Exposición es recibir radiación; contaminación es material radiactivo en piel, ropa, superficies o dentro del cuerpo."
+            },
+            {
+              "label": "La exposición hace que la persona emita radiación",
+              "correct": false,
+              "feedback": "La exposición sola no hace que alguien emita radiación. Repasa las definiciones de ambas situaciones."
+            },
+            {
+              "label": "La exposición significa que el material entró al cuerpo",
+              "correct": false,
+              "feedback": "El material radiactivo dentro del cuerpo es contaminación interna. Recuerda qué situación involucra material."
+            }
+          ],
+          "help": "Una implica energía; la otra implica material que puede trasladarse de un sitio a otro.",
+          "sourceIds": [
+            "cdc-contaminacao-exposicao"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada modalidad con el lugar donde se encuentra la fuente de radiación.",
+          "pairs": [
+            {
+              "left": "Medicina nuclear",
+              "right": "En el paciente, tras administrar el radiofármaco"
+            },
+            {
+              "left": "Radioterapia de haz externo",
+              "right": "En el equipo de tratamiento, alejado del paciente"
+            },
+            {
+              "left": "Braquiterapia",
+              "right": "En contacto con la zona que se trata"
+            },
+            {
+              "left": "Radiología intervencionista",
+              "right": "En el tubo, con el equipo dentro de la sala"
+            }
+          ],
+          "feedbackCorrect": "Ubicaste la fuente en los cuatro casos: en el paciente, en el equipo de tratamiento, en la zona tratada y en el tubo.",
+          "feedbackIncorrect": "Repasa las lecciones: ¿en cuál está la fuente en el paciente y en cuál comparte el equipo la sala con el tubo?",
+          "help": "Empieza por la modalidad en la que el paciente recibe una sustancia antes de la imagen.",
+          "sourceIds": [
+            "nibib-medicina-nuclear",
+            "radiologyinfo-teleterapia",
+            "radiologyinfo-angiografia"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "Tres listas de verificación de la simulación se mezclan en el escritorio de la Profa. Lia. Una dice: \"Antes de activar el haz, comparar la imagen del día con la referencia y reposicionar al paciente si difiere\".",
+          "prompt": "¿A qué servicio pertenece esta lista de verificación?",
+          "options": [
+            {
+              "label": "Medicina nuclear",
+              "correct": false,
+              "feedback": "En medicina nuclear las verificaciones clave cubren identidad, registros y contaminación. Piensa quién usa una referencia de posición."
+            },
+            {
+              "label": "Servicio de radiología intervencionista",
+              "correct": false,
+              "feedback": "En la sala intervencionista las imágenes en vivo guían el procedimiento. Repasa qué equipo usa una simulación como referencia."
+            },
+            {
+              "label": "Radiografía portátil en la cama",
+              "correct": false,
+              "feedback": "La radiografía no usa un haz de tratamiento. Recuerda qué modalidad administra dosis terapéutica por haz."
+            },
+            {
+              "label": "Radioterapia de haz externo",
+              "correct": true,
+              "feedback": "Así es. El equipo compara la imagen del día con la referencia de simulación antes de administrar el tratamiento."
+            }
+          ],
+          "help": "Encuentra dos frases de la lista que solo corresponden a una modalidad.",
+          "sourceIds": [
+            "radiologyinfo-igrt",
+            "radiologyinfo-teleterapia"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "En tu rotación de medicina nuclear, una profesional de imagen atareada te extiende una jeringa con protector blindado y dice: \"Aplícasela al Sr. Jorge por mí, ya lo identificamos, luego verifico\". El Sr. Jorge está a tu lado con su vía intravenosa lista.",
+          "prompt": "¿Qué haces en este momento?",
+          "options": [
+            {
+              "label": "Aplicar despacio, pues ya verificaron su identidad",
+              "correct": false,
+              "feedback": "Administrar queda fuera del papel de estudiante, y quien administra debe verificar la identidad antes. Repasa los límites de tu papel."
+            },
+            {
+              "label": "Sostener la jeringa blindada hasta que ella regrese",
+              "correct": false,
+              "feedback": "Sostener la jeringa ya cuenta como manipular material radiactivo. Repasa qué tareas quedan fuera de tu papel aquí."
+            },
+            {
+              "label": "No tomar la jeringa, decir que no puedes y llamar a tu supervisora",
+              "correct": true,
+              "feedback": "Así es. Manipular y administrar radiofármacos no corresponde a un estudiante; quien administra verifica antes identidad, producto y actividad. Negarte y pedir apoyo protege al paciente."
+            },
+            {
+              "label": "Pedir al Sr. Jorge que confirme la dosis de la prescripción",
+              "correct": false,
+              "feedback": "Un profesional habilitado verifica la prescripción antes de administrar. Eso queda fuera del papel del paciente."
+            }
+          ],
+          "help": "Piensa qué debe hacer quien ejecuta la tarea y qué tienes permitido hacer en la simulación.",
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "En un estudio PET/TC, el paciente recibe un radiofármaco y el equipo también tiene un tubo de rayos X. Con la primera pregunta de la lección, ¿dónde están las fuentes?",
+          "options": [
+            {
+              "label": "En el paciente y en el tubo de la TC",
+              "correct": true,
+              "feedback": "Así es. El sistema combina dos equipos: uno detecta lo que emite el paciente y el otro emite rayos X desde un tubo."
+            },
+            {
+              "label": "Solo en el tubo, porque el radiofármaco no emite",
+              "correct": false,
+              "feedback": "El radiofármaco produce la emisión para la parte PET del examen. Repasa de dónde viene la señal en medicina nuclear."
+            },
+            {
+              "label": "Solo en el paciente, porque la TC no usa radiación",
+              "correct": false,
+              "feedback": "La TC emplea rayos X emitidos por el tubo para formar imágenes. Repasa cómo funciona un tomógrafo."
+            },
+            {
+              "label": "No hay fuente, porque un equipo híbrido solo detecta",
+              "correct": false,
+              "feedback": "Hay dos fuentes en este examen. Pregunta dónde está la fuente para cada parte del equipo."
+            }
+          ],
+          "help": "Haz la pregunta sobre la fuente dos veces, una por cada parte del equipo.",
+          "sourceIds": [
+            "nibib-medicina-nuclear",
+            "iaea-ssg46-2018"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Tres preguntas para un siguiente paso seguro",
+        "body": "En cada una de las tres modalidades ya puedes decir dónde está la fuente, qué verificar primero y a quién llamar. También conoces qué queda fuera de tu papel como estudiante en cada servicio.",
+        "line": {
+          "speaker": "pixel",
+          "text": "Recorriste las tres modalidades. Lleva estas tres preguntas contigo cada vez que visites un servicio nuevo."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Entras en una sala donde el personal lleva delantales plomados junto a la mesa mientras el médico guía un catéter mirando un monitor. ¿Dónde está la fuente de radiación?",
+          "options": [
+            {
+              "label": "En el catéter, que transporta material radiactivo",
+              "correct": false,
+              "feedback": "El catéter no lleva una fuente en este procedimiento. Repasa qué equipo produce el haz en fluoroscopia."
+            },
+            {
+              "label": "En el paciente, que recibió un radiofármaco",
+              "correct": false,
+              "feedback": "Eso describe la medicina nuclear. El catéter y los delantales plomados señalan otro tipo de sala."
+            },
+            {
+              "label": "En el monitor, que emite radiación al mostrar video",
+              "correct": false,
+              "feedback": "El monitor solo muestra las imágenes. Repasa de dónde proviene el haz."
+            },
+            {
+              "label": "En el tubo de rayos X, con dispersión en la sala",
+              "correct": true,
+              "feedback": "Así es. En una sala de radiología intervencionista, el tubo emite el haz, el paciente dispersa radiación y el personal usa blindaje."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-angiografia",
+            "kjp-seguranca-radiacao"
+          ]
+        },
+        {
+          "prompt": "¿Cuándo debes sospechar contaminación y llamar al responsable de protección radiológica?",
+          "options": [
+            {
+              "label": "Una máscara de radioterapia queda floja en el paciente",
+              "correct": false,
+              "feedback": "Ese es un asunto de posicionamiento para el equipo de tratamiento. Repasa qué cuenta como contaminación."
+            },
+            {
+              "label": "Líquido en el piso cerca de la mesa de radiofármacos",
+              "correct": true,
+              "feedback": "Así es. El líquido puede ser radiactivo. No lo toques, avisa a quien se acerque y llama al responsable de protección radiológica."
+            },
+            {
+              "label": "Un paciente siente ansiedad antes de la simulación por TC",
+              "correct": false,
+              "feedback": "Acompaña al paciente y avisa al equipo. Repasa qué hace que una situación implique posible contaminación."
+            },
+            {
+              "label": "Un monitor de la sala intervencionista no muestra imagen",
+              "correct": false,
+              "feedback": "Ante un monitor sin imagen avisa al soporte técnico de la sala. Repasa qué situación involucra material radiactivo fuera de su envase."
+            }
+          ],
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "cdc-contaminacao-exposicao"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la idea: en un servicio nuevo pregunto dónde está la fuente, qué verificar y...",
+          "item": {
+            "prompt": "En una simulación te asignan una tarea en un servicio que no conoces y dudas si corresponde a un estudiante. ¿Qué haces primero?",
+            "options": [
+              {
+                "label": "Detenerte y preguntar al responsable del servicio",
+                "correct": true,
+                "feedback": "Así es. Preguntar antes de actuar pone en práctica la tercera pregunta de la lección."
+              },
+              {
+                "label": "Hacerla despacio y observar cómo reacciona el equipo",
+                "correct": false,
+                "feedback": "Trabajar despacio sigue siendo actuar sin saber si te corresponde. Repasa la tercera pregunta de la lección."
+              },
+              {
+                "label": "Buscar un video y seguir los pasos que muestra",
+                "correct": false,
+                "feedback": "Un video no conoce el protocolo de este servicio ni los límites de tu papel allí."
+              },
+              {
+                "label": "Pedir al paciente que describa cómo suele hacerse",
+                "correct": false,
+                "feedback": "El protocolo del servicio es responsabilidad del equipo. Repasa a quién preguntar cuando tengas dudas."
+              }
+            ],
+            "sourceIds": [
+              "iaea-ssg46-2018"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En el quirófano, un médico usa una sonda portátil sensible a la radiación para localizar una estructura en un paciente que recibió un radiofármaco. Según la fuente, ¿qué servicio responde por la protección radiológica?",
+            "options": [
+              {
+                "label": "Radioterapia",
+                "correct": false,
+                "feedback": "Este procedimiento no utiliza un haz de tratamiento. Repasa dónde está la fuente."
+              },
+              {
+                "label": "Radiología intervencionista",
+                "correct": false,
+                "feedback": "Este procedimiento no utiliza un tubo de rayos X. Revisa qué recibió el paciente."
+              },
+              {
+                "label": "Medicina nuclear",
+                "correct": true,
+                "feedback": "Así es. El radiofármaco está en el paciente, por lo que medicina nuclear responde por la protección radiológica incluso fuera de su servicio."
+              },
+              {
+                "label": "Radiografía general",
+                "correct": false,
+                "feedback": "La radiografía requiere un tubo de rayos X, y aquí no hay ninguno en uso. Repasa la primera pregunta de la lección."
+              }
+            ],
+            "sourceIds": [
+              "iaea-ssg46-2018"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Tabla de tres columnas (medicina nuclear, radioterapia, radiología intervencionista) y tres filas (fuente, verificación y a quién llamar)"
+      ]
+    }
+  ]
+}
