@@ -264,8 +264,8 @@ describe('selos fora da área de toque dos outros alvos (E12)', () => {
     });
 });
 
-// Guarda de conteúdo: os itens reais das 40 unidades, de desenho (diagramId) e de imagem real (imageId), na régua de 280 pt (achado 1 da revisão do 2A; achado 13 da revisão das imagens reais).
-describe('selos nos itens reais das 40 unidades (E12)', () => {
+// Guarda de conteúdo: os itens reais das 46 unidades, de desenho (diagramId) e de imagem real (imageId), na régua de 280 pt (achado 1 da revisão do 2A; achado 13 da revisão das imagens reais).
+describe('selos nos itens reais das 46 unidades (E12)', () => {
     type Box = { left: number; top: number; width: number; height: number };
     type Item = { unit: string; id: string; diagramId?: string; imageId?: string; points?: { x: number; y: number }[]; regions?: { x: number; y: number; width: number; height: number; correct?: boolean }[] };
     const dir = path.resolve(__dirname, '../../../../../content-manifest/rtg-2026/aulas');
@@ -291,8 +291,8 @@ describe('selos nos itens reais das 40 unidades (E12)', () => {
         Math.hypot(Math.max(0, a.left - (b.left + b.width), b.left - (a.left + a.width)), Math.max(0, a.top - (b.top + b.height), b.top - (a.top + a.height)));
     const labels = items.filter(item => item.points && item.points.length > 1);
 
-    it('encontra os 88 itens com pontos ou regiões nas 40 unidades (72 de desenho e 16 de imagem real)', () => {
-        expect(items.length).toBe(88);
+    it('encontra os 90 itens com pontos ou regiões nas 46 unidades (74 de desenho e 16 de imagem real)', () => {
+        expect(items.length).toBe(90);
         expect(items.filter(item => item.imageId).length).toBe(16);
     });
 

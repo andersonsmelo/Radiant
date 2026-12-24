@@ -268,7 +268,7 @@ test('a animação explicativa chega ao lote com passos e alternativas por id, a
   const interactions = batch.activities.flatMap(activity => activity.steps.filter(step => step.kind === 'interaction').map(step => step.interaction));
   const { accessibility, feedback, payload } = interactions.find(interaction => interaction.type === 'explainer');
   assert.match(accessibility.label, /^Animação explicativa: /);
-  assert.deepEqual(Object.keys(payload).sort(), ['correctOptionId', 'diagramId', 'options', 'prompt', 'question', 'steps']);
+  assert.deepEqual(Object.keys(payload).sort(), ['correctOptionId', 'options', 'prompt', 'question', 'steps', 'videoId']);
   assert.deepEqual(payload.steps.map(step => step.id), [1, 2, 3, 4].map(n => `frame:rtg-2026:m01:aula-06:i3:${n}`));
   assert.equal(payload.correctOptionId, 'option:rtg-2026:m01:aula-06:i3:c');
   assert.equal(feedback.correct, payload.options[2].explanation);

@@ -5,6 +5,8 @@ import type { LearningInteractionV2 } from '../../../types/learningActivity';
 import { ActivityInteractionRenderer, isInteractionTypeRegistered } from './ActivityRendererRegistry';
 import { isCorrectInteractionValue } from './InteractionAnswerValue';
 import { F2_MOTION } from './TapChip';
+import { AppLocaleContext } from '../../../localization/localization';
+import type { AppLocale } from '../../../localization/catalog';
 
 const base = {
     competencyIds: ['competency:test'], evidenceKind: 'guided-practice' as const, completionRule: 'confirmed' as const,
@@ -101,6 +103,18 @@ describe('famílias da 1.6 no tocador', () => {
         fireEvent.press(screen.getByLabelText('Certo: O avental cobre o tronco.'));
         expect(probe(screen)).toBe('[true,true,true]|false');
         announce.mockRestore();
+    });
+
+    it.each<[AppLocale, string, string]>([
+        ['pt-BR', 'Você marcou “Errado”: acertou', 'Você marcou “Errado”: não é isso'],
+        ['en-US', 'You selected “Wrong”: correct', 'You selected “Wrong”: not quite'],
+        ['es', 'Marcaste «Incorrecto»: acertaste', 'Marcaste «Incorrecto»: no es así'],
+    ])('true-false em %s: o retorno separa o que foi marcado do resultado', (locale, hit, miss) => {
+        const screen = render(<AppLocaleContext.Provider value={locale}><Harness interaction={trueFalse} /></AppLocaleContext.Provider>);
+        fireEvent.press(screen.getByTestId('true-false-errado'));
+        expect(screen.getByText(miss)).toBeTruthy();
+        fireEvent.press(screen.getByTestId('true-false-errado'));
+        expect(screen.getByText(hit)).toBeTruthy();
     });
 
     it('true-false: a afirmação da vez vem antes do retorno da anterior, ao alcance sem rolar', () => {

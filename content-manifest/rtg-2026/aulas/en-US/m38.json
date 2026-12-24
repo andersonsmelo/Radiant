@@ -1,0 +1,2044 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m38",
+    "code": "M38",
+    "title": "Equipment history",
+    "summary": "Follow a device from inventory to documented release and calculate downtime."
+  },
+  "sources": [
+    {
+      "id": "equipment",
+      "title": "Medical equipment maintenance programme overview",
+      "publisher": "WHO",
+      "url": "https://www.who.int/publications/i/item/9789241501538",
+      "accessedAt": "2026-12-24",
+      "use": "factual-reference",
+      "licenseNote": "Factual reference with original examples."
+    },
+    {
+      "id": "inventory",
+      "title": "Introduction to medical equipment inventory management",
+      "publisher": "WHO",
+      "url": "https://iris.who.int/bitstream/handle/10665/44561/9789241501392-eng.pdf",
+      "accessedAt": "2026-12-24",
+      "use": "factual-reference",
+      "licenseNote": "Factual reference with original examples."
+    },
+    {
+      "id": "quality",
+      "title": "Handbook of Basic Quality Control Tests for Diagnostic Radiology",
+      "publisher": "IAEA",
+      "url": "https://www-pub.iaea.org/MTCD/publications/PDF/PUB2021_web.pdf",
+      "accessedAt": "2026-12-24",
+      "use": "factual-reference",
+      "licenseNote": "Factual reference with original examples."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m38-01",
+      "code": "M38.01",
+      "title": "One asset, one record",
+      "objective": "Today you will learn to distinguish an asset key from model and location.",
+      "competency": "Distinguish an asset key from model and location.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Inventory",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Two identical devices share the room."
+          },
+          {
+            "speaker": "lia",
+            "text": "Compare asset tags."
+          }
+        ]
+      },
+      "concept": {
+        "title": "One asset, one record",
+        "body": "A model may repeat and a room may change. A stable key links each device to its own service events. Check the physical tag against the inventory before adding an event to the history.",
+        "keyPoints": [
+          "Unique tags distinguish identical devices.",
+          "Two devices of one design can share a model."
+        ],
+        "visual": "cadeia-de-custodia"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Find the unique inventory code.",
+          "prompt": "Which field distinguishes identical devices in one room?",
+          "options": [
+            {
+              "label": "The asset key",
+              "correct": true,
+              "feedback": "Unique tags distinguish identical devices."
+            },
+            {
+              "label": "The model",
+              "correct": false,
+              "feedback": "The designation may repeat in a batch."
+            },
+            {
+              "label": "Location",
+              "correct": false,
+              "feedback": "A room indicates current position."
+            },
+            {
+              "label": "Service history",
+              "correct": false,
+              "feedback": "Service entries follow the device."
+            }
+          ],
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "conversation",
+          "role": "practice",
+          "help": "One room can hold many devices.",
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ],
+          "prompt": "How can Duda identify a device with a worn tag?",
+          "feedbackCorrect": "Identity requires inventory confirmation.",
+          "feedbackIncorrect": "Picking the nearest device mixes histories.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "Use the nearest?",
+              "options": [
+                {
+                  "label": "Pick by distance.",
+                  "correct": false,
+                  "reply": "Both are nearby."
+                },
+                {
+                  "label": "Check the key.",
+                  "correct": true,
+                  "reply": "One digit is gone."
+                }
+              ]
+            },
+            {
+              "line": "Guess the digit?",
+              "options": [
+                {
+                  "label": "Ask for help.",
+                  "correct": true,
+                  "reply": "I'll call the lead."
+                },
+                {
+                  "label": "Fill it by sequence.",
+                  "correct": false,
+                  "reply": "Two choices fit."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "help": "Separate identity from position.",
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ],
+          "prompt": "What does each room inventory column tell you?",
+          "feedbackCorrect": "The code remains through a move.",
+          "feedbackIncorrect": "A model may appear in multiple rows.",
+          "pairs": [
+            {
+              "left": "Location",
+              "right": "indicates where to look"
+            },
+            {
+              "left": "The model",
+              "right": "groups similar devices"
+            },
+            {
+              "left": "The asset key",
+              "right": "identifies one device"
+            },
+            {
+              "left": "Service history",
+              "right": "collects interventions"
+            }
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "cloze",
+          "role": "practice",
+          "help": "Both share model and room.",
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ],
+          "prompt": "What completes the lookup tag for one specific device?",
+          "feedbackCorrect": "The code distinguishes both items.",
+          "feedbackIncorrect": "Current position may change tomorrow.",
+          "text": "To find a single record use {{1}}.",
+          "answers": [
+            "the unique key"
+          ],
+          "distractors": [
+            "the common model",
+            "the shared room"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "ordering",
+          "role": "transfer",
+          "help": "Lookup requires reading the code.",
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ],
+          "prompt": "How do you log a service visit starting with the tag?",
+          "feedbackCorrect": "Entry follows asset confirmation.",
+          "feedbackIncorrect": "Logging early may affect the neighbor.",
+          "items": [
+            "Read tag",
+            "Look up that code",
+            "Confirm retrieved record",
+            "Add event to record"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Inventory",
+        "body": "Before recording a visit, compare the key with the tag even if you recognize the model from afar."
+      },
+      "checkpoint": [
+        {
+          "prompt": "Which field can match across two devices of one design?",
+          "options": [
+            {
+              "label": "Location",
+              "correct": false,
+              "feedback": "The same model may be in different rooms."
+            },
+            {
+              "label": "Service history",
+              "correct": false,
+              "feedback": "Each device accumulates its own sequence of services."
+            },
+            {
+              "label": "The asset key",
+              "correct": false,
+              "feedback": "A repeated key would obscure the distinction between assets."
+            },
+            {
+              "label": "The model",
+              "correct": true,
+              "feedback": "Two devices of one design can share a model."
+            }
+          ],
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ]
+        },
+        {
+          "prompt": "What guides a physical search for the device?",
+          "options": [
+            {
+              "label": "Each device has its own code.",
+              "correct": false,
+              "feedback": "The asset key identifies one device."
+            },
+            {
+              "label": "Both plates show the same model.",
+              "correct": false,
+              "feedback": "The model groups similar devices."
+            },
+            {
+              "label": "The record points to the side room.",
+              "correct": true,
+              "feedback": "Location indicates where to look."
+            },
+            {
+              "label": "Two previous inspections appear.",
+              "correct": false,
+              "feedback": "Service history collects interventions."
+            }
+          ],
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "A model may repeat and a room may change. A stable key links each device to its own service events.",
+          "item": {
+            "prompt": "What entry retrieves work already done?",
+            "options": [
+              {
+                "label": "Each device has its own code.",
+                "correct": false,
+                "feedback": "The asset key identifies one device."
+              },
+              {
+                "label": "Both plates show the same model.",
+                "correct": false,
+                "feedback": "The model groups similar devices."
+              },
+              {
+                "label": "The record points to the side room.",
+                "correct": false,
+                "feedback": "Location indicates where to look."
+              },
+              {
+                "label": "Two previous inspections appear.",
+                "correct": true,
+                "feedback": "Service history collects interventions."
+              }
+            ],
+            "sourceIds": [
+              "equipment",
+              "inventory",
+              "quality"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "After a move, what function does the asset key retain?",
+            "options": [
+              {
+                "label": "groups similar devices",
+                "correct": false,
+                "feedback": "Both plates show the same model."
+              },
+              {
+                "label": "indicates where to look",
+                "correct": false,
+                "feedback": "The record points to the side room."
+              },
+              {
+                "label": "collects interventions",
+                "correct": false,
+                "feedback": "Two previous inspections appear."
+              },
+              {
+                "label": "identifies one device",
+                "correct": true,
+                "feedback": "Each device has its own code."
+              }
+            ],
+            "sourceIds": [
+              "equipment",
+              "inventory",
+              "quality"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m38-02",
+      "code": "M38.02",
+      "title": "A room change",
+      "objective": "Today you will learn to update location without losing prior records.",
+      "competency": "Update location without losing prior records.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Internal transfer",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "The device moved wings."
+          },
+          {
+            "speaker": "lia",
+            "text": "Did the record follow?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "A room change",
+        "body": "When moving a device, log origin, destination and date in the history linked to its existing asset key. Confirm arrival before updating current location and retain service entries from the previous room.",
+        "keyPoints": [
+          "The former location explains departure.",
+          "Receipt confirms where to find the device now."
+        ],
+        "visual": "cadeia-de-custodia"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Go back to the route start.",
+          "prompt": "Which field retrieves the room the device left?",
+          "options": [
+            {
+              "label": "The permanent asset key",
+              "correct": false,
+              "feedback": "One code joins old and new visits."
+            },
+            {
+              "label": "The origin",
+              "correct": true,
+              "feedback": "The former location explains departure."
+            },
+            {
+              "label": "The confirmed destination",
+              "correct": false,
+              "feedback": "Arrival establishes where to look now."
+            },
+            {
+              "label": "The transfer date",
+              "correct": false,
+              "feedback": "The day separates stays in each room."
+            }
+          ],
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "cloze",
+          "role": "practice",
+          "help": "It is still the same device.",
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ],
+          "prompt": "Which field changes when arrival is confirmed?",
+          "feedbackCorrect": "The new room guides future searches.",
+          "feedbackIncorrect": "Changing keys would split prior visits.",
+          "text": "After arrival update {{1}}.",
+          "answers": [
+            "location"
+          ],
+          "distractors": [
+            "the permanent key",
+            "the original model"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "help": "Wait for the receiving unit.",
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ],
+          "prompt": "How do you log a move from departure to checking the updated record?",
+          "feedbackCorrect": "The update reflects observed arrival.",
+          "feedbackIncorrect": "Planned destinations can change in transit.",
+          "items": [
+            "Log departure",
+            "Confirm receipt",
+            "Update room in record",
+            "Check updated record"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "conversation",
+          "role": "practice",
+          "help": "Check whether the device changed.",
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ],
+          "prompt": "Duda opened a new record in the new wing. How can continuity be preserved?",
+          "feedbackCorrect": "A move preserves asset identity.",
+          "feedbackIncorrect": "Duplicating records fragments inspections.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "Create a new code?",
+              "options": [
+                {
+                  "label": "Keep it.",
+                  "correct": true,
+                  "reply": "I found the history."
+                },
+                {
+                  "label": "Number by wing.",
+                  "correct": false,
+                  "reply": "Dates disappeared."
+                }
+              ]
+            },
+            {
+              "line": "Erase the old room?",
+              "options": [
+                {
+                  "label": "Delete all references.",
+                  "correct": false,
+                  "reply": "The route vanished."
+                },
+                {
+                  "label": "Log origin.",
+                  "correct": true,
+                  "reply": "It's in the move log."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "matching",
+          "role": "transfer",
+          "help": "Separate time, place and identity.",
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ],
+          "prompt": "What does each transfer record field explain?",
+          "feedbackCorrect": "History allows route reconstruction.",
+          "feedbackIncorrect": "Dates place moves while keys link visits.",
+          "pairs": [
+            {
+              "left": "The transfer date",
+              "right": "dates the move"
+            },
+            {
+              "left": "The origin",
+              "right": "indicates the starting point"
+            },
+            {
+              "left": "The permanent asset key",
+              "right": "maintains the historical link"
+            },
+            {
+              "left": "The confirmed destination",
+              "right": "guides the next visit"
+            }
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Internal transfer",
+        "body": "Check that the next team can find the new room and that the move log still lists the previous one."
+      },
+      "checkpoint": [
+        {
+          "prompt": "Which location should guide the visit after arrival?",
+          "options": [
+            {
+              "label": "The confirmed destination",
+              "correct": true,
+              "feedback": "Receipt confirms where to find the device now."
+            },
+            {
+              "label": "The transfer date",
+              "correct": false,
+              "feedback": "The transfer date tells when the move happened."
+            },
+            {
+              "label": "The permanent asset key",
+              "correct": false,
+              "feedback": "The key retrieves the record listing the new room."
+            },
+            {
+              "label": "The origin",
+              "correct": false,
+              "feedback": "Origin helps trace the earlier departure."
+            }
+          ],
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ]
+        },
+        {
+          "prompt": "What places the move relative to Wednesday's inspection?",
+          "options": [
+            {
+              "label": "Both rooms cite the same tag.",
+              "correct": false,
+              "feedback": "The permanent asset key maintains the historical link."
+            },
+            {
+              "label": "The device left the central room.",
+              "correct": false,
+              "feedback": "The origin indicates the starting point."
+            },
+            {
+              "label": "The side unit confirmed receipt.",
+              "correct": false,
+              "feedback": "The confirmed destination guides the next visit."
+            },
+            {
+              "label": "The move took place on Tuesday.",
+              "correct": true,
+              "feedback": "The transfer date dates the move."
+            }
+          ],
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "When moving a device, log origin, destination and date in the history linked to its existing asset key.",
+          "item": {
+            "prompt": "What connects records from both units?",
+            "options": [
+              {
+                "label": "Both rooms cite the same tag.",
+                "correct": true,
+                "feedback": "The permanent asset key maintains the historical link."
+              },
+              {
+                "label": "The device left the central room.",
+                "correct": false,
+                "feedback": "The origin indicates the starting point."
+              },
+              {
+                "label": "The side unit confirmed receipt.",
+                "correct": false,
+                "feedback": "The confirmed destination guides the next visit."
+              },
+              {
+                "label": "The move took place on Tuesday.",
+                "correct": false,
+                "feedback": "The transfer date dates the move."
+              }
+            ],
+            "sourceIds": [
+              "equipment",
+              "inventory",
+              "quality"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "When tracing the route between wings, what does the origin tell you?",
+            "options": [
+              {
+                "label": "indicates the starting point",
+                "correct": true,
+                "feedback": "The device left the central room."
+              },
+              {
+                "label": "guides the next visit",
+                "correct": false,
+                "feedback": "The side unit confirmed receipt."
+              },
+              {
+                "label": "dates the move",
+                "correct": false,
+                "feedback": "The move took place on Tuesday."
+              },
+              {
+                "label": "maintains the historical link",
+                "correct": false,
+                "feedback": "Both rooms cite the same tag."
+              }
+            ],
+            "sourceIds": [
+              "equipment",
+              "inventory",
+              "quality"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m38-03",
+      "code": "M38.03",
+      "title": "Scheduled or corrective?",
+      "objective": "Today you will learn to classify interventions by what triggered them.",
+      "competency": "Classify interventions by what triggered them.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Service calendar",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Repair is booked for tomorrow."
+          },
+          {
+            "speaker": "lia",
+            "text": "Why was it requested?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Scheduled or corrective?",
+        "body": "Corrective work can have an appointment. An observed failure prompted it even when service comes later. Look for the trigger in the ticket and distinguish failure response from preventive routine.",
+        "keyPoints": [
+          "Lost function prompted service.",
+          "Prevention acts before the failure of concern."
+        ],
+        "visual": "ciclo-de-testes"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Return to the reason for service.",
+          "prompt": "The panel failed yesterday. How do you classify tomorrow's repair?",
+          "options": [
+            {
+              "label": "Appointment booking",
+              "correct": false,
+              "feedback": "Booking tells when service happens."
+            },
+            {
+              "label": "A post-service test",
+              "correct": false,
+              "feedback": "Testing evaluates performance after work."
+            },
+            {
+              "label": "Corrective maintenance",
+              "correct": true,
+              "feedback": "Lost function prompted service."
+            },
+            {
+              "label": "Preventive maintenance",
+              "correct": false,
+              "feedback": "The plan anticipates future problems."
+            }
+          ],
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "conversation",
+          "role": "practice",
+          "help": "Both services can have dates.",
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ],
+          "prompt": "Duda sorted by calendar. What question is missing?",
+          "feedbackCorrect": "Purpose separates prevention from correction.",
+          "feedbackIncorrect": "Scheduling a repair preserves its purpose.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "Check time?",
+              "options": [
+                {
+                  "label": "Use time only.",
+                  "correct": false,
+                  "reply": "It's Friday."
+                },
+                {
+                  "label": "Check cause.",
+                  "correct": true,
+                  "reply": "It stopped."
+                }
+              ]
+            },
+            {
+              "line": "Routine without failure?",
+              "options": [
+                {
+                  "label": "Preventive.",
+                  "correct": true,
+                  "reply": "It's planned."
+                },
+                {
+                  "label": "Another failure repair.",
+                  "correct": false,
+                  "reply": "I found no defect."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "multi-select",
+          "role": "practice",
+          "help": "Read why each ticket opened.",
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ],
+          "prompt": "Which orders arose from observed failures?",
+          "feedbackCorrect": "Correction starts with impaired function.",
+          "feedbackIncorrect": "A planned interval suggests prevention.",
+          "options": [
+            {
+              "label": "Planned preventive work",
+              "correct": false,
+              "feedback": "The plan anticipates possible failure."
+            },
+            {
+              "label": "Repair after display loss",
+              "correct": true,
+              "feedback": "The display already went blank."
+            },
+            {
+              "label": "Annual routine without complaints",
+              "correct": false,
+              "feedback": "The calendar prompted this visit."
+            },
+            {
+              "label": "Repair after freezing",
+              "correct": true,
+              "feedback": "Freezing already affected function."
+            }
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "matching",
+          "role": "practice",
+          "help": "Separate booking from checking.",
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ],
+          "prompt": "What role does each service calendar entry serve?",
+          "feedbackCorrect": "Testing follows the work evaluated.",
+          "feedbackIncorrect": "Booking allocates time among visits.",
+          "pairs": [
+            {
+              "left": "Preventive maintenance",
+              "right": "aims to avoid failures"
+            },
+            {
+              "left": "A post-service test",
+              "right": "checks the outcome"
+            },
+            {
+              "left": "Corrective maintenance",
+              "right": "responds to failure"
+            },
+            {
+              "left": "Appointment booking",
+              "right": "organizes the calendar"
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "cloze",
+          "role": "transfer",
+          "help": "Look for prevention.",
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ],
+          "prompt": "How do you complete the reason for a routine visit without failure?",
+          "feedbackCorrect": "Routine work targets future problems.",
+          "feedbackIncorrect": "Restoration implies prior loss.",
+          "text": "The routine visit aims to {{1}}.",
+          "answers": [
+            "prevent failures"
+          ],
+          "distractors": [
+            "restore lost function",
+            "fix an observed outage"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Service calendar",
+        "body": "If a preventive visit reveals a fault, document the reason for repair separately."
+      },
+      "checkpoint": [
+        {
+          "prompt": "Which service aims to reduce failures before they arise?",
+          "options": [
+            {
+              "label": "Corrective maintenance",
+              "correct": false,
+              "feedback": "Correction follows a loss that already occurred."
+            },
+            {
+              "label": "Preventive maintenance",
+              "correct": true,
+              "feedback": "Prevention acts before the failure of concern."
+            },
+            {
+              "label": "Appointment booking",
+              "correct": false,
+              "feedback": "Appointments serve both kinds of work."
+            },
+            {
+              "label": "A post-service test",
+              "correct": false,
+              "feedback": "Follow-up testing evaluates completed work."
+            }
+          ],
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ]
+        },
+        {
+          "prompt": "Which note only reserves staff time?",
+          "options": [
+            {
+              "label": "Staff set aside Friday morning.",
+              "correct": true,
+              "feedback": "Appointment booking organizes the calendar."
+            },
+            {
+              "label": "Staff assessed the restored function.",
+              "correct": false,
+              "feedback": "A post-service test checks the outcome."
+            },
+            {
+              "label": "Panel failure prompted repair work.",
+              "correct": false,
+              "feedback": "Corrective maintenance responds to failure."
+            },
+            {
+              "label": "Routine follows the planned interval.",
+              "correct": false,
+              "feedback": "Preventive maintenance aims to avoid failures."
+            }
+          ],
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Corrective work can have an appointment. An observed failure prompted it even when service comes later.",
+          "item": {
+            "prompt": "Which entry shows function assessment after repair?",
+            "options": [
+              {
+                "label": "Staff set aside Friday morning.",
+                "correct": false,
+                "feedback": "Appointment booking organizes the calendar."
+              },
+              {
+                "label": "Staff assessed the restored function.",
+                "correct": true,
+                "feedback": "A post-service test checks the outcome."
+              },
+              {
+                "label": "Panel failure prompted repair work.",
+                "correct": false,
+                "feedback": "Corrective maintenance responds to failure."
+              },
+              {
+                "label": "Routine follows the planned interval.",
+                "correct": false,
+                "feedback": "Preventive maintenance aims to avoid failures."
+              }
+            ],
+            "sourceIds": [
+              "equipment",
+              "inventory",
+              "quality"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "In an unexpected outage ticket, what characterizes corrective maintenance?",
+            "options": [
+              {
+                "label": "checks the outcome",
+                "correct": false,
+                "feedback": "Staff assessed the restored function."
+              },
+              {
+                "label": "responds to failure",
+                "correct": true,
+                "feedback": "Panel failure prompted repair work."
+              },
+              {
+                "label": "aims to avoid failures",
+                "correct": false,
+                "feedback": "Routine follows the planned interval."
+              },
+              {
+                "label": "organizes the calendar",
+                "correct": false,
+                "feedback": "Staff set aside Friday morning."
+              }
+            ],
+            "sourceIds": [
+              "equipment",
+              "inventory",
+              "quality"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m38-04",
+      "code": "M38.04",
+      "title": "Opening a ticket",
+      "objective": "Today you will learn to record asset identity, symptoms and circumstances.",
+      "competency": "Record asset identity, symptoms and circumstances.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Support desk",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "The screen went dark at startup."
+          },
+          {
+            "speaker": "lia",
+            "text": "Let's write what we saw."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Opening a ticket",
+        "body": "A useful ticket identifies the device and describes the symptom, when it appeared and what was happening. Leave diagnosis to the responsible team and avoid recreating a fault just to improve the note.",
+        "keyPoints": [
+          "Support needs the specific item.",
+          "Staff directly observed the dark screen."
+        ],
+        "visual": "monitor-e-padrao-de-teste"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Locate the asset tag.",
+          "prompt": "What helps support distinguish this monitor from identical ones?",
+          "options": [
+            {
+              "label": "The observed symptom",
+              "correct": false,
+              "feedback": "A dark screen is a direct observation."
+            },
+            {
+              "label": "The task stage",
+              "correct": false,
+              "feedback": "Work stage helps investigation."
+            },
+            {
+              "label": "A technical hypothesis",
+              "correct": false,
+              "feedback": "A likely cause still requires assessment."
+            },
+            {
+              "label": "The asset code",
+              "correct": true,
+              "feedback": "Support needs the specific item."
+            }
+          ],
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "conversation",
+          "role": "practice",
+          "help": "Use available observations.",
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ],
+          "prompt": "Duda wants to repeat startup to confirm failure. How should she report it?",
+          "feedbackCorrect": "The first episode supports reporting.",
+          "feedbackIncorrect": "Provoking another failure adds unnecessary risk.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "Try again?",
+              "options": [
+                {
+                  "label": "Report now.",
+                  "correct": true,
+                  "reply": "I have the time."
+                },
+                {
+                  "label": "Repeat to film it.",
+                  "correct": false,
+                  "reply": "I'd need to restart."
+                }
+              ]
+            },
+            {
+              "line": "Name a burned part?",
+              "options": [
+                {
+                  "label": "Confirm the burned part.",
+                  "correct": false,
+                  "reply": "I never saw it."
+                },
+                {
+                  "label": "Describe the screen.",
+                  "correct": true,
+                  "reply": "It went dark."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "help": "The operating stage describes the task.",
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ],
+          "prompt": "Where do the failure notes fit in the ticket?",
+          "feedbackCorrect": "The form separates symptoms from possible causes.",
+          "feedbackIncorrect": "A hypothesis needs evidence beyond appearance.",
+          "pairs": [
+            {
+              "left": "A technical hypothesis",
+              "right": "proposes an explanation"
+            },
+            {
+              "left": "The task stage",
+              "right": "gives operational context"
+            },
+            {
+              "left": "The observed symptom",
+              "right": "describes the visible issue"
+            },
+            {
+              "left": "The asset code",
+              "right": "identifies the unit"
+            }
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "cloze",
+          "role": "practice",
+          "help": "Describe what eyes captured.",
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ],
+          "prompt": "Which phrase completes the note without assuming cause?",
+          "feedbackCorrect": "Picture loss was observed.",
+          "feedbackIncorrect": "An internal fault still needs technical review.",
+          "text": "At startup I observed {{1}}.",
+          "answers": [
+            "a dark screen"
+          ],
+          "distractors": [
+            "a burned internal board",
+            "a broken circuit"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "blitz",
+          "role": "transfer",
+          "help": "Separate evidence from technical guesses.",
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ],
+          "prompt": "Which choices make the display ticket useful to support?",
+          "feedbackCorrect": "The ticket locates and contextualizes failure.",
+          "feedbackIncorrect": "The technical team needs verifiable facts.",
+          "statements": [
+            {
+              "text": "Saying it broke suffices.",
+              "correct": false,
+              "feedback": "The symptom is still missing."
+            },
+            {
+              "text": "Time is worth noting.",
+              "correct": true,
+              "feedback": "Times help correlate records."
+            },
+            {
+              "text": "Stage gives context.",
+              "correct": true,
+              "feedback": "Startup places the occurrence."
+            },
+            {
+              "text": "Inventing a cause helps.",
+              "correct": false,
+              "feedback": "A guess can misdirect analysis."
+            },
+            {
+              "text": "A tag helps lookup.",
+              "correct": true,
+              "feedback": "It distinguishes similar units."
+            },
+            {
+              "text": "The panel must be opened.",
+              "correct": false,
+              "feedback": "Internal checks belong to qualified staff."
+            }
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Support desk",
+        "body": "A useful note helps locate the device and understand the event without recreating the fault."
+      },
+      "checkpoint": [
+        {
+          "prompt": "Which field takes the description of the dark screen?",
+          "options": [
+            {
+              "label": "A technical hypothesis",
+              "correct": false,
+              "feedback": "An internal cause goes beyond what was visible."
+            },
+            {
+              "label": "The asset code",
+              "correct": false,
+              "feedback": "The code distinguishes the monitor from other devices."
+            },
+            {
+              "label": "The observed symptom",
+              "correct": true,
+              "feedback": "Staff directly observed the dark screen."
+            },
+            {
+              "label": "The task stage",
+              "correct": false,
+              "feedback": "Startup tells when the symptom appeared."
+            }
+          ],
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ]
+        },
+        {
+          "prompt": "Which entry gives the operating stage at image loss?",
+          "options": [
+            {
+              "label": "The screen lost its entire picture.",
+              "correct": false,
+              "feedback": "The observed symptom describes the visible issue."
+            },
+            {
+              "label": "The loss occurred during startup.",
+              "correct": true,
+              "feedback": "The task stage gives operational context."
+            },
+            {
+              "label": "Lia suspects an internal fault.",
+              "correct": false,
+              "feedback": "A technical hypothesis proposes an explanation."
+            },
+            {
+              "label": "The note includes the inventory tag.",
+              "correct": false,
+              "feedback": "The asset code identifies the unit."
+            }
+          ],
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "A useful ticket identifies the device and describes the symptom, when it appeared and what was happening.",
+          "item": {
+            "prompt": "Which excerpt still needs technical diagnosis?",
+            "options": [
+              {
+                "label": "The screen lost its entire picture.",
+                "correct": false,
+                "feedback": "The observed symptom describes the visible issue."
+              },
+              {
+                "label": "The loss occurred during startup.",
+                "correct": false,
+                "feedback": "The task stage gives operational context."
+              },
+              {
+                "label": "Lia suspects an internal fault.",
+                "correct": true,
+                "feedback": "A technical hypothesis proposes an explanation."
+              },
+              {
+                "label": "The note includes the inventory tag.",
+                "correct": false,
+                "feedback": "The asset code identifies the unit."
+              }
+            ],
+            "sourceIds": [
+              "equipment",
+              "inventory",
+              "quality"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "During ticket triage, what does the asset code do?",
+            "options": [
+              {
+                "label": "gives operational context",
+                "correct": false,
+                "feedback": "The loss occurred during startup."
+              },
+              {
+                "label": "proposes an explanation",
+                "correct": false,
+                "feedback": "Lia suspects an internal fault."
+              },
+              {
+                "label": "identifies the unit",
+                "correct": true,
+                "feedback": "The note includes the inventory tag."
+              },
+              {
+                "label": "describes the visible issue",
+                "correct": false,
+                "feedback": "The screen lost its entire picture."
+              }
+            ],
+            "sourceIds": [
+              "equipment",
+              "inventory",
+              "quality"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m38-05",
+      "code": "M38.05",
+      "title": "Documented intervention",
+      "objective": "Today you will learn to locate evidence of verification and release.",
+      "competency": "Locate evidence of verification and release.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Service folder",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "The order says repair is complete."
+          },
+          {
+            "speaker": "lia",
+            "text": "Where is the return decision?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Documented intervention",
+        "body": "The intervention record describes work performed. Look for applicable tests, results and the responsible team's decision. If return documentation is incomplete, keep the restriction and request confirmation.",
+        "keyPoints": [
+          "A recorded decision changes use status.",
+          "The result records the reading and assessment."
+        ],
+        "visual": "ciclo-de-testes"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Find authorization by responsible staff.",
+          "prompt": "Which formal entry confirms the device can return to use?",
+          "options": [
+            {
+              "label": "Release",
+              "correct": true,
+              "feedback": "A recorded decision changes use status."
+            },
+            {
+              "label": "The test result",
+              "correct": false,
+              "feedback": "Measurements enable assessment."
+            },
+            {
+              "label": "The service note",
+              "correct": false,
+              "feedback": "Description identifies completed work."
+            },
+            {
+              "label": "A pending item",
+              "correct": false,
+              "feedback": "A blank field calls for clarification."
+            }
+          ],
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "multi-select",
+          "role": "practice",
+          "help": "Find an assessed reading and a decision.",
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ],
+          "prompt": "Beyond repair, what evidence of checks and return belongs in the folder?",
+          "feedbackCorrect": "Together they document performance and authorization.",
+          "feedbackIncorrect": "An open calendar cannot replace assessment.",
+          "options": [
+            {
+              "label": "Assessed result",
+              "correct": true,
+              "feedback": "Shows verified performance."
+            },
+            {
+              "label": "Free calendar slot",
+              "correct": false,
+              "feedback": "Time availability is logistical."
+            },
+            {
+              "label": "Recorded release",
+              "correct": true,
+              "feedback": "Identifies the decision on use."
+            },
+            {
+              "label": "Booking for the next shift",
+              "correct": false,
+              "feedback": "Booking expresses an intention."
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "help": "The decision considers subsequent tests.",
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ],
+          "prompt": "How do you order records from repair to authorized return?",
+          "feedbackCorrect": "Availability follows formal release.",
+          "feedbackIncorrect": "Evaluating a repair requires completed work.",
+          "items": [
+            "Record completed repair",
+            "Document follow-up tests",
+            "Record approval after review",
+            "Update availability"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "conversation",
+          "role": "practice",
+          "help": "Locate who authorizes use.",
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ],
+          "prompt": "Duda has a favorable test and a blank decision. What now?",
+          "feedbackCorrect": "The result supports a return decision.",
+          "feedbackIncorrect": "One test leaves authorization open.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "Open the room?",
+              "options": [
+                {
+                  "label": "Open on test results alone.",
+                  "correct": false,
+                  "reply": "Decision is blank."
+                },
+                {
+                  "label": "Keep the hold.",
+                  "correct": true,
+                  "reply": "I blocked bookings."
+                }
+              ]
+            },
+            {
+              "line": "Whom do I ask?",
+              "options": [
+                {
+                  "label": "The lead.",
+                  "correct": true,
+                  "reply": "I requested the record."
+                },
+                {
+                  "label": "The next visitor.",
+                  "correct": false,
+                  "reply": "They're waiting."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "matching",
+          "role": "transfer",
+          "help": "Find what is missing for a status change.",
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ],
+          "prompt": "What role does each repair document play?",
+          "feedbackCorrect": "You linked records with relevant decisions.",
+          "feedbackIncorrect": "A parts note describes work without authorizing use.",
+          "pairs": [
+            {
+              "left": "The service note",
+              "right": "describes the intervention"
+            },
+            {
+              "left": "The test result",
+              "right": "documents performance"
+            },
+            {
+              "left": "Release",
+              "right": "authorizes return"
+            },
+            {
+              "left": "A pending item",
+              "right": "signals missing evidence"
+            }
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Service folder",
+        "body": "Check who authorized return and which results supported it before updating availability."
+      },
+      "checkpoint": [
+        {
+          "prompt": "Which field tells how the device performed on verification?",
+          "options": [
+            {
+              "label": "The service note",
+              "correct": false,
+              "feedback": "Repair notes explain what was done to the unit."
+            },
+            {
+              "label": "A pending item",
+              "correct": false,
+              "feedback": "A pending entry flags what still needs clarification."
+            },
+            {
+              "label": "Release",
+              "correct": false,
+              "feedback": "Release is a decision informed by testing."
+            },
+            {
+              "label": "The test result",
+              "correct": true,
+              "feedback": "The result records the reading and assessment."
+            }
+          ],
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ]
+        },
+        {
+          "prompt": "Which entry only shows work performed?",
+          "options": [
+            {
+              "label": "Staff authorized return in writing.",
+              "correct": false,
+              "feedback": "Release authorizes return."
+            },
+            {
+              "label": "The reading fell within limits.",
+              "correct": false,
+              "feedback": "The test result documents performance."
+            },
+            {
+              "label": "The order details the completed replacement.",
+              "correct": true,
+              "feedback": "The service note describes the intervention."
+            },
+            {
+              "label": "The responsible team's decision is missing.",
+              "correct": false,
+              "feedback": "A pending item signals missing evidence."
+            }
+          ],
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "The intervention record describes work performed. Look for applicable tests, results and the responsible team's decision.",
+          "item": {
+            "prompt": "What requires keeping restrictions pending clarification?",
+            "options": [
+              {
+                "label": "Staff authorized return in writing.",
+                "correct": false,
+                "feedback": "Release authorizes return."
+              },
+              {
+                "label": "The reading fell within limits.",
+                "correct": false,
+                "feedback": "The test result documents performance."
+              },
+              {
+                "label": "The order details the completed replacement.",
+                "correct": false,
+                "feedback": "The service note describes the intervention."
+              },
+              {
+                "label": "The responsible team's decision is missing.",
+                "correct": true,
+                "feedback": "A pending item signals missing evidence."
+              }
+            ],
+            "sourceIds": [
+              "equipment",
+              "inventory",
+              "quality"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "On the status record, what does authorized release do?",
+            "options": [
+              {
+                "label": "documents performance",
+                "correct": false,
+                "feedback": "The reading fell within limits."
+              },
+              {
+                "label": "describes the intervention",
+                "correct": false,
+                "feedback": "The order details the completed replacement."
+              },
+              {
+                "label": "signals missing evidence",
+                "correct": false,
+                "feedback": "The responsible team's decision is missing."
+              },
+              {
+                "label": "authorizes return",
+                "correct": true,
+                "feedback": "Staff authorized return in writing."
+              }
+            ],
+            "sourceIds": [
+              "equipment",
+              "inventory",
+              "quality"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m38-06",
+      "code": "M38.06",
+      "title": "Downtime",
+      "objective": "Today you will learn to add outage intervals without duplicating shared time.",
+      "competency": "Add outage intervals without duplicating shared time.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Outage board",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Two tickets for one device!"
+          },
+          {
+            "speaker": "lia",
+            "text": "Let's line up the times."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Downtime",
+        "body": "Plot one asset's downtime intervals on a common axis. Merge overlapping spans and add the resulting durations. If the device returned to use between outages, leave that available interval out of the sum.",
+        "keyPoints": [
+          "Shared time counts once in the sum.",
+          "The device resumed normal use between outages."
+        ],
+        "visual": "ciclo-de-testes"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Find minutes on both bars.",
+          "prompt": "Which part of simultaneous tickets might be counted twice?",
+          "options": [
+            {
+              "label": "The raw sum",
+              "correct": false,
+              "feedback": "Adding full durations repeats shared time."
+            },
+            {
+              "label": "The overlap",
+              "correct": true,
+              "feedback": "Shared time counts once in the sum."
+            },
+            {
+              "label": "Available time",
+              "correct": false,
+              "feedback": "Return to use opens a gap."
+            },
+            {
+              "label": "The union of spans",
+              "correct": false,
+              "feedback": "Merging preserves each outage segment."
+            }
+          ],
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "explainer",
+          "role": "practice",
+          "help": "Watch the shared region.",
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ],
+          "prompt": "What happens as the bars drop onto the ruler?",
+          "videoId": "tempo-em-comum",
+          "steps": [
+            {
+              "caption": "A blue bar marks the first outage.",
+              "description": "Above a ruler from 0 to 6 min, a blue bar covers 0 to 4 min. The last section, from 3 to 4, is shorter in height."
+            },
+            {
+              "caption": "The amber bar starts before blue ends.",
+              "description": "In a higher lane, an amber bar runs from 3 to 6 min. The blue one still spans 0 to 4 min. A light column links the two between 3 and 4 min."
+            },
+            {
+              "caption": "The shared span occupies one position on the ruler.",
+              "description": "The bars rest on the ruler with no gap, from 0 to 6 min: blue up to 3, amber from 4 on. Between 3 and 4 min, a light half of each bar is stacked."
+            }
+          ],
+          "question": "Another outage runs from 0 to 5 min and a second from 2 to 4 min on one device. How long was it down?",
+          "options": [
+            {
+              "label": "2 min",
+              "correct": false,
+              "feedback": "This measures only the shorter outage."
+            },
+            {
+              "label": "5 min",
+              "correct": true,
+              "feedback": "The second fits entirely inside the first."
+            },
+            {
+              "label": "7 min",
+              "correct": false,
+              "feedback": "Adding repeats the two inner minutes."
+            },
+            {
+              "label": "3 min",
+              "correct": false,
+              "feedback": "Subtracting the second creates a false gap."
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "help": "Filter before drawing bars.",
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ],
+          "prompt": "How do you compute one device's downtime from a mixed asset list?",
+          "feedbackCorrect": "The sum uses spans merged per device.",
+          "feedbackIncorrect": "Mixing devices confuses simultaneity with duplication.",
+          "items": [
+            "Select one asset",
+            "Plot its intervals",
+            "Merge plotted overlaps",
+            "Add resulting spans"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "conversation",
+          "role": "practice",
+          "help": "Check whether either end extends outside.",
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ],
+          "prompt": "Duda found a 2 min stop inside an 8 min one. How should she count?",
+          "feedbackCorrect": "Those two minutes are already in the eight.",
+          "feedbackIncorrect": "Counting ten minutes repeats the inner stop.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "Add both?",
+              "options": [
+                {
+                  "label": "Keep 8 min.",
+                  "correct": true,
+                  "reply": "The short one fits."
+                },
+                {
+                  "label": "Count all 10 min.",
+                  "correct": false,
+                  "reply": "The strip grew long."
+                }
+              ]
+            },
+            {
+              "line": "Delete the shorter ticket?",
+              "options": [
+                {
+                  "label": "Delete the shorter record.",
+                  "correct": false,
+                  "reply": "I lost detail."
+                },
+                {
+                  "label": "Keep both.",
+                  "correct": true,
+                  "reply": "The sum stays separate."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "matching",
+          "role": "transfer",
+          "help": "Separate free time from shared time.",
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ],
+          "prompt": "What does each outage board element explain?",
+          "feedbackCorrect": "The union preserves downtime minutes.",
+          "feedbackIncorrect": "An available interval lies between separate bars.",
+          "pairs": [
+            {
+              "left": "The union of spans",
+              "right": "combines covered time"
+            },
+            {
+              "left": "The overlap",
+              "right": "belongs to two spans"
+            },
+            {
+              "left": "The raw sum",
+              "right": "can duplicate minutes"
+            },
+            {
+              "left": "Available time",
+              "right": "separates distinct outages"
+            }
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Outage board",
+        "body": "Keep individual tickets and calculate downtime on a separate timeline for each device."
+      },
+      "checkpoint": [
+        {
+          "prompt": "Which span between outages represents normal operation?",
+          "options": [
+            {
+              "label": "Available time",
+              "correct": true,
+              "feedback": "The device resumed normal use between outages."
+            },
+            {
+              "label": "The union of spans",
+              "correct": false,
+              "feedback": "The union covers only unavailable periods."
+            },
+            {
+              "label": "The raw sum",
+              "correct": false,
+              "feedback": "The raw sum adds durations without locating intervals."
+            },
+            {
+              "label": "The overlap",
+              "correct": false,
+              "feedback": "Two outage records are active during overlap."
+            }
+          ],
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ]
+        },
+        {
+          "prompt": "Which board change eliminates duplication without losing coverage?",
+          "options": [
+            {
+              "label": "The same minute was counted twice.",
+              "correct": false,
+              "feedback": "The raw sum can duplicate minutes."
+            },
+            {
+              "label": "Two tickets cover the same minute.",
+              "correct": false,
+              "feedback": "The overlap belongs to two spans."
+            },
+            {
+              "label": "The device worked between outages.",
+              "correct": false,
+              "feedback": "Available time separates distinct outages."
+            },
+            {
+              "label": "Two overlapping bars became one.",
+              "correct": true,
+              "feedback": "The union of spans combines covered time."
+            }
+          ],
+          "sourceIds": [
+            "equipment",
+            "inventory",
+            "quality"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Plot one asset's downtime intervals on a common axis. Merge overlapping spans and add the resulting durations.",
+          "item": {
+            "prompt": "What error reveals unchecked addition of durations?",
+            "options": [
+              {
+                "label": "The same minute was counted twice.",
+                "correct": true,
+                "feedback": "The raw sum can duplicate minutes."
+              },
+              {
+                "label": "Two tickets cover the same minute.",
+                "correct": false,
+                "feedback": "The overlap belongs to two spans."
+              },
+              {
+                "label": "The device worked between outages.",
+                "correct": false,
+                "feedback": "Available time separates distinct outages."
+              },
+              {
+                "label": "Two overlapping bars became one.",
+                "correct": false,
+                "feedback": "The union of spans combines covered time."
+              }
+            ],
+            "sourceIds": [
+              "equipment",
+              "inventory",
+              "quality"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "On a device timeline, how do you recognize overlap?",
+            "options": [
+              {
+                "label": "belongs to two spans",
+                "correct": true,
+                "feedback": "Two tickets cover the same minute."
+              },
+              {
+                "label": "separates distinct outages",
+                "correct": false,
+                "feedback": "The device worked between outages."
+              },
+              {
+                "label": "combines covered time",
+                "correct": false,
+                "feedback": "Two overlapping bars became one."
+              },
+              {
+                "label": "can duplicate minutes",
+                "correct": false,
+                "feedback": "The same minute was counted twice."
+              }
+            ],
+            "sourceIds": [
+              "equipment",
+              "inventory",
+              "quality"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

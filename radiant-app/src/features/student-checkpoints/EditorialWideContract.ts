@@ -76,7 +76,7 @@ const PAYLOAD_KEYS: Record<string, readonly string[]> = {
     blitz: ['prompt', 'statements', 'passCount'],
     bench: ['prompt', 'simulator', 'mode', 'controls', 'goal', 'phantomLabel', 'hints'],
     'parameter-lab': ['prompt', 'model', 'start', 'goal', 'hints'],
-    explainer: ['prompt', 'diagramId', 'steps', 'question', 'options', 'correctOptionId'],
+    explainer: ['prompt', 'videoId', 'steps', 'question', 'options', 'correctOptionId'],
 };
 // Política de figuras do projeto: CC0, domínio público declarado ou CC BY.
 const ALLOWED_IMAGE_LICENSE = /^(CC0 1\.0|Domínio público|CC BY \d\.\d)$/;
@@ -206,10 +206,8 @@ function newFamilyIssues(interaction: LearningInteractionV2): string[] {
         // As fichas certas, na ordem em que aparecem, não podem repetir a ordem dos pontos.
         if (labels.filter(entry => answers.includes(entry.id)).map(entry => entry.id).join() === answers.join()) codes.push('wide-answer-position-bias');
     } else if (interaction.type === 'explainer') {
-        // Passos, legendas e diagrama: a mesma régua do verificador (`explainerSteps.ts`).
-        const { diagramId, steps } = interaction.payload;
-        const spec = Object.hasOwn(DIAGRAMS, diagramId) ? DIAGRAMS[diagramId] : undefined;
-        codes.push(...new Set(explainerIssues(steps, spec).map(issue => `wide-explainer-${issue.code}`)));
+        // Texto dos passos: a mesma régua do verificador (`explainerSteps.ts`). O vídeo e as pausas ele confere no cadastro.
+        codes.push(...new Set(explainerIssues(interaction.payload.steps).map(issue => `wide-explainer-${issue.code}`)));
     } else {
         return codes;
     }
@@ -363,7 +361,6 @@ export function validateEditorialWideContract(candidate: EditorialWideCandidateV
                 if (diagramId !== null) { if (!Object.hasOwn(DIAGRAMS, diagramId)) add('unregistered-diagram', interaction.id); }
                 else { usedImages.add(imageRef); if (!registeredImages.has(imageRef)) add('unregistered-licensed-image', interaction.id); }
             }
-            if (interaction.type === 'explainer' && !Object.hasOwn(DIAGRAMS, interaction.payload.diagramId)) add('unregistered-diagram', interaction.id);
             const labels: unknown[] = interaction.type === 'ordering' ? interaction.payload.items.map(item => item.label)
                 : interaction.type === 'matching' ? interaction.payload.pairs.flatMap(pair => [pair.left, pair.right])
                     : interaction.type === 'multiple-choice' || interaction.type === 'case-decision' || interaction.type === 'comparison'

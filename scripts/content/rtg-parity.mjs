@@ -36,8 +36,8 @@ function compareInteraction(where, base, translated, errors) {
   if (!sameJson(base.sourceIds, translated.sourceIds)) {
     errors.push(`${where}: sourceIds divergem`);
   }
-  if (base.imageId !== translated.imageId || base.diagramId !== translated.diagramId) {
-    errors.push(`${where}: referência de mídia (imageId/diagramId) diverge`);
+  if (base.imageId !== translated.imageId || base.diagramId !== translated.diagramId || base.videoId !== translated.videoId) {
+    errors.push(`${where}: referência de mídia (imageId/diagramId/videoId) diverge`);
   }
 
   switch (base.type) {
@@ -337,7 +337,7 @@ export function structuralSignature(batch) {
           case 'bench':
             return { ...base, simulator: p.simulator, mode: p.mode, goal: p.goal, controls: p.controls.map(c => ({ id: c.id, min: c.min, max: c.max, step: c.step, initial: c.initial })) };
           case 'explainer':
-            return { ...base, diagramId: p.diagramId, stepIds: p.steps.map(s => s.id), optionIds: p.options.map(o => o.id), correctOptionId: p.correctOptionId };
+            return { ...base, videoId: p.videoId, stepIds: p.steps.map(s => s.id), optionIds: p.options.map(o => o.id), correctOptionId: p.correctOptionId };
           case 'parameter-lab':
             return { ...base, model: p.model, start: p.start, goal: p.goal };
           default:

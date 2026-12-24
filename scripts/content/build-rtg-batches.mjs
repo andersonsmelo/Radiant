@@ -12,7 +12,7 @@ import { mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import appContract from './load-app-contract.cjs';
-import { lintUnit } from './rtg-lesson-lint.mjs';
+import { ANIMATIONS, ANIMATIONS_FILE, lintUnit } from './rtg-lesson-lint.mjs';
 import { validateBatchParity, validateSourceParity } from './rtg-parity.mjs';
 import { creditedFigures, figurasErrors, readFiguras } from './rtg-figuras.mjs';
 
@@ -25,6 +25,8 @@ const HEADER = '// Gerado por scripts/content/build-rtg-batches.mjs a partir de 
 // Orçamento de imagem real (fase B): o app carrega todo o cadastro no bundle.
 const IMAGE_MAX_BYTES = 150 * 1024;
 const IMAGES_MAX_BYTES = 15 * 1024 * 1024;
+// Vídeo mudo do `explainer`; o quadro parado de cada pausa segue o teto das imagens.
+const VIDEO_MAX_BYTES = 800 * 1024;
 const GENERATED = /^(rtg-2026-.+|index|entries)\.ts$/;
 const factory = appContract.loadAppContract('features/student-checkpoints/batches/rtgBatchFactory.ts');
 const overlayContract = appContract.loadAppContract('features/student-checkpoints/batches/rtgLocaleOverlay.ts');
@@ -41,7 +43,7 @@ const constantName = unit => `RTG_2026_${unit.toUpperCase().replace(/-/g, '_')}`
  * gravar. Reprova a unidade inteira diante de qualquer erro do verificador ou
  * do contrato; nunca gera lote parcial.
  */
-export function renderRtgBatches(inputs, images = [], figuras = [], localeSources = null) {
+export function renderRtgBatches(inputs, images = [], figuras = [], localeSources = null, animations = ANIMATIONS) {
   const order = Array.from(factory.RTG_UNIT_ORDER);
   // Todo o cadastro vai para o app e para os créditos: o contrato só vê as imagens usadas.
   for (const image of images) if (!isValidLicensedImage(image)) throw new Error(`rtg-image-invalid:${image.id}`);
@@ -50,7 +52,7 @@ export function renderRtgBatches(inputs, images = [], figuras = [], localeSource
   for (const { file, doc } of inputs) {
     const unit = doc?.unit?.id;
     let errors;
-    try { errors = lintUnit(doc, { images }); }
+    try { errors = lintUnit(doc, { images, animations }); }
     catch (error) { errors = [`forma inesperada: ${error.message}`]; }
     if (errors.length) throw new Error(`rtg-lint:${file}\n${errors.map(error => `  - ${error}`).join('\n')}`);
     if (!order.includes(unit)) throw new Error(`rtg-unknown-unit:${file}:${unit}`);
@@ -78,6 +80,7 @@ export function renderRtgBatches(inputs, images = [], figuras = [], localeSource
   files.set('entries.ts', `${HEADER}import type { ProductionCatalogEntry } from '../createProductionCurriculumCatalog';\n\n/** Textos de apresentação de cada unidade, por batchId. */\nexport const RTG_2026_PRESENTATIONS: Readonly<Record<string, ProductionCatalogEntry['presentation']>> = ${
     JSON.stringify(Object.fromEntries(builds.map(({ batch, presentation }) => [batch.batchId, presentation])), null, 2)};\n`);
   files.set('rtgImages.ts', renderRtgImages(images, figuras));
+  files.set('rtgAnimations.ts', renderRtgAnimations(animations));
 
   const localeUnitsSummary = {};
   for (const [locale, suffix] of Object.entries(TRANSLATIONS)) {
@@ -93,7 +96,7 @@ export function renderRtgBatches(inputs, images = [], figuras = [], localeSource
     for (const { file, doc } of translated) {
       const unit = doc?.unit?.id;
       let errors;
-      try { errors = lintUnit(doc, { images, locale }); }
+      try { errors = lintUnit(doc, { images, locale, animations }); }
       catch (error) { errors = [`forma inesperada: ${error.message}`]; }
       if (errors.length) throw new Error(`rtg-lint-${locale}:${file}\n${errors.map(error => `  - ${error}`).join('\n')}`);
       if (!order.includes(unit)) throw new Error(`rtg-unknown-unit:${file}:${unit}`);
@@ -209,6 +212,23 @@ export function resolveRtgImage(ref: string): ResolvedInteractionImage | null {
 `;
 }
 
+/** Vídeos do `explainer`: os tempos de cada pausa, em ms, e os ativos locais. */
+function renderRtgAnimations(animations) {
+  const asset = file => `require('../../../../${file.replace(/^radiant-app\//, '')}')`;
+  const entries = animations.map(({ id, file, width, height, durationMs, pauses }) => `  ${JSON.stringify(id)}: {
+    width: ${width}, height: ${height}, durationMs: ${durationMs},
+    video: ${asset(file)},
+    pauses: [
+${pauses.map(({ startMs, endMs, still }) => `      { startMs: ${startMs}, endMs: ${endMs}, still: ${asset(still)} },\n`).join('')}    ],
+  },\n`);
+  return `${HEADER.replace('rtg-2026/aulas', 'rtg-2026/animacoes.json').replace('a aula-fonte', 'o cadastro')}
+export type RtgAnimation = Readonly<{ width: number; height: number; durationMs: number; video: number; pauses: readonly Readonly<{ startMs: number; endMs: number; still: number }>[] }>;
+
+/** Vídeos mudos da animação explicativa. Em cada pausa, de \`startMs\` a \`endMs\`, nada se move. */
+export const RTG_ANIMATIONS: Readonly<Record<string, RtgAnimation>> = {${entries.length ? `\n${entries.join('')}` : ''}};
+`;
+}
+
 /** O registro de imagens, com cada arquivo conferido pelo hash. Sem registro, a trilha não tem imagem. */
 export async function readRtgImages(registry = DEFAULT_IMAGES, baseDir = root) {
   let images;
@@ -224,6 +244,31 @@ export async function readRtgImages(registry = DEFAULT_IMAGES, baseDir = root) {
   }
   if (total > IMAGES_MAX_BYTES) throw new Error('rtg-images-over-budget');
   return images;
+}
+
+/** O cadastro de vídeos, com os tempos das pausas e cada arquivo conferidos. */
+export async function readRtgAnimations(registry = ANIMATIONS_FILE, baseDir = root) {
+  let animations;
+  try { animations = JSON.parse(await readFile(registry, 'utf8')); }
+  catch (error) { if (error?.code === 'ENOENT') return []; throw error; }
+  const ids = new Set();
+  for (const { id, file, sha256Asset, width, height, durationMs, pauses } of animations) {
+    if (!/^[a-z0-9-]+$/.test(id) || ids.has(id)) throw new Error(`rtg-animation-id:${id}`);
+    ids.add(id);
+    const times = pauses.flatMap(({ startMs, endMs }) => [startMs, endMs]);
+    // Início e fim em ordem crescente, da primeira pausa à última, dentro da duração.
+    if (![width, height, durationMs, ...times].every(Number.isInteger) || times.some((time, i) => time <= (times[i - 1] ?? 0)) || times.at(-1) > durationMs) throw new Error(`rtg-animation-pauses:${id}`);
+    const bytes = await readFile(path.join(baseDir, file)).catch(() => null);
+    if (!bytes) throw new Error(`rtg-animation-missing:${id}`);
+    if (createHash('sha256').update(bytes).digest('hex') !== sha256Asset) throw new Error(`rtg-animation-sha:${id}`);
+    if (bytes.length > VIDEO_MAX_BYTES) throw new Error(`rtg-animation-too-large:${id}`);
+    for (const { still } of pauses) {
+      const frame = await readFile(path.join(baseDir, still ?? '')).catch(() => null);
+      if (!frame) throw new Error(`rtg-animation-still-missing:${id}:${still}`);
+      if (frame.length > IMAGE_MAX_BYTES) throw new Error(`rtg-animation-still-too-large:${id}:${still}`);
+    }
+  }
+  return animations;
 }
 
 export async function readRtgSources(sourceDir = DEFAULT_SOURCE) {
@@ -287,6 +332,7 @@ async function main() {
     await readRtgImages(sourceBase ? path.join(sourceBase, 'imagens.json') : DEFAULT_IMAGES),
     figuras,
     localeSources,
+    await readRtgAnimations(sourceBase ? path.join(sourceBase, 'animacoes.json') : ANIMATIONS_FILE),
   );
   if (args.includes('--check')) {
     const stale = await staleRtgFiles(files, outputDir);
