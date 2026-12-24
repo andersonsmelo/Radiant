@@ -813,9 +813,40 @@ Termos técnicos recorrentes encontrados na tradução em volume do lote 1 (`m02
 
 ---
 
+### 5.13 Adendo TRI-C3 — termos novos de `m15` a `m27` (`2026-12-23`)
+
+Termos técnicos recorrentes encontrados na tradução em volume do lote 2 (`m15`–`m27`) que ainda não possuíam entrada própria nas seções 5.1 a 5.12. Cada entrada traz fonte em espanhol e data de acesso (`2026-12-23` ou referência editorial), ou **`não verificado`** quando sem fonte primária confirmada.
+
+| Termo (pt-BR) | Termo (en-US) | Termo (es — espanhol neutro) | Unidade(s) / Aula(s) | Fonte em espanhol e data de acesso | Observação |
+| --- | --- | --- | --- | --- | --- |
+| Alvo de tungstênio | `tungsten target` | `blanco de tungsteno` | `m21` (`m21-01`) | **Bushong-ES** (Referência editorial) | Alinhado a `tungsteno` (§ 5.8.4). |
+| Milissievert (`mSv`) | `millisievert` | `milisievert` | `m21` (`m21-02`) | **OIEA-SSG46** (`2026-12-23`, 3×); **BIPM-SI** (`2026-12-23`) | Submúltiplo SI de `sievert`. |
+| Coulomb por quilograma / Joule por quilograma | `coulomb per kilogram` / `joule per kilogram` | `culombio por kilogramo` / `julio por kilogramo` | `m21` (`m21-02`) | **BIPM-SI** (`2026-12-23`); **Bushong-ES** (Referência editorial) | Unidades derivadas do SI para exposição e kerma/dose absorvida. |
+| Microgray-metro quadrado (`µGy·m²`) | `µGy·m²` | `µGy·m²` | `m21` (`m21-04`) | **OIEA-SSG46** (`2026-12-23`); **BIPM-SI** (`2026-12-23`) | Unidade SI do produto kerma-área (`PKA`). |
+| Leitura relativa | `relative reading` | `lectura relativa` | `m21` (`m21-05`, `m21-06`) | **não verificado** | Saída normalizada no laboratório de inverso do quadrado e CSR. |
+| Faixa de interesse / Curva de apresentação | `range of interest` / `display curve` | `rango de interés` / `curva de presentación` | `m22` (`m22-01`) | **SEFM-PECCRD** (`2026-12-23`); **Bushong-ES** (Referência editorial) | Mapeamento de histograma e curva de exibição digital. |
+| Pós-processamento | `post-processing` | `posprocesamiento` | `m22` (`m22-02`) | **Bushong-ES** (Referência editorial); **SEFM-PECCRD** (`2026-12-23`) | Grafado junto sem hífen conforme ortografia RAE (`pos-`). |
+| Pares de linhas (finas) | `fine line pairs` | `pares de líneas` (`pares de líneas finas`) | `m22` (`m22-03`) | **SEFM-PECCRD** (`2026-12-23`); **Bushong-ES** (Referência editorial) | Padrão de resolução espacial em monitores e testes de CQ. |
+| Quadradinho interior de baixo contraste | `low-contrast inner patch` | `recuadro interior de bajo contraste` | `m22` (`m22-03`) | **não verificado** | Elemento descritivo do padrão de teste visual de monitor. |
+| Dados de aquisição | `acquisition data` | `datos de adquisición` | `m22` (`m22-04`) | **SEFM-PECCRD** (`2026-12-23`) | Metadados técnicos gerados pela modalidade. |
+| Fluxo de exportação anonimizada | `de-identified export workflow` | `flujo de exportación anonimizada` | `m22` (`m22-05`) | **não verificado** | Rotina de ensino/pesquisa sem identificadores do paciente. |
+| Cadastro provisório | `temporary registration` | `registro provisional` | `m22` (`m22-06`) | **não verificado** | Cadastro em contingência durante indisponibilidade de RIS/PACS. |
+| Etiqueta de identificação | `identification label` | `etiqueta de identificación` | `m23` (`m23-01`) | **não verificado** | Verificação visual de identificação na imagem. |
+| Trança de cabelo / Sensor de dedo | `hair braid` / `finger sensor` | `trenza de cabello` / `sensor de dedo` | `m23` (`m23-02`) | **não verificado** | Exemplos de artefato por objeto externo e dispositivo médico. |
+| Subexposição / Sobreexposição | `underexposure` / `overexposure` | `subexposición` / `sobreexposición` | `m23` (`m23-04`) | **OIEA-SSG46** (`2026-12-23`, 1× e 3×); **Bushong-ES** (Referência editorial) | Desvios de exposição avaliados pelo índice de exposição e ruído. |
+| Base pulmonar / Largura do campo | `lung base` / `field width` | `base pulmonar` / `ancho del campo` | `m23` (`m23-05`) | **Bontrager-ES** (Referência editorial); **DPTM** (`2026-12-23`, `base pulmonar`) | Critérios de cobertura e colimação em radiografia de tórax. |
+| Taxa de rejeição | `reject rate` | `tasa de rechazo` | `m23` (`m23-06`) | **SEFM-PECCRD** (`2026-12-23`) | Indicador de controle de qualidade no programa de rejeitadas. |
+| Ossos tarsais / metatarsais / Mediopé | `tarsals` / `metatarsals` / `midfoot` | `tarsianos` / `metatarsianos` / `mediopié` | `m24` (`m24-01`, `m24-06`) | **DPTM** (`2026-12-23`); **Bontrager-ES** (Referência editorial) | Grupos ósseos e região anatômica do pé. |
+| Tendão patelar / Deformidade | `patellar tendon` / `deformity` | `tendón rotuliano` / `deformidad` | `m24` (`m24-02`) | **DPTM** (`2026-12-23`); **Bontrager-ES** (Referência editorial) | Alinhado a `rótula` (§ 3). |
+| Movimento multiaxial / Entorse | `multiaxial motion` / `sprain` | `movimiento multiaxial` / `esguince` | `m24` (`m24-03`, `m24-06`) | **DPTM** (`2026-12-23`) | Mecânica articular do quadril e trauma de tornozelo. |
+| Celdillas etmoidales | `ethmoid air cells` | `celdillas etmoidales` | `m25` (`m25-04`) | **DPTM** (`2026-12-23`); **Bontrager-ES** (Referência editorial) | Cavidades do seio etmoidal em radiografia de crânio/seios. |
+| Adulto voluntário (não grávido) / Feto | `non-pregnant adult volunteer` / `fetus` | `adulto voluntario no embarazado` / `feto` | `m27` (`m27-02`, `m27-05`) | **OIEA-SSG46** (`2026-12-23`, `voluntario` 33×, `feto` 54×) | Imobilização assistida em pediatria e proteção em gestantes. |
+
+---
+
 ## 6. Lista consolidada de termos marcados como `"não verificado"`
 
-Todos os termos abaixo estão sem fonte oficial espanhola (OIEA, OMS, SEFM, DPTM, RadInfo-ES, BIPM-SI ou livro-texto em espanhol) e ficam marcados como **`não verificado`** (**76 linhas** na Seção 5: **34 linhas** na Seção 5.7 de UI/gamificação + **32 linhas** nas seções 5.6 e 5.8–5.11 + **10 linhas** no adendo TRI-C2 § 5.12) para revisão humana ou decisão de produto:
+Todos os termos abaixo estão sem fonte oficial espanhola (OIEA, OMS, SEFM, DPTM, RadInfo-ES, BIPM-SI ou livro-texto em espanhol) e ficam marcados como **`não verificado`** (**82 linhas** na Seção 5: **34 linhas** na Seção 5.7 de UI/gamificação + **32 linhas** nas seções 5.6 e 5.8–5.11 + **10 linhas** no adendo TRI-C2 § 5.12 + **6 linhas** no adendo TRI-C3 § 5.13) para revisão humana ou decisão de produto:
 
 1. **Interface, navegação e gamificação (34 linhas da Seção 5.7 — convenção de UI do app):**
    `Estudiar`, `Perfil`, `Ruta (Ruta de estudio)`, `Unidad`, `Lección`, `Evaluación (Checkpoint)`, `Hito`, `Vidas` vs. `Corazones`, `Racha`, `Liga semanal / Clasificación`, `Repaso`, `Practicar / Práctica`, `Meta diaria`, `XP`, `Logros / Insignias`, `Decoraciones`, `<Nombre de la app> Ilimitado` *(decisão em aberto)*, `Muestra de 30 minutos`, `Restaurar compras / Gestionar suscripción`, `Ajustes`, `Recordatorio de estudio / Notificaciones`, `Copia de seguridad en iCloud`, `Efectos de sonido / Vibración`, `Créditos de imágenes`, `Pista / Explicación`, `Continuar / Omitir / Siguiente`, `Se recarga cada {minutes} min`, `Sala de imagen (situaciones de sala)`, `Evaluación / Evaluaciones`, `Marco Dorado`, `Insignia Cometa`, `Tarjeta Dorada`, `Recordatorios de estudio`, `Cuenta de Apple`.
@@ -840,6 +871,8 @@ Todos os termos abaixo estão sem fonte oficial espanhola (OIEA, OMS, SEFM, DPTM
    - `personal de traslado` (`camillero`/`celador`), `canal autorizado del servicio`, `autorizar un implante en RM / turno simulado`, `conducto de evacuación / botón de quench`, `práctica clínica supervisada`, `video de recuerdo`, `habilitación profesional` (`m11`, `m14`, `s-rm`, `s-us`, § 5.10).
 3. **Termos novos do adendo TRI-C2 sem fonte oficial confirmada (10 linhas da Seção 5.12):**
    `anotación digital` (`m02`), `proporción directa / proporción inversa` (`m03`), `zona de libre acceso` (`m04`), `inmovilizador mecánico` (`m04`), `reescalado` (`m05`, `m06`), `braille` (`m09`), `parche medicado` (`m11`, na linha híbrida com `bomba de insulina`), `bobina integrada` (`m11`), `arco en C portátil` e `cubrezapatos` (`m13`, na linha híbrida com `quirófano`), `reencapuchar` e `procesadora de películas` (`m14`).
+4. **Termos novos do adendo TRI-C3 sem fonte oficial confirmada (6 linhas da Seção 5.13):**
+   `lectura relativa` (`m21`), `recuadro interior de bajo contraste` (`m22`), `flujo de exportación anonimizada` (`m22`), `registro provisional` (`m22`), `etiqueta de identificación` (`m23`), `trenza de cabello / sensor de dedo` (`m23`).
 
 ---
 
