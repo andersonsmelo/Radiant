@@ -49,7 +49,7 @@ export type RtgInteractionSource = RtgInteractionBase & (
     | ({ type: 'parameter-lab'; feedbackCorrect: string; feedbackIncorrect: string } & Omit<ParameterLabPayload, 'prompt'>)
     | { type: 'conversation'; speaker: LessonCastId; name?: string; turns: { line: string; options: { label: string; correct: boolean; reply: string }[] }[]; feedbackCorrect: string; feedbackIncorrect: string }
     // ADR-2026-12-23: animação explicativa sobre um diagrama, com uma pergunta no fim. O retorno é o da alternativa, como na múltipla escolha.
-    | { type: 'explainer'; diagramId: string; steps: { caption: string; description: string }[]; question: string; options: RtgOption[] });
+    | { type: 'explainer'; videoId: string; steps: { caption: string; description: string }[]; question: string; options: RtgOption[] });
 export type RtgLessonSource = {
     id: string; code: string; title: string; objective: string; competency: string; minutes?: number;
     scene: { setting: string; lines: LessonDialogueLine[] };
@@ -309,7 +309,7 @@ export function buildRtgBatch(
                 const options = source.options.map((option, index) => ({ id: id('option', slug, source.id, LETTERS[index]), label: option.label, explanation: option.feedback }));
                 const correct = source.options.findIndex(option => option.correct);
                 interaction = { ...base, type: 'explainer', feedback: { correct: source.options[correct]?.feedback ?? '', incorrect: tryAgain },
-                    payload: { prompt: source.prompt, diagramId: source.diagramId, question: source.question, options, correctOptionId: options[correct]?.id ?? '',
+                    payload: { prompt: source.prompt, videoId: source.videoId, question: source.question, options, correctOptionId: options[correct]?.id ?? '',
                         steps: source.steps.map((step, index) => ({ id: id('frame', slug, source.id, String(index + 1)), caption: step.caption, description: step.description })) } };
             } else if (source.type === 'matching') {
                 interaction = { ...base, type: 'matching', feedback: { correct: source.feedbackCorrect, incorrect: source.feedbackIncorrect },

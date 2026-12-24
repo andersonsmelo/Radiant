@@ -1,0 +1,57 @@
+[
+  {
+    "id": "inverso-do-quadrado",
+    "file": "radiant-app/assets/content/rtg-2026/animacoes/inverso-do-quadrado.mp4",
+    "sha256Asset": "0ae030266a5ed465f6ad5501a2559a9413e1d8d0cf0659396674f87e9df849c0",
+    "width": 1080,
+    "height": 810,
+    "durationMs": 10400,
+    "pauses": [
+      {
+        "startMs": 1767,
+        "endMs": 2367,
+        "still": "radiant-app/assets/content/rtg-2026/animacoes/inverso-do-quadrado-1.jpg"
+      },
+      {
+        "startMs": 4300,
+        "endMs": 4900,
+        "still": "radiant-app/assets/content/rtg-2026/animacoes/inverso-do-quadrado-2.jpg"
+      },
+      {
+        "startMs": 6900,
+        "endMs": 7500,
+        "still": "radiant-app/assets/content/rtg-2026/animacoes/inverso-do-quadrado-3.jpg"
+      },
+      {
+        "startMs": 9700,
+        "endMs": 10400,
+        "still": "radiant-app/assets/content/rtg-2026/animacoes/inverso-do-quadrado-4.jpg"
+      }
+    ]
+  },
+  {
+    "id": "mediana-em-fila",
+    "file": "radiant-app/assets/content/rtg-2026/animacoes/mediana-em-fila.mp4",
+    "sha256Asset": "2d2897ba1ab21306833c19b000e0e3ede592df5fd1737c9553ca00606d8e962b",
+    "width": 1080,
+    "height": 810,
+    "durationMs": 9600,
+    "pauses": [
+      {
+        "startMs": 2100,
+        "endMs": 2733,
+        "still": "radiant-app/assets/content/rtg-2026/animacoes/mediana-em-fila-1.jpg"
+      },
+      {
+        "startMs": 5767,
+        "endMs": 6400,
+        "still": "radiant-app/assets/content/rtg-2026/animacoes/mediana-em-fila-2.jpg"
+      },
+      {
+        "startMs": 8967,
+        "endMs": 9600,
+        "still": "radiant-app/assets/content/rtg-2026/animacoes/mediana-em-fila-3.jpg"
+      }
+    ]
+  }
+]

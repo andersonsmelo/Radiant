@@ -6,7 +6,6 @@ import { fileURLToPath } from 'node:url';
 import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import appContract from './load-app-contract.cjs';
 import { figureTargetsFileErrors, lintUnit, readFigureTargets, targetErrors } from './rtg-lesson-lint.mjs';
 
 const fixturePath = fileURLToPath(new URL('./fixtures/rtg-unit-fixture.json', import.meta.url));
@@ -1120,8 +1119,7 @@ test('termo de profissão: as 80 aulas-fonte atuais passam na regra', () => {
   assert.deepEqual(achados, []);
 });
 
-// Formato `explainer` (trilha 15% maior): animação por passos sobre um diagrama, com uma pergunta no fim.
-const { DIAGRAMS } = appContract.loadAppContract('ui/diagrams/diagramRegistry.ts');
+// Formato `explainer` (trilha 15% maior): vídeo mudo com uma pausa por passo e uma pergunta no fim.
 function explainer(mutate = () => {}) {
   const doc = JSON.parse(readFileSync(new URL('./fixtures/unidade-formatos.json', import.meta.url), 'utf8'));
   assert.deepEqual(lintUnit(doc), [], 'a unidade de formatos precisa passar antes do defeito');
@@ -1129,9 +1127,12 @@ function explainer(mutate = () => {}) {
   return lintUnit(doc);
 }
 test('explainer: de 3 a 6 passos', () => {
-  expectOnly(explainer(item => { item.steps.splice(2); }), /explainer: de 3 a 6 passos/);
-  expectOnly(explainer(item => { item.steps.push(...item.steps.slice(0, 3)); }), /explainer: de 3 a 6 passos/);
-  expectOnly(explainer(item => { delete item.steps; }), /explainer: de 3 a 6 passos/);
+  // Fora da faixa, o número também desencontra das pausas: a regra da faixa precisa aparecer por si.
+  for (const mutate of [item => { item.steps.splice(2); }, item => { item.steps.push(...item.steps.slice(0, 3)); }, item => { delete item.steps; }]) {
+    const errors = explainer(mutate);
+    assert.ok(errors.some(error => /explainer: de 3 a 6 passos/.test(error)), errors.join('\n'));
+    expectOnly(errors, /explainer: (?:de 3 a 6 passos|\d passos para 4 pausas)/);
+  }
 });
 test('explainer: legenda de até 20 palavras, descrição de até 40, e uma não repete a outra', () => {
   expectOnly(explainer(item => { item.steps[1].caption = 'palavra '.repeat(21); }), /steps\[1\]: explainer: legenda com mais de 20 palavras/);
@@ -1139,20 +1140,13 @@ test('explainer: legenda de até 20 palavras, descrição de até 40, e uma não
   expectOnly(explainer(item => { item.steps[1].description = item.steps[1].caption; }), /a descrição repete a legenda/);
   expectOnly(explainer(item => { delete item.steps[1].description; }), /steps\[1\]\.description: texto ausente ou curto/);
 });
-test('explainer: recusa texto dentro do diagrama', () => {
-  const layer = DIAGRAMS['inverso-do-quadrado-passos'].layers[1];
-  const { svg } = layer;
-  layer.svg = `${svg}<text x="110" y="230">d</text>`;
-  let errors;
-  try { errors = lintUnit(JSON.parse(readFileSync(new URL('./fixtures/unidade-formatos.json', import.meta.url), 'utf8'))); } finally { layer.svg = svg; }
-  expectOnly(errors, /o diagrama tem texto ou imagem dentro/);
+test('explainer: vídeo do cadastro', () => {
+  expectOnly(explainer(item => { item.videoId = 'nao-existe'; }), /explainer: vídeo fora do cadastro: nao-existe/);
+  expectOnly(explainer(item => { delete item.videoId; }), /explainer: vídeo fora do cadastro: undefined/);
 });
-test('explainer: diagrama do registro, sem laço, com um movimento por passo', () => {
-  expectOnly(explainer(item => { item.diagramId = 'nao-existe'; }), /diagrama fora do registro: nao-existe/);
-  expectOnly(explainer(item => { delete item.diagramId; }), /diagrama fora do registro: undefined/);
-  expectOnly(explainer(item => { item.diagramId = 'colimador-abrindo'; }), /o diagrama roda em laço/);
-  // Três passos sobre um diagrama de quatro: o último moveria duas camadas.
-  expectOnly(explainer(item => { item.steps.pop(); }), /steps\[2\]: explainer: o passo precisa mover exatamente uma camada/);
+test('explainer: um passo por pausa do vídeo, nem a menos nem a mais', () => {
+  expectOnly(explainer(item => { item.steps.pop(); }), /explainer: 3 passos para 4 pausas do vídeo inverso-do-quadrado/);
+  expectOnly(explainer(item => { item.steps.push(item.steps[0]); }), /explainer: 5 passos para 4 pausas do vídeo inverso-do-quadrado/);
 });
 test('explainer: a pergunta segue a régua da múltipla escolha e não repete outro enunciado da aula', () => {
   expectOnly(explainer(item => { item.options[0].correct = true; }), /question: exatamente 1 alternativa correta/);
@@ -1160,8 +1154,8 @@ test('explainer: a pergunta segue a régua da múltipla escolha e não repete ou
   expectOnly(explainer((item, doc) => { item.question = doc.lessons[5].checkpoint[0].prompt; }), /enunciado repetido/);
 });
 test('explainer: recusa chave fora da lista, no passo e no item', () => {
-  expectOnly(explainer(item => { item.steps[0].video = 'a.mp4'; }), /campo desconhecido: video/);
-  expectOnly(explainer(item => { item.imageId = 'x'; }), /campo desconhecido: imageId/);
+  expectOnly(explainer(item => { item.steps[0].video = 'a.mp4'; }), /campo desconhecido: video$/);
+  expectOnly(explainer(item => { item.diagramId = 'inverso-do-quadrado'; }), /campo desconhecido: diagramId/);
 });
 
 const m01Es = JSON.parse(readFileSync(new URL('../../content-manifest/rtg-2026/aulas/es/m01.json', import.meta.url), 'utf8'));

@@ -2,7 +2,7 @@ import { useState } from 'react';
 import type { Meta, StoryObj } from '@storybook/react-native';
 import { ScrollView } from 'react-native';
 import { LocalizationProvider } from '../../../localization/localization';
-import { EXPLAINER_LOTE_2, EXPLAINER_SAMPLE } from '../../../test/fixtures/explainerSample';
+import { EXPLAINER_MEDIANA, EXPLAINER_SAMPLE } from '../../../test/fixtures/explainerSample';
 import type { ExplainerPayload } from '../../../types/learningActivity';
 import { semanticColors } from '../../../ui/semantic-colors';
 import { ExplainerStepRenderer } from './ExplainerStepRenderer';
@@ -39,8 +39,4 @@ export const InversoDoQuadradoEmIngles: Story = { render: () => <Sample locale="
 
 export const Conferida: Story = { render: () => <Sample locale="pt-BR" submitted initial="a" /> };
 
-export const MedianaEmFila: Story = { render: () => <Sample locale="pt-BR" payload={EXPLAINER_LOTE_2.medianaEmFila} /> };
-
-export const AliasingEmFase: Story = { render: () => <Sample locale="pt-BR" payload={EXPLAINER_LOTE_2.aliasingEmFase} /> };
-
-export const ConfirmacaoEmCircuito: Story = { render: () => <Sample locale="pt-BR" payload={EXPLAINER_LOTE_2.confirmacaoEmCircuito} /> };
+export const MedianaEmFila: Story = { render: () => <Sample locale="pt-BR" payload={EXPLAINER_MEDIANA} /> };
