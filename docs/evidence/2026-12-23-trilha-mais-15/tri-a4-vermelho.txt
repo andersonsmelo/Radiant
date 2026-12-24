@@ -1,0 +1,52 @@
+TRI-A4: execuções vermelhas, 2026-12-23, Node v20.20.2. Testes novos sobre o código ainda sem conserto.
+
+== 1. Contrato de estilo, com a m11 em espanhol já gerada e a regra antiga
+not ok 65 - jargon is Portuguese: a Spanish batch may say "jornada", but keeps the other classes
+    +   'jargon'
+not ok 67 - UI copy stays within the measured file/class baseline
+    +   'src/features/student-checkpoints/batches/locales/es/rtg-2026-m11.ts: jargon 1 exceeds 0'
+    0: 'src/features/student-checkpoints/batches/locales/es/rtg-2026-m11.ts: jargon 1 exceeds 0'
+# tests 67
+# pass 65
+# fail 2
+
+== 2. Marco de fim de unidade em espanhol, e 3. coluna do cartão
+   1           "MRI Deep Dive",
+   1           "Ultrasound for the Imaging Professional",
+  26     +     "Unit complete",
+   1     +     "You completed the unit MRI Deep Dive.",
+   1     +     "You completed the unit Ultrasound for the Imaging Professional.",
+   1     +   "alignItems": "center",
+   1     + Received  + 1
+   1     + Received  + 52
+   1     -     "Completaste la unidad MRI Deep Dive.",
+   1     -     "Completaste la unidad Ultrasound for the Imaging Professional.",
+   1     -   "flexShrink": 1,
+   1     - Expected  - 1
+   1     - Expected  - 52
+   1     > 48 |     expect(StyleSheet.flatten(columns.at(-1)!.props.style)).toMatchObject({ flexShrink: 1 });
+   1   ● JourneyLevelBand — o cadeado diz o que abre a trilha › a coluna de texto cede ao cadeado a largura do cartão
+   1   ● LocalizedCurriculumCatalog (EUA-A4) › em es, o marco de fim de unidade é texto do app: sai em espanhol também na unidade que ainda está em inglês
+   1 Tests:       2 failed, 29 passed, 31 total
+
+== Defeitos injetados depois do conserto (troca, roda, restaura)
+
+a) isenção larga demais: vale também para en-US
+# fail 1
+not ok 66 - pt-BR and en-US batches stay under the jargon rule
+
+b) isenção larga demais: vale para todo lote, inclusive pt-BR
+# fail 1
+not ok 66 - pt-BR and en-US batches stay under the jargon rule
+
+c) isenção de todas as classes, não só de jargão
+# fail 1
+not ok 65 - jargon is Portuguese: a Spanish batch may say "jornada", but keeps the other classes
+
+d) título do cartão volta a ter teto de duas linhas
+  ● JourneyLevelBand — o cadeado diz o que abre a trilha › a coluna de texto cede ao cadeado a largura do cartão
+Tests:       1 failed, 2 passed, 3 total
+
+e) marco em espanhol com o nome da unidade trocado pelo id
+  ● LocalizedCurriculumCatalog (EUA-A4) › em es, o marco de fim de unidade é texto do app: sai em espanhol também na unidade que ainda está em inglês
+Tests:       1 failed, 27 passed, 28 total

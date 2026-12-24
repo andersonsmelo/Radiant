@@ -27,3 +27,18 @@ export const creditsEnUS = {
     creditsViewLicense: "View License",
     creditsPublicDomain: "Public Domain",
 } satisfies Record<keyof typeof creditsPtBR, string>;
+
+export const creditsEs = {
+    creditsRadiograph: "Radiografía {number}",
+    creditsIllustration: "Ilustración {number}",
+    creditsAuthor: "Autoría: {author}",
+    creditsLicense: "Licencia: {license}",
+    creditsModification: "Modificación: {modification}",
+    creditsOpenRadiographSource: "Abrir la página de origen de la radiografía {number}",
+    creditsOpenRadiographLicense: "Abrir la licencia de la radiografía {number}",
+    creditsOpenIllustrationSource: "Abrir la página de origen de la ilustración {number}",
+    creditsOpenIllustrationLicense: "Abrir la licencia de la ilustración {number}",
+    creditsViewSource: "Ver la página de origen",
+    creditsViewLicense: "Ver la licencia",
+    creditsPublicDomain: "Dominio público",
+} satisfies Record<keyof typeof creditsPtBR, string>;

@@ -1,0 +1,2253 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m18",
+    "code": "M18",
+    "title": "Esqueleto, articulaciones y referencias de superficie",
+    "summary": "Los nombres del esqueleto que el posicionamiento requiere: grupos axial y apendicular, hueso largo, regiones de la columna, articulaciones y referencias de tronco y pelvis, avisando antes de tocar."
+  },
+  "sources": [
+    {
+      "id": "openstax-ap-1-6",
+      "title": "Anatomy and Physiology 2e, section 1.6 Anatomical Terminology",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Libro abierto de OpenStax; consultado para hechos sobre términos direccionales, con redacción propia y sin reproducción de texto ni figuras."
+    },
+    {
+      "id": "openstax-ap-7-1",
+      "title": "Anatomy and Physiology 2e, section 7.1 Divisions of the Skeletal System",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-1-divisions-of-the-skeletal-system",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Libro abierto de OpenStax; consultado para hechos sobre el esqueleto axial y apendicular, sus funciones y conteos óseos, con redacción propia y sin reproducción de texto ni figuras."
+    },
+    {
+      "id": "openstax-ap-7-3",
+      "title": "Anatomy and Physiology 2e, section 7.3 The Vertebral Column",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Libro abierto de OpenStax; consultado para hechos sobre regiones de la columna, número de vértebras y curvaturas, con redacción propia y sin reproducción de texto ni figuras."
+    },
+    {
+      "id": "openstax-ap-7-4",
+      "title": "Anatomy and Physiology 2e, section 7.4 The Thoracic Cage",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Libro abierto de OpenStax; consultado para hechos sobre esternón, escotadura yugular y apófisis xifoides, con redacción propia y sin reproducción de texto ni figuras."
+    },
+    {
+      "id": "openstax-ap-6-2",
+      "title": "Anatomy and Physiology 2e, section 6.2 Bone Classification",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-2-bone-classification",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Libro abierto de OpenStax; consultado para hechos sobre la clasificación de los huesos por su forma, con redacción propia y sin reproducción de texto ni figuras."
+    },
+    {
+      "id": "openstax-ap-6-3",
+      "title": "Anatomy and Physiology 2e, section 6.3 Bone Structure",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Libro abierto de OpenStax; consultado para hechos sobre las partes del hueso largo, con redacción propia y sin reproducción de texto ni figuras."
+    },
+    {
+      "id": "openstax-ap-8-3",
+      "title": "Anatomy and Physiology 2e, section 8.3 The Pelvic Girdle and Pelvis",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-3-the-pelvic-girdle-and-pelvis",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Libro abierto de OpenStax; consultado para hechos sobre el hueso coxal, la cresta ilíaca, la espina ilíaca anterosuperior y la sínfisis púbica, con redacción propia y sin reproducción de texto ni figuras."
+    },
+    {
+      "id": "openstax-ap-8-4",
+      "title": "Anatomy and Physiology 2e, section 8.4 Bones of the Lower Limb",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Libro abierto de OpenStax; consultado para hechos sobre el trocánter mayor del fémur, con redacción propia y sin reproducción de texto ni figuras."
+    },
+    {
+      "id": "openstax-ap-9-1",
+      "title": "Anatomy and Physiology 2e, section 9.1 Classification of Joints",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-1-classification-of-joints",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Libro abierto de OpenStax; consultado para hechos sobre los tipos de articulaciones, con redacción propia y sin reproducción de texto ni figuras."
+    },
+    {
+      "id": "openstax-ap-9-4",
+      "title": "Anatomy and Physiology 2e, section 9.4 Synovial Joints",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Libro abierto de OpenStax; consultado para hechos sobre las partes de la articulación sinovial, con redacción propia y sin reproducción de texto ni figuras."
+    },
+    {
+      "id": "openstax-ap-9-5",
+      "title": "Anatomy and Physiology 2e, section 9.5 Types of Body Movements",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-5-types-of-body-movements",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Libro abierto de OpenStax; consultado para hechos sobre flexión, extensión, abducción, aducción y rotación, con redacción propia y sin reproducción de texto ni figuras."
+    },
+    {
+      "id": "wikipedia-costal-margin",
+      "title": "Costal margin",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Costal_margin",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página abierta (CC BY-SA); consultada solo para la definición de borde costal, sin reproducción de texto. Hecho anatómico, no regla de seguridad."
+    },
+    {
+      "id": "intechopen-shakwane-2024",
+      "title": "Safeguarding Professional Intimate Care and Touch in Nursing Education: Humanistic Care in a Technological Era",
+      "publisher": "IntechOpen (Shakwane, 2024)",
+      "url": "https://www.intechopen.com/chapters/1173549",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Capítulo de acceso abierto (CC BY 3.0); consultado para el principio de explicar y pedir permiso antes de tocar y para el cuidado en áreas sensibles, con redacción propia."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m18-01",
+      "code": "M18.01",
+      "title": "Esqueleto axial y apendicular",
+      "objective": "Hoy aprenderás a clasificar los huesos en esqueleto axial y apendicular y a indicar qué hace cada grupo.",
+      "competency": "Clasificar huesos en el esqueleto axial y el apendicular y relacionar cada grupo con su función.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Laboratorio didáctico",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Caio trajo un esqueleto modelo. Sé muchos nombres de huesos, pero no sé cómo organizarlos todos."
+          },
+          {
+            "speaker": "caio",
+            "text": "Hoy el esqueleto viene en dos cajas, y cada hueso encaja en una de ellas."
+          },
+          {
+            "speaker": "pixel",
+            "text": "¿Qué criterio decide a qué caja pertenece cada hueso? Descubrámoslo juntos."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Eje y miembros",
+        "body": "El esqueleto tiene dos divisiones. El esqueleto axial forma el eje corporal: cráneo, columna vertebral (con sacro y cóccix) y caja torácica (costillas y esternón). Protege encéfalo, médula espinal, corazón y pulmones. El esqueleto apendicular reúne los huesos de los miembros y las cinturas que los unen al eje. En la figura, el eje aparece en tonos azules, y los miembros con sus cinturas, en ámbar.",
+        "keyPoints": [
+          "Axial: cráneo, columna vertebral y caja torácica.",
+          "Apendicular: miembros y cinturas.",
+          "El sacro forma parte de la columna, así que pertenece al eje."
+        ],
+        "visual": "esqueleto-axial-apendicular"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recuerda la M02. ¿Qué término describe lo que está más cerca de la línea media del cuerpo?",
+          "options": [
+            {
+              "label": "Lateral",
+              "correct": false,
+              "feedback": "Lateral es lo contrario: más alejado de la línea media, hacia el costado del cuerpo."
+            },
+            {
+              "label": "Medial",
+              "correct": true,
+              "feedback": "Medial indica mayor cercanía a la línea media del cuerpo, y lateral, mayor cercanía al costado."
+            },
+            {
+              "label": "Distal",
+              "correct": false,
+              "feedback": "Distal se refiere a la distancia al tronco en un miembro, no a la distancia respecto de la línea media."
+            },
+            {
+              "label": "Posterior",
+              "correct": false,
+              "feedback": "Posterior se refiere a la parte trasera del cuerpo, no a la cercanía con la línea media."
+            }
+          ],
+          "help": "Piensa en el par de términos que opone el centro del cuerpo a su costado.",
+          "sourceIds": [
+            "openstax-ap-1-6"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Clasifica cada hueso en la división del esqueleto a la que pertenece.",
+          "categories": [
+            "Esqueleto axial",
+            "Esqueleto apendicular"
+          ],
+          "items": [
+            {
+              "label": "Cráneo",
+              "category": "Esqueleto axial"
+            },
+            {
+              "label": "Escápula",
+              "category": "Esqueleto apendicular"
+            },
+            {
+              "label": "Esternón",
+              "category": "Esqueleto axial"
+            },
+            {
+              "label": "Fémur",
+              "category": "Esqueleto apendicular"
+            },
+            {
+              "label": "Sacro",
+              "category": "Esqueleto axial"
+            },
+            {
+              "label": "Húmero",
+              "category": "Esqueleto apendicular"
+            }
+          ],
+          "feedbackCorrect": "Exacto: cráneo, esternón y sacro forman el eje del cuerpo; escápula, húmero y fémur pertenecen a los miembros y las cinturas.",
+          "feedbackIncorrect": "Pregúntate sobre cada hueso: ¿forma el eje (cráneo, columna, caja torácica) o pertenece a un miembro o cintura?",
+          "help": "Fíjate dónde se ubica cada hueso: ¿en el eje del cuerpo o en un miembro?",
+          "sourceIds": [
+            "openstax-ap-7-1"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "Toca el hueso que une el miembro inferior al esqueleto axial en el lado izquierdo del paciente.",
+          "diagramId": "esqueleto-axial-apendicular",
+          "regions": [
+            {
+              "label": "Cráneo",
+              "x": 0.424,
+              "y": 0.046,
+              "width": 0.083,
+              "height": 0.122,
+              "alvo": "Crânio"
+            },
+            {
+              "label": "Caja torácica",
+              "x": 0.393,
+              "y": 0.285,
+              "width": 0.147,
+              "height": 0.145,
+              "alvo": "Caixa torácica"
+            },
+            {
+              "label": "Hueso coxal",
+              "x": 0.5,
+              "y": 0.52,
+              "width": 0.08,
+              "height": 0.1,
+              "correct": true,
+              "alvo": "Osso do quadril esquerdo"
+            },
+            {
+              "label": "Fémur izquierdo",
+              "x": 0.48,
+              "y": 0.74,
+              "width": 0.08,
+              "height": 0.12,
+              "alvo": "Fêmur esquerdo"
+            }
+          ],
+          "feedbackCorrect": "Sí: el hueso coxal forma parte de la cintura pélvica y une el miembro inferior al esqueleto axial.",
+          "feedbackIncorrect": "Esa región pertenece al eje del cuerpo o al miembro mismo, no a lo que los une. Busca el hueso entre la columna y el muslo, al lado izquierdo del paciente.",
+          "help": "Piensa en el hueso que se sitúa entre la columna vertebral y el fémur.",
+          "sourceIds": [
+            "openstax-ap-7-1",
+            "openstax-ap-8-3"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Evalúa cada afirmación sobre las dos divisiones del esqueleto.",
+          "statements": [
+            {
+              "text": "La escápula y la clavícula unen el miembro superior al esqueleto axial.",
+              "correct": true,
+              "feedback": "Verdadero: forman la cintura escapular, que conecta el miembro superior con el eje del cuerpo."
+            },
+            {
+              "text": "Las costillas pertenecen al esqueleto apendicular porque salen de la columna.",
+              "correct": false,
+              "feedback": "Falso: las costillas y el esternón forman la caja torácica, que pertenece al esqueleto axial."
+            },
+            {
+              "text": "El esqueleto axial protege encéfalo, médula espinal, corazón y pulmones.",
+              "correct": true,
+              "feedback": "Verdadero: el cráneo, la columna y la caja torácica envuelven y protegen esos órganos."
+            },
+            {
+              "text": "El cráneo pertenece al esqueleto apendicular porque está en lo alto del cuerpo.",
+              "correct": false,
+              "feedback": "Falso: el cráneo forma parte del eje. La división apendicular agrupa los miembros y las cinturas."
+            }
+          ],
+          "feedbackCorrect": "Separaste lo que une los miembros de lo que forma el eje y confirmaste qué protege el eje.",
+          "feedbackIncorrect": "Relee el concepto: el eje es cráneo, columna y caja torácica; los miembros y las cinturas forman la otra división.",
+          "help": "En cada afirmación, pregúntate si se refiere al eje o a los miembros.",
+          "sourceIds": [
+            "openstax-ap-7-1"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "En la mesa de trabajo, Caio muestra una imagen simulada donde aparecen solo la escápula, la clavícula y el húmero de un modelo. Duda pregunta a qué división del esqueleto pertenece ese conjunto.",
+          "prompt": "¿Qué le respondes a Duda?",
+          "options": [
+            {
+              "label": "Al esqueleto apendicular: son la cintura escapular y el brazo.",
+              "correct": true,
+              "feedback": "La cintura escapular y el hueso del brazo conectan y forman el miembro superior: esqueleto apendicular."
+            },
+            {
+              "label": "Al esqueleto axial, porque la escápula queda justo al lado de la columna.",
+              "correct": false,
+              "feedback": "Estar cerca de la columna no basta: la escápula forma parte de una cintura que une el miembro al eje."
+            },
+            {
+              "label": "Mitad en cada grupo: la clavícula es axial y el resto, apendicular.",
+              "correct": false,
+              "feedback": "La clavícula también pertenece a la cintura escapular. Ninguno de estos tres huesos forma cráneo, columna ni caja torácica."
+            },
+            {
+              "label": "Al esqueleto axial, porque los tres huesos se ubican cerca del tronco.",
+              "correct": false,
+              "feedback": "Estar cerca del tronco no define el grupo: el eje comprende cráneo, columna vertebral y caja torácica."
+            }
+          ],
+          "help": "Pregúntate si alguno de estos huesos forma el cráneo, la columna o la caja torácica.",
+          "sourceIds": [
+            "openstax-ap-7-1"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Separas el esqueleto en dos divisiones",
+        "body": "Ahora puedes indicar si un hueso pertenece al esqueleto axial o al apendicular y relacionar cada grupo con su función: el eje protege órganos vitales, y las cinturas unen los miembros al eje.",
+        "line": {
+          "speaker": "lia",
+          "text": "En la próxima lección, miraremos por dentro de un hueso largo."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Se aparta una vértebra lumbar de un modelo didáctico para estudiarla. ¿A qué división del esqueleto pertenece?",
+          "options": [
+            {
+              "label": "Apendicular, porque la zona lumbar soporta peso.",
+              "correct": false,
+              "feedback": "Soportar peso no define la división: toda la columna vertebral pertenece al eje."
+            },
+            {
+              "label": "Apendicular, porque está cerca del hueso coxal.",
+              "correct": false,
+              "feedback": "Estar cerca de la pelvis no cambia el grupo: la vértebra pertenece a la columna y al eje."
+            },
+            {
+              "label": "Axial, como parte de la columna vertebral.",
+              "correct": true,
+              "feedback": "Una vértebra forma parte de la columna vertebral, y la columna integra el esqueleto axial."
+            },
+            {
+              "label": "Mitad en cada uno, con cuerpo axial y apófisis aparte.",
+              "correct": false,
+              "feedback": "Una vértebra no se divide entre ambos grupos: el hueso completo pertenece a la columna."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-7-1"
+          ]
+        },
+        {
+          "prompt": "¿Qué par de huesos pertenece al esqueleto apendicular?",
+          "options": [
+            {
+              "label": "Húmero y hueso coxal.",
+              "correct": true,
+              "feedback": "El húmero es hueso de un miembro y el hueso coxal pertenece a la cintura pélvica: ambos son apendiculares."
+            },
+            {
+              "label": "Esternón y costillas.",
+              "correct": false,
+              "feedback": "El esternón y las costillas forman la caja torácica, que pertenece al esqueleto axial."
+            },
+            {
+              "label": "Cráneo y sacro.",
+              "correct": false,
+              "feedback": "El cráneo y el sacro forman parte del eje: el sacro pertenece a la columna vertebral."
+            },
+            {
+              "label": "Columna lumbar y esternón.",
+              "correct": false,
+              "feedback": "Ambos se encuentran en el eje del cuerpo, no en los miembros ni en las cinturas."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-7-1",
+            "openstax-ap-8-3"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: el cráneo, la columna y la caja torácica forman el esqueleto...",
+          "item": {
+            "prompt": "¿Qué división del esqueleto forman el cráneo, la columna y la caja torácica?",
+            "options": [
+              {
+                "label": "La división apendicular, de los miembros.",
+                "correct": false,
+                "feedback": "La división apendicular agrupa miembros y cinturas, no cráneo, columna ni caja torácica."
+              },
+              {
+                "label": "La división axial, el eje del cuerpo.",
+                "correct": true,
+                "feedback": "Esas tres estructuras forman el eje central del cuerpo."
+              },
+              {
+                "label": "Las cinturas, que unen los miembros.",
+                "correct": false,
+                "feedback": "Las cinturas pertenecen al esqueleto apendicular y se conectan al eje sin formarlo."
+              },
+              {
+                "label": "Un grupo aparte, sin nombre definido.",
+                "correct": false,
+                "feedback": "El esqueleto se divide en dos grupos con nombre, y este es el esqueleto axial."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-7-1"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Una imagen simulada muestra solo el fémur y la tibia de un modelo. ¿A qué división pertenecen?",
+            "options": [
+              {
+                "label": "Axial, porque sostienen el peso del cuerpo.",
+                "correct": false,
+                "feedback": "Sostener el peso no define la división: axial significa cráneo, columna y caja torácica."
+              },
+              {
+                "label": "Axial, porque se ubican cerca de la columna.",
+                "correct": false,
+                "feedback": "El fémur y la tibia están lejos de la columna y pertenecen al miembro inferior."
+              },
+              {
+                "label": "Apendicular, como huesos de miembro.",
+                "correct": true,
+                "feedback": "El fémur y la tibia son huesos del miembro inferior, por lo que pertenecen al esqueleto apendicular."
+              },
+              {
+                "label": "Mitad en cada división, según el hueso.",
+                "correct": false,
+                "feedback": "Ambos son huesos de miembro, y todo hueso de miembro pertenece al esqueleto apendicular."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-7-1"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m18-02",
+      "code": "M18.02",
+      "title": "Tipos de hueso y el hueso largo",
+      "objective": "Hoy aprenderás a clasificar los huesos por su forma y a nombrar las partes de un hueso largo.",
+      "competency": "Clasificar los huesos por su forma y nombrar las partes de un hueso largo.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Laboratorio didáctico",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "Traje este fémur modelo para que todos puedan ver sus partes."
+          },
+          {
+            "speaker": "duda",
+            "text": "Yo creía que los huesos eran macizos e iguales por todas partes. Este tiene extremos anchos y un tubo en el centro."
+          },
+          {
+            "speaker": "pixel",
+            "text": "¿Qué nombre le darías a cada tramo? Vamos a organizarlos."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Forma por fuera, partes por dentro",
+        "body": "Los huesos se clasifican por su forma. Los huesos largos son más largos que anchos, como fémur, húmero y falanges: decide la forma, no el tamaño. Los huesos cortos parecen cubos, como los de la muñeca. Los huesos planos son delgados, como costillas, esternón y escápula. Los irregulares, como las vértebras, no encajan en otro grupo. En un hueso largo, la diáfisis es el tubo central con la cavidad medular. Las epífisis son los extremos anchos de hueso esponjoso cubiertos por cartílago articular. En niños, la placa de crecimiento es cartílago entre epífisis y diáfisis; en adultos, pasa a hueso y deja la línea epifisaria.",
+        "keyPoints": [
+          "Largo, corto, plano, irregular: la forma decide.",
+          "La diáfisis es el tubo central; la epífisis, cada extremo ancho.",
+          "El cartílago articular recubre las epífisis en las articulaciones."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recuerda la lección anterior. ¿A qué división del esqueleto pertenece el fémur?",
+          "options": [
+            {
+              "label": "Axial, porque sostiene el peso del cuerpo.",
+              "correct": false,
+              "feedback": "Sostener peso no define el grupo: el esqueleto axial comprende cráneo, columna y caja torácica."
+            },
+            {
+              "label": "Axial, porque forma parte de la pelvis.",
+              "correct": false,
+              "feedback": "La pelvis está formada por los huesos coxales, mientras que el fémur es hueso del miembro inferior."
+            },
+            {
+              "label": "A ninguna, porque los huesos largos son su propia división.",
+              "correct": false,
+              "feedback": "La forma ósea y la división del esqueleto son criterios distintos: el fémur es largo y apendicular."
+            },
+            {
+              "label": "Apendicular, porque es un hueso de miembro.",
+              "correct": true,
+              "feedback": "El fémur es un hueso del miembro inferior, y los huesos de los miembros pertenecen al esqueleto apendicular."
+            }
+          ],
+          "help": "Recuerda dónde empieza cada división: el eje del cuerpo o los miembros.",
+          "sourceIds": [
+            "openstax-ap-7-1"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Clasifica cada hueso según su forma.",
+          "categories": [
+            "Hueso largo",
+            "Hueso plano",
+            "Hueso irregular"
+          ],
+          "items": [
+            {
+              "label": "Húmero",
+              "category": "Hueso largo"
+            },
+            {
+              "label": "Esternón",
+              "category": "Hueso plano"
+            },
+            {
+              "label": "Vértebra",
+              "category": "Hueso irregular"
+            },
+            {
+              "label": "Hueso del dedo",
+              "category": "Hueso largo"
+            },
+            {
+              "label": "Escápula",
+              "category": "Hueso plano"
+            }
+          ],
+          "feedbackCorrect": "Muy bien: el húmero y el hueso del dedo son largos; el esternón y la escápula, planos; la vértebra, irregular.",
+          "feedbackIncorrect": "Compara las formas: más largo que ancho es largo, delgado y ancho es plano, y lo que no encaja en esos grupos es irregular.",
+          "help": "Deja de lado el tamaño y fíjate solo en la forma de cada hueso.",
+          "sourceIds": [
+            "openstax-ap-6-2"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Etiqueta tres partes del hueso largo tocando una ficha y luego su punto. La figura muestra un fémur entero acostado, con la cabeza que encaja en la cadera a la izquierda.",
+          "diagramId": "osso-longo",
+          "points": [
+            {
+              "label": "Epífisis proximal",
+              "alvo": "Epífise proximal",
+              "x": 0.23,
+              "y": 0.41,
+              "where": "a la izquierda, zona trocantérea antes del cuerpo"
+            },
+            {
+              "label": "Diáfisis",
+              "alvo": "Diáfise",
+              "x": 0.5,
+              "y": 0.48,
+              "where": "en el centro, el cuerpo largo y estrecho del hueso"
+            },
+            {
+              "label": "Epífisis distal",
+              "alvo": "Epífise distal",
+              "x": 0.85,
+              "y": 0.61,
+              "where": "a la derecha, extremo ancho antes de la capa cian"
+            }
+          ],
+          "distractors": [
+            "Ligamento"
+          ],
+          "feedbackCorrect": "Exacto: cada etiqueta está sobre la parte correcta del hueso largo.",
+          "feedbackIncorrect": "Al menos una etiqueta no corresponde: la diáfisis es el tubo central y las epífisis son los extremos anchos, siendo la proximal la más cercana a la cadera y al tronco.",
+          "help": "Empieza por los extremos anchos y avanza hacia el cuerpo central entre ambos.",
+          "sourceIds": [
+            "openstax-ap-6-3"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada parte del hueso largo con su descripción.",
+          "pairs": [
+            {
+              "left": "Diáfisis",
+              "right": "Tubo central del hueso largo"
+            },
+            {
+              "left": "Epífisis",
+              "right": "Extremo ancho formado por hueso esponjoso"
+            },
+            {
+              "left": "Cartílago articular",
+              "right": "Capa que recubre la epífisis en una articulación"
+            },
+            {
+              "left": "Cavidad medular",
+              "right": "Espacio hueco dentro de la diáfisis"
+            }
+          ],
+          "feedbackCorrect": "Sí: el tubo central aloja la cavidad en su interior, y los extremos anchos llevan cartílago donde forman una articulación.",
+          "feedbackIncorrect": "Relee el concepto: la diáfisis es el tubo que aloja la cavidad; la epífisis es cada extremo ancho cubierto por cartílago articular.",
+          "help": "Separa lo que se ubica en el centro del hueso de lo que está en los extremos.",
+          "sourceIds": [
+            "openstax-ap-6-3"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multi-select",
+          "role": "transfer",
+          "prompt": "Selecciona todos los huesos que la regla de la forma clasifica como huesos largos.",
+          "options": [
+            {
+              "label": "Hueso de la muñeca, con forma de cubo",
+              "correct": false,
+              "feedback": "Un hueso de la muñeca es un hueso corto, con forma de cubo y no más largo que ancho."
+            },
+            {
+              "label": "Falange, un hueso del dedo",
+              "correct": true,
+              "feedback": "Una falange es más larga que ancha, así que es un hueso largo aunque sea pequeña."
+            },
+            {
+              "label": "Costilla, delgada y curva",
+              "correct": false,
+              "feedback": "Una costilla es delgada y curva, por lo que es un hueso plano y no largo."
+            },
+            {
+              "label": "Radio, en el antebrazo",
+              "correct": true,
+              "feedback": "El radio es largo y estrecho, lo que lo convierte en un hueso largo."
+            },
+            {
+              "label": "Vértebra, de forma compleja",
+              "correct": false,
+              "feedback": "Una vértebra tiene una forma compleja, por lo que es un hueso irregular."
+            },
+            {
+              "label": "Tibia, en la pierna",
+              "correct": true,
+              "feedback": "La tibia es larga y estrecha, lo que la clasifica como hueso largo."
+            }
+          ],
+          "feedbackCorrect": "Seleccionaste los huesos alargados y dejaste fuera los cúbicos, delgados e irregulares.",
+          "feedbackIncorrect": "Relee el concepto: un hueso largo es más largo que ancho, incluso cuando es pequeño como el de un dedo.",
+          "help": "Observa la forma del hueso, no su tamaño.",
+          "sourceIds": [
+            "openstax-ap-6-2"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Nombras las partes de un hueso largo",
+        "body": "Ahora puedes clasificar un hueso según su forma, señalar la diáfisis y las epífisis de un hueso largo, y reconocer la cavidad medular, el cartílago articular y la placa de crecimiento.",
+        "line": {
+          "speaker": "lia",
+          "text": "A continuación, veamos un conjunto de huesos con una forma muy distinta: la columna vertebral."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Una costilla es delgada y curva. ¿A qué grupo de forma pertenece?",
+          "options": [
+            {
+              "label": "Huesos largos, porque tiene longitud.",
+              "correct": false,
+              "feedback": "Un hueso largo es tubular y alargado, mientras que la costilla es delgada y curva."
+            },
+            {
+              "label": "Huesos planos, delgados y a menudo curvos.",
+              "correct": true,
+              "feedback": "La costilla es delgada y curva, así que encaja en el grupo de los huesos planos."
+            },
+            {
+              "label": "Huesos cortos, con forma de cubo.",
+              "correct": false,
+              "feedback": "La costilla no tiene largo, ancho y grosor parecidos como un cubo."
+            },
+            {
+              "label": "Huesos irregulares, de forma compleja.",
+              "correct": false,
+              "feedback": "Irregular es para huesos que no encajan en otro grupo, y las costillas encajan en planos."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-6-2"
+          ]
+        },
+        {
+          "prompt": "En un hueso largo en crecimiento, ¿qué estructura es la banda de cartílago entre la epífisis y la diáfisis?",
+          "options": [
+            {
+              "label": "El cartílago articular.",
+              "correct": false,
+              "feedback": "El cartílago articular recubre el extremo de la epífisis en la articulación, no entre epífisis y diáfisis."
+            },
+            {
+              "label": "La cavidad medular.",
+              "correct": false,
+              "feedback": "La cavidad medular es el espacio hueco dentro de la diáfisis, no una banda de cartílago."
+            },
+            {
+              "label": "La propia diáfisis.",
+              "correct": false,
+              "feedback": "La diáfisis es el tubo central del hueso, no la banda de cartílago entre regiones."
+            },
+            {
+              "label": "La placa de crecimiento.",
+              "correct": true,
+              "feedback": "En los niños, esta banda de cartílago se encuentra entre la epífisis y la diáfisis."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-6-3"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: la diáfisis es el ... central y las epífisis son los ... anchos.",
+          "item": {
+            "prompt": "¿Qué parte del hueso largo es el tubo central que aloja la cavidad medular?",
+            "options": [
+              {
+                "label": "La diáfisis.",
+                "correct": true,
+                "feedback": "La diáfisis es el tubo central y aloja la cavidad medular."
+              },
+              {
+                "label": "La epífisis.",
+                "correct": false,
+                "feedback": "La epífisis es el extremo ancho de hueso esponjoso, no el tubo central."
+              },
+              {
+                "label": "El cartílago articular.",
+                "correct": false,
+                "feedback": "El cartílago articular es la capa que recubre la epífisis, no el tubo."
+              },
+              {
+                "label": "La placa de crecimiento.",
+                "correct": false,
+                "feedback": "La placa de crecimiento es una banda de cartílago entre la epífisis y la diáfisis."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-6-3"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Un hueso pequeño con forma de cubo ayuda a formar la muñeca. ¿A qué grupo de forma pertenece?",
+            "options": [
+              {
+                "label": "Huesos largos.",
+                "correct": false,
+                "feedback": "Un hueso largo es más largo que ancho, mientras que el de la muñeca tiene forma de cubo."
+              },
+              {
+                "label": "Huesos planos.",
+                "correct": false,
+                "feedback": "Un hueso plano es delgado, mientras que el de la muñeca tiene grosor y longitud similares."
+              },
+              {
+                "label": "Huesos cortos.",
+                "correct": true,
+                "feedback": "Los huesos con forma de cubo son huesos cortos, como los de la muñeca."
+              },
+              {
+                "label": "Huesos irregulares.",
+                "correct": false,
+                "feedback": "Los huesos irregulares no encajan en otro grupo, mientras que los cúbicos pertenecen a los cortos."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-6-2"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m18-03",
+      "code": "M18.03",
+      "title": "La columna por regiones",
+      "objective": "Hoy aprenderás a nombrar las regiones de la columna, la cantidad de vértebras en cada una y el sentido de sus curvaturas.",
+      "competency": "Nombrar las regiones de la columna vertebral, el número de vértebras de cada una y el sentido de sus curvaturas.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de estudio",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "En una radiografía modelo, la columna parece una pila recta de bloques iguales."
+          },
+          {
+            "speaker": "lia",
+            "text": "Vista de lado, esa pila forma curvaturas, y cada región tiene su propia forma."
+          },
+          {
+            "speaker": "pixel",
+            "text": "¿Cuántas regiones podrías nombrar de memoria?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Cuatro curvaturas, cinco regiones",
+        "body": "La columna tiene siete vértebras cervicales, doce torácicas y cinco lumbares, más el sacro y el cóccix fusionados. Vista de lado, forma cuatro curvaturas. Las concavidades cervical y lumbar miran hacia atrás; las torácica y sacrococcígea miran hacia adelante. Estas dos últimas existen ya en el feto. La curvatura cervical aparece al sostener la cabeza, y la lumbar, al ponerse de pie. En la figura, el frente del cuerpo mira hacia la izquierda.",
+        "keyPoints": [
+          "Cervical 7, torácica 12, lumbar 5.",
+          "Cervical y lumbar: concavidad hacia atrás.",
+          "Torácica y sacrococcígea: concavidad hacia adelante."
+        ],
+        "visual": "coluna-regioes"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recuerda la lección anterior. ¿A qué grupo de forma pertenece una vértebra?",
+          "options": [
+            {
+              "label": "Irregular, de forma compleja.",
+              "correct": true,
+              "feedback": "La vértebra tiene una forma compleja y no encaja en ningún otro grupo: es irregular."
+            },
+            {
+              "label": "Largo, porque es alto y estrecho.",
+              "correct": false,
+              "feedback": "La vértebra no es más larga que ancha como el fémur o el húmero."
+            },
+            {
+              "label": "Plano, porque es delgado y curvo.",
+              "correct": false,
+              "feedback": "Los huesos planos son delgados como el esternón y la escápula, y la vértebra tiene forma compleja."
+            },
+            {
+              "label": "Corto, porque parece un cubo.",
+              "correct": false,
+              "feedback": "Los huesos cortos tienen forma de cubo como los de la muñeca, y las vértebras no tienen esa forma."
+            }
+          ],
+          "help": "Recuerda dónde se clasifican los huesos que no encajan en los demás grupos.",
+          "sourceIds": [
+            "openstax-ap-6-2"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Etiqueta cuatro partes de la columna tocando una ficha y luego su punto. La figura muestra una vista lateral de la columna con el frente del cuerpo hacia la izquierda.",
+          "diagramId": "coluna-regioes",
+          "points": [
+            {
+              "label": "Región cervical",
+              "x": 0.576,
+              "y": 0.135,
+              "where": "arriba, el tramo más corto y delgado",
+              "alvo": "Região cervical"
+            },
+            {
+              "label": "Región torácica",
+              "x": 0.612,
+              "y": 0.41,
+              "where": "el tramo largo central que se arquea hacia atrás",
+              "alvo": "Região torácica"
+            },
+            {
+              "label": "Región lumbar",
+              "x": 0.576,
+              "y": 0.665,
+              "where": "bloques grandes arqueados hacia adelante abajo",
+              "alvo": "Região lombar"
+            },
+            {
+              "label": "Sacro y cóccix",
+              "x": 0.598,
+              "y": 0.875,
+              "where": "en la base, el bloque único en forma de cuña",
+              "alvo": "Sacro e cóccix"
+            }
+          ],
+          "feedbackCorrect": "Exacto: cada región ocupa el tramo correcto, desde lo alto de la columna hasta su base.",
+          "feedbackIncorrect": "Al menos una etiqueta está fuera de lugar: sigue la columna de arriba hacia abajo en el orden de las regiones.",
+          "help": "Empieza por el tramo más alto y ve descendiendo.",
+          "sourceIds": [
+            "openstax-ap-7-3"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "cloze",
+          "role": "practice",
+          "prompt": "Completa la frase sobre el sentido de las curvaturas usando el banco de palabras.",
+          "text": "La concavidad de las curvaturas cervical y lumbar mira hacia {{1}}; la torácica mira hacia {{2}}.",
+          "answers": [
+            "atrás",
+            "adelante"
+          ],
+          "distractors": [
+            "la derecha",
+            "la izquierda",
+            "arriba"
+          ],
+          "feedbackCorrect": "Sí: las concavidades cervical y lumbar miran hacia atrás, y la torácica mira hacia adelante.",
+          "feedbackIncorrect": "Revisa el concepto: cervical y lumbar miran hacia atrás; torácica y sacrococcígea, hacia adelante. De lado solo existen adelante y atrás.",
+          "help": "Vista de lado, solo hay dos sentidos posibles: hacia adelante o hacia atrás.",
+          "sourceIds": [
+            "openstax-ap-7-3"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Clasifica cada curvatura según el momento en que aparece.",
+          "categories": [
+            "Presente en el feto",
+            "Se desarrolla tras nacer"
+          ],
+          "items": [
+            {
+              "label": "Curvatura torácica",
+              "category": "Presente en el feto"
+            },
+            {
+              "label": "Curvatura cervical",
+              "category": "Se desarrolla tras nacer"
+            },
+            {
+              "label": "Curvatura sacrococcígea",
+              "category": "Presente en el feto"
+            },
+            {
+              "label": "Curvatura lumbar",
+              "category": "Se desarrolla tras nacer"
+            }
+          ],
+          "feedbackCorrect": "Muy bien: las curvaturas torácica y sacrococcígea existen en el feto; la cervical y la lumbar aparecen al sostener la cabeza y al ponerse de pie.",
+          "feedbackIncorrect": "Recuerda: las dos curvaturas con concavidad hacia adelante existen en el feto, y las otras dos se desarrollan al sostener la cabeza y al ponerse de pie.",
+          "help": "Piensa en lo que aprende a hacer el bebé: sostener la cabeza y ponerse de pie.",
+          "sourceIds": [
+            "openstax-ap-7-3"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "En la mesa de trabajo, Lia te pide contar las vértebras ubicadas por encima del sacro. ¿Cuántas son?",
+          "options": [
+            {
+              "label": "22",
+              "correct": false,
+              "feedback": "Faltan dos vértebras en la cuenta: suma siete cervicales, doce torácicas y cinco lumbares."
+            },
+            {
+              "label": "29",
+              "correct": false,
+              "feedback": "Ese total incluye las cinco vértebras fusionadas del sacro, que están debajo de la región lumbar."
+            },
+            {
+              "label": "24",
+              "correct": true,
+              "feedback": "Siete cervicales, doce torácicas y cinco lumbares suman 24 vértebras por encima del sacro."
+            },
+            {
+              "label": "33",
+              "correct": false,
+              "feedback": "Ese total incluye las vértebras del sacro y del cóccix, situadas por debajo de la región lumbar."
+            }
+          ],
+          "help": "Suma únicamente las tres regiones que están por encima del sacro.",
+          "sourceIds": [
+            "openstax-ap-7-1",
+            "openstax-ap-7-3"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Lees la columna por regiones",
+        "body": "Ahora puedes nombrar las regiones de la columna vertebral, indicar cuántas vértebras hay por encima del sacro y señalar hacia dónde mira la concavidad de cada curvatura en vista lateral.",
+        "line": {
+          "speaker": "lia",
+          "text": "En la próxima lección, veremos dónde se unen los huesos."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Un niño empieza a ponerse de pie y a caminar. ¿Qué curvatura de la columna se desarrolla como resultado?",
+          "options": [
+            {
+              "label": "La curvatura lumbar.",
+              "correct": true,
+              "feedback": "La curvatura lumbar se desarrolla cuando el niño se pone de pie y empieza a caminar."
+            },
+            {
+              "label": "La curvatura torácica.",
+              "correct": false,
+              "feedback": "La curvatura torácica ya está presente en el feto y no aparece al ponerse de pie."
+            },
+            {
+              "label": "La curvatura sacrococcígea.",
+              "correct": false,
+              "feedback": "La curvatura sacrococcígea también está presente en el feto, mucho antes de ponerse de pie."
+            },
+            {
+              "label": "La curvatura cervical.",
+              "correct": false,
+              "feedback": "La curvatura cervical se desarrolla antes, cuando el bebé empieza a sostener la cabeza."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-7-3"
+          ]
+        },
+        {
+          "prompt": "Vista de lado con el frente del cuerpo hacia la izquierda, ¿qué curvatura tiene su concavidad hacia adelante?",
+          "options": [
+            {
+              "label": "La curvatura cervical.",
+              "correct": false,
+              "feedback": "La concavidad de la curvatura cervical mira hacia atrás."
+            },
+            {
+              "label": "La curvatura lumbar.",
+              "correct": false,
+              "feedback": "La concavidad de la curvatura lumbar mira hacia atrás."
+            },
+            {
+              "label": "La curvatura torácica.",
+              "correct": true,
+              "feedback": "La concavidad de la curvatura torácica mira hacia adelante."
+            },
+            {
+              "label": "Ninguna, porque la columna es recta.",
+              "correct": false,
+              "feedback": "Vista de lado, la columna presenta cuatro curvaturas alternadas."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-7-3"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: en la curvatura lumbar, la concavidad mira hacia...",
+          "item": {
+            "prompt": "¿Hacia dónde mira la concavidad de la curvatura lumbar?",
+            "options": [
+              {
+                "label": "Hacia adelante, como la torácica.",
+                "correct": false,
+                "feedback": "La concavidad hacia adelante corresponde a las curvaturas torácica y sacrococcígea, no a la lumbar."
+              },
+              {
+                "label": "Hacia el lado derecho del paciente.",
+                "correct": false,
+                "feedback": "Vista de lado, la columna se curva hacia adelante o hacia atrás, no hacia la derecha."
+              },
+              {
+                "label": "Hacia el lado izquierdo del paciente.",
+                "correct": false,
+                "feedback": "Las curvas hacia la izquierda no forman parte de las cuatro curvaturas normales vistas de lado."
+              },
+              {
+                "label": "Hacia atrás.",
+                "correct": true,
+                "feedback": "En la región lumbar, igual que en la cervical, la concavidad mira hacia atrás."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-7-3"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Un bebé empieza a sostener la cabeza. ¿Qué curvatura de la columna comienza a formarse?",
+            "options": [
+              {
+                "label": "La curvatura lumbar.",
+                "correct": false,
+                "feedback": "La curvatura lumbar aparece más tarde, cuando el niño se pone de pie."
+              },
+              {
+                "label": "La curvatura cervical.",
+                "correct": true,
+                "feedback": "La curvatura cervical se desarrolla cuando el bebé empieza a sostener la cabeza."
+              },
+              {
+                "label": "La curvatura torácica.",
+                "correct": false,
+                "feedback": "La curvatura torácica ya existe desde la etapa fetal."
+              },
+              {
+                "label": "La curvatura sacrococcígea.",
+                "correct": false,
+                "feedback": "La curvatura sacrococcígea también existe desde la etapa fetal."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-7-3"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m18-04",
+      "code": "M18.04",
+      "title": "Articulaciones y movimientos",
+      "objective": "Hoy aprenderás a distinguir los tipos de articulación y a nombrar los principales movimientos corporales.",
+      "competency": "Distinguir articulaciones fibrosas, cartilaginosas y sinoviales, nombrar partes de la sinovial y reconocer flexión, extensión, abducción, aducción y rotación.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Laboratorio didáctico",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "Saqué un cráneo y una cadera modelo. Uno casi no se mueve y el otro gira en todas direcciones."
+          },
+          {
+            "speaker": "duda",
+            "text": "Ambos tienen articulaciones, pero parecen de mundos distintos."
+          },
+          {
+            "speaker": "pixel",
+            "text": "¿Qué tiene un tipo de articulación que le falta al otro? Echemos un vistazo."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Dónde se unen los huesos",
+        "body": "En una articulación fibrosa, tejido fibroso une los huesos, como en las suturas craneales. En una cartilaginosa, el cartílago los une, como en la sínfisis púbica y los discos intervertebrales. En una sinovial, como hombro y codo, el movimiento es libre: una cápsula rodea una cavidad con líquido, la membrana sinovial recubre la cápsula y produce el líquido, y el cartílago cubre los extremos óseos. Los ligamentos unen hueso con hueso; los tendones, músculo con hueso. La flexión disminuye el ángulo y la extensión lo aumenta. La abducción aleja de la línea media; la aducción acerca. La rotación gira sobre un eje.",
+        "keyPoints": [
+          "Fibrosas y cartilaginosas se mueven poco o nada; las sinoviales se mueven libremente.",
+          "Ligamentos unen hueso con hueso; tendones unen músculo con hueso.",
+          "Flexión y extensión cambian el ángulo; abducción y aducción, la distancia a la línea media."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recuerda la lección anterior. ¿Qué tienen de distinto las vértebras del sacro y del cóccix?",
+          "options": [
+            {
+              "label": "Tienen el doble de vértebras que la columna lumbar.",
+              "correct": false,
+              "feedback": "El sacro tiene cinco vértebras fusionadas, la misma cantidad que la región lumbar."
+            },
+            {
+              "label": "Permanecen separadas, sin fusión entre ellas.",
+              "correct": false,
+              "feedback": "En el sacro y el cóccix las vértebras se fusionan y forman bloques únicos."
+            },
+            {
+              "label": "Están fusionadas formando bloques únicos.",
+              "correct": true,
+              "feedback": "Cinco vértebras se fusionan en el sacro, y las del cóccix también se fusionan en un solo bloque."
+            },
+            {
+              "label": "Pertenecen al esqueleto apendicular en su lugar.",
+              "correct": false,
+              "feedback": "El sacro y el cóccix pertenecen a la columna vertebral, que forma parte del esqueleto axial."
+            }
+          ],
+          "help": "Recuerda la forma del sacro y del cóccix en el diagrama de la columna.",
+          "sourceIds": [
+            "openstax-ap-7-3"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Etiqueta tres partes de la articulación sinovial tocando una ficha y luego su punto. La figura muestra la articulación en corte.",
+          "diagramId": "articulacao-sinovial",
+          "points": [
+            {
+              "label": "Hueso",
+              "x": 0.46,
+              "y": 0.16,
+              "where": "arriba, el bloque claro y poroso que se ensancha",
+              "alvo": "Osso"
+            },
+            {
+              "label": "Cápsula articular",
+              "x": 0.205,
+              "y": 0.52,
+              "where": "a la izquierda, la banda azul que rodea el espacio",
+              "alvo": "Cápsula articular"
+            },
+            {
+              "label": "Cavidad articular",
+              "x": 0.37,
+              "y": 0.535,
+              "where": "el espacio turquesa entre los extremos redondeados",
+              "alvo": "Cavidade articular"
+            }
+          ],
+          "distractors": [
+            "Tendón"
+          ],
+          "feedbackCorrect": "Exacto: cada etiqueta está sobre la parte correcta de la articulación sinovial.",
+          "feedbackIncorrect": "Al menos una etiqueta está desplazada: la cápsula rodea el espacio por fuera y la cavidad queda entre los extremos óseos.",
+          "help": "Empieza por el bloque superior y baja hacia los extremos redondeados.",
+          "sourceIds": [
+            "openstax-ap-9-4"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Clasifica cada articulación según el tipo al que pertenece.",
+          "categories": [
+            "Fibrosa",
+            "Cartilaginosa",
+            "Sinovial"
+          ],
+          "items": [
+            {
+              "label": "Suturas del cráneo",
+              "category": "Fibrosa"
+            },
+            {
+              "label": "Hombro",
+              "category": "Sinovial"
+            },
+            {
+              "label": "Sínfisis púbica",
+              "category": "Cartilaginosa"
+            },
+            {
+              "label": "Codo",
+              "category": "Sinovial"
+            },
+            {
+              "label": "Disco intervertebral",
+              "category": "Cartilaginosa"
+            }
+          ],
+          "feedbackCorrect": "Sí: el cráneo tiene articulaciones fibrosas; la sínfisis púbica y los discos son cartilaginosas; el hombro y el codo son sinoviales.",
+          "feedbackIncorrect": "Pregúntate qué une los huesos: tejido fibroso, cartílago o una cavidad con líquido que permite movimiento libre.",
+          "help": "Fíjate en qué mantiene unidos los huesos en cada articulación.",
+          "sourceIds": [
+            "openstax-ap-9-1"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada movimiento con lo que hace.",
+          "pairs": [
+            {
+              "left": "Flexión",
+              "right": "Disminuye el ángulo entre los huesos"
+            },
+            {
+              "left": "Extensión",
+              "right": "Aumenta el ángulo entre los huesos"
+            },
+            {
+              "left": "Abducción",
+              "right": "Aleja un miembro de la línea media"
+            },
+            {
+              "left": "Aducción",
+              "right": "Acerca un miembro a la línea media"
+            }
+          ],
+          "feedbackCorrect": "Sí: flexión y extensión cambian el ángulo, mientras que abducción y aducción cambian la distancia respecto de la línea media.",
+          "feedbackIncorrect": "Separa los pares: flexión y extensión cambian el ángulo; abducción y aducción cambian la distancia a la línea media.",
+          "help": "Dos movimientos cambian el ángulo y los otros dos cambian la distancia a la línea media.",
+          "sourceIds": [
+            "openstax-ap-9-5"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "blitz",
+          "role": "transfer",
+          "prompt": "Responde verdadero o falso a cada afirmación sobre articulaciones y movimientos.",
+          "statements": [
+            {
+              "text": "Levantar el brazo hacia el costado, alejándolo del cuerpo, es abducción.",
+              "correct": true,
+              "feedback": "La abducción aleja un miembro de la línea media, como al elevar el brazo hacia un costado."
+            },
+            {
+              "text": "Doblar la rodilla reduciendo el ángulo entre muslo y pierna es extensión.",
+              "correct": false,
+              "feedback": "Doblar disminuye el ángulo, lo cual es flexión; la extensión endereza y aumenta el ángulo."
+            },
+            {
+              "text": "Una sutura craneal se mueve libremente en toda dirección, igual que el hombro.",
+              "correct": false,
+              "feedback": "Las suturas craneales son fibrosas y casi no se mueven; el movimiento libre es propio de las sinoviales."
+            },
+            {
+              "text": "Girar la cabeza de un lado a otro es un movimiento de rotación.",
+              "correct": true,
+              "feedback": "La rotación hace girar una parte sobre su propio eje, como girar la cabeza de un lado a otro."
+            },
+            {
+              "text": "Bajar el brazo de vuelta hacia el costado del cuerpo es aducción.",
+              "correct": true,
+              "feedback": "La aducción acerca un miembro a la línea media, como al bajar el brazo hacia el costado."
+            },
+            {
+              "text": "El cartílago articular cubre los extremos óseos dentro de la cápsula.",
+              "correct": true,
+              "feedback": "Dentro de la cápsula, el cartílago recubre los extremos óseos y hace suave el movimiento."
+            },
+            {
+              "text": "Un tendón une un hueso con otro hueso y limita el movimiento excesivo.",
+              "correct": false,
+              "feedback": "Un ligamento une hueso con hueso; un tendón une músculo con hueso."
+            }
+          ],
+          "feedbackCorrect": "Separaste los movimientos y tipos de articulación al ritmo de la ronda.",
+          "feedbackIncorrect": "Revisa cada afirmación: encontrarás su explicación en el comentario correspondiente.",
+          "help": "Lee cada afirmación con atención antes de responder.",
+          "sourceIds": [
+            "openstax-ap-9-1",
+            "openstax-ap-9-4",
+            "openstax-ap-9-5"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Distingues articulaciones y movimientos",
+        "body": "Ahora puedes indicar si una articulación es fibrosa, cartilaginosa o sinovial, nombrar las partes de una articulación sinovial y usar flexión, extensión, abducción, aducción y rotación para describir movimientos.",
+        "line": {
+          "speaker": "caio",
+          "text": "Con estos nombres claros, ya estamos listos para buscar referencias en el cuerpo."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Qué estructura une un hueso con otro y limita el movimiento excesivo de la articulación?",
+          "options": [
+            {
+              "label": "El tendón.",
+              "correct": false,
+              "feedback": "Un tendón une músculo con hueso, no un hueso con otro."
+            },
+            {
+              "label": "El cartílago articular.",
+              "correct": false,
+              "feedback": "El cartílago recubre los extremos óseos y reduce la fricción, pero no une los huesos entre sí."
+            },
+            {
+              "label": "El líquido sinovial.",
+              "correct": false,
+              "feedback": "El líquido sinovial lubrica la articulación y no une los huesos."
+            },
+            {
+              "label": "El ligamento.",
+              "correct": true,
+              "feedback": "Un ligamento une hueso con hueso y limita el movimiento excesivo."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-9-4"
+          ]
+        },
+        {
+          "prompt": "¿Qué estructura de la articulación sinovial reviste la cápsula por dentro y produce el líquido lubricante?",
+          "options": [
+            {
+              "label": "El cartílago articular.",
+              "correct": false,
+              "feedback": "El cartílago recubre los extremos óseos; no reviste la cápsula ni produce líquido."
+            },
+            {
+              "label": "La membrana sinovial.",
+              "correct": true,
+              "feedback": "La membrana sinovial reviste la cápsula por dentro y produce el líquido sinovial."
+            },
+            {
+              "label": "El ligamento.",
+              "correct": false,
+              "feedback": "Un ligamento conecta huesos y no produce líquido."
+            },
+            {
+              "label": "El tendón.",
+              "correct": false,
+              "feedback": "Un tendón conecta músculo con hueso y no reviste la cápsula."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-9-4"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: un tendón une ... con hueso, y un ligamento une hueso con ...",
+          "item": {
+            "prompt": "¿Qué estructuras une un tendón?",
+            "options": [
+              {
+                "label": "Músculo con hueso.",
+                "correct": true,
+                "feedback": "Un tendón une el músculo al hueso."
+              },
+              {
+                "label": "Hueso con hueso.",
+                "correct": false,
+                "feedback": "Un ligamento es lo que une un hueso con otro."
+              },
+              {
+                "label": "Cartílago con cartílago.",
+                "correct": false,
+                "feedback": "Un tendón no une cartílagos: une el músculo al hueso."
+              },
+              {
+                "label": "Hueso con piel.",
+                "correct": false,
+                "feedback": "Un tendón no se une a la piel: conecta músculo con hueso."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-9-4"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Enderezar una rodilla doblada aumenta el ángulo entre el muslo y la pierna. ¿Qué movimiento es?",
+            "options": [
+              {
+                "label": "Flexión.",
+                "correct": false,
+                "feedback": "La flexión dobla la articulación y disminuye el ángulo."
+              },
+              {
+                "label": "Abducción.",
+                "correct": false,
+                "feedback": "La abducción aleja un miembro de la línea media y no cambia el ángulo de la rodilla."
+              },
+              {
+                "label": "Extensión.",
+                "correct": true,
+                "feedback": "La extensión endereza la articulación y aumenta el ángulo."
+              },
+              {
+                "label": "Aducción.",
+                "correct": false,
+                "feedback": "La aducción acerca un miembro a la línea media y no endereza la rodilla."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-9-5"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m18-05",
+      "code": "M18.05",
+      "title": "Referencias de superficie",
+      "objective": "Hoy aprenderás a nombrar y localizar las referencias anatómicas de superficie del tronco y la pelvis.",
+      "competency": "Nombrar y localizar las referencias anatómicas de superficie del tronco y la pelvis en una figura frontal.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Laboratorio didáctico",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "En esta figura solo veo los huesos del tronco y la pelvis, sin ninguna etiqueta."
+          },
+          {
+            "speaker": "caio",
+            "text": "Una referencia anatómica de superficie es un relieve óseo que puedes palpar bajo la piel y usar como guía."
+          },
+          {
+            "speaker": "pixel",
+            "text": "¿Cuáles de estas referencias ya podrías señalar? Vamos a comprobarlo."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Relieves que se localizan bajo la piel",
+        "body": "Una referencia anatómica de superficie es un relieve óseo localizado a través de la piel. En el tronco: escotadura yugular en el borde superior del esternón, apófisis xifoides en su punta inferior y borde costal en el límite inferior del tórax. En la pelvis: cresta ilíaca en el borde superior del hueso coxal, espina ilíaca anterosuperior en su punta anterior, sínfisis púbica donde se unen ambos pubis y trocánter mayor del fémur en el lateral del muslo.",
+        "keyPoints": [
+          "Referencia de superficie: relieve óseo usado como guía.",
+          "Cresta, espina y trocánter existen a ambos lados del cuerpo.",
+          "Avisa y pide permiso antes de tocar."
+        ],
+        "visual": "marcos-de-superficie"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recuerda la lección anterior. ¿De qué tipo es una articulación de movimiento libre con cavidad con líquido y cápsula?",
+          "options": [
+            {
+              "label": "Fibrosa.",
+              "correct": false,
+              "feedback": "Las articulaciones fibrosas unen los huesos con tejido fibroso y casi no se mueven, como las suturas craneales."
+            },
+            {
+              "label": "Sinovial.",
+              "correct": true,
+              "feedback": "Una articulación sinovial tiene cavidad con líquido y cápsula, y permite movimiento libre."
+            },
+            {
+              "label": "Cartilaginosa.",
+              "correct": false,
+              "feedback": "Las articulaciones cartilaginosas unen huesos con cartílago y se mueven poco, como la sínfisis púbica."
+            },
+            {
+              "label": "Ninguna: las articulaciones no tienen cavidad con líquido.",
+              "correct": false,
+              "feedback": "La cavidad con líquido sí existe, y es precisamente el rasgo que define a la articulación sinovial."
+            }
+          ],
+          "help": "Piensa en el tipo de articulación donde un líquido lubrica los extremos óseos.",
+          "sourceIds": [
+            "openstax-ap-9-1",
+            "openstax-ap-9-4"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Etiqueta cinco referencias de superficie tocando una ficha y luego su punto. La figura muestra al paciente de frente.",
+          "diagramId": "marcos-de-superficie",
+          "points": [
+            {
+              "label": "Escotadura yugular",
+              "x": 0.5,
+              "y": 0.13,
+              "where": "arriba, la depresión en la base del cuello",
+              "alvo": "Incisura jugular"
+            },
+            {
+              "label": "Apófisis xifoides",
+              "x": 0.5,
+              "y": 0.358,
+              "where": "en el centro del pecho, punta inferior del esternón",
+              "alvo": "Processo xifoide"
+            },
+            {
+              "label": "Cresta ilíaca",
+              "x": 0.615,
+              "y": 0.645,
+              "where": "lado izquierdo del paciente, borde curvo en la cintura",
+              "alvo": "Crista ilíaca"
+            },
+            {
+              "label": "Sínfisis púbica",
+              "x": 0.502,
+              "y": 0.875,
+              "where": "abajo en el centro, donde se unen los dos coxales",
+              "alvo": "Sínfise púbica"
+            },
+            {
+              "label": "Trocánter mayor",
+              "x": 0.667,
+              "y": 0.875,
+              "where": "lado izquierdo del paciente, relieve lateral del muslo",
+              "alvo": "Trocânter maior"
+            }
+          ],
+          "feedbackCorrect": "Exacto: cada referencia está sobre el relieve óseo correcto, desde el cuello hasta el muslo.",
+          "feedbackIncorrect": "Al menos una referencia quedó en el lugar equivocado: recuerda que la cresta y el trocánter se muestran aquí de un solo lado.",
+          "help": "Empieza arriba, en la base del cuello, y desciende por el cuerpo.",
+          "sourceIds": [
+            "openstax-ap-7-4",
+            "openstax-ap-8-3",
+            "openstax-ap-8-4"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "Toca la referencia que forma el límite inferior del tórax, por encima del abdomen, en el lado derecho del paciente.",
+          "diagramId": "marcos-de-superficie",
+          "regions": [
+            {
+              "label": "Escotadura yugular",
+              "x": 0.46,
+              "y": 0.08,
+              "width": 0.08,
+              "height": 0.12,
+              "alvo": "Incisura jugular"
+            },
+            {
+              "label": "Borde costal inferior",
+              "x": 0.34,
+              "y": 0.4,
+              "width": 0.135,
+              "height": 0.17,
+              "correct": true,
+              "alvo": "Margem costal inferior"
+            },
+            {
+              "label": "Cresta ilíaca",
+              "x": 0.575,
+              "y": 0.585,
+              "width": 0.08,
+              "height": 0.12,
+              "alvo": "Crista ilíaca"
+            },
+            {
+              "label": "Sínfisis púbica",
+              "x": 0.462,
+              "y": 0.815,
+              "width": 0.08,
+              "height": 0.12,
+              "alvo": "Sínfise púbica"
+            },
+            {
+              "label": "Trocánter mayor",
+              "x": 0.627,
+              "y": 0.815,
+              "width": 0.08,
+              "height": 0.12,
+              "alvo": "Trocânter maior"
+            }
+          ],
+          "feedbackCorrect": "Sí: el borde costal inferior es el límite inferior del tórax, justo por encima del abdomen.",
+          "feedbackIncorrect": "Esa referencia no es el borde inferior del tórax. Sube desde la pelvis hasta donde terminan las costillas, en el lado derecho del paciente.",
+          "help": "Sube desde la pelvis hasta llegar al borde inferior de la caja torácica.",
+          "sourceIds": [
+            "wikipedia-costal-margin"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada referencia con el lugar donde se ubica.",
+          "pairs": [
+            {
+              "left": "Escotadura yugular",
+              "right": "Parte superior del esternón, en la base del cuello"
+            },
+            {
+              "left": "Sínfisis púbica",
+              "right": "Unión de los pubis de ambos huesos coxales"
+            },
+            {
+              "left": "Trocánter mayor",
+              "right": "Prominencia del fémur en el costado del muslo"
+            },
+            {
+              "left": "Espina ilíaca anterosuperior",
+              "right": "Punta anterior de la cresta ilíaca"
+            }
+          ],
+          "feedbackCorrect": "Sí: cada referencia quedó asociada al hueso y la ubicación que le corresponden.",
+          "feedbackIncorrect": "Relee el concepto: piensa a qué hueso pertenece cada relieve y en qué parte del cuerpo se encuentra.",
+          "help": "Piensa en el hueso al que pertenece cada relieve óseo.",
+          "sourceIds": [
+            "openstax-ap-7-4",
+            "openstax-ap-8-3",
+            "openstax-ap-8-4"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "ordering",
+          "role": "transfer",
+          "prompt": "Con el paciente de pie frente a ti, ordena estas referencias de la más alta a la más baja.",
+          "items": [
+            "Escotadura yugular",
+            "Apófisis xifoides",
+            "Cresta ilíaca",
+            "Sínfisis púbica"
+          ],
+          "feedbackCorrect": "Sí: primero va el esternón, de la escotadura a la xifoides; en la pelvis, la cresta es el borde superior y la sínfisis queda abajo.",
+          "feedbackIncorrect": "Baja del cuello a la pelvis: la escotadura está arriba del esternón, la xifoides en su punta inferior, y la cresta queda por encima de la sínfisis.",
+          "help": "Desciende por el cuerpo desde el cuello hasta la pelvis.",
+          "sourceIds": [
+            "openstax-ap-7-4",
+            "openstax-ap-8-3"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Nombras las referencias de tronco y pelvis",
+        "body": "Ahora puedes nombrar y localizar en una figura frontal la escotadura yugular, la apófisis xifoides, el borde costal, la cresta ilíaca, la sínfisis púbica y el trocánter mayor, y vincular la espina ilíaca anterosuperior con la punta anterior de la cresta.",
+        "line": {
+          "speaker": "lia",
+          "text": "En la próxima lección, usarás dos referencias para delimitar toda una región."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿A qué hueso pertenece la espina ilíaca anterosuperior?",
+          "options": [
+            {
+              "label": "Al fémur, en el muslo.",
+              "correct": false,
+              "feedback": "El fémur es hueso del miembro inferior, y su relieve lateral en el muslo es el trocánter mayor."
+            },
+            {
+              "label": "Al esternón, en el pecho.",
+              "correct": false,
+              "feedback": "El esternón está en el pecho, y su referencia superior es la escotadura yugular."
+            },
+            {
+              "label": "Al hueso coxal.",
+              "correct": true,
+              "feedback": "Esa espina es la punta anterior de la cresta ilíaca, el borde superior del hueso coxal."
+            },
+            {
+              "label": "Al sacro, en la columna.",
+              "correct": false,
+              "feedback": "El sacro forma parte de la columna, mientras que la espina ilíaca pertenece al hueso coxal."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-8-3"
+          ]
+        },
+        {
+          "prompt": "¿En la parte superior de qué hueso se encuentra la escotadura yugular?",
+          "options": [
+            {
+              "label": "Del esternón.",
+              "correct": true,
+              "feedback": "La escotadura yugular es la depresión en la parte superior del esternón, en la base del cuello."
+            },
+            {
+              "label": "Del fémur.",
+              "correct": false,
+              "feedback": "El fémur es el hueso del muslo, muy lejos de la base del cuello."
+            },
+            {
+              "label": "De la escápula.",
+              "correct": false,
+              "feedback": "La escápula se ubica en la espalda y no forma la depresión en la base del cuello."
+            },
+            {
+              "label": "Del hueso coxal.",
+              "correct": false,
+              "feedback": "El hueso coxal se ubica en la pelvis, lejos de la base del cuello."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-7-4"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: la escotadura yugular está en la base del cuello, arriba del...",
+          "item": {
+            "prompt": "¿Qué referencia es la depresión en la base del cuello, arriba del esternón?",
+            "options": [
+              {
+                "label": "La apófisis xifoides.",
+                "correct": false,
+                "feedback": "La apófisis xifoides es la punta inferior del esternón."
+              },
+              {
+                "label": "La sínfisis púbica.",
+                "correct": false,
+                "feedback": "La sínfisis púbica se ubica en la pelvis, donde se unen los dos pubis."
+              },
+              {
+                "label": "El trocánter mayor.",
+                "correct": false,
+                "feedback": "El trocánter mayor es una prominencia del fémur en el lateral del muslo."
+              },
+              {
+                "label": "La escotadura yugular.",
+                "correct": true,
+                "feedback": "La escotadura yugular es la depresión en el borde superior del esternón."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-7-4"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En un modelo de pelvis, Duda señala la punta anterior redondeada de la cresta ilíaca. ¿Qué referencia es?",
+            "options": [
+              {
+                "label": "El trocánter mayor del fémur.",
+                "correct": false,
+                "feedback": "El trocánter mayor está en el costado del muslo sobre el fémur, no en la cresta ilíaca."
+              },
+              {
+                "label": "La espina ilíaca anterosuperior.",
+                "correct": true,
+                "feedback": "La espina ilíaca anterosuperior es la punta anterior de la cresta ilíaca."
+              },
+              {
+                "label": "La sínfisis púbica en la pelvis.",
+                "correct": false,
+                "feedback": "La sínfisis púbica está más abajo, donde se unen los dos pubis."
+              },
+              {
+                "label": "La apófisis xifoides del esternón.",
+                "correct": false,
+                "feedback": "La apófisis xifoides es la punta inferior del esternón, en el tórax."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-8-3"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m18-06",
+      "code": "M18.06",
+      "title": "De la referencia a la región",
+      "objective": "Hoy aprenderás a usar referencias para localizar una región del tronco o la pelvis, avisando antes de tocar al paciente.",
+      "competency": "Usar referencias de superficie para delimitar regiones del tronco y la pelvis, avisando al paciente y pidiendo permiso antes de tocar.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de práctica",
+        "lines": [
+          {
+            "speaker": "lia",
+            "text": "Hoy la Sra. Marta será nuestra paciente simulada. Tu tarea es localizar la región del esternón y la del hueso coxal."
+          },
+          {
+            "speaker": "duda",
+            "text": "Yo empezaría por la cadera: solo pongo la mano y busco la cresta."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Además de conocer la referencia, ¿qué más forma parte de esta tarea?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "De la referencia a la región",
+        "body": "Dos referencias delimitan una región. El esternón va desde la escotadura yugular, arriba, hasta la apófisis xifoides, abajo. El hueso coxal tiene la cresta ilíaca a la altura de la cintura como borde superior y se une al del lado opuesto en la sínfisis púbica. Antes de tocar para localizar una referencia, avisa al paciente, explica el motivo y pide permiso; toca solo si acepta. En áreas sensibles, descubre solo lo necesario y respeta sus preferencias. Si se niega, no insistas: llama a tu supervisión.",
+        "keyPoints": [
+          "Dos referencias delimitan una región.",
+          "Avisa, explica y pide permiso antes de tocar.",
+          "Sin permiso, no toques: llama a tu supervisión."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recuerda la lección anterior. ¿Qué referencia se encuentra en la punta inferior del esternón?",
+          "options": [
+            {
+              "label": "La escotadura yugular.",
+              "correct": false,
+              "feedback": "La escotadura yugular se ubica en la parte superior del esternón, en la base del cuello."
+            },
+            {
+              "label": "La sínfisis púbica.",
+              "correct": false,
+              "feedback": "La sínfisis púbica se ubica en la pelvis, donde se unen los dos pubis."
+            },
+            {
+              "label": "El trocánter mayor.",
+              "correct": false,
+              "feedback": "El trocánter mayor es una prominencia del fémur en el costado del muslo."
+            },
+            {
+              "label": "La apófisis xifoides.",
+              "correct": true,
+              "feedback": "La apófisis xifoides es la punta inferior del esternón."
+            }
+          ],
+          "help": "Piensa en la referencia opuesta a la que está en la base del cuello.",
+          "sourceIds": [
+            "openstax-ap-7-4"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "Toca las dos referencias que delimitan el esternón, en su extremo superior y en su extremo inferior.",
+          "diagramId": "marcos-de-superficie",
+          "regions": [
+            {
+              "label": "Escotadura yugular",
+              "x": 0.46,
+              "y": 0.08,
+              "width": 0.08,
+              "height": 0.12,
+              "correct": true,
+              "alvo": "Incisura jugular"
+            },
+            {
+              "label": "Apófisis xifoides",
+              "x": 0.46,
+              "y": 0.298,
+              "width": 0.08,
+              "height": 0.12,
+              "correct": true,
+              "alvo": "Processo xifoide"
+            },
+            {
+              "label": "Cresta ilíaca",
+              "x": 0.575,
+              "y": 0.585,
+              "width": 0.08,
+              "height": 0.12,
+              "alvo": "Crista ilíaca"
+            },
+            {
+              "label": "Sínfisis púbica",
+              "x": 0.462,
+              "y": 0.815,
+              "width": 0.08,
+              "height": 0.12,
+              "alvo": "Sínfise púbica"
+            },
+            {
+              "label": "Trocánter mayor",
+              "x": 0.627,
+              "y": 0.815,
+              "width": 0.08,
+              "height": 0.12,
+              "alvo": "Trocânter maior"
+            }
+          ],
+          "feedbackCorrect": "Sí: el esternón se extiende desde la escotadura yugular, arriba, hasta la apófisis xifoides, abajo.",
+          "feedbackIncorrect": "Esas referencias no delimitan el esternón: busca su borde superior en la base del cuello y su punta inferior en el mismo hueso.",
+          "help": "El esternón es el hueso plano en el centro del pecho: ¿dónde empieza y dónde termina?",
+          "sourceIds": [
+            "openstax-ap-7-4"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "conversation",
+          "role": "practice",
+          "speaker": "paciente",
+          "name": "Sra. Marta",
+          "prompt": "La Sra. Marta, paciente simulada, está nerviosa antes de que localices su cresta ilíaca. Conduce la conversación.",
+          "turns": [
+            {
+              "line": "¿Va a tocarme? Me gustaría saber qué va a hacer primero.",
+              "options": [
+                {
+                  "label": "Es rápido y no duele, casi ni lo notará. Solo relájese mientras presiono aquí.",
+                  "correct": false,
+                  "reply": "Está bien, pero sigo sin saber qué busca. Me siento un poco perdida."
+                },
+                {
+                  "label": "Debo ubicar el borde superior de su hueso coxal. ¿Puedo tocarle la cintura?",
+                  "correct": true,
+                  "reply": "Ah, un hueso de la cintura que se palpa bajo la piel. Así tiene sentido."
+                },
+                {
+                  "label": "Es el procedimiento habitual aquí, así que empiezo y le explico sobre la marcha.",
+                  "correct": false,
+                  "reply": "¿Explicar sobre la marcha? No sé. Preferiría saberlo antes de empezar."
+                }
+              ]
+            },
+            {
+              "line": "Adelante. Solo que me da pudor alrededor de la pelvis, es una zona delicada.",
+              "options": [
+                {
+                  "label": "Gracias por decirlo. Seguirá cubierta y solo avanzaremos si está cómoda.",
+                  "correct": true,
+                  "reply": "Eso me deja mucho más tranquila. Puede seguir, solo despacio."
+                },
+                {
+                  "label": "No hace falta sentir vergüenza, es solo un hueso y ya casi termino de todos modos.",
+                  "correct": false,
+                  "reply": "Aun así me siento incómoda. Siga explicándome, le escucho."
+                },
+                {
+                  "label": "Entonces que su familiar presione ahí en mi lugar, sin preguntar nada más.",
+                  "correct": false,
+                  "reply": "¿Mi familiar? Ni siquiera sabría qué está palpando, ¿verdad?"
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "Sí: explicaste el motivo, pediste permiso y respetaste su incomodidad antes de cualquier contacto.",
+          "feedbackIncorrect": "Revisa la conversación: explicar el motivo, pedir permiso y respetar la incomodidad van antes de tocar.",
+          "help": "¿Qué necesita saber y decidir la paciente antes de ser tocada?",
+          "sourceIds": [
+            "intechopen-shakwane-2024"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "ordering",
+          "role": "safety",
+          "criticalSafety": true,
+          "prompt": "Ordena los pasos para localizar una referencia en un paciente simulado según lo enseñado en esta lección.",
+          "items": [
+            "Avisar al paciente qué harás y explicar el motivo",
+            "Pedir permiso y esperar su respuesta",
+            "Localizar la referencia solo si acepta",
+            "Llamar a la supervisión si se niega o se siente incómodo"
+          ],
+          "feedbackCorrect": "Sí: avisar, pedir permiso, localizar solo si acepta y llamar a la supervisión si se niega o se siente incómodo.",
+          "feedbackIncorrect": "Relee el concepto: avisar y pedir permiso van antes de tocar, y la supervisión interviene si el paciente se niega o se incomoda.",
+          "help": "¿Qué debe suceder antes de cualquier contacto físico?",
+          "sourceIds": [
+            "intechopen-shakwane-2024"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multi-select",
+          "role": "transfer",
+          "prompt": "El Sr. Jorge, paciente simulado, dice que prefiere que no lo toquen en la pelvis. Selecciona todas las acciones adecuadas.",
+          "options": [
+            {
+              "label": "Tocar suavemente de todos modos para terminar rápido",
+              "correct": false,
+              "feedback": "Tocar sin permiso vulnera su negativa, aunque sea de forma suave y rápida."
+            },
+            {
+              "label": "Respetar su negativa y no insistir",
+              "correct": true,
+              "feedback": "Sin el consentimiento del paciente, no se realiza ningún contacto."
+            },
+            {
+              "label": "Insistir hasta que acepte para completar la tarea",
+              "correct": false,
+              "feedback": "Insistir presiona al paciente: toda negativa debe respetarse."
+            },
+            {
+              "label": "Localizar la referencia sobre la ropa sin avisar",
+              "correct": false,
+              "feedback": "Tocar sobre la ropa sigue siendo tocar: sin aviso ni permiso, no se toca."
+            },
+            {
+              "label": "Pedir a un compañero que lo sujete mientras palpas",
+              "correct": false,
+              "feedback": "Sujetar a un paciente contra su voluntad nunca es una respuesta aceptable ante una negativa."
+            },
+            {
+              "label": "Informar a tu supervisión sobre su negativa",
+              "correct": true,
+              "feedback": "La supervisión decide cómo proceder; como estudiante no resuelves una negativa por tu cuenta."
+            }
+          ],
+          "feedbackCorrect": "Respetaste su negativa, no ejerciste presión y llevaste la situación a tu supervisión.",
+          "feedbackIncorrect": "Relee el concepto: no se toca sin permiso, y cualquier negativa se comunica a la supervisión sin insistir ni presionar.",
+          "help": "Piensa en qué protege la decisión del paciente y qué corresponde al rol de estudiante.",
+          "sourceIds": [
+            "intechopen-shakwane-2024"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Pasas de la referencia a la región",
+        "body": "Ahora puedes usar dos referencias para delimitar el esternón o el hueso coxal y recordar que, antes de cualquier contacto, siempre van el aviso, la explicación y el permiso del paciente.",
+        "line": {
+          "speaker": "lia",
+          "text": "La referencia marca el camino, pero el permiso del paciente siempre va antes que tu mano."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "La Sra. Marta pregunta por qué vas a tocarle la cintura. ¿Cuál es la mejor respuesta?",
+          "options": [
+            {
+              "label": "Decir que es rutina y empezar sin explicar más.",
+              "correct": false,
+              "feedback": "Llamarlo rutina no explica el motivo ni pide permiso."
+            },
+            {
+              "label": "Explicar que ubicaré un hueso y pedir permiso.",
+              "correct": true,
+              "feedback": "Explicar el motivo y pedir permiso respeta a la paciente antes del contacto."
+            },
+            {
+              "label": "Decir que no dolerá y pedirle que se relaje.",
+              "correct": false,
+              "feedback": "Decir que no dolerá no explica el motivo ni pide permiso."
+            },
+            {
+              "label": "Pedirle que confíe y explicarlo después.",
+              "correct": false,
+              "feedback": "La explicación va antes de tocar, no después."
+            }
+          ],
+          "sourceIds": [
+            "intechopen-shakwane-2024"
+          ]
+        },
+        {
+          "prompt": "¿Qué par de referencias señala el borde superior del hueso coxal y el punto donde se une con el opuesto?",
+          "options": [
+            {
+              "label": "Escotadura yugular y sínfisis púbica.",
+              "correct": false,
+              "feedback": "La escotadura yugular está arriba del esternón, lejos del hueso coxal."
+            },
+            {
+              "label": "Cresta ilíaca y trocánter mayor.",
+              "correct": false,
+              "feedback": "El trocánter mayor pertenece al fémur, no al hueso coxal."
+            },
+            {
+              "label": "Apófisis xifoides y cresta ilíaca.",
+              "correct": false,
+              "feedback": "La apófisis xifoides pertenece al esternón, no al hueso coxal."
+            },
+            {
+              "label": "Cresta ilíaca y sínfisis púbica.",
+              "correct": true,
+              "feedback": "La cresta ilíaca es el borde superior del hueso coxal, y la sínfisis púbica es donde se unen ambos."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-8-3"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: antes de tocar, explico el motivo y pido...",
+          "item": {
+            "prompt": "¿Cuál es el primer paso antes de tocar a un paciente para localizar una referencia?",
+            "options": [
+              {
+                "label": "Explicar qué harás y pedir permiso.",
+                "correct": true,
+                "feedback": "Explicar y pedir permiso van antes de cualquier contacto."
+              },
+              {
+                "label": "Ubicar la referencia rápido para molestar menos.",
+                "correct": false,
+                "feedback": "La rapidez nunca reemplaza avisar al paciente y pedir permiso."
+              },
+              {
+                "label": "Esperar a que el paciente pida que lo toquen.",
+                "correct": false,
+                "feedback": "El estudiante explica y pide permiso en lugar de esperar a que el paciente lo pida."
+              },
+              {
+                "label": "Tocar muy suave para que casi no lo note.",
+                "correct": false,
+                "feedback": "Tocar sin avisar falta el respeto al paciente, aunque sea suavemente."
+              }
+            ],
+            "sourceIds": [
+              "intechopen-shakwane-2024"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En la mesa, Caio señala en un modelo de pelvis el borde superior curvo de uno de los huesos coxales. ¿Qué referencia es?",
+            "options": [
+              {
+                "label": "La sínfisis púbica.",
+                "correct": false,
+                "feedback": "La sínfisis está abajo, donde se unen los dos huesos coxales, no en el borde superior."
+              },
+              {
+                "label": "El trocánter mayor.",
+                "correct": false,
+                "feedback": "El trocánter mayor pertenece al fémur, no al hueso coxal."
+              },
+              {
+                "label": "La apófisis xifoides.",
+                "correct": false,
+                "feedback": "La apófisis xifoides es la punta inferior del esternón, lejos de la pelvis."
+              },
+              {
+                "label": "La cresta ilíaca.",
+                "correct": true,
+                "feedback": "La cresta ilíaca es el borde superior curvo del hueso coxal."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-8-3"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

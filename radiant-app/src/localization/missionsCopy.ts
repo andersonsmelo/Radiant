@@ -41,3 +41,25 @@ export const missionsEnUS = {
     missionBonus: "+{xp} XP",
     missionContinue: "Continue Study Path",
 } satisfies Record<keyof typeof missionsPtBR, string>;
+
+export const missionsEs = {
+    missionOneLesson: "Completa 1 lección",
+    missionTwoLessons: "Completa 2 lecciones",
+    missionFiveInRow: "Acierta 5 seguidas",
+    missionTenCorrect: "Acierta 10 preguntas",
+    missionReview: "Haz un repaso",
+    missionDailyGoal: "Alcanza la meta diaria",
+    missionTitle: "Misiones de hoy",
+    missionAllDone: "Todas completadas",
+    missionCount: "{done} de {total} completadas",
+    missionCardLabel: "Misiones de hoy. {status}. Ver.",
+    missionBonusInfo: "Cada misión completada da {xp} XP extra, una sola vez. Mañana llegan otras tres.",
+    missionLoading: "Cargando misiones…",
+    missionUnavailable: "No se pudieron leer las misiones. Inténtalo de nuevo en unos instantes.",
+    missionDone: "Completada",
+    missionDoneBonus: "Completada, +{xp} XP",
+    missionProgress: "{progress} de {goal}",
+    missionProgressLabel: "{title}. {status}.",
+    missionBonus: "+{xp} XP",
+    missionContinue: "Continuar la ruta",
+} satisfies Record<keyof typeof missionsPtBR, string>;

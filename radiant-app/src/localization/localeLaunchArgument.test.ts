@@ -4,6 +4,7 @@ jest.mock('react-native', () => ({
 }));
 
 import { Platform, Settings } from 'react-native';
+import { AppConfig } from '../config';
 import { LOCALE_LAUNCH_ARGUMENT, readLocaleLaunchArgument } from './localeLaunchArgument';
 
 const settingsGet = Settings.get as jest.Mock;
@@ -31,6 +32,15 @@ describe('readLocaleLaunchArgument', () => {
     settingsGet.mockReturnValue('   ');
     expect(readLocaleLaunchArgument()).toBeNull();
     settingsGet.mockReturnValue('fr-FR');
+    expect(readLocaleLaunchArgument()).toBeNull();
+  });
+
+  test('returns es only while ENABLE_SPANISH is on', () => {
+    settingsGet.mockReturnValue('es');
+    expect(readLocaleLaunchArgument()).toBeNull();
+    const flag = jest.replaceProperty(AppConfig, 'ENABLE_SPANISH', true);
+    expect(readLocaleLaunchArgument()).toBe('es');
+    flag.restore();
     expect(readLocaleLaunchArgument()).toBeNull();
   });
 

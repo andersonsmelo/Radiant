@@ -26,8 +26,8 @@ function tidy(value: number): number {
 export function formatBenchValue(value: number, step: number): string {
   const places = (n: number) => (String(n).split('.')[1] ?? '').length;
   const text = String(Number(value.toFixed(Math.min(6, Math.max(places(step), places(Number(value.toFixed(6))))))));
-  // Vírgula decimal em pt-BR, ponto em en-US.
-  return getActiveLocale() === 'pt-BR' ? text.replace('.', ',') : text;
+  // Vírgula decimal em pt-BR e es, ponto em en-US.
+  return getActiveLocale() === 'en-US' ? text : text.replace('.', ',');
 }
 
 function stepOf(control: BenchControl): number {

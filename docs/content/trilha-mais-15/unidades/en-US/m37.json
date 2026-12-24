@@ -1,0 +1,2011 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m37",
+    "code": "M37",
+    "title": "A teaching copy",
+    "summary": "Inspect a simulated export before submitting it for review."
+  },
+  "sources": [
+    {
+      "id": "profile",
+      "title": "DICOM PS3.15, Annex E, Attribute Confidentiality Profiles",
+      "publisher": "DICOM",
+      "url": "https://dicom.nema.org/medical/dicom/2026c/output/chtml/part15/chapter_E.html",
+      "accessedAt": "2026-12-24",
+      "use": "factual-reference",
+      "licenseNote": "Factual reference with original examples."
+    },
+    {
+      "id": "options",
+      "title": "DICOM PS3.15 E.3, Options",
+      "publisher": "DICOM",
+      "url": "https://dicom.nema.org/medical/dicom/2026c/output/chtml/part15/sect_E.3.html",
+      "accessedAt": "2026-12-24",
+      "use": "factual-reference",
+      "licenseNote": "Factual reference with original examples."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m37-01",
+      "code": "M37.01",
+      "title": "Original and derivative",
+      "objective": "Today you will learn to choose where to apply de-identification.",
+      "competency": "Choose where to apply de-identification.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Teaching workstation",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "I opened two identical files."
+          },
+          {
+            "speaker": "lia",
+            "text": "Check the path before editing."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Original and derivative",
+        "body": "The clinical archive retains the original. Prepare an authorized teaching copy in a controlled workspace. Even after processing, keep the copy under control pending review.",
+        "keyPoints": [
+          "Editing a derivative protects the source.",
+          "The original retains data used for care."
+        ],
+        "visual": "fluxo-ris-pacs"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Find the isolated duplicate.",
+          "prompt": "In an authorized drill, which file gets the teaching edits?",
+          "options": [
+            {
+              "label": "The working copy",
+              "correct": true,
+              "feedback": "Editing a derivative protects the source."
+            },
+            {
+              "label": "The clinical original",
+              "correct": false,
+              "feedback": "The source stays available for care."
+            },
+            {
+              "label": "The restricted folder",
+              "correct": false,
+              "feedback": "Permissions control who gets in."
+            },
+            {
+              "label": "Final review",
+              "correct": false,
+              "feedback": "Review looks for remaining risks."
+            }
+          ],
+          "sourceIds": [
+            "profile",
+            "options"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "cloze",
+          "role": "practice",
+          "help": "Protect clinical history.",
+          "sourceIds": [
+            "profile",
+            "options"
+          ],
+          "prompt": "Which target belongs in the cleaning task?",
+          "feedbackCorrect": "The duplicate stays separate from the archive.",
+          "feedbackIncorrect": "Editing the source would change clinical retrieval.",
+          "text": "Cleaning will run on the {{1}}.",
+          "answers": [
+            "isolated copy"
+          ],
+          "distractors": [
+            "clinical source file",
+            "public folder"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "help": "Check origin before copying.",
+          "sourceIds": [
+            "profile",
+            "options"
+          ],
+          "prompt": "How do you prepare an authorized package from clinical storage?",
+          "feedbackCorrect": "Final inspection uses the processed version.",
+          "feedbackIncorrect": "Without a duplicate, editing threatens the original.",
+          "items": [
+            "Identify source",
+            "Create restricted copy",
+            "Process copy",
+            "Review processed output"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "conversation",
+          "role": "practice",
+          "help": "Use directory location.",
+          "sourceIds": [
+            "profile",
+            "options"
+          ],
+          "prompt": "Duda found matching filenames. How can she avoid editing the source?",
+          "feedbackCorrect": "Paths distinguish identically named files.",
+          "feedbackIncorrect": "A filename can survive copying.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "Pick by name?",
+              "options": [
+                {
+                  "label": "Pick the first entry.",
+                  "correct": false,
+                  "reply": "That's clinical."
+                },
+                {
+                  "label": "Check paths.",
+                  "correct": true,
+                  "reply": "I see two folders."
+                }
+              ]
+            },
+            {
+              "line": "Can I project now?",
+              "options": [
+                {
+                  "label": "Wait for review.",
+                  "correct": true,
+                  "reply": "I'll turn it off."
+                },
+                {
+                  "label": "Show just the first screen.",
+                  "correct": false,
+                  "reply": "There's data in a corner."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "matching",
+          "role": "transfer",
+          "help": "Separate files from storage locations.",
+          "sourceIds": [
+            "profile",
+            "options"
+          ],
+          "prompt": "What does each teaching station resource do?",
+          "feedbackCorrect": "The folder restricts material access.",
+          "feedbackIncorrect": "Review examines content even in restricted storage.",
+          "pairs": [
+            {
+              "left": "Final review",
+              "right": "evaluates the output"
+            },
+            {
+              "left": "The restricted folder",
+              "right": "limits access"
+            },
+            {
+              "left": "The clinical original",
+              "right": "preserves history"
+            },
+            {
+              "left": "The working copy",
+              "right": "undergoes processing"
+            }
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Teaching workstation",
+        "body": "Before leaving the station, check that the teaching package remains separate from the clinical source."
+      },
+      "checkpoint": [
+        {
+          "prompt": "Which version remains available for future clinical visits?",
+          "options": [
+            {
+              "label": "The restricted folder",
+              "correct": false,
+              "feedback": "Restricting folders controls access without defining clinical versions."
+            },
+            {
+              "label": "Final review",
+              "correct": false,
+              "feedback": "Review decides the fate of teaching material."
+            },
+            {
+              "label": "The working copy",
+              "correct": false,
+              "feedback": "A copy can lose fields useful for care."
+            },
+            {
+              "label": "The clinical original",
+              "correct": true,
+              "feedback": "The original retains data used for care."
+            }
+          ],
+          "sourceIds": [
+            "profile",
+            "options"
+          ]
+        },
+        {
+          "prompt": "Which detail demonstrates output folder access control?",
+          "options": [
+            {
+              "label": "Staff process an isolated duplicate.",
+              "correct": false,
+              "feedback": "The working copy undergoes processing."
+            },
+            {
+              "label": "The study stays in clinical storage.",
+              "correct": false,
+              "feedback": "The clinical original preserves history."
+            },
+            {
+              "label": "Only reviewers can open the directory.",
+              "correct": true,
+              "feedback": "The restricted folder limits access."
+            },
+            {
+              "label": "Lia inspects the finished package.",
+              "correct": false,
+              "feedback": "Final review evaluates the output."
+            }
+          ],
+          "sourceIds": [
+            "profile",
+            "options"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "The clinical archive retains the original. Prepare an authorized teaching copy in a controlled workspace.",
+          "item": {
+            "prompt": "What indicates someone checked the completed export?",
+            "options": [
+              {
+                "label": "Staff process an isolated duplicate.",
+                "correct": false,
+                "feedback": "The working copy undergoes processing."
+              },
+              {
+                "label": "The study stays in clinical storage.",
+                "correct": false,
+                "feedback": "The clinical original preserves history."
+              },
+              {
+                "label": "Only reviewers can open the directory.",
+                "correct": false,
+                "feedback": "The restricted folder limits access."
+              },
+              {
+                "label": "Lia inspects the finished package.",
+                "correct": true,
+                "feedback": "Final review evaluates the output."
+              }
+            ],
+            "sourceIds": [
+              "profile",
+              "options"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "At the teaching station, what happens to the working copy?",
+            "options": [
+              {
+                "label": "preserves history",
+                "correct": false,
+                "feedback": "The study stays in clinical storage."
+              },
+              {
+                "label": "limits access",
+                "correct": false,
+                "feedback": "Only reviewers can open the directory."
+              },
+              {
+                "label": "evaluates the output",
+                "correct": false,
+                "feedback": "Lia inspects the finished package."
+              },
+              {
+                "label": "undergoes processing",
+                "correct": true,
+                "feedback": "Staff process an isolated duplicate."
+              }
+            ],
+            "sourceIds": [
+              "profile",
+              "options"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m37-02",
+      "code": "M37.02",
+      "title": "Visible and private attributes",
+      "objective": "Today you will learn to identify fields requiring processing or review.",
+      "competency": "Identify fields requiring processing or review.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Attribute list",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "The viewer shows only a name."
+          },
+          {
+            "speaker": "lia",
+            "text": "Open the attribute list too."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Visible and private attributes",
+        "body": "A viewer shows selected fields. A private attribute may carry text even when absent from the screen. Consider retaining private data only if the option permits it and the content is known to be safe.",
+        "keyPoints": [
+          "A name exposes identity in the list.",
+          "A private field requires knowing what its creator stores there."
+        ],
+        "visual": "fluxo-ris-pacs"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Look for personal naming.",
+          "prompt": "Which field in the export tells you directly what the person is called?",
+          "options": [
+            {
+              "label": "The free comment",
+              "correct": false,
+              "feedback": "Prose allows unexpected details."
+            },
+            {
+              "label": "The name",
+              "correct": true,
+              "feedback": "A name exposes identity in the list."
+            },
+            {
+              "label": "The private field",
+              "correct": false,
+              "feedback": "Private origin cannot establish safety."
+            },
+            {
+              "label": "The record number",
+              "correct": false,
+              "feedback": "A code may help locate a person."
+            }
+          ],
+          "sourceIds": [
+            "profile",
+            "options"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "conversation",
+          "role": "practice",
+          "help": "Origin says little about value.",
+          "sourceIds": [
+            "profile",
+            "options"
+          ],
+          "prompt": "How should Duda handle an undocumented attribute?",
+          "feedbackCorrect": "Retention depends on profile and content.",
+          "feedbackIncorrect": "Unknown values preclude a safety claim.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "Does private mean safe?",
+              "options": [
+                {
+                  "label": "Inspect it.",
+                  "correct": true,
+                  "reply": "I found a sentence."
+                },
+                {
+                  "label": "Keep it unchecked.",
+                  "correct": false,
+                  "reply": "The value stayed hidden."
+                }
+              ]
+            },
+            {
+              "line": "No documentation. Keep it?",
+              "options": [
+                {
+                  "label": "Keep just in case.",
+                  "correct": false,
+                  "reply": "Text went unchecked."
+                },
+                {
+                  "label": "Hold off.",
+                  "correct": true,
+                  "reply": "I'll check the profile."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "categorize",
+          "role": "practice",
+          "help": "The code opens a chart.",
+          "sourceIds": [
+            "profile",
+            "options"
+          ],
+          "prompt": "Which fields already identify someone and which depend on the text found?",
+          "feedbackCorrect": "Name and number point to the person.",
+          "feedbackIncorrect": "A comment may include or omit personal details.",
+          "categories": [
+            "Known link",
+            "Content to investigate"
+          ],
+          "items": [
+            {
+              "label": "The name",
+              "category": "Known link"
+            },
+            {
+              "label": "The private field",
+              "category": "Content to investigate"
+            },
+            {
+              "label": "The record number",
+              "category": "Known link"
+            },
+            {
+              "label": "The free comment",
+              "category": "Content to investigate"
+            }
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "matching",
+          "role": "practice",
+          "help": "Separate names from lookup keys.",
+          "sourceIds": [
+            "profile",
+            "options"
+          ],
+          "prompt": "What stands out in each row Duda opened?",
+          "feedbackCorrect": "Each field offers a different clue.",
+          "feedbackIncorrect": "A private attribute may be absent from the viewer.",
+          "pairs": [
+            {
+              "left": "The record number",
+              "right": "links to a chart"
+            },
+            {
+              "left": "The private field",
+              "right": "requires content review"
+            },
+            {
+              "left": "The name",
+              "right": "identifies directly"
+            },
+            {
+              "left": "The free comment",
+              "right": "may contain clues"
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "blitz",
+          "role": "transfer",
+          "help": "Consider fields the viewer skips.",
+          "sourceIds": [
+            "profile",
+            "options"
+          ],
+          "prompt": "Which claims about the exported list belong in the report?",
+          "feedbackCorrect": "You checked display limitations.",
+          "feedbackIncorrect": "A display filter can hide saved values.",
+          "statements": [
+            {
+              "text": "Hiding deletes a value.",
+              "correct": false,
+              "feedback": "Files can retain hidden content."
+            },
+            {
+              "text": "Profiles guide cleaning.",
+              "correct": true,
+              "feedback": "Different fields have specific actions."
+            },
+            {
+              "text": "Private means anonymous.",
+              "correct": false,
+              "feedback": "Private fields may hold names."
+            },
+            {
+              "text": "Every code is harmless.",
+              "correct": false,
+              "feedback": "Some codes support direct lookup."
+            },
+            {
+              "text": "Viewers select fields.",
+              "correct": true,
+              "feedback": "Screens may show only part of the list."
+            },
+            {
+              "text": "Notes warrant reading.",
+              "correct": true,
+              "feedback": "Free writing can include identifiers."
+            }
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Attribute list",
+        "body": "If private field documentation is missing, raise the issue before deciding to keep the field."
+      },
+      "checkpoint": [
+        {
+          "prompt": "Which nonstandard field needs evaluation before retention?",
+          "options": [
+            {
+              "label": "The private field",
+              "correct": true,
+              "feedback": "A private field requires knowing what its creator stores there."
+            },
+            {
+              "label": "The record number",
+              "correct": false,
+              "feedback": "A record number provides a known lookup key."
+            },
+            {
+              "label": "The free comment",
+              "correct": false,
+              "feedback": "Free comments need review even in standard fields."
+            },
+            {
+              "label": "The name",
+              "correct": false,
+              "feedback": "The name directly reveals identity."
+            }
+          ],
+          "sourceIds": [
+            "profile",
+            "options"
+          ]
+        },
+        {
+          "prompt": "Which test demonstrates linkage by record number?",
+          "options": [
+            {
+              "label": "A note mentions a rare occupation.",
+              "correct": false,
+              "feedback": "The free comment may contain clues."
+            },
+            {
+              "label": "The record shows a full name.",
+              "correct": false,
+              "feedback": "The name identifies directly."
+            },
+            {
+              "label": "An unknown attribute contains text.",
+              "correct": false,
+              "feedback": "The private field requires content review."
+            },
+            {
+              "label": "Searching the code opens the chart.",
+              "correct": true,
+              "feedback": "The record number links to a chart."
+            }
+          ],
+          "sourceIds": [
+            "profile",
+            "options"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "A viewer shows selected fields. A private attribute may carry text even when absent from the screen.",
+          "item": {
+            "prompt": "Which example reveals an indirect free-text clue?",
+            "options": [
+              {
+                "label": "A note mentions a rare occupation.",
+                "correct": true,
+                "feedback": "The free comment may contain clues."
+              },
+              {
+                "label": "The record shows a full name.",
+                "correct": false,
+                "feedback": "The name identifies directly."
+              },
+              {
+                "label": "An unknown attribute contains text.",
+                "correct": false,
+                "feedback": "The private field requires content review."
+              },
+              {
+                "label": "Searching the code opens the chart.",
+                "correct": false,
+                "feedback": "The record number links to a chart."
+              }
+            ],
+            "sourceIds": [
+              "profile",
+              "options"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "On the registration card, what does displaying a full name do?",
+            "options": [
+              {
+                "label": "identifies directly",
+                "correct": true,
+                "feedback": "The record shows a full name."
+              },
+              {
+                "label": "requires content review",
+                "correct": false,
+                "feedback": "An unknown attribute contains text."
+              },
+              {
+                "label": "links to a chart",
+                "correct": false,
+                "feedback": "Searching the code opens the chart."
+              },
+              {
+                "label": "may contain clues",
+                "correct": false,
+                "feedback": "A note mentions a rare occupation."
+              }
+            ],
+            "sourceIds": [
+              "profile",
+              "options"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m37-03",
+      "code": "M37.03",
+      "title": "Text in pixels",
+      "objective": "Today you will learn to distinguish a matrix inscription from an attribute.",
+      "competency": "Distinguish a matrix inscription from an attribute.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Digital bench",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "I removed the header name."
+          },
+          {
+            "speaker": "lia",
+            "text": "I still see letters in the matrix."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Text in pixels",
+        "body": "Text can be part of the pixel values themselves. Editing attributes leaves those values intact. Inspect the decoded copy without graphics and verify the result in every affected frame.",
+        "keyPoints": [
+          "Embedded marks belong to visual data.",
+          "The name attribute sits apart from matrix values."
+        ],
+        "visual": "compressao-de-imagem"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Find cells forming strokes.",
+          "prompt": "Where should you investigate letters in decoded grid values?",
+          "options": [
+            {
+              "label": "The display mask",
+              "correct": false,
+              "feedback": "Screen covers preserve underlying values."
+            },
+            {
+              "label": "Final inspection",
+              "correct": false,
+              "feedback": "Reopening output helps detect residue."
+            },
+            {
+              "label": "The matrix",
+              "correct": true,
+              "feedback": "Embedded marks belong to visual data."
+            },
+            {
+              "label": "The header",
+              "correct": false,
+              "feedback": "Names can occupy separate fields."
+            }
+          ],
+          "sourceIds": [
+            "profile",
+            "options"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "explainer",
+          "role": "practice",
+          "help": "Watch the grid corner.",
+          "sourceIds": [
+            "profile",
+            "options"
+          ],
+          "prompt": "What stays on the board when the tag leaves?",
+          "diagramId": "marca-na-matriz",
+          "steps": [
+            {
+              "caption": "One mark occupies two places.",
+              "description": "An amber diamond appears on a blue tag and in the corner cells of a tiled board."
+            },
+            {
+              "caption": "The tag detaches.",
+              "description": "The blue piece slides away from the board carrying its diamond."
+            },
+            {
+              "caption": "The second mark remains in the grid.",
+              "description": "The board rotates face on to reveal a diamond made of amber tiles."
+            }
+          ],
+          "question": "In another multiframe file, where should you seek embedded text?",
+          "options": [
+            {
+              "label": "In the folder list",
+              "correct": false,
+              "feedback": "Directories give locations."
+            },
+            {
+              "label": "In each frame's pixels",
+              "correct": true,
+              "feedback": "Marks can vary between frames."
+            },
+            {
+              "label": "Only in the first series title",
+              "correct": false,
+              "feedback": "Titles describe whole series."
+            },
+            {
+              "label": "In the creation date",
+              "correct": false,
+              "feedback": "Dates locate files in time."
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "help": "Think what leaves with the tag.",
+          "sourceIds": [
+            "profile",
+            "options"
+          ],
+          "prompt": "How does each digital bench component work?",
+          "feedbackCorrect": "You separated storage from display.",
+          "feedbackIncorrect": "The strip sits above stored values.",
+          "pairs": [
+            {
+              "left": "The display mask",
+              "right": "covers the inscription"
+            },
+            {
+              "left": "The matrix",
+              "right": "stores pixels"
+            },
+            {
+              "left": "Final inspection",
+              "right": "checks the result"
+            },
+            {
+              "left": "The header",
+              "right": "groups attributes"
+            }
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "conversation",
+          "role": "practice",
+          "help": "Reopen without the cover.",
+          "sourceIds": [
+            "profile",
+            "options"
+          ],
+          "prompt": "Duda covered letters in the viewer. How can she test the copy?",
+          "feedbackCorrect": "Review reveals marks under the filter.",
+          "feedbackIncorrect": "A screenshot captures only the cover effect.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "Screenshot enough?",
+              "options": [
+                {
+                  "label": "Keep only the screenshot.",
+                  "correct": false,
+                  "reply": "The file stayed closed."
+                },
+                {
+                  "label": "Check pixels.",
+                  "correct": true,
+                  "reply": "Letters came back."
+                }
+              ]
+            },
+            {
+              "line": "Send the package?",
+              "options": [
+                {
+                  "label": "Hold it.",
+                  "correct": true,
+                  "reply": "I'll seek review."
+                },
+                {
+                  "label": "Send with the strip.",
+                  "correct": false,
+                  "reply": "The filter is local."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "cloze",
+          "role": "transfer",
+          "help": "Look at the diamond material.",
+          "sourceIds": [
+            "profile",
+            "options"
+          ],
+          "prompt": "What is missing in the note about the board corner?",
+          "feedbackCorrect": "The figure persists in colored cells.",
+          "feedbackIncorrect": "The blue support already left the board.",
+          "text": "The remaining mark belongs to {{1}}.",
+          "answers": [
+            "the grid"
+          ],
+          "distractors": [
+            "the detached tag",
+            "the folder name"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Digital bench",
+        "body": "Reopen the derivative and examine later frames before concluding pixel inspection."
+      },
+      "checkpoint": [
+        {
+          "prompt": "Where would you look for the name field separate from pixels?",
+          "options": [
+            {
+              "label": "The matrix",
+              "correct": false,
+              "feedback": "The grid can contain letters formed by cells."
+            },
+            {
+              "label": "The header",
+              "correct": true,
+              "feedback": "The name attribute sits apart from matrix values."
+            },
+            {
+              "label": "The display mask",
+              "correct": false,
+              "feedback": "The cover affects what appears on screen."
+            },
+            {
+              "label": "Final inspection",
+              "correct": false,
+              "feedback": "Inspection tests output and can examine several layers."
+            }
+          ],
+          "sourceIds": [
+            "profile",
+            "options"
+          ]
+        },
+        {
+          "prompt": "What shows that a strip merely hid the text?",
+          "options": [
+            {
+              "label": "Lifting the strip reveals letters again.",
+              "correct": true,
+              "feedback": "The display mask covers the inscription."
+            },
+            {
+              "label": "Lia scans the exported series.",
+              "correct": false,
+              "feedback": "Final inspection checks the result."
+            },
+            {
+              "label": "Letters occupy cells in the grid.",
+              "correct": false,
+              "feedback": "The matrix stores pixels."
+            },
+            {
+              "label": "A name appears in the attribute list.",
+              "correct": false,
+              "feedback": "The header groups attributes."
+            }
+          ],
+          "sourceIds": [
+            "profile",
+            "options"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Text can be part of the pixel values themselves. Editing attributes leaves those values intact.",
+          "item": {
+            "prompt": "What indicates a post-export review?",
+            "options": [
+              {
+                "label": "Lifting the strip reveals letters again.",
+                "correct": false,
+                "feedback": "The display mask covers the inscription."
+              },
+              {
+                "label": "Lia scans the exported series.",
+                "correct": true,
+                "feedback": "Final inspection checks the result."
+              },
+              {
+                "label": "Letters occupy cells in the grid.",
+                "correct": false,
+                "feedback": "The matrix stores pixels."
+              },
+              {
+                "label": "A name appears in the attribute list.",
+                "correct": false,
+                "feedback": "The header groups attributes."
+              }
+            ],
+            "sourceIds": [
+              "profile",
+              "options"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "In the decoded file, what does the matrix do?",
+            "options": [
+              {
+                "label": "checks the result",
+                "correct": false,
+                "feedback": "Lia scans the exported series."
+              },
+              {
+                "label": "stores pixels",
+                "correct": true,
+                "feedback": "Letters occupy cells in the grid."
+              },
+              {
+                "label": "groups attributes",
+                "correct": false,
+                "feedback": "A name appears in the attribute list."
+              },
+              {
+                "label": "covers the inscription",
+                "correct": false,
+                "feedback": "Lifting the strip reveals letters again."
+              }
+            ],
+            "sourceIds": [
+              "profile",
+              "options"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m37-04",
+      "code": "M37.04",
+      "title": "Layers and annotations",
+      "objective": "Today you will learn to locate marks after hiding a caption.",
+      "competency": "Locate marks after hiding a caption.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Review station",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "I hid the caption and an arrow stayed."
+          },
+          {
+            "speaker": "lia",
+            "text": "Let's test layers separately."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Layers and annotations",
+        "body": "An arrow may come from a separate graphic. Change one layer at a time on a test copy and observe the difference. Appearance alone cannot establish storage location or whether a mark identifies someone.",
+        "keyPoints": [
+          "An arrow may be a separate object.",
+          "The viewer builds captions from file fields."
+        ],
+        "visual": "monitor-e-padrao-de-teste"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Recall which control changed.",
+          "prompt": "An arrow disappears with graphics off. Which layer warrants review?",
+          "options": [
+            {
+              "label": "The viewer caption",
+              "correct": false,
+              "feedback": "A caption may reproduce attributes."
+            },
+            {
+              "label": "The decoded matrix",
+              "correct": false,
+              "feedback": "Cell patterns persist without graphics."
+            },
+            {
+              "label": "The presentation file",
+              "correct": false,
+              "feedback": "A linked object can restore annotations."
+            },
+            {
+              "label": "The graphics layer",
+              "correct": true,
+              "feedback": "An arrow may be a separate object."
+            }
+          ],
+          "sourceIds": [
+            "profile",
+            "options"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "comparison",
+          "role": "practice",
+          "help": "Look along the margins above the shoulders.",
+          "sourceIds": [
+            "profile",
+            "options"
+          ],
+          "prompt": "Which practice image has letters in the upper corners?",
+          "options": [
+            {
+              "label": "Frontal view",
+              "correct": true,
+              "feedback": "Margin letters merit inspection without establishing their storage layer.",
+              "imageId": "image:rtg-2026:m08:torax-pa-adulto-01"
+            },
+            {
+              "label": "Side view",
+              "correct": false,
+              "feedback": "The side contour stands out, but look for letters at the top edge.",
+              "imageId": "image:rtg-2026:m08:torax-perfil-adulto-01"
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "help": "Keep the initial view for comparison.",
+          "sourceIds": [
+            "profile",
+            "options"
+          ],
+          "prompt": "How do you test hiding just the caption on a copy?",
+          "feedbackCorrect": "Changing one control isolates its effect.",
+          "feedbackIncorrect": "Switching everything off obscures the cause.",
+          "items": [
+            "Record initial view",
+            "Hide only the caption",
+            "Compare with initial view",
+            "Log observed differences"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "conversation",
+          "role": "practice",
+          "help": "Distinguish sight from identification.",
+          "sourceIds": [
+            "profile",
+            "options"
+          ],
+          "prompt": "Duda sees a margin letter. What can she conclude?",
+          "feedbackCorrect": "The letter identifies a spot to inspect.",
+          "feedbackIncorrect": "Letter shape cannot establish origin.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "Is it a name?",
+              "options": [
+                {
+                  "label": "Unclear.",
+                  "correct": true,
+                  "reply": "I see one letter."
+                },
+                {
+                  "label": "It's a signature.",
+                  "correct": false,
+                  "reply": "There are no other letters."
+                }
+              ]
+            },
+            {
+              "line": "Is it in the pixels?",
+              "options": [
+                {
+                  "label": "Judge by appearance.",
+                  "correct": false,
+                  "reply": "It looks printed."
+                },
+                {
+                  "label": "Test the base.",
+                  "correct": true,
+                  "reply": "I'll isolate it."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "matching",
+          "role": "transfer",
+          "help": "Think what a presentation restores.",
+          "sourceIds": [
+            "profile",
+            "options"
+          ],
+          "prompt": "How do display tools match clues from the layer test?",
+          "feedbackCorrect": "Presentations can reapply annotations.",
+          "feedbackIncorrect": "A footer date might come from automatic captions.",
+          "pairs": [
+            {
+              "left": "The viewer caption",
+              "right": "displays fields on screen"
+            },
+            {
+              "left": "The presentation file",
+              "right": "stores display instructions"
+            },
+            {
+              "left": "The graphics layer",
+              "right": "may hold arrows"
+            },
+            {
+              "left": "The decoded matrix",
+              "right": "reveals embedded marks"
+            }
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Review station",
+        "body": "When a mark disappears, log which control changed and check what remains in the file."
+      },
+      "checkpoint": [
+        {
+          "prompt": "What displays a header date in the footer?",
+          "options": [
+            {
+              "label": "The presentation file",
+              "correct": false,
+              "feedback": "Loading a presentation can bring up other marks."
+            },
+            {
+              "label": "The graphics layer",
+              "correct": false,
+              "feedback": "An independent arrow can coexist with the date."
+            },
+            {
+              "label": "The viewer caption",
+              "correct": true,
+              "feedback": "The viewer builds captions from file fields."
+            },
+            {
+              "label": "The decoded matrix",
+              "correct": false,
+              "feedback": "A date read from an attribute needs no strokes in the grid."
+            }
+          ],
+          "sourceIds": [
+            "profile",
+            "options"
+          ]
+        },
+        {
+          "prompt": "Which finding places a stroke directly in the matrix?",
+          "options": [
+            {
+              "label": "A date vanishes with captions off.",
+              "correct": false,
+              "feedback": "The viewer caption displays fields on screen."
+            },
+            {
+              "label": "A stroke occupies base image pixels.",
+              "correct": true,
+              "feedback": "The decoded matrix reveals embedded marks."
+            },
+            {
+              "label": "Opening the presentation restores the arrow.",
+              "correct": false,
+              "feedback": "The presentation file stores display instructions."
+            },
+            {
+              "label": "The arrow vanishes with graphics off.",
+              "correct": false,
+              "feedback": "The graphics layer may hold arrows."
+            }
+          ],
+          "sourceIds": [
+            "profile",
+            "options"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "An arrow may come from a separate graphic. Change one layer at a time on a test copy and observe the difference.",
+          "item": {
+            "prompt": "What points to an annotation linked to a saved presentation?",
+            "options": [
+              {
+                "label": "A date vanishes with captions off.",
+                "correct": false,
+                "feedback": "The viewer caption displays fields on screen."
+              },
+              {
+                "label": "A stroke occupies base image pixels.",
+                "correct": false,
+                "feedback": "The decoded matrix reveals embedded marks."
+              },
+              {
+                "label": "Opening the presentation restores the arrow.",
+                "correct": true,
+                "feedback": "The presentation file stores display instructions."
+              },
+              {
+                "label": "The arrow vanishes with graphics off.",
+                "correct": false,
+                "feedback": "The graphics layer may hold arrows."
+              }
+            ],
+            "sourceIds": [
+              "profile",
+              "options"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "At the station, what might the graphics layer add?",
+            "options": [
+              {
+                "label": "reveals embedded marks",
+                "correct": false,
+                "feedback": "A stroke occupies base image pixels."
+              },
+              {
+                "label": "stores display instructions",
+                "correct": false,
+                "feedback": "Opening the presentation restores the arrow."
+              },
+              {
+                "label": "may hold arrows",
+                "correct": true,
+                "feedback": "The arrow vanishes with graphics off."
+              },
+              {
+                "label": "displays fields on screen",
+                "correct": false,
+                "feedback": "A date vanishes with captions off."
+              }
+            ],
+            "sourceIds": [
+              "profile",
+              "options"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m37-05",
+      "code": "M37.05",
+      "title": "Series still linked",
+      "objective": "Today you will learn to trace references after identifier replacement.",
+      "competency": "Trace references after identifier replacement.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Series map",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "The second series lost its target."
+          },
+          {
+            "speaker": "lia",
+            "text": "Which key does it still seek?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Series still linked",
+        "body": "When a profile requires replacing a unique identifier, use a consistent replacement across references to that object. Test that each expected link in the copy reaches its target without exposing the mapping table.",
+        "keyPoints": [
+          "Mapping makes replacement consistent.",
+          "The reference holds the key leading to the other object."
+        ],
+        "visual": "fluxo-ris-pacs"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Find the previous mapping.",
+          "prompt": "Which protected resource helps repeat the blue key replacement?",
+          "options": [
+            {
+              "label": "The restricted map",
+              "correct": true,
+              "feedback": "Mapping makes replacement consistent."
+            },
+            {
+              "label": "The reference",
+              "correct": false,
+              "feedback": "Links use the target object's key."
+            },
+            {
+              "label": "A collision",
+              "correct": false,
+              "feedback": "Sharing a key across distinct objects creates ambiguity."
+            },
+            {
+              "label": "A broken reference",
+              "correct": false,
+              "feedback": "An old key can lack a match."
+            }
+          ],
+          "sourceIds": [
+            "profile",
+            "options"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "help": "An arrow needs a target.",
+          "sourceIds": [
+            "profile",
+            "options"
+          ],
+          "prompt": "How do you read the series map symbols?",
+          "feedbackCorrect": "You distinguished a link from link failure.",
+          "feedbackIncorrect": "A collision leaves competing targets for one key.",
+          "pairs": [
+            {
+              "left": "A broken reference",
+              "right": "loses its target"
+            },
+            {
+              "left": "A collision",
+              "right": "confuses distinct targets"
+            },
+            {
+              "left": "The reference",
+              "right": "points to another object"
+            },
+            {
+              "left": "The restricted map",
+              "right": "pairs old and new keys"
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "cloze",
+          "role": "practice",
+          "help": "Follow the existing substitution.",
+          "sourceIds": [
+            "profile",
+            "options"
+          ],
+          "prompt": "Blue became green. How do you update the arrow to the same target?",
+          "feedbackCorrect": "The arrow follows the target's new key.",
+          "feedbackIncorrect": "A third color would create an orphan reference.",
+          "text": "The arrow should seek the {{1}} key.",
+          "answers": [
+            "green"
+          ],
+          "distractors": [
+            "original blue",
+            "brand new orange"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "conversation",
+          "role": "practice",
+          "help": "Separate private mapping from copy links.",
+          "sourceIds": [
+            "profile",
+            "options"
+          ],
+          "prompt": "Duda wants to attach the table to class material. How can links survive?",
+          "feedbackCorrect": "Consistent links work without sharing the map.",
+          "feedbackIncorrect": "The table can reconnect a copy to its source.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "Send the map?",
+              "options": [
+                {
+                  "label": "Add it to class files.",
+                  "correct": false,
+                  "reply": "Students will see pairs."
+                },
+                {
+                  "label": "Restrict it.",
+                  "correct": true,
+                  "reply": "It stayed locked."
+                }
+              ]
+            },
+            {
+              "line": "How do I check the arrow?",
+              "options": [
+                {
+                  "label": "Follow it.",
+                  "correct": true,
+                  "reply": "It opened the target."
+                },
+                {
+                  "label": "Compare colors only.",
+                  "correct": false,
+                  "reply": "I didn't test opening."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "ordering",
+          "role": "transfer",
+          "help": "Identify the lookup key first.",
+          "sourceIds": [
+            "profile",
+            "options"
+          ],
+          "prompt": "How do you fix the practice reference with the approved map?",
+          "feedbackCorrect": "Target testing validates the change in the copy.",
+          "feedbackIncorrect": "Finding a new key depends on mapping.",
+          "items": [
+            "Read old reference",
+            "Find pair in map",
+            "Apply new key",
+            "Test updated link"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Series map",
+        "body": "Test navigation between series in the copy with the private table outside the package."
+      },
+      "checkpoint": [
+        {
+          "prompt": "What element of the second series points to the first?",
+          "options": [
+            {
+              "label": "A collision",
+              "correct": false,
+              "feedback": "A collision creates ambiguity in target lookup."
+            },
+            {
+              "label": "A broken reference",
+              "correct": false,
+              "feedback": "A broken reference describes a resolution failure."
+            },
+            {
+              "label": "The restricted map",
+              "correct": false,
+              "feedback": "The table guides replacement during processing."
+            },
+            {
+              "label": "The reference",
+              "correct": true,
+              "feedback": "The reference holds the key leading to the other object."
+            }
+          ],
+          "sourceIds": [
+            "profile",
+            "options"
+          ]
+        },
+        {
+          "prompt": "What suggests a key collision during replacement?",
+          "options": [
+            {
+              "label": "The table pairs blue with green.",
+              "correct": false,
+              "feedback": "The restricted map pairs old and new keys."
+            },
+            {
+              "label": "An arrow links series two to series one.",
+              "correct": false,
+              "feedback": "The reference points to another object."
+            },
+            {
+              "label": "Two different targets got the same key.",
+              "correct": true,
+              "feedback": "A collision confuses distinct targets."
+            },
+            {
+              "label": "Lookup by the old key fails.",
+              "correct": false,
+              "feedback": "A broken reference loses its target."
+            }
+          ],
+          "sourceIds": [
+            "profile",
+            "options"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "When a profile requires replacing a unique identifier, use a consistent replacement across references to that object.",
+          "item": {
+            "prompt": "Which symptom indicates an unresolved reference?",
+            "options": [
+              {
+                "label": "The table pairs blue with green.",
+                "correct": false,
+                "feedback": "The restricted map pairs old and new keys."
+              },
+              {
+                "label": "An arrow links series two to series one.",
+                "correct": false,
+                "feedback": "The reference points to another object."
+              },
+              {
+                "label": "Two different targets got the same key.",
+                "correct": false,
+                "feedback": "A collision confuses distinct targets."
+              },
+              {
+                "label": "Lookup by the old key fails.",
+                "correct": true,
+                "feedback": "A broken reference loses its target."
+              }
+            ],
+            "sourceIds": [
+              "profile",
+              "options"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "When processing another series, what does the restricted map do?",
+            "options": [
+              {
+                "label": "points to another object",
+                "correct": false,
+                "feedback": "An arrow links series two to series one."
+              },
+              {
+                "label": "confuses distinct targets",
+                "correct": false,
+                "feedback": "Two different targets got the same key."
+              },
+              {
+                "label": "loses its target",
+                "correct": false,
+                "feedback": "Lookup by the old key fails."
+              },
+              {
+                "label": "pairs old and new keys",
+                "correct": true,
+                "feedback": "The table pairs blue with green."
+              }
+            ],
+            "sourceIds": [
+              "profile",
+              "options"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m37-06",
+      "code": "M37.06",
+      "title": "Residual risk",
+      "objective": "Today you will learn to recognize indirect clues before forwarding a copy.",
+      "competency": "Recognize indirect clues before forwarding a copy.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Review queue",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "The name field is blank."
+          },
+          {
+            "speaker": "lia",
+            "text": "Read the entire description."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Residual risk",
+        "body": "A rare occupation combined with a known event can make someone recognizable even without a name. Hold the copy for contextual review and limit content to what the lesson needs.",
+        "keyPoints": [
+          "Few people perform that role.",
+          "Keeping only necessary details reduces biographical clues."
+        ],
+        "visual": "cadeia-de-custodia"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Consider how many hold the job.",
+          "prompt": "Which job clue might narrow the group to one person?",
+          "options": [
+            {
+              "label": "A distribution hold",
+              "correct": false,
+              "feedback": "Uncertainty warrants delaying release."
+            },
+            {
+              "label": "A rare occupation",
+              "correct": true,
+              "feedback": "Few people perform that role."
+            },
+            {
+              "label": "Minimization",
+              "correct": false,
+              "feedback": "Removing excess limits clues."
+            },
+            {
+              "label": "A known event",
+              "correct": false,
+              "feedback": "People may recall the occasion."
+            }
+          ],
+          "sourceIds": [
+            "profile",
+            "options"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "conversation",
+          "role": "practice",
+          "help": "Consider the teaching purpose.",
+          "sourceIds": [
+            "profile",
+            "options"
+          ],
+          "prompt": "Duda found a biography at the end of the series. What now?",
+          "feedbackCorrect": "The text exceeds teaching needs.",
+          "feedbackIncorrect": "An empty name field leaves other clues.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "Does the story help?",
+              "options": [
+                {
+                  "label": "Trim it.",
+                  "correct": true,
+                  "reply": "I kept the topic."
+                },
+                {
+                  "label": "Keep the whole story.",
+                  "correct": false,
+                  "reply": "The job remains."
+                }
+              ]
+            },
+            {
+              "line": "I still recognize them.",
+              "options": [
+                {
+                  "label": "Send without names.",
+                  "correct": false,
+                  "reply": "Clues remain."
+                },
+                {
+                  "label": "Seek review.",
+                  "correct": true,
+                  "reply": "I paused sharing."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "categorize",
+          "role": "practice",
+          "help": "Look for actions limiting release.",
+          "sourceIds": [
+            "profile",
+            "options"
+          ],
+          "prompt": "Which cards show clues and which describe protective measures?",
+          "feedbackCorrect": "Measures reduce exposure of details.",
+          "feedbackIncorrect": "A memorable event can aid recognition.",
+          "categories": [
+            "Indirect clue",
+            "Protective measure"
+          ],
+          "items": [
+            {
+              "label": "A rare occupation",
+              "category": "Indirect clue"
+            },
+            {
+              "label": "Minimization",
+              "category": "Protective measure"
+            },
+            {
+              "label": "A known event",
+              "category": "Indirect clue"
+            },
+            {
+              "label": "A distribution hold",
+              "category": "Protective measure"
+            }
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "matching",
+          "role": "practice",
+          "help": "One suspends delivery.",
+          "sourceIds": [
+            "profile",
+            "options"
+          ],
+          "prompt": "How do the four elements affect biography review?",
+          "feedbackCorrect": "You linked each clue to its reach.",
+          "feedbackIncorrect": "Trimming detail and holding release differ.",
+          "pairs": [
+            {
+              "left": "A known event",
+              "right": "enables cross-checking"
+            },
+            {
+              "left": "Minimization",
+              "right": "reduces unnecessary detail"
+            },
+            {
+              "left": "A rare occupation",
+              "right": "narrows the group"
+            },
+            {
+              "left": "A distribution hold",
+              "right": "pauses distribution"
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "blitz",
+          "role": "transfer",
+          "help": "Consider combinations of details.",
+          "sourceIds": [
+            "profile",
+            "options"
+          ],
+          "prompt": "Which final audit notes account for residual risk?",
+          "feedbackCorrect": "Context affects identifiability.",
+          "feedbackIncorrect": "One cleaning pass cannot guarantee anonymity.",
+          "statements": [
+            {
+              "text": "Another review may help.",
+              "correct": true,
+              "feedback": "A second reading spots details."
+            },
+            {
+              "text": "Descriptions need care.",
+              "correct": true,
+              "feedback": "Free text may mention people."
+            },
+            {
+              "text": "Every story is needed.",
+              "correct": false,
+              "feedback": "The lesson has a defined purpose."
+            },
+            {
+              "text": "One strip fixes everything.",
+              "correct": false,
+              "feedback": "Covered data can remain intact."
+            },
+            {
+              "text": "No name means no risk.",
+              "correct": false,
+              "feedback": "Occupation can still identify someone."
+            },
+            {
+              "text": "Dates may give clues.",
+              "correct": true,
+              "feedback": "A date can link known facts."
+            }
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Review queue",
+        "body": "Read the description from the perspective of someone familiar with the context and flag concerns for review."
+      },
+      "checkpoint": [
+        {
+          "prompt": "What principle guides cutting an irrelevant biography?",
+          "options": [
+            {
+              "label": "Minimization",
+              "correct": true,
+              "feedback": "Keeping only necessary details reduces biographical clues."
+            },
+            {
+              "label": "A known event",
+              "correct": false,
+              "feedback": "The known event gives readers a clue."
+            },
+            {
+              "label": "A distribution hold",
+              "correct": false,
+              "feedback": "Holding the package allows time for content review."
+            },
+            {
+              "label": "A rare occupation",
+              "correct": false,
+              "feedback": "A rare job is a detail that may need removal."
+            }
+          ],
+          "sourceIds": [
+            "profile",
+            "options"
+          ]
+        },
+        {
+          "prompt": "Which detail could match a public celebration?",
+          "options": [
+            {
+              "label": "The copy awaits restricted review.",
+              "correct": false,
+              "feedback": "A distribution hold pauses distribution."
+            },
+            {
+              "label": "A note mentions the sole person in that role.",
+              "correct": false,
+              "feedback": "A rare occupation narrows the group."
+            },
+            {
+              "label": "Staff remove an irrelevant biography.",
+              "correct": false,
+              "feedback": "Minimization reduces unnecessary detail."
+            },
+            {
+              "label": "The description cites a unique festival.",
+              "correct": true,
+              "feedback": "A known event enables cross-checking."
+            }
+          ],
+          "sourceIds": [
+            "profile",
+            "options"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "A rare occupation combined with a known event can make someone recognizable even without a name.",
+          "item": {
+            "prompt": "What keeps the package controlled while doubts remain?",
+            "options": [
+              {
+                "label": "The copy awaits restricted review.",
+                "correct": true,
+                "feedback": "A distribution hold pauses distribution."
+              },
+              {
+                "label": "A note mentions the sole person in that role.",
+                "correct": false,
+                "feedback": "A rare occupation narrows the group."
+              },
+              {
+                "label": "Staff remove an irrelevant biography.",
+                "correct": false,
+                "feedback": "Minimization reduces unnecessary detail."
+              },
+              {
+                "label": "The description cites a unique festival.",
+                "correct": false,
+                "feedback": "A known event enables cross-checking."
+              }
+            ],
+            "sourceIds": [
+              "profile",
+              "options"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "In a small community, how does a rare occupation affect a search?",
+            "options": [
+              {
+                "label": "narrows the group",
+                "correct": true,
+                "feedback": "A note mentions the sole person in that role."
+              },
+              {
+                "label": "reduces unnecessary detail",
+                "correct": false,
+                "feedback": "Staff remove an irrelevant biography."
+              },
+              {
+                "label": "enables cross-checking",
+                "correct": false,
+                "feedback": "The description cites a unique festival."
+              },
+              {
+                "label": "pauses distribution",
+                "correct": false,
+                "feedback": "The copy awaits restricted review."
+              }
+            ],
+            "sourceIds": [
+              "profile",
+              "options"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

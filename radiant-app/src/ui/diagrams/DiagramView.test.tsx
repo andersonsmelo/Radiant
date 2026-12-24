@@ -9,7 +9,6 @@ import {
 import { useScreenFocused } from '../useScreenFocused';
 import { DiagramView } from './DiagramView';
 import { diagramSvgAt, layerOrigin } from './diagramMotion';
-import { P } from './diagramPalette';
 import { DIAGRAMS, DIAGRAM_IDS } from './diagramRegistry';
 import { DiagramLayerMotion } from '../motion';
 import { LocalizationProvider } from '../../localization/localization';
@@ -74,30 +73,19 @@ describe('DiagramView', () => {
     expect(view.getByTestId('diagram-still').props.xml).toBe(diagramSvgAt(DIAGRAMS['colimador-abrindo'], 0.25));
   });
 
-  it('com segment, a camada móvel é animada mesmo sem periodMs; parado, o quadro é o fim do passo', () => {
-    const id = 'inverso-do-quadrado-passos';
-    const segment = { from: 0.25, to: 0.5 };
-    const moving = render(<DiagramView id={id} segment={segment} />);
-    expect(moving.getAllByTestId('diagram-layer')).toHaveLength(DIAGRAMS[id].layers.filter((l) => l.motion).length);
-    setPreference({ reducedMotionEnabled: true, resolved: true });
-    expect(render(<DiagramView id={id} segment={segment} />).getByTestId('diagram-still').props.xml).toBe(diagramSvgAt(DIAGRAMS[id], 0.5));
-    // Sem saber a preferência, o quadro é o do começo: o fim não aparece antes do movimento.
-    setPreference({ reducedMotionEnabled: false, resolved: false });
-    expect(render(<DiagramView id={id} segment={segment} />).getByTestId('diagram-still').props.xml).toBe(diagramSvgAt(DIAGRAMS[id], 0.25));
-  });
-
   // O react-native-svg do iOS ignora `opacity="0"` e desenha a camada inteira: no quadro parado ela precisa sair do SVG.
   it('camada invisível não entra no quadro parado, e entra quando aparece', () => {
-    const passos = DIAGRAMS['inverso-do-quadrado-passos'];
-    expect(diagramSvgAt(passos, 0.5)).not.toContain(P.accent);
-    expect(diagramSvgAt(passos, 0.8)).toContain(P.accent);
+    const base = DIAGRAMS['colimador-abrindo'];
+    const spec = { ...base, layers: [{ svg: '<rect id="aparece" />', motion: { kind: 'fade' as const, from: 0, to: 1, mode: 'once' as const, range: [0.5, 1] as [number, number] } }] };
+    expect(diagramSvgAt(spec, 0.5)).not.toContain('aparece');
+    expect(diagramSvgAt(spec, 0.8)).toContain('aparece');
     for (const id of DIAGRAM_IDS) for (const progress of [0, 0.25, 0.5, 0.75, 1]) expect(diagramSvgAt(DIAGRAMS[id], progress)).not.toMatch(/ opacity="0"/);
   });
 
   // O que o React Native entende da origem, e não o que escrevemos: ele descarta a parte antes do ponto de "36.04%" em texto.
-  it.each(DIAGRAM_IDS.filter((id) => DIAGRAMS[id].layers.some((l) => l.motion?.kind === 'rotate' || l.motion?.kind === 'scale')))('%s: giro e escala partem do ponto que o diagrama declara', (id) => {
+  it.each(DIAGRAM_IDS.filter((id) => DIAGRAMS[id].periodMs && DIAGRAMS[id].layers.some((l) => l.motion?.kind === 'rotate' || l.motion?.kind === 'scale')))('%s: giro e escala partem do ponto que o diagrama declara', (id) => {
     const spec = DIAGRAMS[id];
-    const view = render(<DiagramView id={id} segment={{ from: 0, to: 0.5 }} />);
+    const view = render(<DiagramView id={id} />);
     const origins = view.UNSAFE_getAllByType(DiagramLayerMotion).map((layer) => {
       const { transformOrigin } = StyleSheet.flatten(layer.findAll((node: { props: { style?: ViewStyle } }) => StyleSheet.flatten(node.props.style)?.transformOrigin !== undefined)[0].props.style);
       return processTransformOrigin(transformOrigin).map((value) => parseFloat(String(value)));

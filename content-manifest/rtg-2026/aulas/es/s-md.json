@@ -1,0 +1,2658 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "s-md",
+    "code": "S-MD",
+    "title": "Profundización en mamografía y densitometría",
+    "summary": "Profundiza anatomía mamaria, física, posicionamiento, criterios, tecnologías y DXA en simulación supervisada. Entrena cobertura y registro sin interpretar, y no acredita operación real."
+  },
+  "sources": [
+    {
+      "id": "inca-atualizacao-mamografia-2023",
+      "title": "Atualização em mamografia para técnicos e tecnólogos em radiologia, 3ª edição revista e atualizada (2023)",
+      "publisher": "Instituto Nacional de Câncer (INCA)",
+      "url": "https://ninho.inca.gov.br/jspui/bitstream/123456789/15417/1/3a%20edicao_Atualizacao%20em%20mamografia.pdf",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Publicación institucional bajo CC BY-NC-SA 4.0; se consultaron las páginas de anatomía, equipo, trato al paciente, técnica, protección y calidad solo para hechos, sin reproducción de texto ni figuras."
+    },
+    {
+      "id": "iscd-official-positions-adult",
+      "title": "ISCD Official Positions: Adult",
+      "publisher": "International Society for Clinical Densitometry (ISCD)",
+      "url": "https://iscd.org/learn/official-positions/adult-positions/",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Posiciones oficiales de la sociedad; consultadas para regiones de medición, precisión, maniquí, calibración cruzada e informe, sin reproducción de texto."
+    },
+    {
+      "id": "radiologyinfo-dxa",
+      "title": "Bone Density Scan (DEXA or DXA)",
+      "publisher": "RadiologyInfo.org (RSNA y ACR)",
+      "url": "https://www.radiologyinfo.org/en/info/dexa",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Página de orientación al paciente; consultada para preparación, posicionamiento y limitaciones, sin reproducción de texto."
+    },
+    {
+      "id": "radiologyinfo-mammography",
+      "title": "Mammography",
+      "publisher": "RadiologyInfo.org (RSNA y ACR)",
+      "url": "https://www.radiologyinfo.org/en/info/mammo",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Página de orientación al paciente; consultada para preparación, tomosíntesis y detección asistida (CAD), sin reproducción de texto."
+    },
+    {
+      "id": "iaea-hhs17-qa-mamografia-digital",
+      "title": "Quality Assurance Programme for Digital Mammography (IAEA Human Health Series No. 17)",
+      "publisher": "Organismo Internacional de Energía Atómica (OIEA)",
+      "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1482_web.pdf",
+      "accessedAt": "2026-11-18",
+      "use": "factual-reference",
+      "licenseNote": "Pruebas diarias, semanales, mensuales y de compresión en mamografía digital; consulta factual, sin reproducción de texto."
+    },
+    {
+      "id": "iaea-gsr-part3-2014",
+      "title": "Radiation Protection and Safety of Radiation Sources: International Basic Safety Standards (IAEA Safety Standards Series No. GSR Part 3)",
+      "publisher": "Organismo Internacional de Energía Atómica (OIEA)",
+      "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1578_web-57265295.pdf",
+      "accessedAt": "2026-11-18",
+      "use": "factual-reference",
+      "licenseNote": "Requisitos de protección (justificación, optimización, límites, exposición médica, pacientes embarazadas, zona controlada y vigilancia); consulta factual, sin reproducción de texto."
+    },
+    {
+      "id": "wma-declaracao-lisboa",
+      "title": "WMA Declaration of Lisbon on the Rights of the Patient",
+      "publisher": "Asociación Médica Mundial (AMM)",
+      "url": "https://www.wma.net/policies-post/wma-declaration-of-lisbon-on-the-rights-of-the-patient/",
+      "accessedAt": "2026-11-18",
+      "use": "factual-reference",
+      "licenseNote": "Derechos a la información, al consentimiento, a la confidencialidad y a la dignidad; consulta factual, sin reproducción de texto."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "s-md-01",
+      "code": "S-MD.01",
+      "title": "Anatomía mamaria y comunicación con el paciente",
+      "objective": "Hoy ubicarás los límites de la mama e iniciarás el examen con respeto, consentimiento y una señal acordada para pausar.",
+      "competency": "Relacionar anatomía y acogida, deteniéndose y avisando al equipo ante implante, posible embarazo o dolor.",
+      "minutes": 5,
+      "diagramIdeas": [
+        "Contorno del tórax con los cuatro límites de la mama marcados, sin imagen de persona real."
+      ],
+      "scene": {
+        "setting": "Sala de mamografía del servicio docente",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Sé señalar la mama en una imagen. Pero al momento de tocar a alguien, me bloqueé hasta con el maniquí."
+          },
+          {
+            "speaker": "paciente",
+            "name": "Sra. Celia",
+            "text": "La última vez nadie me explicó nada. Solo apretaron y listo. Me dio miedo volver."
+          },
+          {
+            "speaker": "lia",
+            "text": "¿Qué le dirías antes de tocarla? ¿Y qué haces si te pide que te detengas?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Hay una persona aquí, no solo una mama",
+        "body": "La mama descansa sobre el pectoral mayor y cubre más área de lo que parece: del borde del esternón a la línea axilar anterior, de la segunda a la sexta costilla. La grasa posterior en la imagen indica movilización sin perder glándula. Por eso posicionar requiere contacto, y el contacto requiere consentimiento. Orden enseñado: confirmar el nombre, preguntar por embarazo e implantes, explicar la compresión, acordar señal de dolor y pedir permiso para tocar. Sin falsa familiaridad; un paciente en la sala a la vez. Si pide detenerse, te detienes. Implantes, posible embarazo o dolor que no cede: detente, avisa al equipo y sigue el protocolo.",
+        "keyPoints": [
+          "Límites: esternón, línea axilar anterior, segunda y sexta costillas.",
+          "Explicar, acordar una señal de dolor y pedir permiso antes de tocar.",
+          "El pedido de detenerse se respeta. Las dudas van al equipo."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Ya viste cómo comienza la atención en mamografía. ¿Qué debe ocurrir antes de tocar a la persona?",
+          "options": [
+            {
+              "label": "Iniciar la compresión muy despacio",
+              "correct": false,
+              "feedback": "Comprimir despacio ayuda, pero ya implica tocar. Repasa qué viene antes del primer contacto."
+            },
+            {
+              "label": "Explicar el examen y pedir permiso",
+              "correct": true,
+              "feedback": "Sí. La persona entiende qué ocurrirá y puede dar su acuerdo antes del primer contacto."
+            },
+            {
+              "label": "Ajustar la altura del equipo a ella",
+              "correct": false,
+              "feedback": "Ajustar el equipo es parte de la técnica, pero no sustituye la conversación. Repasa la secuencia de acogida."
+            },
+            {
+              "label": "Revisar la imagen del examen previo",
+              "correct": false,
+              "feedback": "Un examen previo puede ayudar al equipo, pero no autoriza el contacto. Quien debe aceptar es el paciente."
+            }
+          ],
+          "help": "Piensa qué necesita saber la persona para poder decir que sí.",
+          "sourceIds": [
+            "inca-atualizacao-mamografia-2023",
+            "iaea-hhs17-qa-mamografia-digital"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada límite de la mama con su referencia en el tórax.",
+          "pairs": [
+            {
+              "left": "Límite medial",
+              "right": "Borde del esternón"
+            },
+            {
+              "left": "Límite lateral",
+              "right": "Línea axilar anterior"
+            },
+            {
+              "left": "Límite superior",
+              "right": "Segunda costilla, cerca de la clavícula"
+            },
+            {
+              "left": "Límite inferior",
+              "right": "Sexta costilla"
+            }
+          ],
+          "feedbackCorrect": "La mama abarca más área de lo que sugiere su superficie. Saberlo explica por qué traccionar y elevar forman parte del posicionamiento.",
+          "feedbackIncorrect": "Algún límite quedó invertido. Repasa el concepto: medial es el lado del esternón y lateral es el lado de la axila.",
+          "help": "Medial apunta hacia el centro del cuerpo. Lateral apunta hacia el brazo.",
+          "sourceIds": [
+            "inca-atualizacao-mamografia-2023"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "En el orden enseñado en esta lección, organiza el inicio del examen simulado.",
+          "items": [
+            "Confirmar el nombre completo del paciente",
+            "Preguntar por posible embarazo e implantes",
+            "Explicar la compresión y cuánto dura",
+            "Acordar cómo avisará si siente dolor",
+            "Pedir permiso para tocar"
+          ],
+          "feedbackCorrect": "Primero quién es la persona y si algo modifica el examen. Luego qué va a ocurrir. El contacto queda al final.",
+          "feedbackIncorrect": "El contacto llegó demasiado pronto o la identificación demasiado tarde. Repasa la secuencia en el concepto.",
+          "help": "Si algo impide continuar, conviene saberlo antes de explicar la compresión.",
+          "sourceIds": [
+            "inca-atualizacao-mamografia-2023"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "En la simulación ya estás ajustando la altura del equipo cuando la Sra. Celia dice: \"Olvidé mencionar que tengo implantes en ambas mamas\". La solicitud no incluía ese dato.",
+          "prompt": "¿Qué haces en este instante?",
+          "options": [
+            {
+              "label": "Comprimir como siempre y seguir con el examen",
+              "correct": false,
+              "feedback": "Eso implica decidir la técnica por tu cuenta. Los implantes modifican el examen y la conducta está en el protocolo del servicio."
+            },
+            {
+              "label": "Desplazar el implante solo antes de comprimir",
+              "correct": false,
+              "feedback": "Existe una maniobra para ello, pero no es decisión tuya en la simulación. Detente y lleva el dato al equipo."
+            },
+            {
+              "label": "Detenerte, avisar al equipo y seguir protocolo",
+              "correct": true,
+              "feedback": "Haces una pausa, transmites la información y dejas la técnica a quienes responden por ella. Luego documentas lo que informó el paciente."
+            },
+            {
+              "label": "Decirle que no podrá hacerse el examen",
+              "correct": false,
+              "feedback": "Las personas con implantes sí se hacen mamografías, con rutina propia. Decir que no puede es decidir por el equipo."
+            }
+          ],
+          "help": "¿Qué puede cambiar esta información en el examen y quién responde por ese cambio?",
+          "sourceIds": [
+            "inca-atualizacao-mamografia-2023",
+            "iaea-hhs17-qa-mamografia-digital"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "El Sr. Renato acudió para una mamografía y se ve claramente incómodo. En medio de la compresión dice: \"Por favor, deténgase, no lo soporto\". La exposición aún no comenzó.",
+          "prompt": "¿Qué haces en la simulación?",
+          "options": [
+            {
+              "label": "Detenerte, escucharlo y llamar al equipo",
+              "correct": true,
+              "feedback": "El pedido de detenerse vale siempre. Tras escucharlo, el equipo decide cómo seguir y se documenta lo que quedó limitado."
+            },
+            {
+              "label": "Mantener la presión, pues solo falta disparar",
+              "correct": false,
+              "feedback": "Continuar contra su pedido rompe el acuerdo con él. La compresión debe ser tolerable."
+            },
+            {
+              "label": "Decirle que los hombres no necesitan este examen",
+              "correct": false,
+              "feedback": "La mama masculina también se examina. Ese comentario lo incomoda y no atiende su pedido."
+            },
+            {
+              "label": "Aumentar la fuerza para terminar más rápido",
+              "correct": false,
+              "feedback": "Más fuerza implica más dolor, lo opuesto a lo que pidió. Repasa lo acordado sobre la señal de dolor."
+            }
+          ],
+          "help": "¿Qué acordaron antes de empezar? Acaba de usar ese acuerdo.",
+          "sourceIds": [
+            "iaea-hhs17-qa-mamografia-digital",
+            "inca-atualizacao-mamografia-2023"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Lo que ya puedes hacer",
+        "body": "Puedes ubicar los límites de la mama, iniciar el examen en un orden claro y sabes que el pedido de detenerse se respeta. Implantes, posible embarazo o dolor que no cede van al equipo.",
+        "line": {
+          "speaker": "caio",
+          "text": "Un paciente que se siente escuchado se relaja. Y un paciente relajado es más fácil de posicionar, sin apretar más."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "La descripción de una imagen simulada indica que se incluyó la capa de grasa posterior. ¿Qué te dice esto sobre la técnica?",
+          "options": [
+            {
+              "label": "Que la persona tiene más grasa que glándula",
+              "correct": false,
+              "feedback": "La presencia de la capa no mide composición. Indica cómo se llevó la mama hacia la imagen."
+            },
+            {
+              "label": "Que el control de exposición quedó bien ajustado",
+              "correct": false,
+              "feedback": "La exposición es otro aspecto. Pregúntate hasta qué profundidad entró el tejido en la imagen."
+            },
+            {
+              "label": "Que no existen hallazgos en esa región",
+              "correct": false,
+              "feedback": "Eso sería interpretar la imagen, y esa lectura corresponde al médico. El criterio aquí es técnico."
+            },
+            {
+              "label": "Que la mama se movilizó sin perder glándula",
+              "correct": true,
+              "feedback": "La grasa posterior es una referencia. Si aparece, la mama quedó bien incluida y no faltó tejido glandular."
+            }
+          ],
+          "sourceIds": [
+            "inca-atualizacao-mamografia-2023"
+          ]
+        },
+        {
+          "prompt": "¿Qué frase explica la compresión con respeto y sin prometer algo que no puedes garantizar?",
+          "options": [
+            {
+              "label": "\"Molesta un poco y dura unos segundos. Avíseme si le duele\".",
+              "correct": true,
+              "feedback": "Es honesta sobre la molestia, indica cuánto dura y acuerda cómo puede avisar el paciente."
+            },
+            {
+              "label": "\"Tranquila, cariño, esto no duele ni un poquito\".",
+              "correct": false,
+              "feedback": "\"Cariño\" finge familiaridad, y la promesa de que no dolerá puede no cumplirse. Elige información clara."
+            },
+            {
+              "label": "\"Tengo que apretar bastante, así que aguante firme\".",
+              "correct": false,
+              "feedback": "Esto le quita al paciente la oportunidad de avisar. La compresión debe ser firme pero tolerable."
+            },
+            {
+              "label": "\"Todo el mundo lo soporta. Ahora no será distinto\".",
+              "correct": false,
+              "feedback": "Comparar con otros desestima lo que siente esta persona. Repasa lo acordado sobre el dolor."
+            }
+          ],
+          "sourceIds": [
+            "inca-atualizacao-mamografia-2023",
+            "iaea-hhs17-qa-mamografia-digital"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: Si existe posible embarazo, me detengo, aviso al equipo y sigo...",
+          "item": {
+            "prompt": "Antes de comenzar, la paciente dice: \"Tengo retraso menstrual\". ¿Cómo termina tu conducta?",
+            "options": [
+              {
+                "label": "La rutina habitual, sin mencionar el retraso",
+                "correct": false,
+                "feedback": "Guardar silencio quita la decisión al equipo. Un posible embarazo debe informarse antes del examen."
+              },
+              {
+                "label": "Mi propia evaluación del riesgo del examen",
+                "correct": false,
+                "feedback": "Evaluar ese riesgo no es tarea tuya en la simulación. Llevas la información a quienes responden por ella."
+              },
+              {
+                "label": "El protocolo del servicio, con el equipo",
+                "correct": true,
+                "feedback": "Para eso existe la pregunta sobre embarazo. Te detienes antes de cualquier exposición y el equipo sigue según protocolo."
+              },
+              {
+                "label": "La solicitud médica, pues no menciona nada",
+                "correct": false,
+                "feedback": "La solicitud puede no incluir lo que la paciente acaba de contarte. Su relato debe llegar al equipo."
+              }
+            ],
+            "sourceIds": [
+              "inca-atualizacao-mamografia-2023",
+              "iaea-gsr-part3-2014"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Mientras preparas a la Sra. Celia, otra persona de la fila pide esperar dentro de la sala \"para ganar tiempo\". ¿Qué haces en la simulación?",
+            "options": [
+              {
+                "label": "Dejarla entrar si la Sra. Celia no se opone",
+                "correct": false,
+                "feedback": "El silencio no es acuerdo y la regla de la sala no depende de ello. Repasa cuántas personas permanecen en la sala."
+              },
+              {
+                "label": "Pedirle que espere afuera: un paciente a la vez",
+                "correct": true,
+                "feedback": "El servicio mantiene un paciente en la sala a la vez, lo que también protege la privacidad de quien está en atención."
+              },
+              {
+                "label": "Dejarla entrar mientras mire hacia la pared",
+                "correct": false,
+                "feedback": "Dar la espalda no cambia la regla de la sala: un paciente a la vez. Repasa el concepto."
+              },
+              {
+                "label": "Interrumpir el examen y atenderla primero",
+                "correct": false,
+                "feedback": "Eso deja de lado a quien ya está en atención. La otra persona aguarda afuera."
+              }
+            ],
+            "sourceIds": [
+              "wma-declaracao-lisboa"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "s-md-02",
+      "code": "S-MD.02",
+      "title": "Equipo, física y protección radiológica",
+      "objective": "Hoy predecirás cómo el espesor, la compresión y la energía cambian dosis y nitidez, e indicarás cuándo no usar el equipo.",
+      "competency": "Relacionar compresión, espesor, energía y dosis como conceptos y reconocer condiciones que inhabilitan el equipo.",
+      "minutes": 6,
+      "diagramIdeas": [
+        "Flechas de causa y efecto: compresión, espesor, exposición, dosis y borrosidad, sin valores numéricos."
+      ],
+      "scene": {
+        "setting": "Laboratorio de física del servicio docente",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Si bajo la energía para ganar más contraste, la dosis también baja, ¿verdad? Menos energía, menos radiación."
+          },
+          {
+            "speaker": "caio",
+            "text": "Esa cuenta engaña a mucha gente. Y revisa la paleta antes de pensar en energía. Hay días en que es lo primero en tu lista."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Sigamos el haz. ¿Qué ocurre con lo que llega al detector cuando cambia la energía?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Relaciones, no recetas",
+        "body": "Efecto talón anódico: más fotones del lado del cátodo, junto a la pared torácica. El filtro retira fotones de baja energía y la paleta uniformiza el espesor. Menos espesor implica menos exposición y dosis. Compresión insuficiente alarga la exposición y causa borrosidad. Bajar el kVp por contraste exige más mAs y dosis. La dosis glandular media es un indicador probado en PMMA, no un cálculo por paciente. El rango de 150 N a 200 N es la fuerza máxima probada de compresión motorizada, no meta clínica. Paleta fisurada o fallo del CAE: detente y avisa. Durante la exposición, todos detrás del vidrio plomado. Personal capacitado hace la evaluación diaria.",
+        "keyPoints": [
+          "Menos espesor significa menos exposición y menos dosis.",
+          "Bajar el kVp para ganar contraste exige más mAs y más dosis.",
+          "La dosis glandular media es un indicador del sistema, no un cálculo por paciente."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Ya viste la función de la compresión en mamografía. Cuando reduce el espesor de la mama, ¿qué ocurre con la dosis?",
+          "options": [
+            {
+              "label": "Sube, porque la mama se vuelve más densa",
+              "correct": false,
+              "feedback": "Es al revés. Menos tejido por atravesar requiere menos exposición."
+            },
+            {
+              "label": "Sigue igual, porque el kVp la determina",
+              "correct": false,
+              "feedback": "La técnica importa, pero el espesor también incide en la exposición necesaria. Repasa la función de la compresión."
+            },
+            {
+              "label": "Depende solo del tamaño de la paleta",
+              "correct": false,
+              "feedback": "La paleta es el medio, no la causa. Lo que importa es cuánto tejido atraviesa el haz."
+            },
+            {
+              "label": "Tiende a bajar, con menos exposición",
+              "correct": true,
+              "feedback": "Menos espesor exige menos exposición y, con ello, menor dosis absorbida en el tejido glandular."
+            }
+          ],
+          "help": "Piensa cuánto tejido debe atravesar el haz para llegar al detector.",
+          "sourceIds": [
+            "iaea-hhs17-qa-mamografia-digital",
+            "inca-atualizacao-mamografia-2023"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "multiple-choice",
+          "role": "prediction",
+          "prompt": "En un esquema didáctico se reduce el kVp para mejorar el contraste y la cantidad de fotones que llega al detector debe mantenerse igual. ¿Qué predices?",
+          "options": [
+            {
+              "label": "El mAs sube y la dosis también sube",
+              "correct": true,
+              "feedback": "Con menos energía, la mama atenúa más. Para mantener los fotones en el detector se necesita más mAs, y la dosis acompaña."
+            },
+            {
+              "label": "El mAs baja y la dosis también baja",
+              "correct": false,
+              "feedback": "Este es el error frecuente: parece que menos energía equivale a menos radiación. Con más atenuación, la exposición debe subir."
+            },
+            {
+              "label": "El mAs sigue igual y solo baja la dosis",
+              "correct": false,
+              "feedback": "Si nada compensa, llegan menos fotones al detector. El escenario exige compensación."
+            },
+            {
+              "label": "El mAs baja, pero la dosis termina subiendo",
+              "correct": false,
+              "feedback": "La dosis subiría solo con más exposición, y aquí bajaste el mAs. Repasa el sentido de la compensación."
+            }
+          ],
+          "help": "¿Un fotón de menor energía atraviesa la mama con mayor o menor facilidad?",
+          "sourceIds": [
+            "inca-atualizacao-mamografia-2023"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada parte de la cadena de imagen con su efecto en el examen.",
+          "pairs": [
+            {
+              "left": "Compresión insuficiente",
+              "right": "Exposición más larga y borrosidad por movimiento"
+            },
+            {
+              "left": "Filtro metálico",
+              "right": "Retira fotones de baja energía que solo sumarían dosis"
+            },
+            {
+              "left": "Paleta de compresión",
+              "right": "Uniformiza el espesor de la parte examinada"
+            },
+            {
+              "left": "Efecto talón anódico",
+              "right": "Más fotones del lado del cátodo, junto a la pared torácica"
+            }
+          ],
+          "feedbackCorrect": "Conectaste cada parte con lo que cambia en el examen. Ese razonamiento explica el protocolo sin memorizar valores.",
+          "feedbackIncorrect": "Un par no encaja. Repasa el concepto siguiendo el trayecto del haz desde el tubo hasta la mama.",
+          "help": "Empieza por el elemento cuyo efecto explicas con más seguridad.",
+          "sourceIds": [
+            "inca-atualizacao-mamografia-2023",
+            "iaea-hhs17-qa-mamografia-digital"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "Durante la verificación antes del primer turno simulado notas una fisura fina en la paleta de compresión. Hay pacientes esperando y un compañero dice que la fisura ni siquiera sale en la imagen.",
+          "prompt": "¿Qué haces durante esta verificación?",
+          "options": [
+            {
+              "label": "Usar la paleta con cuidado hasta la pausa",
+              "correct": false,
+              "feedback": "Una paleta dañada no puede usarse y tener cuidado no cambia eso. La rutina es detenerse e informar."
+            },
+            {
+              "label": "No usar la paleta y avisar a la supervisión",
+              "correct": true,
+              "feedback": "La lista de verificación de seguridad del mamógrafo incluye fisuras en la paleta de compresión. Te detienes e informas."
+            },
+            {
+              "label": "Tomar una imagen de prueba y decidir por ella",
+              "correct": false,
+              "feedback": "Una imagen no demuestra que la paleta sea segura. No puedes sortear este defecto con una prueba propia."
+            },
+            {
+              "label": "Reducir la fuerza para cuidar la paleta",
+              "correct": false,
+              "feedback": "Comprimir menos perjudica el examen y no resuelve el defecto. Repasa qué inhabilita el equipo."
+            }
+          ],
+          "help": "¿El problema es la imagen o la condición del equipo?",
+          "sourceIds": [
+            "iaea-hhs17-qa-mamografia-digital",
+            "inca-atualizacao-mamografia-2023"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "Duda encuentra la planilla del físico médico con valores de dosis glandular media para varios espesores de PMMA y propone: \"Usemos la fila de 4 cm para decirle a la Sra. Marta cuánta dosis recibió hoy\".",
+          "prompt": "¿Cómo respondes en la simulación?",
+          "options": [
+            {
+              "label": "De acuerdo, si su mama comprimida mide 4 cm",
+              "correct": false,
+              "feedback": "La planilla describe maniquíes y el sistema, no a la paciente. Aquí no se calcula la dosis de una persona."
+            },
+            {
+              "label": "Solo si sumamos sus cuatro proyecciones",
+              "correct": false,
+              "feedback": "Sumarlas no convierte un indicador en dosis del paciente. El error está en usar la tabla para eso."
+            },
+            {
+              "label": "La planilla evalúa el sistema, no a la Sra. Marta",
+              "correct": true,
+              "feedback": "El valor es un indicador de calidad probado por espesor. La pregunta de la Sra. Marta va al equipo."
+            },
+            {
+              "label": "Solo tras aplicar la tolerancia de la tabla",
+              "correct": false,
+              "feedback": "La tolerancia sirve para evaluar el desempeño del equipo. No se convierte en un cálculo para una persona."
+            }
+          ],
+          "help": "¿De dónde salieron los números de esa planilla?",
+          "sourceIds": [
+            "iaea-hhs17-qa-mamografia-digital"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Lo que ya puedes hacer",
+        "body": "Puedes predecir el sentido de las relaciones entre compresión, espesor, energía, dosis y borrosidad, reconocer qué inhabilita el equipo y saber que los parámetros provienen del protocolo aprobado. Esta lección no acredita operación real del equipo.",
+        "line": {
+          "speaker": "lia",
+          "text": "Aquí aprendiste a explicar relaciones. Operar el equipo es otra etapa, con supervisión, en el servicio."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Un compañero afirma: \"Toda mama debe comprimirse entre 150 N y 200 N. Es la regla\". Según la prueba del equipo vista en esta lección, ¿qué es este rango?",
+          "options": [
+            {
+              "label": "La meta obligatoria de fuerza para cada paciente",
+              "correct": false,
+              "feedback": "El rango no es un valor ideal por persona. La compresión clínica debe ser firme y tolerable."
+            },
+            {
+              "label": "La fuerza máxima del modo automático, en prueba",
+              "correct": true,
+              "feedback": "Es el máximo del sistema motorizado verificado en prueba. En clínica, la fuerza varía según la mama y la tolerancia."
+            },
+            {
+              "label": "El punto en que la compresión empieza a doler",
+              "correct": false,
+              "feedback": "El dolor varía según la persona y no se mide con este número. Proviene de una prueba del equipo."
+            },
+            {
+              "label": "El ajuste que cada profesional de imagen elige por turno",
+              "correct": false,
+              "feedback": "Este rango proviene de una prueba del equipo, no de una elección personal."
+            }
+          ],
+          "sourceIds": [
+            "iaea-hhs17-qa-mamografia-digital"
+          ]
+        },
+        {
+          "prompt": "Durante una exposición en simulación, ¿dónde permanecen tú y la compañera que observa el examen?",
+          "options": [
+            {
+              "label": "Junto al paciente, para que no quede solo",
+              "correct": false,
+              "feedback": "La intención es buena, pero ese sitio no protege. El contacto se mantiene por el visor y la voz."
+            },
+            {
+              "label": "En la puerta de la sala, controlando el paso",
+              "correct": false,
+              "feedback": "Controlar el acceso importa, pero la puerta no es tu sitio durante la exposición. Repasa el panel de control."
+            },
+            {
+              "label": "Detrás del vidrio plomado del panel de control",
+              "correct": true,
+              "feedback": "El panel de control cuenta con vidrio plomado, y quien opera u observa permanece detrás durante la exposición."
+            },
+            {
+              "label": "En cualquier punto de la sala con delantal",
+              "correct": false,
+              "feedback": "El delantal no sustituye el blindaje del panel de control. Repasa dónde deben ubicarse operador y observador."
+            }
+          ],
+          "sourceIds": [
+            "inca-atualizacao-mamografia-2023"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: Una compresión insuficiente alarga la exposición y puede causar...",
+          "item": {
+            "prompt": "En una descripción simulada, la compresión quedó floja. ¿Qué tiende a aparecer junto con la exposición más larga?",
+            "options": [
+              {
+                "label": "Borrosidad causada por movimiento",
+                "correct": true,
+                "feedback": "Sin buena inmovilización y con exposición más larga, el movimiento pesa más y los bordes pierden nitidez."
+              },
+              {
+                "label": "Bordes finos más nítidos",
+                "correct": false,
+                "feedback": "Es lo contrario: una mama firme e inmovilizada es lo que mantiene la nitidez."
+              },
+              {
+                "label": "Menor dosis absorbida en la glándula",
+                "correct": false,
+                "feedback": "Una exposición más larga no reduce la dosis. La compresión insuficiente tiende a aumentarla."
+              },
+              {
+                "label": "Menos radiación dispersa en el haz",
+                "correct": false,
+                "feedback": "Más espesor no reduce la radiación dispersa. Una buena compresión es lo que la reduce."
+              }
+            ],
+            "sourceIds": [
+              "iaea-hhs17-qa-mamografia-digital"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Al final de un turno de rotación clínica lees que la prueba de calidad de imagen es diaria. ¿A quién admite el programa de calidad para hacerla en el servicio?",
+            "options": [
+              {
+                "label": "A cualquiera del equipo con tiempo libre",
+                "correct": false,
+                "feedback": "El programa de calidad exige más que disponibilidad. Revisa el requisito de capacitación."
+              },
+              {
+                "label": "Solo al fabricante del mamógrafo",
+                "correct": false,
+                "feedback": "La evaluación diaria puede hacerla personal del propio servicio, bajo una condición."
+              },
+              {
+                "label": "Al estudiante, ya que está aprendiendo",
+                "correct": false,
+                "feedback": "Estudiar no equivale a estar capacitado para la prueba. En simulación observas bajo supervisión."
+              },
+              {
+                "label": "Al personal del servicio capacitado para ello",
+                "correct": true,
+                "feedback": "Las pruebas frecuentes quedan a cargo del personal local, en general profesionales de imagen capacitados para realizarlas."
+              }
+            ],
+            "sourceIds": [
+              "iaea-hhs17-qa-mamografia-digital"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "s-md-03",
+      "code": "S-MD.03",
+      "title": "Posicionamiento mamográfico",
+      "objective": "Hoy ordenarás los pasos de la MLO en simulación y explicarás cómo la postura cambia la imagen.",
+      "competency": "Secuenciar la MLO y relacionar postura y manos con el efecto técnico, escalando lo que no sea posible.",
+      "minutes": 6,
+      "diagramIdeas": [
+        "Secuencia de cinco cuadros de la MLO en maniquí, con flechas para el giro del tubo y el movimiento de las manos."
+      ],
+      "scene": {
+        "setting": "Sala de mamografía con maniquí de entrenamiento",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "He visto una MLO borrosa con compresión excelente. El problema estaba en los pies de la paciente."
+          },
+          {
+            "speaker": "duda",
+            "text": "¿En los pies? Pero si la mama ni siquiera toca el suelo."
+          },
+          {
+            "speaker": "lia",
+            "text": "Antes de responder, recorre la secuencia en el maniquí. ¿Por dónde empiezas?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "De la postura al pliegue inframamario",
+        "body": "En la CC, el haz va de cabeza a pies y cubre tejido lateral y medial, sin la porción axilar: pliegue inframamario elevado, pezón de perfil, tú del lado medial. Orden enseñado en la MLO: girar el tubo con el soporte paralelo al pectoral mayor; ubicar la esquina del Bucky en el tercio posterior axilar; elevar el brazo sin superar el hombro y relajarlo; elevar y traccionar la mama con mano plana; abrir el pliegue y comprimir gradualmente. El ángulo varía según el cuerpo. Puntas de dedos crean pliegues. Pies atrás, rodillas flexionadas, cadera girada o talón levantado causan borrosidad. Si no es posible, detente, documenta y avisa.",
+        "keyPoints": [
+          "El soporte queda paralelo al pectoral mayor del paciente.",
+          "Usa la mano plana. Las puntas de los dedos crean pliegues.",
+          "Pies, rodillas y cadera también cambian la imagen."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Ya revisaste criterios de cobertura. ¿En qué proyección el músculo pectoral debe extenderse hasta el nivel del pezón?",
+          "options": [
+            {
+              "label": "Mediolateral oblicua (MLO)",
+              "correct": true,
+              "feedback": "Sí. Al girar el tubo en la MLO se sigue el músculo pectoral, y por eso es criterio de esta proyección."
+            },
+            {
+              "label": "Craneocaudal (CC), siempre",
+              "correct": false,
+              "feedback": "En la proyección CC el músculo pectoral aparece solo en parte de las imágenes. El requisito del nivel del pezón pertenece a otra proyección."
+            },
+            {
+              "label": "En ambas, con la misma medida",
+              "correct": false,
+              "feedback": "Cada proyección tiene sus propios criterios. Repasa qué debe mostrar cada una."
+            },
+            {
+              "label": "En ninguna: no es un criterio",
+              "correct": false,
+              "feedback": "Sí es un criterio. Repasa la lista de una de las proyecciones estándar."
+            }
+          ],
+          "help": "Compara lo que debe mostrar cada proyección estándar.",
+          "sourceIds": [
+            "inca-atualizacao-mamografia-2023"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "En el orden enseñado en esta lección, organiza la MLO en el maniquí.",
+          "items": [
+            "Girar el tubo hasta que el soporte quede paralelo al pectoral mayor",
+            "Colocar la esquina del Bucky en el tercio posterior de la axila",
+            "Elevar el brazo sin superar el hombro y relajarlo",
+            "Elevar y traccionar la mama con la mano plana",
+            "Abrir el pliegue inframamario y comprimir gradualmente"
+          ],
+          "feedbackCorrect": "Primero el equipo sigue al cuerpo, luego el cuerpo se acomoda y se trae la mama. La compresión completa la secuencia.",
+          "feedbackIncorrect": "Algo está fuera de lugar: la compresión va al final y el giro del tubo al principio. Repasa el concepto.",
+          "help": "Sin el equipo en el ángulo correcto, ninguno de los pasos siguientes se sostiene.",
+          "sourceIds": [
+            "inca-atualizacao-mamografia-2023"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada elemento con lo que enseña la lección sobre él.",
+          "pairs": [
+            {
+              "left": "Traccionar con las puntas de los dedos",
+              "right": "Pliegues no deseados en la imagen"
+            },
+            {
+              "left": "Talón levantado durante la exposición",
+              "right": "Falta de estabilidad e imagen borrosa"
+            },
+            {
+              "left": "Esquina del Bucky en la MLO",
+              "right": "Tercio posterior de la axila"
+            },
+            {
+              "left": "Brazo en la MLO",
+              "right": "Elevado, sin superar la altura del hombro"
+            }
+          ],
+          "feedbackCorrect": "Cada detalle en la sala tiene un efecto o una referencia. Saber cuál te ayuda a buscar la causa antes de culpar al equipo.",
+          "feedbackIncorrect": "Un par no encaja. Repasa el concepto: qué provocan manos y pies y dónde van el Bucky y el brazo.",
+          "help": "Separa los efectos en la imagen de las referencias de posición en el cuerpo.",
+          "sourceIds": [
+            "inca-atualizacao-mamografia-2023"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "En la simulación, la Sra. Dalva comenta que no puede levantar el brazo derecho desde una cirugía de hombro. Intentas posicionar el brazo para la MLO derecha y hace un gesto de dolor.",
+          "prompt": "¿Cuál es tu paso siguiente?",
+          "options": [
+            {
+              "label": "Seguir intentando despacio hasta que suba",
+              "correct": false,
+              "feedback": "Forzar un brazo limitado causa lesión y no es decisión tuya. El dolor es señal para detenerse."
+            },
+            {
+              "label": "Cambiar a otra proyección por tu cuenta",
+              "correct": false,
+              "feedback": "Cambiar proyecciones forma parte de la rutina, pero la decisión corresponde al equipo y al protocolo, no a ti."
+            },
+            {
+              "label": "Omitir la MLO sin decir nada al respecto",
+              "correct": false,
+              "feedback": "Lo que limitó el examen debe documentarse y llegar al equipo. Omitirlo priva de información a quien informa."
+            },
+            {
+              "label": "Detenerte, documentar y avisar al equipo",
+              "correct": true,
+              "feedback": "La limitación queda registrada y el equipo decide cómo seguir. No fuerzas ni cambias el examen por tu cuenta."
+            }
+          ],
+          "help": "¿Qué te indica su dolor sobre continuar ahora mismo?",
+          "sourceIds": [
+            "inca-atualizacao-mamografia-2023"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Una MLO simulada se describió como borrosa, incluso con la mama bien sujeta. Antes de sospechar del equipo, ¿qué verificas en la paciente?",
+          "options": [
+            {
+              "label": "Si lleva el cabello recogido",
+              "correct": false,
+              "feedback": "El cabello puede interponerse en el haz, pero no vuelve borrosa la imagen. Busca qué mueve el cuerpo."
+            },
+            {
+              "label": "Sus pies, rodillas y cadera",
+              "correct": true,
+              "feedback": "Pies lejos del equipo, rodilla flexionada o talón levantado quitan estabilidad y el cuerpo se mueve durante la exposición."
+            },
+            {
+              "label": "Si el pezón quedó de perfil",
+              "correct": false,
+              "feedback": "Ese es un criterio de imagen, pero no hace mover el cuerpo. Busca qué sostiene al paciente."
+            },
+            {
+              "label": "El color de la bata que lleva",
+              "correct": false,
+              "feedback": "Una bata no cambia la estabilidad. Repasa qué mantiene firme a una persona de pie."
+            }
+          ],
+          "help": "Piensa qué parte del paciente podría moverse durante la exposición.",
+          "sourceIds": [
+            "inca-atualizacao-mamografia-2023"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Lo que ya puedes hacer",
+        "body": "Puedes ordenar los pasos de la MLO en el maniquí, explicar por qué importan la mano plana y los pies firmes y reconocer cuándo detenerte. Lo que no logras hacer se convierte en registro y conversación con el equipo.",
+        "line": {
+          "speaker": "caio",
+          "text": "La próxima vez que una imagen salga borrosa, mira el suelo antes de mirar el equipo."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Vas a revisar una proyección CC simulada. ¿Qué porción no tiene como objetivo incluir la CC?",
+          "options": [
+            {
+              "label": "La porción medial de la mama",
+              "correct": false,
+              "feedback": "La porción medial debe aparecer en la CC. Repasa la lista de lo que cubre esta proyección."
+            },
+            {
+              "label": "La porción lateral de la mama",
+              "correct": false,
+              "feedback": "La porción lateral también debe aparecer. Repasa qué queda fuera de esta proyección."
+            },
+            {
+              "label": "La porción axilar de la mama",
+              "correct": true,
+              "feedback": "La CC cubre el tejido glandular lateral y medial, salvo la porción axilar. La zona cercana a la axila se ve mejor en la MLO."
+            },
+            {
+              "label": "La grasa posterior de la mama",
+              "correct": false,
+              "feedback": "La capa de grasa posterior es criterio de la CC. Sin ella, puede haber faltado tejido."
+            }
+          ],
+          "sourceIds": [
+            "inca-atualizacao-mamografia-2023"
+          ]
+        },
+        {
+          "prompt": "Un compañero pregunta qué guía el giro del tubo en la MLO de cada paciente. ¿Qué respondes?",
+          "options": [
+            {
+              "label": "Un ángulo fijo, igual para todas",
+              "correct": false,
+              "feedback": "El ángulo varía de un cuerpo a otro. Repasa la referencia anatómica."
+            },
+            {
+              "label": "El soporte paralelo al pectoral mayor",
+              "correct": true,
+              "feedback": "El soporte sigue la inclinación del pectoral mayor de cada paciente, y eso define el ángulo."
+            },
+            {
+              "label": "El ángulo que funcionó en el examen previo",
+              "correct": false,
+              "feedback": "La paciente anterior tenía otro cuerpo. La referencia es el músculo de quien está frente a ti."
+            },
+            {
+              "label": "El tamaño de la paleta de compresión",
+              "correct": false,
+              "feedback": "La paleta no determina la rotación. Busca la referencia anatómica."
+            }
+          ],
+          "sourceIds": [
+            "inca-atualizacao-mamografia-2023"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: Elevas y traccionas la mama con la mano colocada...",
+          "item": {
+            "prompt": "Para incluir la mama sin dejar pliegues en la imagen, ¿cómo usas la mano?",
+            "options": [
+              {
+                "label": "Cerrada, sujetando el tejido con firmeza",
+                "correct": false,
+                "feedback": "La lección pide una mano abierta y plana, no cerrada sobre el tejido. Repasa el concepto."
+              },
+              {
+                "label": "Con las puntas de los dedos para mayor precisión",
+                "correct": false,
+                "feedback": "Las puntas de los dedos son justamente lo que crea pliegues. Repasa el concepto."
+              },
+              {
+                "label": "Lejos de la mama: la paleta la acerca",
+                "correct": false,
+                "feedback": "La paleta solo comprime lo que ya acercaste. Elevar y traccionar van primero."
+              },
+              {
+                "label": "Plana, sosteniendo toda la superficie",
+                "correct": true,
+                "feedback": "La mano plana acerca la mama sin crear pliegues y el apoyo se reparte de forma uniforme."
+              }
+            ],
+            "sourceIds": [
+              "inca-atualizacao-mamografia-2023"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Durante una CC simulada quieres ver el rostro de la paciente para notar cualquier señal de dolor. ¿De qué lado de la mama examinada te ubicas?",
+            "options": [
+              {
+                "label": "Del lado medial de la mama examinada",
+                "correct": true,
+                "feedback": "Desde allí mantienes contacto visual sin interferir con el posicionamiento."
+              },
+              {
+                "label": "Detrás de la paciente, junto a su espalda",
+                "correct": false,
+                "feedback": "Desde atrás no ves su rostro. Busca el lado que mantiene contacto visual."
+              },
+              {
+                "label": "Siempre del lado izquierdo del equipo",
+                "correct": false,
+                "feedback": "Tu ubicación depende de la mama examinada, no de un lado fijo del equipo."
+              },
+              {
+                "label": "En el panel de control, con la paleta abajo",
+                "correct": false,
+                "feedback": "El panel de control es para la exposición. Durante el posicionamiento permaneces junto al paciente."
+              }
+            ],
+            "sourceIds": [
+              "inca-atualizacao-mamografia-2023"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "s-md-04",
+      "code": "S-MD.04",
+      "title": "Criterios técnicos",
+      "objective": "Hoy revisarás una CC y una MLO descritas frente a los criterios e indicarás cuál falló.",
+      "competency": "Aplicar criterios de cobertura y calidad de CC y MLO, comparando la profundidad, sin interpretar hallazgos.",
+      "minutes": 6,
+      "diagramIdeas": [
+        "Esquema de la medida del pezón a la parte posterior en la CC y en la MLO, con la regla de diferencia."
+      ],
+      "scene": {
+        "setting": "Estación de revisión de imágenes del servicio docente",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Esta CC no muestra nada de músculo pectoral. Entonces reprobó, ¿verdad?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Si fuera así, reprobaría más de la mitad de mis proyecciones CC. Hay otra forma de saberlo."
+          },
+          {
+            "speaker": "pixel",
+            "text": "¿Qué puede decirte una segunda imagen sobre cuánta profundidad entró en la primera?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Verificar es comparar contra una lista",
+        "body": "CC: tejido lateral y medial sin cortar glándula, capa de grasa posterior y simetría. El músculo pectoral aparece solo en 30 % a 40 % de estas imágenes. Sin él, compara la distancia del pezón al borde posterior: MLO menos CC no debe superar 1 cm. MLO: pectoral mayor hasta el nivel del pezón o por debajo, pliegue inframamario, pezón de perfil, sin borrosidad, ángulos simétricos y sin pectoral menor. El tejido faltante en MLO suele ser del cuadrante inferior interno. También cuentan pliegues cutáneos, mentón, cabello o mano sobre la imagen. Si falla un criterio, descríbelo y llévalo al equipo. Lo que muestra la imagen corresponde al médico.",
+        "keyPoints": [
+          "Una CC sin músculo pectoral no falla por sí sola: compara la profundidad.",
+          "MLO menos CC: no más de 1 cm.",
+          "Tú nombras el criterio. El equipo decide qué hacer."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la lección anterior, ¿por qué se acerca la mama con la mano plana en lugar de usar las puntas de los dedos?",
+          "options": [
+            {
+              "label": "Porque acorta el tiempo de exposición",
+              "correct": false,
+              "feedback": "Tu mano no cambia el tiempo de exposición. El efecto recae sobre la piel y lo que aparece en la imagen."
+            },
+            {
+              "label": "Porque el servicio prohíbe tocar con los dedos",
+              "correct": false,
+              "feedback": "La lección no citó esa regla. El motivo es técnico: lo que hacen las puntas de los dedos sobre la piel."
+            },
+            {
+              "label": "Porque evita pliegues no deseados en la imagen",
+              "correct": true,
+              "feedback": "Las puntas de los dedos crean pliegues, y la verificación de hoy los trata como problema técnico."
+            },
+            {
+              "label": "Porque aumenta la fuerza sobre la mama",
+              "correct": false,
+              "feedback": "La fuerza proviene de la paleta. Repasa qué cambia tu mano en la superficie de la piel."
+            }
+          ],
+          "help": "Piensa qué hace la piel cuando se tracciona desde unos pocos puntos.",
+          "sourceIds": [
+            "inca-atualizacao-mamografia-2023"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "multiple-choice",
+          "role": "prediction",
+          "prompt": "En una simulación con valores ficticios, la CC no muestra músculo pectoral. Del pezón al borde posterior la medida es 9,5 cm en la MLO y 9,0 cm en la CC. ¿Qué indica la comparación?",
+          "options": [
+            {
+              "label": "Diferencia de 1,5 cm, fuera del criterio",
+              "correct": false,
+              "feedback": "Vuelve a hacer la resta: 9,5 menos 9,0. Quizá sumaste algo de más."
+            },
+            {
+              "label": "Diferencia de 0,5 cm, dentro del criterio",
+              "correct": true,
+              "feedback": "Son 0,5 cm, por debajo del límite de 1 cm. La ausencia del pectoral por sí sola no reprueba esta CC."
+            },
+            {
+              "label": "Diferencia de 0,5 cm, fuera del criterio",
+              "correct": false,
+              "feedback": "La resta está bien, pero la lectura no: el límite es 1 cm y 0,5 cm está por debajo."
+            },
+            {
+              "label": "Sin músculo pectoral no se puede comparar",
+              "correct": false,
+              "feedback": "Justamente para ese caso sirve esta comparación. Repasa el concepto."
+            }
+          ],
+          "help": "Resta en el orden dado en el concepto y compara con el límite.",
+          "sourceIds": [
+            "inca-atualizacao-mamografia-2023"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada descripción con el criterio técnico al que apunta.",
+          "pairs": [
+            {
+              "left": "MLO sin pliegue inframamario",
+              "right": "Falta la parte inferior en la cobertura de la MLO"
+            },
+            {
+              "left": "CC sin capa de grasa posterior",
+              "right": "Puede haber quedado tejido posterior fuera"
+            },
+            {
+              "left": "Dos MLO con ángulos diferentes",
+              "right": "No se cumplió la angulación simétrica"
+            },
+            {
+              "left": "Mentón proyectado sobre la mama",
+              "right": "Otra parte del cuerpo sobre la imagen"
+            }
+          ],
+          "feedbackCorrect": "Nombraste el criterio sin mencionar hallazgos. Esa es la descripción que necesita el equipo para decidir.",
+          "feedbackIncorrect": "Un par conecta una descripción con el criterio equivocado. Repasa las listas de CC y MLO en el concepto.",
+          "help": "Pregúntate qué falta o qué sobra en cada imagen.",
+          "sourceIds": [
+            "inca-atualizacao-mamografia-2023"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "En la simulación, la CC de la Sra. Marta no muestra músculo pectoral ni grasa posterior. La distancia del pezón al borde posterior es 10,0 cm en la MLO y 8,5 cm en la CC. Ella sigue en la sala y un compañero sugiere repetir la CC enseguida para no perder tiempo.",
+          "prompt": "¿Cuál es tu conducta?",
+          "options": [
+            {
+              "label": "Describir el criterio y llevarlo al equipo",
+              "correct": true,
+              "feedback": "La diferencia es 1,5 cm, sobre el límite. Repetir es otra exposición: tú describes y el equipo decide."
+            },
+            {
+              "label": "Repetir la CC y avisar al equipo después",
+              "correct": false,
+              "feedback": "Repetir significa otra exposición para la paciente. Esa decisión viene primero, con el equipo."
+            },
+            {
+              "label": "Borrar la CC para no confundir el informe",
+              "correct": false,
+              "feedback": "Borrar oculta lo ocurrido y daña el registro. El camino es describir el criterio que falló."
+            },
+            {
+              "label": "Aceptarla, pues el pectoral es raro en CC",
+              "correct": false,
+              "feedback": "Que falte el pectoral es común, pero aquí también fallaron la grasa posterior y la medida. Revisa la resta."
+            }
+          ],
+          "help": "Haz primero la resta. Luego piensa qué significa una nueva CC para la paciente.",
+          "sourceIds": [
+            "inca-atualizacao-mamografia-2023"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Un compañero de otro servicio escribe: \"Una CC sin músculo pectoral es siempre un error de posicionamiento\". ¿Cómo respondes según lo aprendido hoy?",
+          "options": [
+            {
+              "label": "Coincido: toda CC debe mostrar el pectoral",
+              "correct": false,
+              "feedback": "El músculo pectoral aparece solo en parte de las CC por diferencias anatómicas. Esa exigencia no se sostiene."
+            },
+            {
+              "label": "Coincido, salvo en mamas más grandes",
+              "correct": false,
+              "feedback": "La lección no incluyó esa excepción. La respuesta viene de otra comparación."
+            },
+            {
+              "label": "Discrepo: sin él, la CC siempre se acepta",
+              "correct": false,
+              "feedback": "Sin el pectoral, la verificación continúa. Aún falta decir cómo se comprueba."
+            },
+            {
+              "label": "Discrepo: se compara profundidad con la MLO",
+              "correct": true,
+              "feedback": "Que falte el músculo pectoral es común. La adecuación se verifica comparando la distancia en la MLO y la CC."
+            }
+          ],
+          "help": "Repasa qué sustituye al músculo pectoral al verificar la CC.",
+          "sourceIds": [
+            "inca-atualizacao-mamografia-2023"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Lo que ya puedes hacer",
+        "body": "Puedes verificar proyecciones CC y MLO contra una lista, comparar la profundidad entre ellas y nombrar el criterio que falló. Repetir e interpretar no son decisiones tuyas: describes y lo llevas al equipo.",
+        "line": {
+          "speaker": "lia",
+          "text": "Una buena descripción técnica evita una exposición innecesaria. Ese es un aporte real."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "En una MLO simulada descrita, el pectoral menor quedó incluido en la imagen. ¿Cómo clasificas esto durante la verificación?",
+          "options": [
+            {
+              "label": "Un criterio de posicionamiento no cumplido",
+              "correct": true,
+              "feedback": "El pectoral menor no debe aparecer en la MLO. Nombras el criterio y lo llevas al equipo."
+            },
+            {
+              "label": "Un hallazgo que el médico explicará al paciente",
+              "correct": false,
+              "feedback": "Es un músculo que entró por posicionamiento, no un hallazgo. El criterio es técnico."
+            },
+            {
+              "label": "Señal de una cobertura aún mejor que lo normal",
+              "correct": false,
+              "feedback": "Más estructura en la imagen no es ganancia aquí. La lista de MLO pide excluir este músculo."
+            },
+            {
+              "label": "Un defecto del detector para mantenimiento",
+              "correct": false,
+              "feedback": "El detector registró lo que se posicionó. Busca la causa antes de la exposición."
+            }
+          ],
+          "sourceIds": [
+            "inca-atualizacao-mamografia-2023"
+          ]
+        },
+        {
+          "prompt": "Al revisar una MLO quieres saber dónde es más probable que falte tejido, si falta alguno. ¿Qué zona miras con más atención?",
+          "options": [
+            {
+              "label": "El cuadrante superior externo",
+              "correct": false,
+              "feedback": "La referencia de la lección señala otro cuadrante como el más probable. Repasa el concepto."
+            },
+            {
+              "label": "La región retroareolar de la mama",
+              "correct": false,
+              "feedback": "Esa zona queda justo detrás del pezón. La referencia de la lección señala un cuadrante."
+            },
+            {
+              "label": "La prolongación hacia la axila",
+              "correct": false,
+              "feedback": "La MLO es justamente la proyección que mejor muestra esta zona. Busca otra parte de la mama."
+            },
+            {
+              "label": "El cuadrante inferior interno",
+              "correct": true,
+              "feedback": "Si queda tejido fuera en la MLO, lo más probable es que provenga de este cuadrante."
+            }
+          ],
+          "sourceIds": [
+            "inca-atualizacao-mamografia-2023"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: En una CC sin músculo pectoral, MLO menos CC no debe superar...",
+          "item": {
+            "prompt": "¿Cuál es el límite de diferencia entre las distancias de MLO y CC enseñado en esta lección?",
+            "options": [
+              {
+                "label": "0,1 cm",
+                "correct": false,
+                "feedback": "Ese límite sería demasiado estricto. Repasa el valor dado en el concepto."
+              },
+              {
+                "label": "1 cm",
+                "correct": true,
+                "feedback": "Con una diferencia de hasta 1 cm, la comparación indica que la profundidad en la CC es adecuada."
+              },
+              {
+                "label": "3 cm",
+                "correct": false,
+                "feedback": "Ese margen dejaría pasar demasiado tejido faltante sin notarlo. Repasa el valor en el concepto."
+              },
+              {
+                "label": "5 cm",
+                "correct": false,
+                "feedback": "Con ese margen, la comparación casi no serviría. Repasa el valor en el concepto."
+              }
+            ],
+            "sourceIds": [
+              "inca-atualizacao-mamografia-2023"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Al revisar imágenes simuladas en el laboratorio encuentras un pliegue cutáneo sobre la zona axilar en una MLO. ¿Qué haces con esta observación?",
+            "options": [
+              {
+                "label": "Ignorarlo, porque queda lejos del centro",
+                "correct": false,
+                "feedback": "La imagen no debe tener pliegues cutáneos en ninguna zona. Documenta la observación."
+              },
+              {
+                "label": "Llamarlo lesión cutánea en la ficha",
+                "correct": false,
+                "feedback": "Llamarlo lesión es interpretar. Lo que ves es un pliegue, y es técnico."
+              },
+              {
+                "label": "Describirlo como pliegue cutáneo y avisar al equipo",
+                "correct": true,
+                "feedback": "El pliegue es un error de posicionamiento y una descripción objetiva es lo que necesita el equipo."
+              },
+              {
+                "label": "Recortar la zona en pantalla para limpiarla",
+                "correct": false,
+                "feedback": "Recortar oculta el problema en vez de resolverlo. La verificación existe para mostrar lo ocurrido."
+              }
+            ],
+            "sourceIds": [
+              "inca-atualizacao-mamografia-2023"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "s-md-05",
+      "code": "S-MD.05",
+      "title": "Tecnologías e imágenes complementarias",
+      "objective": "Hoy distinguirás sistemas de imagen, tomosíntesis e imágenes complementarias, e indicarás quién solicita cada una.",
+      "competency": "Reconocer sistemas de imagen y complementos de mamografía sin indicar examen, proyección ni maniobra.",
+      "minutes": 5,
+      "diagramIdeas": [
+        "Cuadro con sistemas y complementos en columnas: qué hace, usa radiación ionizante o no, quién lo indica."
+      ],
+      "scene": {
+        "setting": "Pasillo del servicio de diagnóstico por imagen",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "name": "Sra. Marta",
+            "text": "Mi vecina se hizo algo llamado tomosíntesis. ¿Es mejor? ¿Con eso me evito la compresión?"
+          },
+          {
+            "speaker": "duda",
+            "text": "¿Y cuando llaman a alguien para otra imagen? ¿Soy yo quien la solicita?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "Dos buenas preguntas. ¿Qué cambia con cada tecnología y a quién le corresponde elegir?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Conocer no es indicar",
+        "body": "El receptor puede ser pantalla-película, una placa leída en lector (CR) o detector directo (DR). En tomosíntesis, el tubo describe un arco sobre la mama comprimida y las proyecciones forman cortes finos. Complementa la mamografía y puede usar más dosis que 2D, según el sistema, dentro de valores de referencia. El sistema CAD marca áreas para revisión del radiólogo. Ecografía y RM no usan radiación ionizante. Una proyección complementaria estudia un área específica, como CC exagerada lateral o medial, o axilar. Una maniobra cambia técnica, como la compresión focalizada. La magnificación geométrica es nueva exposición; la digital en monitor no. El radiólogo indica complementos.",
+        "keyPoints": [
+          "La tomosíntesis mantiene la compresión y complementa la mamografía.",
+          "La magnificación geométrica implica otra exposición; la digital no.",
+          "El radiólogo indica las imágenes complementarias."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la lección anterior revisaste una MLO sin pliegue inframamario. ¿Qué ocurre después de tu verificación?",
+          "options": [
+            {
+              "label": "Repites la proyección y la documentas luego",
+              "correct": false,
+              "feedback": "Repetir implica otra exposición y no es decisión tuya. Repasa el orden: describes y lo llevas al equipo."
+            },
+            {
+              "label": "La describes y el equipo decide qué hacer",
+              "correct": true,
+              "feedback": "Ese patrón continúa hoy: conoces la herramienta y la decisión de usarla corresponde a quien responde por ella."
+            },
+            {
+              "label": "Solicitas de inmediato una complementaria",
+              "correct": false,
+              "feedback": "Solicitar una imagen complementaria es indicarla. Repasa a quién corresponde eso."
+            },
+            {
+              "label": "Envías a la paciente a casa sin decir nada",
+              "correct": false,
+              "feedback": "Las imágenes deben revisarse antes de que se retire la paciente. Repasa la función del equipo."
+            }
+          ],
+          "help": "Era un problema técnico y la respuesta es la misma que en la lección anterior.",
+          "sourceIds": [
+            "inca-atualizacao-mamografia-2023"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada técnica, que realizas solo con el equipo, con lo que muestra o hace.",
+          "pairs": [
+            {
+              "left": "CC exagerada lateral",
+              "right": "Muestra más de los cuadrantes laterales"
+            },
+            {
+              "left": "CC exagerada medial",
+              "right": "Cuadrantes mediales, incluido el surco intermamario"
+            },
+            {
+              "left": "Proyección axilar",
+              "right": "Imagen dirigida a la región axilar"
+            },
+            {
+              "left": "Compresión focalizada",
+              "right": "Extiende el tejido en un área pequeña"
+            }
+          ],
+          "feedbackCorrect": "Reconociste qué hace cada técnica. Elegir cuándo usarla sigue siendo decisión del radiólogo.",
+          "feedbackIncorrect": "Una técnica quedó con la función de otra. Los propios nombres ayudan: lateral, medial, axilar y focalizada.",
+          "help": "Lee con cuidado el nombre de cada técnica: casi todas nombran la región.",
+          "sourceIds": [
+            "inca-atualizacao-mamografia-2023"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "multiple-choice",
+          "role": "practice",
+          "prompt": "En una simulación se comparan dos formas de magnificar: una con el dispositivo en el mamógrafo y otra en el monitor. ¿Cuál vuelve a exponer a la paciente?",
+          "options": [
+            {
+              "label": "La magnificación en el monitor",
+              "correct": false,
+              "feedback": "En el monitor trabajas sobre la imagen ya existente. No hay un nuevo haz."
+            },
+            {
+              "label": "Ambas, en la misma medida",
+              "correct": false,
+              "feedback": "Justamente en eso se diferencian. Pregunta dónde ocurre cada una."
+            },
+            {
+              "label": "Ninguna vuelve a exponer al paciente",
+              "correct": false,
+              "feedback": "Usar el dispositivo en el equipo exige una nueva adquisición. Repasa el concepto."
+            },
+            {
+              "label": "La magnificación con el dispositivo",
+              "correct": true,
+              "feedback": "La magnificación geométrica es una nueva adquisición. Por eso también requiere indicación médica."
+            }
+          ],
+          "help": "¿Cuál de las dos necesita encender el haz otra vez?",
+          "sourceIds": [
+            "inca-atualizacao-mamografia-2023"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "En la simulación, al terminar las cuatro proyecciones notas en la pantalla un área que te llama la atención. Duda susurra: \"Haz una compresión focalizada allí para adelantar. O anota una categoría en el formulario\". La paciente espera en la sala.",
+          "prompt": "¿Qué haces con lo que notaste?",
+          "options": [
+            {
+              "label": "Hacer la compresión focalizada para ganar tiempo",
+              "correct": false,
+              "feedback": "Es una nueva exposición indicada por ti. Esa indicación corresponde al radiólogo."
+            },
+            {
+              "label": "Anotar una categoría BI-RADS en el formulario",
+              "correct": false,
+              "feedback": "Una categoría es una clasificación de informe. Tu formulario lleva datos técnicos y lo informado por el paciente."
+            },
+            {
+              "label": "Mostrar las imágenes al médico responsable",
+              "correct": true,
+              "feedback": "Las imágenes se muestran al médico antes de liberar a la paciente, y cualquier complemento lo indica el médico."
+            },
+            {
+              "label": "Sugerir una ecografía a la paciente, por si acaso",
+              "correct": false,
+              "feedback": "Sugerir un examen es decisión médica y además asusta al paciente. Lleva lo que notaste al equipo."
+            }
+          ],
+          "help": "¿Quién puede indicar y quién puede clasificar? ¿Dónde entras tú en esa cadena?",
+          "sourceIds": [
+            "inca-atualizacao-mamografia-2023"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "La Sra. Marta pregunta si con la tomosíntesis puede hacerse el examen sin compresión. ¿Qué dato técnico puedes darle sin recomendar un examen?",
+          "options": [
+            {
+              "label": "Con ella también se comprime la mama",
+              "correct": true,
+              "feedback": "El tubo se desplaza en arco sobre la mama comprimida. Si se hará ese examen o no lo decide el médico."
+            },
+            {
+              "label": "No hay compresión, porque usa cortes",
+              "correct": false,
+              "feedback": "Los cortes surgen de la reconstrucción tras la adquisición. La mama sigue comprimiéndose."
+            },
+            {
+              "label": "Solo comprime si la mama es muy densa",
+              "correct": false,
+              "feedback": "Esa condición no se enseñó ni la describe la fuente. La compresión forma parte del método."
+            },
+            {
+              "label": "Reemplaza por completo a la mamografía",
+              "correct": false,
+              "feedback": "La tomosíntesis complementa la mamografía en vez de sustituirla, y esa frase además suena a recomendación."
+            }
+          ],
+          "help": "Recuerda cómo ocurre la adquisición, desde el tubo hasta la mama.",
+          "sourceIds": [
+            "inca-atualizacao-mamografia-2023",
+            "radiologyinfo-mammography"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Lo que ya puedes hacer",
+        "body": "Puedes distinguir sistemas de imagen, tomosíntesis e imágenes complementarias y sabes cuáles implican otra exposición. También sabes dónde termina tu función: reconocerlas y realizarlas con el equipo. Indicar y clasificar corresponden al radiólogo.",
+        "line": {
+          "speaker": "caio",
+          "text": "Conocer los nombres ayuda a preparar la sala. La indicación viene de quien responde por ella."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Un servicio conserva el mismo mamógrafo, reemplaza la película por una placa en un chasis y lee esa placa en un lector. ¿Qué sistema es?",
+          "options": [
+            {
+              "label": "Sistema DR, con detector fijo e imagen directa",
+              "correct": false,
+              "feedback": "La DR no usa chasis ni lectura de placa. Revisa lo que describe la pregunta."
+            },
+            {
+              "label": "Pantalla-película, con revelado químico habitual",
+              "correct": false,
+              "feedback": "La pregunta indica que ya no hay película. No hay revelado químico en este flujo."
+            },
+            {
+              "label": "Tomosíntesis, con el tubo en arco sobre la mama",
+              "correct": false,
+              "feedback": "La tomosíntesis es otra forma de adquirir imágenes con tubo móvil. Aquí cambió el receptor."
+            },
+            {
+              "label": "Sistema CR, con la placa leída en un lector",
+              "correct": true,
+              "feedback": "Con CR, el chasis con la placa entra en el Bucky y se lee después, sin cambiar el mamógrafo."
+            }
+          ],
+          "sourceIds": [
+            "inca-atualizacao-mamografia-2023"
+          ]
+        },
+        {
+          "prompt": "En la sala de informes, un compañero pregunta para qué sirve el software de detección asistida (CAD). ¿Qué respondes?",
+          "options": [
+            {
+              "label": "Emite el informe en lugar del radiólogo",
+              "correct": false,
+              "feedback": "El software no emite informes. Repasa quién revisa lo que señala."
+            },
+            {
+              "label": "Ajusta la fuerza de compresión de la paleta",
+              "correct": false,
+              "feedback": "La compresión es un sistema aparte. El software trabaja sobre la imagen terminada."
+            },
+            {
+              "label": "Marca áreas para que las revise el radiólogo",
+              "correct": true,
+              "feedback": "Busca patrones y marca áreas para que el radiólogo las examine con más detalle."
+            },
+            {
+              "label": "Reduce la dosis de la proyección siguiente",
+              "correct": false,
+              "feedback": "El software analiza la imagen ya tomada y no controla la exposición. Repasa el concepto."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-mammography"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: Indicar una proyección complementaria es responsabilidad del...",
+          "item": {
+            "prompt": "¿Quién es responsable de indicar proyecciones complementarias y maniobras?",
+            "options": [
+              {
+                "label": "El radiólogo",
+                "correct": true,
+                "feedback": "Esa indicación corresponde al radiólogo. Los profesionales de imagen con experiencia pueden apoyar sin tomar la decisión."
+              },
+              {
+                "label": "El estudiante en la simulación",
+                "correct": false,
+                "feedback": "En la simulación aprendes a reconocerlas. Indicar no forma parte de tu función."
+              },
+              {
+                "label": "El paciente examinado",
+                "correct": false,
+                "feedback": "El paciente debe aceptar y ser escuchado, pero la indicación técnica no le corresponde."
+              },
+              {
+                "label": "El físico médico del servicio",
+                "correct": false,
+                "feedback": "El físico supervisa el desempeño del equipo. La indicación clínica corresponde a otro profesional."
+              }
+            ],
+            "sourceIds": [
+              "inca-atualizacao-mamografia-2023"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Un compañero dice que la ecografía mamaria y la RM también exponen a la paciente a rayos X. ¿Cómo corriges esto?",
+            "options": [
+              {
+                "label": "Solo la RM usa rayos X",
+                "correct": false,
+                "feedback": "La RM usa radiofrecuencia, sin radiación ionizante. Repasa el concepto."
+              },
+              {
+                "label": "Ninguna usa radiación ionizante",
+                "correct": true,
+                "feedback": "La ecografía usa ondas mecánicas y la RM usa radiofrecuencia. Indicarlas sigue siendo función del médico."
+              },
+              {
+                "label": "Solo la ecografía usa rayos X",
+                "correct": false,
+                "feedback": "La ecografía usa ondas sonoras, sin radiación ionizante. Repasa el concepto."
+              },
+              {
+                "label": "Ambas los usan, pero con dosis menor",
+                "correct": false,
+                "feedback": "No es cuestión de menor dosis: estos métodos no emplean radiación ionizante."
+              }
+            ],
+            "sourceIds": [
+              "inca-atualizacao-mamografia-2023"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "s-md-06",
+      "code": "S-MD.06",
+      "title": "Principios e instrumentación en densitometría ósea",
+      "objective": "Hoy explicarás cómo las regiones medidas, el maniquí y la precisión respaldan una medición confiable de densitometría ósea.",
+      "competency": "Relacionar regiones medidas, control con maniquí y precisión del servicio, sin interpretar resultados de una persona.",
+      "minutes": 6,
+      "diagramIdeas": [
+        "Gráfico de control ficticio con límite de acción del servicio, sin unidad ni valor de paciente."
+      ],
+      "scene": {
+        "setting": "Sala de densitometría ósea del servicio docente",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "Lunes por la mañana, antes que nadie: el maniquí va a la mesa. Es como comprobar una balanza antes de pesar a alguien."
+          },
+          {
+            "speaker": "duda",
+            "text": "¿Y la precisión? El folleto del fabricante trae un número excelente. ¿No podemos usar ese?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Buena pregunta. ¿Quién hace el posicionamiento en el folleto? ¿Y quién lo hace aquí?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Una medición depende de lo que viene antes",
+        "body": "Un densitómetro central DXA (absorciometría de rayos X de energía dual, también llamada DEXA) mide columna y cadera; los periféricos, muñeca, talón o dedo. En adultos, la referencia pide L1 a L4 en PA y cadera. El antebrazo, en radio 33 % del lado no dominante, se agrega si lo indica el equipo. Control de calidad: al menos semanalmente, escanea el maniquí, grafícalo, compáralo con el límite local y, si sale fuera, avisa al equipo para llamar a servicio técnico. Revisa el maniquí tras cada reparación. Cada servicio mide su precisión con consentimiento: 15 personas 3 veces o 30 personas 2 veces, reposicionando. Los puntajes van al informe.",
+        "keyPoints": [
+          "La columna de L1 a L4 y la cadera son las regiones de referencia en adultos.",
+          "Escanea el maniquí al menos una vez por semana y tras cada reparación.",
+          "La precisión proviene de tu servicio, nunca del folleto."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Ya viste la exploración de columna en densitometría ósea. ¿Por qué se elevan las piernas del paciente sobre un bloque?",
+          "options": [
+            {
+              "label": "Para aplanar la pelvis y la columna lumbar",
+              "correct": true,
+              "feedback": "El bloque acolchado sostiene las piernas y aplana la zona medida. Hoy verás qué respalda la medición más allá del posicionamiento."
+            },
+            {
+              "label": "Solo para que el paciente esté más cómodo",
+              "correct": false,
+              "feedback": "La comodidad ayuda, pero el bloque cumple una función técnica. Repasa qué le hace a la pelvis."
+            },
+            {
+              "label": "Para rotar hacia adentro la cadera",
+              "correct": false,
+              "feedback": "Rotar la cadera corresponde a la exploración de fémur, con el pie en el posicionador. Repasa la columna."
+            },
+            {
+              "label": "Para acercar las vértebras al detector",
+              "correct": false,
+              "feedback": "La función enseñada aquí es distinta. Repasa qué cambia en la pelvis y la zona lumbar."
+            }
+          ],
+          "help": "Piensa en la curvatura lumbar cuando alguien se acuesta con las piernas estiradas.",
+          "sourceIds": [
+            "radiologyinfo-dxa"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada elemento con la referencia enseñada en esta lección.",
+          "pairs": [
+            {
+              "left": "Región de columna en adultos",
+              "right": "L1 a L4, en proyección PA"
+            },
+            {
+              "left": "Región de antebrazo, si se indica",
+              "right": "Radio 33 % del lado no dominante del paciente"
+            },
+            {
+              "left": "Maniquí del densitómetro",
+              "right": "Al menos una vez por semana"
+            },
+            {
+              "left": "Repeticiones para medir precisión",
+              "right": "15 personas 3 veces o 30 personas 2 veces"
+            }
+          ],
+          "feedbackCorrect": "Regiones, rutina y método están conectados. Conocer estas referencias te ayuda a seguir el protocolo del servicio.",
+          "feedbackIncorrect": "Un par mezcló una región con una rutina. Repasa el concepto: dos filas tratan sobre dónde medir y dos sobre cómo controlar.",
+          "help": "Separa primero las regiones del cuerpo. Luego revisa qué queda para la rutina.",
+          "sourceIds": [
+            "iscd-official-positions-adult"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "En el orden enseñado en esta lección, organiza la rutina del maniquí.",
+          "items": [
+            "Escanear el maniquí",
+            "Graficar el valor en la gráfica de control",
+            "Compararlo con el límite fijado por el servicio",
+            "Si queda fuera del límite, avisar al equipo para llamar a servicio técnico"
+          ],
+          "feedbackCorrect": "Una medición se vuelve información solo cuando pasa a la gráfica y se compara con un límite fijado de antemano.",
+          "feedbackIncorrect": "Un paso quedó antes de tener algo que usar. Repasa: medir, registrar, comparar y actuar.",
+          "help": "Para comparar necesitas primero un valor registrado.",
+          "sourceIds": [
+            "iscd-official-positions-adult"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "El servicio docente va a medir la precisión del equipo. Un compañero sugiere usar pacientes que vinieron a su examen y repetir el barrido reposicionando sin avisarles, \"porque es rápido y la dosis es baja\".",
+          "prompt": "¿Qué respondes en la simulación?",
+          "options": [
+            {
+              "label": "Está bien, pues la dosis realmente es muy baja",
+              "correct": false,
+              "feedback": "Una dosis baja no anula el derecho a saber y aceptar. La repetición tiene otro fin y el paciente debe saberlo."
+            },
+            {
+              "label": "Solo con consentimiento de quienes participen",
+              "correct": true,
+              "feedback": "Una evaluación de precisión exige consentimiento de quienes participan, y el equipo la organiza según protocolo."
+            },
+            {
+              "label": "Está bien, siempre que sea el mismo equipo",
+              "correct": false,
+              "feedback": "Usar el mismo equipo forma parte del método, pero no resuelve si el paciente sabe y acepta."
+            },
+            {
+              "label": "Solo lo repetiré si no hay nadie más en la sala",
+              "correct": false,
+              "feedback": "Sin testigos el problema sigue igual: el paciente no fue informado. Repasa qué exige la referencia."
+            }
+          ],
+          "help": "El paciente vino por su propio examen. ¿Para quién es esa repetición?",
+          "sourceIds": [
+            "iscd-official-positions-adult"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Una clínica nueva compra un densitómetro DXA y el manual trae un valor excelente de precisión. Para el seguimiento de pacientes, ¿qué valor rige?",
+          "options": [
+            {
+              "label": "El del manual, pues proviene del fabricante",
+              "correct": false,
+              "feedback": "La referencia indica no usar la precisión del fabricante. No mide el trabajo del equipo local."
+            },
+            {
+              "label": "El valor publicado por una clínica cercana",
+              "correct": false,
+              "feedback": "Otro equipo y otro personal producen otra precisión. Busca quién debe medirla."
+            },
+            {
+              "label": "El promedio del manual y la clínica cercana",
+              "correct": false,
+              "feedback": "Promediar dos valores ajenos no da la medición de este equipo. Repasa la referencia."
+            },
+            {
+              "label": "El valor que mide la propia clínica",
+              "correct": true,
+              "feedback": "Cada servicio determina su propia precisión, porque debe reflejar el densitómetro y el equipo de trabajo de ese lugar."
+            }
+          ],
+          "help": "¿El trabajo de quién debe representar este número?",
+          "sourceIds": [
+            "iscd-official-positions-adult"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Lo que ya puedes hacer",
+        "body": "Puedes explicar por qué columna y cadera son las regiones de referencia, cómo el maniquí protege la medición y por qué la precisión pertenece al servicio. Leer puntajes y clasificar corresponden al informe del médico.",
+        "line": {
+          "speaker": "lia",
+          "text": "Antes de discutir un número, pregunta si el densitómetro y el equipo pueden respaldarlo."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "La agenda de hoy incluye densitometría ósea de adultos en el densitómetro central. ¿Qué regiones pide medir la referencia de la lección?",
+          "options": [
+            {
+              "label": "Solo el antebrazo no dominante del paciente",
+              "correct": false,
+              "feedback": "El antebrazo se agrega en situaciones específicas, cuando lo indica el equipo. No es rutina."
+            },
+            {
+              "label": "Solo la columna, para acortar el tiempo",
+              "correct": false,
+              "feedback": "La referencia pide ambas regiones, no solo una. El tiempo no cambia eso."
+            },
+            {
+              "label": "La columna lumbar y la cadera",
+              "correct": true,
+              "feedback": "La referencia pide la columna en proyección PA y la cadera en todos los pacientes adultos."
+            },
+            {
+              "label": "El dedo y el talón, por ser más accesibles",
+              "correct": false,
+              "feedback": "El dedo y el talón son sitios de equipos periféricos. La pregunta trata del densitómetro central."
+            }
+          ],
+          "sourceIds": [
+            "iscd-official-positions-adult",
+            "radiologyinfo-dxa"
+          ]
+        },
+        {
+          "prompt": "El densitómetro DXA volvió esta mañana de mantenimiento. ¿Qué debe verificarse antes de retomar la rutina?",
+          "options": [
+            {
+              "label": "La densidad media del maniquí",
+              "correct": true,
+              "feedback": "Tras cualquier reparación se verifica la densidad media del maniquí. Así el servicio sabe si el equipo cambió."
+            },
+            {
+              "label": "El puntaje de un paciente citado",
+              "correct": false,
+              "feedback": "Un puntaje no indica si el densitómetro está estable y no es tu tarea. Verifica con el maniquí."
+            },
+            {
+              "label": "La opinión de quien hizo la reparación",
+              "correct": false,
+              "feedback": "Quien hizo la reparación informa qué realizó, pero eso no sustituye la medición del maniquí."
+            },
+            {
+              "label": "El folleto de precisión del fabricante",
+              "correct": false,
+              "feedback": "El folleto no cambia con la reparación de tu equipo. Verifica con una medición real."
+            }
+          ],
+          "sourceIds": [
+            "iscd-official-positions-adult"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: El maniquí se escanea al menos una vez por...",
+          "item": {
+            "prompt": "¿Con qué frecuencia mínima pide la referencia de la lección escanear el maniquí?",
+            "options": [
+              {
+                "label": "Una vez al año",
+                "correct": false,
+                "feedback": "Una deriva pasaría inadvertida demasiado tiempo. Repasa el concepto."
+              },
+              {
+                "label": "Una vez por trimestre",
+                "correct": false,
+                "feedback": "Aún no es suficientemente frecuente para detectar una deriva a tiempo. Repasa el concepto."
+              },
+              {
+                "label": "Solo tras una reparación",
+                "correct": false,
+                "feedback": "También se verifica tras una reparación, pero la rutina no depende de ello."
+              },
+              {
+                "label": "Una vez por semana",
+                "correct": true,
+                "feedback": "Ese es el mínimo de referencia, además de la verificación tras cada reparación."
+              }
+            ],
+            "sourceIds": [
+              "iscd-official-positions-adult"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En una simulación, el equipo indica una exploración de antebrazo porque no se pudo medir un sitio de rutina. ¿Qué sitio suele usar el protocolo?",
+            "options": [
+              {
+                "label": "El radio distal del lado dominante del paciente",
+                "correct": false,
+                "feedback": "La referencia usa el otro lado y otro sitio. Repasa el concepto."
+              },
+              {
+                "label": "Todo el brazo, en ambos lados",
+                "correct": false,
+                "feedback": "La medición cubre un sitio definido, no todo el brazo. Repasa el concepto."
+              },
+              {
+                "label": "El radio 33 % del lado no dominante del paciente",
+                "correct": true,
+                "feedback": "La referencia usa ese sitio. La decisión de medirlo corresponde al equipo."
+              },
+              {
+                "label": "La mano, del lado que resulte más cómodo",
+                "correct": false,
+                "feedback": "La comodidad importa, pero el sitio no se elige así. Repasa el concepto."
+              }
+            ],
+            "sourceIds": [
+              "iscd-official-positions-adult"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "s-md-07",
+      "code": "S-MD.07",
+      "title": "Posicionamiento y calidad en densitometría ósea",
+      "objective": "Hoy prepararás y posicionarás a un paciente en simulación y dirás qué impide comparar dos densitometrías óseas.",
+      "competency": "Verificar preparación, posición y condiciones de comparación en densitometría, escalando dudas sin interpretar el resultado.",
+      "minutes": 6,
+      "diagramIdeas": [
+        "Dos esquemas de mesa: piernas sobre el bloque para la columna y pie en el posicionador para el fémur, en maniquí."
+      ],
+      "scene": {
+        "setting": "Sala de densitometría ósea, recibiendo al paciente",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "name": "Sra. Neide",
+            "text": "Traje mi examen de hace 2 años, de otra clínica. ¿Hoy me puede decir si perdí masa ósea?"
+          },
+          {
+            "speaker": "duda",
+            "text": "Solo se ponen los dos números lado a lado, ¿no? Parece sencillo."
+          },
+          {
+            "speaker": "caio",
+            "text": "Antes de los números, dime: ¿qué equipo hizo el primero? ¿Y qué tomó o qué exámenes se hizo en los últimos días?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Medir igual para poder comparar",
+        "body": "Preparación: retirar metal, joyas y gafas; preguntar por posible embarazo, calcio en las últimas 24 horas y exámenes recientes con contraste, bario o radioisótopos, que pueden exigir espera. Las dudas van al equipo. Orden para columna: preparar, acostar al paciente, piernas en el bloque acolchado de posicionamiento, pedir quietud y documentar limitaciones. Para fémur, el pie va en el posicionador de pie que rota la cadera adentro. Comparar exige el mismo densitómetro o calibración cruzada; sin ella, solo nueva línea de base. El informe cita estudio y sitio comparados y omite cambios bajo el mínimo cambio significativo. Estudio externo: anotar fabricante y modelo. Documentar deformidad, cirugía espinal o fractura.",
+        "keyPoints": [
+          "Metal, calcio, contraste y posible embarazo forman parte de la preparación.",
+          "Piernas sobre el bloque acolchado para la columna; pie en el posicionador de pie para el fémur.",
+          "Sin calibración cruzada no hay comparación numérica."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la lección anterior, ¿qué escanea el servicio al menos una vez por semana para verificar el densitómetro?",
+          "options": [
+            {
+              "label": "A una persona voluntaria del equipo",
+              "correct": false,
+              "feedback": "Exponer a alguien para verificar el equipo no es la rutina enseñada aquí. Repasa qué va en la mesa."
+            },
+            {
+              "label": "El folleto de calibración del fabricante",
+              "correct": false,
+              "feedback": "Un folleto no va en la mesa ni mide tu equipo. Repasa la rutina."
+            },
+            {
+              "label": "Un maniquí, con seguimiento de su valor",
+              "correct": true,
+              "feedback": "El maniquí muestra si el densitómetro sigue estable, y eso respalda las comparaciones entre exámenes."
+            },
+            {
+              "label": "La columna de un examen anterior",
+              "correct": false,
+              "feedback": "Reprocesar un examen no prueba el equipo hoy. Repasa la rutina de la lección."
+            }
+          ],
+          "help": "Es un objeto que no cambia de una semana a la siguiente.",
+          "sourceIds": [
+            "iscd-official-positions-adult"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada punto de la preparación con lo que haces en la simulación.",
+          "pairs": [
+            {
+              "left": "Collar y gafas",
+              "right": "Retirar antes de posicionar"
+            },
+            {
+              "left": "Suplemento de calcio",
+              "right": "Preguntar: al menos 24 horas sin tomarlo"
+            },
+            {
+              "left": "Examen reciente con contraste o bario",
+              "right": "Avisar al equipo, pues puede exigir espera"
+            },
+            {
+              "left": "Posible embarazo",
+              "right": "Detenerte y avisar antes de cualquier exposición"
+            }
+          ],
+          "feedbackCorrect": "Relacionaste cada punto con la acción correcta. Algunos se resuelven en el momento; el resto va al equipo.",
+          "feedbackIncorrect": "Un elemento quedó con la acción de otro. Repasa la preparación en el concepto.",
+          "help": "Separa lo que resuelves en el momento de lo que debe decidir otra persona.",
+          "sourceIds": [
+            "radiologyinfo-dxa",
+            "iaea-gsr-part3-2014"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "En el orden enseñado en esta lección, organiza la exploración de columna en la simulación.",
+          "items": [
+            "Completar la preparación y escuchar lo que informa el paciente",
+            "Acostar al paciente en la mesa",
+            "Apoyar las piernas sobre el bloque acolchado",
+            "Pedir quietud durante la adquisición",
+            "Documentar lo que limitó el examen"
+          ],
+          "feedbackCorrect": "La preparación va primero, porque el metal debe retirarse antes de adquirir. La documentación va al final, con lo que ocurrió realmente.",
+          "feedbackIncorrect": "Un paso quedó fuera de lugar. Repasa la secuencia en el concepto, de la preparación a la documentación.",
+          "help": "Solo puedes documentar lo que limitó el examen después de la adquisición.",
+          "sourceIds": [
+            "radiologyinfo-dxa"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "En la simulación, la Sra. Neide te muestra la hoja de la otra clínica, señala un número y pregunta: \"Comparado con el de hoy, ¿perdí hueso? ¿Es osteoporosis?\". El valor de hoy se ve en la pantalla.",
+          "prompt": "¿Cómo respondes a la Sra. Neide?",
+          "options": [
+            {
+              "label": "El médico compara e informa; yo documento el estudio",
+              "correct": true,
+              "feedback": "No lees puntajes ni clasificas. Documentas el examen previo, incluido el equipo si se conoce, y llevas la pregunta al equipo."
+            },
+            {
+              "label": "Comparar los dos números y responder su duda",
+              "correct": false,
+              "feedback": "Comparar valores de equipos distintos puede no ser válido y responder sería interpretar. Eso corresponde al informe."
+            },
+            {
+              "label": "Decirle que el valor se ve bien para tranquilizarla",
+              "correct": false,
+              "feedback": "Tranquilizarla con una lectura que no puedes hacer sigue siendo dar un resultado. Repasa tu función."
+            },
+            {
+              "label": "Explicar qué significa el puntaje en su caso",
+              "correct": false,
+              "feedback": "Explicar el puntaje en su caso es interpretarlo para un paciente. Esa conversación corresponde al médico."
+            }
+          ],
+          "help": "En esta pregunta, ¿qué es técnico y qué es un resultado?",
+          "sourceIds": [
+            "iscd-official-positions-adult"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "Un servicio reemplaza su densitómetro DXA por uno de otro fabricante. Por un error de planificación no se realizó calibración cruzada. Un compañero quiere mostrar en el informe de seguimiento la diferencia respecto al equipo antiguo.",
+          "prompt": "¿Qué llevas al equipo?",
+          "options": [
+            {
+              "label": "La diferencia vale si es el mismo paciente",
+              "correct": false,
+              "feedback": "El mismo paciente en equipos no calibrados entre sí no garantiza una comparación. Repasa la condición."
+            },
+            {
+              "label": "Sin calibración cruzada no hay comparación",
+              "correct": true,
+              "feedback": "No se informa cambio entre equipos sin calibración cruzada. El nuevo densitómetro inicia una nueva línea de base."
+            },
+            {
+              "label": "La diferencia vale si el maniquí está bien",
+              "correct": false,
+              "feedback": "El maniquí verifica un solo equipo. El problema aquí es vincular ambos equipos."
+            },
+            {
+              "label": "Basta sumar la precisión de ambos equipos",
+              "correct": false,
+              "feedback": "Esa suma no se enseñó y no sustituye la calibración cruzada entre los equipos."
+            }
+          ],
+          "help": "¿Qué debe existir entre los dos equipos para que sus valores sean comparables?",
+          "sourceIds": [
+            "iscd-official-positions-adult"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Lo que ya puedes hacer",
+        "body": "Puedes preparar y posicionar a un paciente en simulación, sabes por qué cambiar de equipo sin calibración cruzada impide comparar y documentas lo que limitó el examen. Comparar resultados y clasificar corresponden al médico.",
+        "line": {
+          "speaker": "caio",
+          "text": "Un número sin contexto engaña. Tu documentación es el contexto de ese número."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "En una exploración simulada de fémur, ¿dónde va el pie del paciente y qué le hace eso a la cadera?",
+          "options": [
+            {
+              "label": "Sobre el bloque acolchado, que aplana la cadera",
+              "correct": false,
+              "feedback": "El bloque es para la columna, bajo las piernas. El fémur usa otro accesorio."
+            },
+            {
+              "label": "En el posicionador de pie, que rota la cadera adentro",
+              "correct": true,
+              "feedback": "El posicionador de pie sujeta el pie y rota la cadera hacia adentro, como enseña la lección."
+            },
+            {
+              "label": "Libre sobre la mesa, para relajar la cadera",
+              "correct": false,
+              "feedback": "Sin el posicionador se pierde la rotación interna que enseña la lección. Repasa el concepto."
+            },
+            {
+              "label": "En el posicionador de pie, que rota la cadera afuera",
+              "correct": false,
+              "feedback": "Elegiste el accesorio correcto, pero el sentido equivocado. Revisa el sentido en el concepto."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-dxa"
+          ]
+        },
+        {
+          "prompt": "Según la referencia de la lección, ¿qué no debe incluir un informe de seguimiento de densitometría ósea?",
+          "options": [
+            {
+              "label": "Fabricante y modelo del equipo utilizado",
+              "correct": false,
+              "feedback": "En un estudio externo estos datos deben figurar, pues ayudan a saber si la comparación es válida."
+            },
+            {
+              "label": "Qué estudio previo y qué sitio se comparan",
+              "correct": false,
+              "feedback": "Esta información es necesaria. Sin ella, quien lee no sabe qué se comparó."
+            },
+            {
+              "label": "El mínimo cambio significativo del servicio",
+              "correct": false,
+              "feedback": "Este valor debe figurar, porque es lo que da sentido a la comparación."
+            },
+            {
+              "label": "Cambios menores al mínimo cambio significativo",
+              "correct": true,
+              "feedback": "Un cambio que no supera el valor del servicio no debe informarse como cambio."
+            }
+          ],
+          "sourceIds": [
+            "iscd-official-positions-adult"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: Para la exploración de columna, las piernas del paciente descansan sobre el...",
+          "item": {
+            "prompt": "En la exploración simulada de columna, ¿qué aplana la pelvis y la zona lumbar?",
+            "options": [
+              {
+                "label": "Contener la respiración unos segundos",
+                "correct": false,
+                "feedback": "Contener la respiración ayuda a evitar movimiento. No modifica la curvatura lumbar."
+              },
+              {
+                "label": "Rotar los pies del paciente hacia adentro",
+                "correct": false,
+                "feedback": "Eso corresponde a la exploración de fémur. Repasa qué se usa para la columna."
+              },
+              {
+                "label": "Apoyar las piernas en el bloque acolchado",
+                "correct": true,
+                "feedback": "Las piernas elevadas sobre el bloque acolchado aplanan la pelvis y la zona lumbar."
+              },
+              {
+                "label": "Acostar al paciente de lado",
+                "correct": false,
+                "feedback": "Esa posición no se enseñó aquí. Repasa qué hacen las piernas en la exploración de columna."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-dxa"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Antes del examen, el Sr. Alberto menciona que tuvo una cirugía de columna hace años. La solicitud no lo indica. ¿Qué haces en la simulación?",
+            "options": [
+              {
+                "label": "Documentar lo que dijo y avisar al equipo",
+                "correct": true,
+                "feedback": "Una cirugía de columna puede limitar el examen. Su relato debe llegar al equipo antes de continuar."
+              },
+              {
+                "label": "Cambiar la región de medición por tu cuenta",
+                "correct": false,
+                "feedback": "Cambiar la región es decisión del equipo. Tu parte es transmitir la información."
+              },
+              {
+                "label": "Continuar y dejar que el informe lo detecte",
+                "correct": false,
+                "feedback": "Sin su relato, quien informa pierde un dato importante. Documéntalo y avisa al equipo."
+              },
+              {
+                "label": "Cancelar el examen y avisar después",
+                "correct": false,
+                "feedback": "Cancelar no depende de ti. El equipo decide con base en lo que comunicas."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-dxa",
+              "iscd-official-positions-adult"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "s-md-08",
+      "code": "S-MD.08",
+      "title": "Caso integrado",
+      "objective": "Hoy evaluarás la cobertura técnica y la documentación en un caso simulado y llevarás tus dudas al equipo.",
+      "competency": "Evaluar cobertura y documentación de mamografía y densitometría simuladas, sin clasificar hallazgos ni indicar exámenes.",
+      "minutes": 7,
+      "diagramIdeas": [
+        "Flujo de cinco pasos del caso, con la derivación al equipo en cada uno."
+      ],
+      "scene": {
+        "setting": "Simulación final en el servicio docente",
+        "lines": [
+          {
+            "speaker": "lia",
+            "text": "La ficha de hoy es de la Sra. Ivone, paciente ficticia, con solicitudes de mamografía y densitometría ósea. Tú conduces el razonamiento."
+          },
+          {
+            "speaker": "paciente",
+            "name": "Sra. Ivone",
+            "text": "Vine a hacerme los dos de una vez. Cuando terminemos, ¿me puede decir si todo salió bien?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "¿Qué parte de esa pregunta te corresponde responder? ¿Y qué puedes verificar, paso a paso?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Técnica y documentación, de principio a fin",
+        "body": "Sigue estos cinco pasos. Identifica y recibe con respeto. Pregunta por embarazo, implantes y metal. Verifica cobertura: criterios de CC y MLO y, en DXA, sitio y lado. Documenta: desvíos de rutina, lo informado por el paciente, residuos en la piel, cicatrices en el esquema mamario y estudios previos con fabricante y modelo. Lleva las dudas al equipo. En mamografía digital, el profesional de imagen ingresa el servicio, paciente, proyección, lado y sus iniciales; kVp y mAs vienen del equipo. Un sitio sin validez técnica queda fuera del informe indicando el motivo. Evalúas técnica y documentación; no clasificas hallazgos ni indicas exámenes. Esta unidad no acredita operación real.",
+        "keyPoints": [
+          "Identificar, preguntar, verificar, documentar y llevar al equipo.",
+          "Describes lo técnico y lo que limitó el examen.",
+          "Los resultados y la clasificación corresponden al médico."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la lección anterior, ¿por qué importa registrar el fabricante y el modelo de una densitometría ósea hecha en otro servicio?",
+          "options": [
+            {
+              "label": "Para cobrar el examen a la clínica anterior",
+              "correct": false,
+              "feedback": "El cobro no es el tema aquí. Piensa qué dicen esos datos sobre la medición."
+            },
+            {
+              "label": "Para elegir el densitómetro más moderno",
+              "correct": false,
+              "feedback": "La pregunta no trata de preferencia. Trata sobre qué se puede hacer con ambos valores."
+            },
+            {
+              "label": "Para calcular la pérdida ósea de inmediato",
+              "correct": false,
+              "feedback": "Ese cálculo sería interpretar y no te corresponde. Los datos sirven a quien evalúa la comparación."
+            },
+            {
+              "label": "Para que el equipo sepa si comparar es válido",
+              "correct": true,
+              "feedback": "Sin saber qué densitómetro hizo el examen, no hay forma de saber si ambos valores son comparables."
+            }
+          ],
+          "help": "¿Qué debe existir entre dos equipos para que sus valores sean comparables?",
+          "sourceIds": [
+            "iscd-official-positions-adult"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "En el orden enseñado en esta lección, organiza el caso de la Sra. Ivone.",
+          "items": [
+            "Identificar y recibir con respeto al paciente",
+            "Preguntar por embarazo, implantes y metal",
+            "Verificar cobertura y sitio en las imágenes",
+            "Documentar lo que limitó el examen",
+            "Llevar las dudas al equipo"
+          ],
+          "feedbackCorrect": "Fuiste desde quién es el paciente hasta quién decide el paso siguiente, sin omitir la documentación.",
+          "feedbackIncorrect": "Un paso quedó fuera de lugar. Repasa los cinco pasos en el concepto.",
+          "help": "Solo puedes verificar después de realizar y solo derivas después de saber qué llevar.",
+          "sourceIds": [
+            "inca-atualizacao-mamografia-2023",
+            "iscd-official-positions-adult"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada situación con la documentación que requiere.",
+          "pairs": [
+            {
+              "left": "Residuo de desodorante en la piel",
+              "right": "Nota en el formulario de mamografía"
+            },
+            {
+              "left": "Cicatriz en la mama",
+              "right": "Su ubicación dibujada en el esquema mamario"
+            },
+            {
+              "left": "Cambio en la rutina del examen",
+              "right": "Anotar el cambio y el motivo"
+            },
+            {
+              "left": "Densitometría ósea previa en otra clínica",
+              "right": "Fabricante y modelo del equipo anterior"
+            }
+          ],
+          "feedbackCorrect": "Cada situación fue al lugar correcto. Así, quien informa sabe qué ocurrió sin tener que adivinar.",
+          "feedbackIncorrect": "Un registro no ayuda a quien informa a entender esa situación. Repasa qué debe documentarse.",
+          "help": "Pregunta qué necesitaría saber quien informa sobre cada situación.",
+          "sourceIds": [
+            "inca-atualizacao-mamografia-2023",
+            "iscd-official-positions-adult"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "Al final del caso, la descripción de las imágenes de la Sra. Ivone cumple los criterios de CC y MLO pero incluye un área que no sabes explicar. Ella pregunta: \"¿Todo está bien? ¿Mis huesos están débiles?\". Un compañero sugiere anotar una categoría en el formulario para ahorrar tiempo.",
+          "prompt": "¿Qué haces ante su pregunta?",
+          "options": [
+            {
+              "label": "Decirle que todo está bien, pues cumplió criterios",
+              "correct": false,
+              "feedback": "Un criterio cumplido habla de técnica, no del resultado. Decir que todo está bien es dar un resultado."
+            },
+            {
+              "label": "Anotar la categoría en el formulario, como sugirió",
+              "correct": false,
+              "feedback": "Una categoría pertenece al informe. Tu formulario describe datos técnicos y lo informado por el paciente."
+            },
+            {
+              "label": "Explicar que el médico evalúa y avisar lo visto",
+              "correct": true,
+              "feedback": "Le explicas quién entrega los resultados y describes al equipo lo que notaste, sin opinar sobre su significado."
+            },
+            {
+              "label": "Sugerir un examen complementario de la zona",
+              "correct": false,
+              "feedback": "Sugerir un examen es indicarlo, y esa no es tu función. Lo que notaste va al equipo."
+            }
+          ],
+          "help": "Separa tres cosas: lo técnico, lo que notaste y el resultado.",
+          "sourceIds": [
+            "inca-atualizacao-mamografia-2023",
+            "iscd-official-positions-adult"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "Otro día de simulación, el Sr. Rui se hace ambos exámenes. En la MLO derecha quedó fuera el pliegue inframamario. En la densitometría ósea quedó un cinturón con hebilla metálica sobre la zona de la cadera. Ya está vestido y aguarda en la sala de espera.",
+          "prompt": "¿Qué llevas al equipo?",
+          "options": [
+            {
+              "label": "Ambos desvíos, con el lado y lo realizado",
+              "correct": true,
+              "feedback": "Describes cada desvío con los datos necesarios para decidir. El equipo determina si se repite y cómo."
+            },
+            {
+              "label": "Solo la MLO, pues densitometría es otra sala",
+              "correct": false,
+              "feedback": "El metal debió retirarse en la preparación de la densitometría. Ambos desvíos deben informarse."
+            },
+            {
+              "label": "Nada: llamo al Sr. Rui y repito ambos solo",
+              "correct": false,
+              "feedback": "Repetir implica otra exposición y no es decisión tuya. Primero debe enterarse el equipo."
+            },
+            {
+              "label": "Solo una nota diciendo que hay que repetir",
+              "correct": false,
+              "feedback": "Esa nota decide por el equipo y no dice qué ocurrió. Describe los desvíos."
+            }
+          ],
+          "help": "¿Qué necesitaría saber alguien para decidir sin haber estado en la sala?",
+          "sourceIds": [
+            "inca-atualizacao-mamografia-2023",
+            "radiologyinfo-dxa"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Lo que ya puedes hacer",
+        "body": "Puedes evaluar cobertura y documentación a lo largo de un caso completo y llevar tus dudas al equipo, sin clasificar hallazgos ni indicar exámenes. Esta unidad entrena el razonamiento en simulación y no acredita operación real del equipo.",
+        "line": {
+          "speaker": "lia",
+          "text": "La práctica real llega con supervisión. Lo que te llevas de aquí es una forma de pensar el caso."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "La descripción indica: CC con tejido lateral, medial y grasa posterior; MLO con pliegue inframamario y músculo pectoral terminado sobre el nivel del pezón. ¿Qué señalas?",
+          "options": [
+            {
+              "label": "Criterio de músculo pectoral no cumplido en MLO",
+              "correct": true,
+              "feedback": "En la MLO, el músculo pectoral debe llegar al nivel del pezón o por debajo. Lo nombras y lo llevas al equipo."
+            },
+            {
+              "label": "Falta de grasa posterior en la CC",
+              "correct": false,
+              "feedback": "La descripción indica que la grasa posterior está presente. Revisa la línea de la MLO."
+            },
+            {
+              "label": "Criterios cumplidos en ambas proyecciones",
+              "correct": false,
+              "feedback": "Falló uno de los criterios. Revisa hasta dónde descendió el músculo pectoral."
+            },
+            {
+              "label": "Un hallazgo que el informe deberá clasificar",
+              "correct": false,
+              "feedback": "Es un problema de posicionamiento, no un hallazgo. Clasificar no es lo que se pide aquí."
+            }
+          ],
+          "sourceIds": [
+            "inca-atualizacao-mamografia-2023"
+          ]
+        },
+        {
+          "prompt": "La identificación de una mamografía digital simulada incluye el servicio, nombre del paciente, proyección y lado. ¿Qué dato ingresado por el profesional de imagen aún falta?",
+          "options": [
+            {
+              "label": "El kVp y el mAs usados en el examen",
+              "correct": false,
+              "feedback": "Esos valores suelen venir del propio equipo. Busca lo que depende de quien realizó el examen."
+            },
+            {
+              "label": "Las iniciales de quien realizó el examen",
+              "correct": true,
+              "feedback": "Las iniciales completan lo que ingresa el profesional de imagen, para que conste quién hizo el examen."
+            },
+            {
+              "label": "La categoría sugerida para el informe",
+              "correct": false,
+              "feedback": "Una categoría no es un dato de identificación ni es tarea tuya. Repasa la lista en el concepto."
+            },
+            {
+              "label": "La combinación ánodo-filtro utilizada",
+              "correct": false,
+              "feedback": "Ese ajuste suele venir del equipo. Busca lo que depende de quien realizó el examen."
+            }
+          ],
+          "sourceIds": [
+            "inca-atualizacao-mamografia-2023"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: Cuando tengo una duda sobre el caso, describo lo que vi y...",
+          "item": {
+            "prompt": "En una simulación no logras explicar lo que observaste. ¿Cuál es el paso final?",
+            "options": [
+              {
+                "label": "Decido cuál será el próximo examen",
+                "correct": false,
+                "feedback": "Indicar exámenes no es tu función. Repasa el quinto paso del caso."
+              },
+              {
+                "label": "Llevo la duda al equipo",
+                "correct": true,
+                "feedback": "Describirlo y llevarlo al equipo cierra el caso, sin opinar sobre su significado."
+              },
+              {
+                "label": "Comparto mi duda con el paciente",
+                "correct": false,
+                "feedback": "Compartir una duda técnica con el paciente puede asustarlo sin resolver nada. Ve con quien decide."
+              },
+              {
+                "label": "Lo dejo sin documentar",
+                "correct": false,
+                "feedback": "Lo que no se documenta se pierde. Repasa el cuarto y el quinto paso."
+              }
+            ],
+            "sourceIds": [
+              "inca-atualizacao-mamografia-2023"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En una densitometría ósea simulada, una de las regiones adquiridas no tiene validez técnica por un artefacto. ¿Qué exige la referencia de la lección para el informe?",
+            "options": [
+              {
+                "label": "Informar el valor del sitio, aun con artefacto",
+                "correct": false,
+                "feedback": "No debe incluirse un resultado de un sitio sin validez técnica. Repasa el concepto."
+              },
+              {
+                "label": "Omitir el artefacto y conservar el valor",
+                "correct": false,
+                "feedback": "Ocultar el artefacto no vuelve válido el valor. Repasa el concepto."
+              },
+              {
+                "label": "Calcular el valor promediando otros sitios",
+                "correct": false,
+                "feedback": "Estimar un valor así no se enseñó ni sustituye la medición. Repasa el concepto."
+              },
+              {
+                "label": "No informar ese sitio e indicar el motivo",
+                "correct": true,
+                "feedback": "El sitio inválido queda fuera y se indica la razón. Lo que viste va al equipo."
+              }
+            ],
+            "sourceIds": [
+              "iscd-official-positions-adult"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,12 +1,13 @@
 #!/usr/bin/env node
 // Verificador do formato "aula-fonte" (schemaVersion 1), descrito em
 // docs/content/2026-11-05-guia-de-autoria-rtg-2026.md.
-// Uso: node scripts/content/rtg-lesson-lint.mjs <arquivo.json>...
+// Uso: node scripts/content/rtg-lesson-lint.mjs [--locale=pt-BR|en-US|es] <arquivo.json>...
+// Sem --locale, vale o idioma da pasta (aulas/en-US/, aulas/es/); fora delas, pt-BR.
 // Sai com 1 se houver erro. Sem dependências. Confere forma, não verdade.
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
-import { findNationalReferences } from './rtg-national-terms.mjs';
+import { findNationalReferences, findRegionalisms } from './rtg-national-terms.mjs';
 import { findProfessionTerms } from './rtg-profession-terms.mjs';
 
 // Alvos declarados por figura (content-manifest/rtg-2026/figuras/<id>.alvos.json): { [diagramId]: [{ nome, x, y, width, height, rotulos? }] }.
@@ -61,6 +62,9 @@ export function readFigureTargets(dir = FIGURES_DIR) {
   }));
 }
 const defaultFigureTargets = readFigureTargets();
+// Vídeos da animação explicativa. Os arquivos (existência, hash e peso) são conferidos no gerador, em `readRtgAnimations`.
+export const ANIMATIONS_FILE = fileURLToPath(new URL('../../content-manifest/rtg-2026/animacoes.json', import.meta.url));
+export const ANIMATIONS = JSON.parse(readFileSync(ANIMATIONS_FILE, 'utf8'));
 
 /**
  * Alvo da aula preso à região que a figura declara. `alvo` nomeia a região; o centro do alvo da aula (o ponto, ou o centro
@@ -157,7 +161,7 @@ export function targetErrors(where, list, { allowed = ['label', 'x', 'y', 'width
   return found;
 }
 
-export function lintUnit(doc, { images = [], figureTargets = defaultFigureTargets, locale = 'pt-BR' } = {}) {
+export function lintUnit(doc, { images = [], figureTargets = defaultFigureTargets, animations = ANIMATIONS, locale = 'pt-BR' } = {}) {
   if (doc === null || typeof doc !== 'object' || Array.isArray(doc)) return ['raiz: o arquivo deve conter um objeto JSON'];
   const errors = [];
   const err = (where, msg) => errors.push(`${where}: ${msg}`);
@@ -169,6 +173,7 @@ export function lintUnit(doc, { images = [], figureTargets = defaultFigureTarget
     if (caps && (value.match(/\p{L}/gu) ?? []).length >= 4 && value === value.toLocaleUpperCase(locale)) err(where, 'texto todo em caixa alta; o app lê como ênfase. Acompanhe a sigla de uma palavra ("O sistema PACS")');
     if (/\b(todas|nenhuma) das (anteriores|alternativas)\b/i.test(value)) err(where, '"todas/nenhuma das anteriores" não é alternativa válida');
     if (locale === 'en-US' && /\b(all|none) of the above\b/i.test(value)) err(where, '"all/none of the above" is not a valid option');
+    if (locale === 'es' && /\b(?:todas las|ninguna de las) (?:anteriores|opciones|alternativas)\b/i.test(value)) err(where, '"todas/ninguna de las anteriores" no es una opción válida');
     if (locale === 'en-US' && /\b(?:ARRT|ASRT)\b/.test(value)) err(where, 'marca proibida pela decisão D1 (ARRT/ASRT)');
     // Mesma lista do contrato de texto do app: palavras que ele trata como jargão de interface.
     if (locale === 'pt-BR' && /(?<![\p{L}\p{N}_])(?:jornada|elegível|nó(?: liberado)?|checkpoint|configuraç(?:ão|ões))(?![\p{L}\p{N}_])/iu.test(value)) err(where, 'palavra reservada do app (jornada, nó, checkpoint, configuração, elegível); troque por outra, como "turno", "ajuste" ou "conferência"');
@@ -354,12 +359,9 @@ export function lintUnit(doc, { images = [], figureTargets = defaultFigureTarget
     'caption-words': `explainer: legenda com mais de ${EXPLAINER_LIMITS.captionWords} palavras`,
     'description-words': `explainer: descrição com mais de ${EXPLAINER_LIMITS.descriptionWords} palavras`,
     'description-repeats-caption': 'explainer: a descrição repete a legenda; descreva o que o desenho mostra para quem não o vê',
-    'diagram-text': 'explainer: o diagrama tem texto ou imagem dentro; o texto vai na legenda, que se traduz',
-    'diagram-loop': 'explainer: o diagrama roda em laço; use camadas no modo once, dirigidas pelos passos',
-    'step-motion': 'explainer: o passo precisa mover exatamente uma camada do diagrama, e terminar diferente de como começou',
   };
   const explainer = (where, item) => {
-    errors.push(...keyErrors(where, item, ['id', 'type', 'role', 'criticalSafety', 'prompt', 'help', 'sourceIds', 'diagramId', 'steps', 'question', 'options']));
+    errors.push(...keyErrors(where, item, ['id', 'type', 'role', 'criticalSafety', 'prompt', 'help', 'sourceIds', 'videoId', 'steps', 'question', 'options']));
     text(`${where}.prompt`, item.prompt, { min: 20, max: 300 });
     const steps = Array.isArray(item.steps) ? item.steps : [];
     steps.forEach((step, i) => {
@@ -367,9 +369,10 @@ export function lintUnit(doc, { images = [], figureTargets = defaultFigureTarget
       text(`${where}.steps[${i}].caption`, step?.caption, { min: 10 });
       text(`${where}.steps[${i}].description`, step?.description, { min: 20 });
     });
-    const diagram = Object.hasOwn(DIAGRAMS, item.diagramId ?? '') ? DIAGRAMS[item.diagramId] : undefined;
-    if (!diagram) err(where, `diagrama fora do registro: ${item.diagramId}`);
-    explainerIssues(steps, diagram).forEach(({ code, step }) => err(step === undefined ? where : `${where}.steps[${step}]`, EXPLAINER_MESSAGE[code]));
+    const video = animations.find((entry) => entry.id === item.videoId);
+    if (!video) err(where, `explainer: vídeo fora do cadastro: ${item.videoId}`);
+    else if (video.pauses.length !== steps.length) err(where, `explainer: ${steps.length} passos para ${video.pauses.length} pausas do vídeo ${video.id}`);
+    explainerIssues(steps).forEach(({ code, step }) => err(step === undefined ? where : `${where}.steps[${step}]`, EXPLAINER_MESSAGE[code]));
     choice(`${where}.question`, { prompt: item.question, options: item.options, sourceIds: item.sourceIds });
   };
   const newFamily = (where, item) => {
@@ -439,6 +442,8 @@ export function lintUnit(doc, { images = [], figureTargets = defaultFigureTarget
           // A reação é cena: palavra de veredito entregaria o gabarito antes de conferir.
           const replyVerdict = locale === 'en-US'
             ? /(?<![\p{L}\p{N}_])(?:correct|incorrect|wrong)(?![\p{L}\p{N}_])/iu
+            : locale === 'es'
+            ? /(?<![\p{L}\p{N}_])(?:correct[oa]s?|incorrect[oa]s?|acertaste|acerto|fallaste|te equivocaste|equivocad[oa])(?![\p{L}\p{N}_])/iu
             : /(?<![\p{L}\p{N}_])(?:certo|certa|errado|errada|correto|correta|incorreto|incorreta|acertou|errou)(?![\p{L}\p{N}_])/iu;
           if (replyVerdict.test(String(option?.reply ?? '').normalize('NFD').replace(/\p{M}/gu, ''))) err(`${tw}.options[${o}].reply`, 'a reação não pode julgar (certo, errado, acertou, errou...); descreva a cena');
         });
@@ -616,13 +621,16 @@ export function lintUnit(doc, { images = [], figureTargets = defaultFigureTarget
   });
   // Base internacional (guia, regra 1.4). Varre o documento inteiro, e não só os campos que as
   // outras réguas leem: campo novo no formato nasce coberto. Identificador e endereço não são texto de aula.
-  const NOT_TEXT = new Set(['id', 'sourceIds', 'url', 'imageId', 'diagramId']);
-  const national = (where, value) => {
-    if (typeof value === 'string') findNationalReferences(value).forEach((found) => err(where, `referência nacional "${found}"; use base internacional (guia, regra 1.4)`));
-    else if (Array.isArray(value)) value.forEach((item, i) => national(`${where}[${i}]`, item));
-    else if (value && typeof value === 'object') Object.entries(value).forEach(([key, item]) => NOT_TEXT.has(key) || national(`${where}.${key}`, item));
+  const NOT_TEXT = new Set(['id', 'sourceIds', 'url', 'imageId', 'diagramId', 'videoId']);
+  const national = (where, value, options) => {
+    if (typeof value === 'string') {
+      findNationalReferences(value, options).forEach((found) => err(where, `referência nacional "${found}"; use base internacional (guia, regra 1.4)`));
+      findRegionalisms(value, options).forEach((found) => err(where, `regionalismo "${found}"; use a forma neutra do guia de espanhol (§ 2.2)`));
+    } else if (Array.isArray(value)) value.forEach((item, i) => national(`${where}[${i}]`, item, options));
+    else if (value && typeof value === 'object') Object.entries(value).forEach(([key, item]) => NOT_TEXT.has(key) || national(`${where}.${key}`, item, options));
   };
-  national('unit', doc.unit); national('sources', doc.sources); national('lessons', doc.lessons);
+  // As fontes citam a obra pelo título e a editora pelo nome ("Elsevier España"): ali só valem as regras comuns aos idiomas.
+  national('unit', doc.unit, { locale }); national('sources', doc.sources); national('lessons', doc.lessons, { locale });
   // Termo de profissão (decisão I3). Também varre tudo, menos o que o aluno não lê como texto da aula:
   // as fontes citam a obra pelo título dela, e `competency` é rótulo interno, em português nos dois idiomas.
   const profession = (where, value) => {
@@ -641,7 +649,7 @@ if (process.argv[1] && process.argv[1] === fileURLToPath(import.meta.url)) {
   const args = process.argv.slice(2);
   const localeArg = args.find((arg) => arg.startsWith('--locale='))?.slice('--locale='.length);
   for (const file of args.filter((arg) => !arg.startsWith('--locale='))) {
-    const fileLocale = localeArg ?? (/(?:^|[\\/])en-US(?:[\\/]|$)/.test(file) ? 'en-US' : 'pt-BR');
+    const fileLocale = localeArg ?? (file.match(/(?:^|[\\/])(en-US|es)[\\/]/)?.[1] ?? 'pt-BR');
     let errors;
     try { errors = lintUnit(JSON.parse(readFileSync(file, 'utf8')), { images: registeredImages, locale: fileLocale }); } catch (e) { errors = [`JSON inválido: ${e.message}`]; }
     console.log(`${errors.length ? 'REPROVADO' : 'OK'} ${file}${errors.length ? ` (${errors.length} erros)` : ''}`);

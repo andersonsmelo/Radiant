@@ -1,0 +1,392 @@
+TRI-A2: execuções vermelhas, 2026-12-23, Node 20.20.2.
+Cada item troca uma linha do código pelo defeito nomeado, roda os testes e restaura o arquivo.
+VERMELHO = o teste reprovou com o defeito; as linhas "x" são os testes que caíram.
+
+01. § 7.8: a regra "Real Decreto" some do verificador
+    arquivo: scripts/content/rtg-national-terms.mjs
+    VERMELHO scripts/content/rtg-national-terms.test.mjs
+      x barra (es): El Real Decreto fija el límite.
+02. § 7.8: a regra "RD com número" some do verificador
+    arquivo: scripts/content/rtg-national-terms.mjs
+    VERMELHO scripts/content/rtg-national-terms.test.mjs
+      x barra (es): Según el RD 601/2019, se registra.
+03. § 7.8: a regra "NOM com número" some do verificador
+    arquivo: scripts/content/rtg-national-terms.mjs
+    VERMELHO scripts/content/rtg-national-terms.test.mjs
+      x barra (es): La NOM-229-SSA1 lo pide.
+04. § 7.8: a regra "Ley General de Salud" some do verificador
+    arquivo: scripts/content/rtg-national-terms.mjs
+    VERMELHO scripts/content/rtg-national-terms.test.mjs
+      x barra (es): La Ley General de Salud lo prevé.
+05. § 7.8: a regra "ley com número" some do verificador
+    arquivo: scripts/content/rtg-national-terms.mjs
+    VERMELHO scripts/content/rtg-national-terms.test.mjs
+      x barra (es): La Ley 17.557 regula el equipo.
+06. § 7.8: a regra "siglas de órgãos e sistemas" some do verificador
+    arquivo: scripts/content/rtg-national-terms.mjs
+    VERMELHO scripts/content/rtg-national-terms.test.mjs
+      x barra (es): La LOPDGDD protege el dato.
+      x barra (es): Lo informa CSN cada año.
+      x barra (es): Lo informa COFEPRIS cada año.
+      x barra (es): Lo informa INVIMA cada año.
+      (e mais 12)
+07. § 7.8: a regra "obras sociales" some do verificador
+    arquivo: scripts/content/rtg-national-terms.mjs
+    VERMELHO scripts/content/rtg-national-terms.test.mjs
+      x barra (es): Las obras sociales cubren el examen.
+08. § 7.8: a regra "Ministerio de Sanidad/Salud" some do verificador
+    arquivo: scripts/content/rtg-national-terms.mjs
+    VERMELHO scripts/content/rtg-national-terms.test.mjs
+      x barra (es): El Ministerio de Sanidad lo publica.
+      x barra (es): El Ministerio de Salud lo publica.
+09. § 7.8: a regra "Secretaría de Salud" some do verificador
+    arquivo: scripts/content/rtg-national-terms.mjs
+    VERMELHO scripts/content/rtg-national-terms.test.mjs
+      x barra (es): La Secretaría de Salud avisa.
+10. § 7.8: a regra "en España / en México" some do verificador
+    arquivo: scripts/content/rtg-national-terms.mjs
+    VERMELHO scripts/content/rtg-national-terms.test.mjs
+      x barra (es): Así se hace en España.
+      x barra (es): Así se hace en México.
+11. § 7.8: a regra "gentílicos español e mexicano" some do verificador
+    arquivo: scripts/content/rtg-national-terms.mjs
+    VERMELHO scripts/content/rtg-national-terms.test.mjs
+      x barra (es): El protocolo español cambió.
+      x barra (es): Dos guías españolas lo dicen.
+      x barra (es): Un hospital mexicano lo usa.
+12. § 7.8: a regra "símbolo de moeda" some do verificador
+    arquivo: scripts/content/rtg-national-terms.mjs
+    VERMELHO scripts/content/rtg-national-terms.test.mjs
+      x barra (es): Cuesta R$ 10.
+      x barra (es): Cuesta US$ 10.
+      x barra (es): Cuesta MX$ 10.
+      x barra (es): Cuesta 10 €.
+      (e mais 1)
+13. § 7.8: a regra "unidade fora do SI" some do verificador
+    arquivo: scripts/content/rtg-national-terms.mjs
+    VERMELHO scripts/content/rtg-national-terms.test.mjs
+      x barra (es): A 40 in del tubo.
+      x barra (es): A 6 ft de la fuente.
+      x barra (es): Pesa 150 lb.
+      x barra (es): Recibe 5 rem.
+      (e mais 3)
+14. § 7.8: a sigla LOPDGDD some da lista
+    arquivo: scripts/content/rtg-national-terms.mjs
+    VERMELHO scripts/content/rtg-national-terms.test.mjs
+      x barra (es): La LOPDGDD protege el dato.
+15. § 7.8: a sigla CSN some da lista
+    arquivo: scripts/content/rtg-national-terms.mjs
+    VERMELHO scripts/content/rtg-national-terms.test.mjs
+      x barra (es): Lo informa CSN cada año.
+16. § 7.8: a sigla COFEPRIS some da lista
+    arquivo: scripts/content/rtg-national-terms.mjs
+    VERMELHO scripts/content/rtg-national-terms.test.mjs
+      x barra (es): Lo informa COFEPRIS cada año.
+17. § 7.8: a sigla INVIMA some da lista
+    arquivo: scripts/content/rtg-national-terms.mjs
+    VERMELHO scripts/content/rtg-national-terms.test.mjs
+      x barra (es): Lo informa INVIMA cada año.
+18. § 7.8: a sigla ANMAT some da lista
+    arquivo: scripts/content/rtg-national-terms.mjs
+    VERMELHO scripts/content/rtg-national-terms.test.mjs
+      x barra (es): Lo informa ANMAT cada año.
+19. § 7.8: a sigla DIGESA some da lista
+    arquivo: scripts/content/rtg-national-terms.mjs
+    VERMELHO scripts/content/rtg-national-terms.test.mjs
+      x barra (es): Lo informa DIGESA cada año.
+20. § 7.8: a sigla SEGRA some da lista
+    arquivo: scripts/content/rtg-national-terms.mjs
+    VERMELHO scripts/content/rtg-national-terms.test.mjs
+      x barra (es): Lo informa SEGRA cada año.
+21. § 7.8: a sigla COPTESS some da lista
+    arquivo: scripts/content/rtg-national-terms.mjs
+    VERMELHO scripts/content/rtg-national-terms.test.mjs
+      x barra (es): Lo informa COPTESS cada año.
+22. § 7.8: a sigla IMSS some da lista
+    arquivo: scripts/content/rtg-national-terms.mjs
+    VERMELHO scripts/content/rtg-national-terms.test.mjs
+      x barra (es): Lo informa IMSS cada año.
+23. § 7.8: a sigla ISSSTE some da lista
+    arquivo: scripts/content/rtg-national-terms.mjs
+    VERMELHO scripts/content/rtg-national-terms.test.mjs
+      x barra (es): Lo informa ISSSTE cada año.
+24. § 7.8: a sigla Fonasa some da lista
+    arquivo: scripts/content/rtg-national-terms.mjs
+    VERMELHO scripts/content/rtg-national-terms.test.mjs
+      x barra (es): Lo informa Fonasa cada año.
+25. § 7.8: a sigla EsSalud some da lista
+    arquivo: scripts/content/rtg-national-terms.mjs
+    VERMELHO scripts/content/rtg-national-terms.test.mjs
+      x barra (es): Lo informa EsSalud cada año.
+26. § 7.8: a sigla OSDE some da lista
+    arquivo: scripts/content/rtg-national-terms.mjs
+    VERMELHO scripts/content/rtg-national-terms.test.mjs
+      x barra (es): Lo informa OSDE cada año.
+27. § 7.8: a sigla PAMI some da lista
+    arquivo: scripts/content/rtg-national-terms.mjs
+    VERMELHO scripts/content/rtg-national-terms.test.mjs
+      x barra (es): Lo informa PAMI cada año.
+28. § 7.8: a sigla SNS some da lista
+    arquivo: scripts/content/rtg-national-terms.mjs
+    VERMELHO scripts/content/rtg-national-terms.test.mjs
+      x barra (es): Lo informa SNS cada año.
+29. § 7.8: a sigla EPS some da lista
+    arquivo: scripts/content/rtg-national-terms.mjs
+    VERMELHO scripts/content/rtg-national-terms.test.mjs
+      x barra (es): Lo informa EPS cada año.
+30. § 7.8: o regionalismo vosotr[oa]s some da lista
+    arquivo: scripts/content/rtg-national-terms.mjs
+    VERMELHO scripts/content/rtg-national-terms.test.mjs
+      x regionalismo (es): vosotros
+31. § 7.8: o regionalismo ordenador(?:es)? some da lista
+    arquivo: scripts/content/rtg-national-terms.mjs
+    VERMELHO scripts/content/rtg-national-terms.test.mjs
+      x regionalismo (es): ordenador
+32. § 7.8: o regionalismo computadoras? some da lista
+    arquivo: scripts/content/rtg-national-terms.mjs
+    VERMELHO scripts/content/rtg-national-terms.test.mjs
+      x regionalismo (es): computadora
+33. § 7.8: o regionalismo mandil(?:es)? some da lista
+    arquivo: scripts/content/rtg-national-terms.mjs
+    VERMELHO scripts/content/rtg-national-terms.test.mjs
+      x regionalismo (es): mandil
+34. § 7.8: o regionalismo expedientes? clínicos? some da lista
+    arquivo: scripts/content/rtg-national-terms.mjs
+    VERMELHO scripts/content/rtg-national-terms.test.mjs
+      x regionalismo (es): expediente clínico
+35. § 7.8: o regionalismo checar some da lista
+    arquivo: scripts/content/rtg-national-terms.mjs
+    VERMELHO scripts/content/rtg-national-terms.test.mjs
+      x regionalismo (es): checar
+36. § 7.8: o regionalismo chequear some da lista
+    arquivo: scripts/content/rtg-national-terms.mjs
+    VERMELHO scripts/content/rtg-national-terms.test.mjs
+      x regionalismo (es): chequear
+37. § 7.8: o regionalismo coger some da lista
+    arquivo: scripts/content/rtg-national-terms.mjs
+    VERMELHO scripts/content/rtg-national-terms.test.mjs
+      x regionalismo (es): coger
+38. § 7.8: o regionalismo pláticas? some da lista
+    arquivo: scripts/content/rtg-national-terms.mjs
+    VERMELHO scripts/content/rtg-national-terms.test.mjs
+      x regionalismo (es): plática
+39. § 7.8: o regionalismo laudos? some da lista
+    arquivo: scripts/content/rtg-national-terms.mjs
+    VERMELHO scripts/content/rtg-national-terms.test.mjs
+      x regionalismo (es): laudo
+40. regionalismo casa dentro de outra palavra ("recoger")
+    arquivo: scripts/content/rtg-national-terms.mjs
+    VERMELHO scripts/content/rtg-national-terms.test.mjs
+      x regionalismo não casa dentro de outra palavra
+41. lei da física em espanhol passa a reprovar
+    arquivo: scripts/content/rtg-national-terms.mjs
+    VERMELHO scripts/content/rtg-national-terms.test.mjs
+      x barra (es): La Ley 17.557 regula el equipo.
+      x libera (es): La ley de Ohm relaciona tensión y corriente.
+      x libera (es): La ley del inverso del cuadrado vale para una fuente puntual.
+42. regras do espanhol valem em todo idioma
+    arquivo: scripts/content/rtg-national-terms.mjs
+    VERMELHO scripts/content/rtg-national-terms.test.mjs
+      x as regras comuns continuam valendo em espanhol, e as do espanhol não chegam aos outros idiomas
+43. § 7.8: o título "TSID" some da regra de profissão
+    arquivo: scripts/content/rtg-profession-terms.mjs
+    VERMELHO scripts/content/rtg-profession-terms.test.mjs
+      x barra (es): El TSID revisa la ficha.
+44. § 7.8: o título "técnico superior en imagen" some da regra de profissão
+    arquivo: scripts/content/rtg-profession-terms.mjs
+    VERMELHO scripts/content/rtg-profession-terms.test.mjs
+      x barra (es): La técnica superior en imagen revisa.
+45. § 7.8: o título "tecnólogo médico" some da regra de profissão
+    arquivo: scripts/content/rtg-profession-terms.mjs
+    VERMELHO scripts/content/rtg-profession-terms.test.mjs
+      x barra (es): El tecnólogo médico del turno.
+46. § 7.8: o título "licenciado en bioimágenes" some da regra de profissão
+    arquivo: scripts/content/rtg-profession-terms.mjs
+    VERMELHO scripts/content/rtg-profession-terms.test.mjs
+      x barra (es): Una licenciada en producción de bioimágenes.
+      x barra (es): Un licenciado en bioimágenes.
+47. § 7.8: o título "técnico radiólogo" some da regra de profissão
+    arquivo: scripts/content/rtg-profession-terms.mjs
+    VERMELHO scripts/content/rtg-profession-terms.test.mjs
+      x barra (es): Los técnicos radiólogos del turno.
+48. o verificador deixa de passar o idioma às regras nacionais
+    arquivo: scripts/content/rtg-lesson-lint.mjs
+    VERMELHO scripts/content/rtg-lesson-lint.test.mjs
+      x es: barra lei, regionalismo e título de um país no texto da aula
+49. o verificador deixa de procurar regionalismo
+    arquivo: scripts/content/rtg-lesson-lint.mjs
+    VERMELHO scripts/content/rtg-lesson-lint.test.mjs
+      x es: barra lei, regionalismo e título de um país no texto da aula
+      x linha de comando: --locale=es e a pasta aulas/es/ aplicam as regras do espanhol; fora dela, não
+50. as fontes passam a cair na regra do gentílico
+    arquivo: scripts/content/rtg-lesson-lint.mjs
+    VERMELHO scripts/content/rtg-lesson-lint.test.mjs
+      x es: a m01 traduzida passa
+      x es: a fonte pode citar editora ou sociedade de um país pelo nome
+51. "todas las anteriores" deixa de ser recusada
+    arquivo: scripts/content/rtg-lesson-lint.mjs
+    VERMELHO scripts/content/rtg-lesson-lint.test.mjs
+      x es: barra "todas las anteriores" e veredito na reação da conversa
+52. veredito em espanhol na reação da conversa passa
+    arquivo: scripts/content/rtg-lesson-lint.mjs
+    VERMELHO scripts/content/rtg-lesson-lint.test.mjs
+      x es: barra "todas las anteriores" e veredito na reação da conversa
+53. a pasta aulas/es/ deixa de ser reconhecida
+    arquivo: scripts/content/rtg-lesson-lint.mjs
+    VERMELHO scripts/content/rtg-lesson-lint.test.mjs
+      x linha de comando: --locale=es e a pasta aulas/es/ aplicam as regras do espanhol; fora dela, não
+54. --locale=es é ignorado
+    arquivo: scripts/content/rtg-lesson-lint.mjs
+    VERMELHO scripts/content/rtg-lesson-lint.test.mjs
+      x linha de comando: --locale=es e a pasta aulas/es/ aplicam as regras do espanhol; fora dela, não
+55. a paridade da fonte deixa de ser conferida no gerador
+    arquivo: scripts/content/build-rtg-batches.mjs
+    VERMELHO scripts/content/build-rtg-batches.test.mjs
+      x gera overlays en-US, valida paridade e recusa divergência de gabarito
+      x es: gera só a unidade que tem aula, sem mexer no inglês, e recusa gabarito divergente
+56. o gerador deixa de ler aulas/es/
+    arquivo: scripts/content/build-rtg-batches.mjs
+    VERMELHO scripts/content/build-rtg-batches.test.mjs
+      x os lotes versionados no app estão em dia com as aulas-fonte do repositório
+57. a paridade deixa de comparar o id da interação
+    arquivo: scripts/content/rtg-parity.mjs
+    VERMELHO scripts/content/rtg-parity.test.mjs
+      x es: a m01 traduzida tem a estrutura do português, e um id trocado reprova
+58. o rótulo da família sai em português no lote es
+    arquivo: radiant-app/src/features/student-checkpoints/batches/rtgBatchFactory.ts
+    VERMELHO scripts/content/build-rtg-batches.test.mjs
+      x os lotes versionados no app estão em dia com as aulas-fonte do repositório
+      x es: gera só a unidade que tem aula, sem mexer no inglês, e recusa gabarito divergente
+59. com a chave desligada, espanhol passa a resolver para es
+    arquivo: radiant-app/src/localization/catalog.ts
+    VERMELHO localization/spanish
+      x ENABLE_SPANISH desligada (o padrão) › aparelho em ["es"] resolve para en-US, como antes
+      x ENABLE_SPANISH desligada (o padrão) › aparelho em ["es-MX"] resolve para en-US, como antes
+      x ENABLE_SPANISH desligada (o padrão) › aparelho em ["es-ES"] resolve para en-US, como antes
+      x ENABLE_SPANISH desligada (o padrão) › aparelho em ["es-419"] resolve para en-US, como antes
+      (e mais 5)
+    VERMELHO localization/localization.test
+      x resolve a lista de preferências ["es-MX"] para en-US
+      x resolve a lista de preferências ["es-MX","pt-Latn-BR"] para pt-BR
+      x aparelho em ["es-MX","pt-Latn-BR"] vê o nome do app como em: Oi, eu sou o Pixel. Vamos conhecer o Radiant.
+60. com a chave ligada, espanhol continua no inglês
+    arquivo: radiant-app/src/localization/catalog.ts
+    VERMELHO localization/spanish
+      x ENABLE_SPANISH ligada › aparelho em ["es"] resolve para es
+      x ENABLE_SPANISH ligada › aparelho em ["es-MX"] resolve para es
+      x ENABLE_SPANISH ligada › aparelho em ["es-419"] resolve para es
+      x ENABLE_SPANISH ligada › aparelho em ["ES_ar"] resolve para es
+      (e mais 4)
+61. a chave nasce ligada
+    arquivo: radiant-app/src/config.ts
+    VERMELHO localization/spanish
+      x ENABLE_SPANISH desligada (o padrão) › a chave nasce desligada
+      x ENABLE_SPANISH desligada (o padrão) › aparelho em ["es"] resolve para en-US, como antes
+      x ENABLE_SPANISH desligada (o padrão) › aparelho em ["es-MX"] resolve para en-US, como antes
+      x ENABLE_SPANISH desligada (o padrão) › aparelho em ["es-ES"] resolve para en-US, como antes
+      (e mais 6)
+    VERMELHO killSwitches
+      x kill switches do AppConfig (ADR 2026-09-23) › ENABLE_SPANISH lê a variável EXPO_PUBLIC_ de mesmo nome, com padrão desligado
+62. o provedor ignora a chave
+    arquivo: radiant-app/src/localization/localization.tsx
+    VERMELHO localization/spanish
+      x ENABLE_SPANISH desligada (o padrão) › a tela e o lembrete de um aparelho em espanhol seguem em inglês
+63. o lembrete ignora a chave
+    arquivo: radiant-app/src/features/push/personalized/scheduleReminder.ts
+    VERMELHO localization/spanish
+      x ENABLE_SPANISH desligada (o padrão) › a tela e o lembrete de um aparelho em espanhol seguem em inglês
+64. o argumento de lançamento aceita es com a chave desligada
+    arquivo: radiant-app/src/localization/localeLaunchArgument.ts
+    VERMELHO localeLaunchArgument
+      x readLocaleLaunchArgument › returns es only while ENABLE_SPANISH is on
+65. os recursos nativos em espanhol entram com a chave desligada
+    arquivo: radiant-app/plugins/with-spanish.js
+    VERMELHO localization/spanish
+      x ENABLE_SPANISH desligada (o padrão) › a build não ganha recurso nativo em espanhol
+66. o plugin apaga os outros idiomas
+    arquivo: radiant-app/plugins/with-spanish.js
+    VERMELHO localization/spanish
+      x a mesma variável liga os recursos nativos, sem perder os que já existiam
+67. nome do app escrito à mão num texto em espanhol
+    arquivo: radiant-app/src/localization/homeCopy.ts
+    VERMELHO localization/spanish
+      x o nome do app vem só da chave, igual ao do inglês, no catálogo e nos recursos nativos
+68. texto em espanhol perde um argumento
+    arquivo: radiant-app/src/localization/heartsCopy.ts
+    VERMELHO localization/spanish
+      x o catálogo em espanhol tem as mesmas chaves e os mesmos argumentos do português
+69. texto em português no catálogo em espanhol
+    arquivo: radiant-app/src/localization/appCopy.ts
+    VERMELHO localization/spanish
+      x ENABLE_SPANISH ligada › a tela e o lembrete usam o espanhol
+      x nenhum texto em espanhol tem palavra portuguesa, ênfase em maiúsculas ou travessão com espaço
+70. usted na interface
+    arquivo: radiant-app/src/localization/journeyCopy.ts
+    VERMELHO localization/spanish
+      x nenhum texto em espanhol usa regionalismo, título de um país ou outro nome para as vidas
+71. "Corazones" no lugar de "Vidas"
+    arquivo: radiant-app/src/localization/heartsCopy.ts
+    VERMELHO localization/spanish
+      x nenhum texto em espanhol usa regionalismo, título de um país ou outro nome para as vidas
+72. regionalismo na interface
+    arquivo: radiant-app/src/localization/settingsCopy.ts
+    VERMELHO localization/spanish
+      x nenhum texto em espanhol usa regionalismo, título de um país ou outro nome para as vidas
+73. pergunta sem o sinal de abertura
+    arquivo: radiant-app/src/localization/pushCopy.ts
+    VERMELHO localization/spanish
+      x pergunta e exclamação abrem e fecham, e a porcentagem leva espaço
+74. porcentagem colada ao número
+    arquivo: radiant-app/src/localization/journeyCopy.ts
+    VERMELHO localization/spanish
+      x pergunta e exclamação abrem e fecham, e a porcentagem leva espaço
+75. figura sem descrição em espanhol
+    arquivo: radiant-app/src/localization/diagramCopy.ts
+    VERMELHO localization/spanish
+      x figuras, imagens e créditos têm texto em espanhol, sem falta nem sobra
+76. figura em espanhol descrita em português
+    arquivo: radiant-app/src/localization/diagramCopy.ts
+    VERMELHO localization/spanish
+      x figuras, imagens e créditos têm texto em espanhol, sem falta nem sobra
+77. imagem em espanhol com o texto alternativo inglês
+    arquivo: radiant-app/src/features/student-checkpoints/batches/rtgImageAlt.ts
+    VERMELHO rtgImageAlt
+      x o resolvedor devolve o texto alternativo do idioma e mantém o português como está
+78. créditos em espanhol caem no português
+    arquivo: radiant-app/src/features/settings/screens/ImageCreditsScreen.tsx
+    VERMELHO ImageCreditsScreen
+      x em espanhol, cada crédito traz a descrição e a modificação traduzidas
+79. conector " e " fica em português na autoria
+    arquivo: radiant-app/src/localization/creditsMetadata.ts
+    VERMELHO localization/spanish
+      x a nota de autoria perde o português e mantém nomes
+80. data em espanhol volta a ser numérica
+    arquivo: radiant-app/src/localization/catalog.ts
+    VERMELHO localization/spanish
+      x data, posição, milhar e decimal seguem o guia
+81. posição na liga com sufixo inglês
+    arquivo: radiant-app/src/localization/formats.ts
+    VERMELHO localization/spanish
+      x data, posição, milhar e decimal seguem o guia
+82. milhar com ponto
+    arquivo: radiant-app/src/localization/formats.ts
+    VERMELHO localization/spanish
+      x data, posição, milhar e decimal seguem o guia
+83. decimal com ponto na bancada
+    arquivo: radiant-app/src/features/bench/BenchControlRow.tsx
+    VERMELHO localization/spanish
+      x data, posição, milhar e decimal seguem o guia
+84. decimal com ponto no laboratório
+    arquivo: radiant-app/src/features/parameter-lab/labModels.ts
+    VERMELHO localization/spanish
+      x data, posição, milhar e decimal seguem o guia
+85. unidade sem tradução cai no português, e não no inglês
+    arquivo: radiant-app/src/features/student-checkpoints/ProductionCurriculumCatalog.ts
+    VERMELHO LocalizedCurriculumCatalog
+      x LocalizedCurriculumCatalog (EUA-A4) › em es, a unidade traduzida vem em espanhol e a que ainda não foi traduzida cai inteira no inglês
+86. o carregador ignora a tradução em espanhol
+    arquivo: radiant-app/src/features/student-checkpoints/ProductionCurriculumCatalog.ts
+    VERMELHO LocalizedCurriculumCatalog
+      x LocalizedCurriculumCatalog (EUA-A4) › em es, a unidade traduzida vem em espanhol e a que ainda não foi traduzida cai inteira no inglês
+
+Total: 86 defeitos; execuções que ficaram verdes: 0.

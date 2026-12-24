@@ -1,0 +1,2050 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m02",
+    "code": "M02",
+    "title": "Cuerpo, orientación y lenguaje",
+    "summary": "Aprende a usar la posición anatómica, la lateralidad, los marcadores de lado, los planos, las cavidades y las regiones para orientar una imagen nueva por tu cuenta."
+  },
+  "sources": [
+    {
+      "id": "openstax-ap-1-6",
+      "title": "Anatomy and Physiology 2e, seção 1.6 Anatomical Terminology",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Libro abierto de OpenStax; consultado para hechos (posición anatómica, términos direccionales, planos, cavidades, regiones y cuadrantes), con redacción propia."
+    },
+    {
+      "id": "openstax-ap-1-2",
+      "title": "Anatomy and Physiology 2e, seção 1.2 Structural Organization of the Human Body",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-2-structural-organization-of-the-human-body",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Libro abierto de OpenStax; consultado para hechos (órgano, sistema y órganos de cada sistema), con redacción propia."
+    },
+    {
+      "id": "nci-seer-terminologia",
+      "title": "SEER Training Modules: Anatomical Terminology",
+      "publisher": "National Cancer Institute, National Institutes of Health",
+      "url": "https://training.seer.cancer.gov/anatomy/body/terminology.html",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional del gobierno de Estados Unidos; consultada para hechos (planos, términos direccionales y contenido de las cavidades), sin reproducción de texto."
+    },
+    {
+      "id": "radiopaedia-posicao-anatomica",
+      "title": "Anatomical position",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/anatomical-position",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Artículo de referencia con licencia restringida; consultado solo para verificar la descripción de la posición anatómica, sin reproducción de texto."
+    },
+    {
+      "id": "chung-2020-marcadores",
+      "title": "A clinical audit of anatomical side marker use in a pediatric medical imaging department: A quantitative and qualitative investigation",
+      "publisher": "PLoS One",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7685512",
+      "accessedAt": "2026-11-05",
+      "use": "cc-by-4.0",
+      "licenseNote": "Chung L, Kumar S, Oldfield J, Phillips M, Stratfold M. PLoS One 15(11): e0242594, 2020. Licencia CC BY 4.0. Hechos consultados, con redacción propia."
+    },
+    {
+      "id": "fabian-2005-lateralidade",
+      "title": "Knowing right from left on X-rays: A way to minimize errors of laterality",
+      "publisher": "Applied Radiology",
+      "url": "https://www.appliedradiology.com/articles/knowing-right-from-left-on-x-rays-a-way-to-minimize-errors-of-laterality",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Artículo de Carl E. Fabian, 2005, de acceso libre; consultado para hechos sobre errores de lateralidad y posición del corazón, sin reproducción de texto."
+    },
+    {
+      "id": "burbridge-mah-tc",
+      "title": "Undergraduate Diagnostic Imaging Fundamentals, seção 3.6 Computed Tomography (CT)",
+      "publisher": "University of Saskatchewan, reflejado en Medicine LibreTexts",
+      "url": "https://med.libretexts.org/Bookshelves/Allied_Health/Undergraduate_Diagnostic_Imaging_Fundamentals_(Burbridge_and_Mah)/03%3A_Principles_of_Imaging_Techniques/3.06%3A_Computed_Tomography_(CT)",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Libro abierto de Brent Burbridge y Evan Mah, licencia CC BY-NC-SA 4.0; consultado para hechos sobre la visualización del corte axial y los marcadores R, L, A y P, con redacción propia."
+    },
+    {
+      "id": "who-identificacao-paciente-2007",
+      "title": "Patient Identification (Patient Safety Solutions, volume 1, solution 2)",
+      "publisher": "Centro Colaborador de la OMS sobre Soluciones para la Seguridad del Paciente",
+      "url": "https://cdn.who.int/media/docs/default-source/patient-safety/patient-safety-solutions/ps-solution2-patient-identification.pdf?sfvrsn=ff81d7f9_6",
+      "accessedAt": "2026-11-18",
+      "use": "factual-reference",
+      "licenseNote": "Dos identificadores del paciente sin usar el número de habitación; consulta factual, sin reproducción de texto."
+    },
+    {
+      "id": "scor-marcadores",
+      "title": "Use of anatomical side markers",
+      "publisher": "Society and College of Radiographers (SCoR)",
+      "url": "https://www.sor.org/learning-advice/professional-body-guidance-and-publications/documents-and-publications/policy-guidance-document-library/use-of-anatomical-side-markers",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Orientación de entidad profesional reafirmada en 2024; consultada para hechos sobre marcadores de lado, sin reproducción de texto."
+    },
+    {
+      "id": "nibabel-convencao-radiologica",
+      "title": "Radiological vs neurological conventions",
+      "publisher": "NiBabel (proyecto NIPY)",
+      "url": "https://nipy.org/nibabel/neuro_radio_conventions.html",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Documentación técnica de software abierto de neuroimagen; segunda fuente sobre la convención de visualización vista desde los pies, sin reproducción de texto."
+    },
+    {
+      "id": "openstax-ap-19-1",
+      "title": "Anatomy and Physiology 2e, seção 19.1 Heart Anatomy",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Libro abierto de OpenStax; consultado para hechos sobre la posición anatómica y la ubicación del corazón, con redacción propia."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m02-01",
+      "code": "M02.01",
+      "title": "Posición anatómica y vistas frontal y posterior",
+      "objective": "Hoy aprenderás a reconocer en qué lado de la pantalla aparece cada lado del cuerpo al observarlo de frente o de espaldas.",
+      "competency": "Relacionar cuerpo, observador y vista sin intercambiar lados.",
+      "minutes": 5,
+      "diagramIdeas": [
+        "Figura esquemática en dos vistas, de frente y de espaldas, con la mano derecha destacada y la pantalla dividida en dos mitades.",
+        "Vista superior de un observador a los pies de un paciente recostado, con flechas que indican hacia dónde mira cada uno."
+      ],
+      "scene": {
+        "setting": "Laboratorio didáctico con un maniquí anatómico",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Lia, levanté la mano derecha del maniquí y quedó a mi izquierda. ¿De qué derecha estamos hablando?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Buena pregunta. Primero dime: ¿el maniquí está de frente o de espaldas hacia ti?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "Descubramos de quién es esa derecha y qué cambia cuando miras desde el otro lado."
+          }
+        ]
+      },
+      "concept": {
+        "title": "¿De quién es la derecha?",
+        "body": "La anatomía usa una postura estándar llamada posición anatómica: de pie, mirando al frente, con los brazos a los lados y las palmas hacia adelante. Estos términos siguen aplicándose aunque la persona esté recostada. La derecha y la izquierda siempre pertenecen al cuerpo que describes, no a quien observa. Por eso, empieza por verificar la vista. De frente, la derecha de la persona aparece a tu izquierda. De espaldas, ambos miran en la misma dirección, así que los lados coinciden.",
+        "keyPoints": [
+          "Usa la posición anatómica como referencia en cualquier postura.",
+          "La derecha y la izquierda pertenecen al cuerpo que describes.",
+          "De frente, los lados se invierten respecto a los tuyos; de espaldas, coinciden."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recuerda la unidad M01. En la simulación, ¿cómo verificas la identidad del paciente antes de hacer cualquier otra cosa?",
+          "options": [
+            {
+              "label": "Revisar el número de cama en el mapa del servicio.",
+              "correct": false,
+              "feedback": "El número de cama indica dónde está alguien, no quién es. Pídele que diga sus identificadores y compáralos con el registro."
+            },
+            {
+              "label": "Pedir nombre completo y nacimiento, y comparar.",
+              "correct": true,
+              "feedback": "Pediste a la persona que dijera sus identificadores y los comparaste con el registro. Así verificas la identidad antes de comenzar."
+            },
+            {
+              "label": "Preguntar si es el Sr. Jorge y esperar un sí.",
+              "correct": false,
+              "feedback": "Darle el nombre primero facilita que asienta por error. Pídele que diga su propio nombre."
+            },
+            {
+              "label": "Leer el nombre en la etiqueta sobre la camilla.",
+              "correct": false,
+              "feedback": "La etiqueta puede estar en el lugar equivocado. Compárala siempre con lo que la persona declara."
+            }
+          ],
+          "help": "¿De dónde deben venir los identificadores: de la persona, del papel o de la sala?",
+          "sourceIds": [
+            "who-identificacao-paciente-2007"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "true-false",
+          "role": "prediction",
+          "prompt": "Duda se coloca de frente a ti y levanta la mano derecha. Juzga cada afirmación sobre la vista antes de comprobarlo.",
+          "statements": [
+            {
+              "text": "Cuando Duda está de frente, su mano derecha aparece a tu izquierda.",
+              "correct": true,
+              "feedback": "Verdadero: estar frente a frente invierte los lados desde la perspectiva del observador, así que su derecha queda a tu izquierda."
+            },
+            {
+              "text": "Cuando Duda está de frente, su mano derecha aparece a tu derecha, igual que en tu propio cuerpo.",
+              "correct": false,
+              "feedback": "Falso: tus lados solo coinciden cuando ambos miran hacia el mismo lado, como en una vista de espaldas. De frente se invierten."
+            },
+            {
+              "text": "Cuando Duda está de espaldas, sus lados coinciden con los tuyos.",
+              "correct": true,
+              "feedback": "Verdadero: al mirar de espaldas, ambos miran en la misma dirección y los lados coinciden."
+            },
+            {
+              "text": "El lado en que aparece su mano depende de si eres diestro o zurdo.",
+              "correct": false,
+              "feedback": "Falso: la mano con la que escribes no cambia nada. Usa el lado del cuerpo de Duda y la dirección hacia la que mira."
+            }
+          ],
+          "feedbackCorrect": "Usaste la vista para orientarte: de frente los lados se invierten y de espaldas coinciden. La mano es de ella; el campo visual es tuyo.",
+          "feedbackIncorrect": "Revisa la vista otra vez: de frente, la derecha de la persona queda a tu izquierda; de espaldas, los lados coinciden. Ser diestro o zurdo no influye.",
+          "help": "Imagina estrechar la mano derecha de alguien que está de frente a ti. ¿Hacia qué lado extiendes el brazo?",
+          "sourceIds": [
+            "openstax-ap-1-6",
+            "radiopaedia-posicao-anatomica"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "cloze",
+          "role": "practice",
+          "prompt": "Usa el banco de palabras para completar la frase sobre los lados del cuerpo.",
+          "text": "La derecha y la izquierda pertenecen al cuerpo {{1}}, y no a quien {{2}}.",
+          "answers": [
+            "descrito",
+            "observa"
+          ],
+          "distractors": [
+            "recostado",
+            "dibuja",
+            "duerme"
+          ],
+          "feedbackCorrect": "La derecha y la izquierda pertenecen al cuerpo que describes. La vista determina dónde aparece cada lado en la pantalla, pero el lado del cuerpo no cambia.",
+          "feedbackIncorrect": "Relee con atención: usa los lados del cuerpo descrito, en cualquier postura. Cambiar de lugar al observador no cambia los lados del cuerpo.",
+          "help": "Empieza por los lados del propio cuerpo y luego piensa en cómo los muestra cada vista.",
+          "sourceIds": [
+            "openstax-ap-1-6",
+            "radiopaedia-posicao-anatomica"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena los pasos para ubicar un lado del cuerpo en la pantalla.",
+          "items": [
+            "Leer qué vista indica el diagrama",
+            "Ubicar el lado indicado en el cuerpo de la persona",
+            "Localizar ese lado a la izquierda o a la derecha de la pantalla",
+            "Nombrar el lado del cuerpo y la vista en tu respuesta"
+          ],
+          "feedbackCorrect": "Empieza siempre por la vista, porque es la que determina dónde aparece cada lado del cuerpo ante quien observa.",
+          "feedbackIncorrect": "Vuelve al primer paso: necesitas saber la vista antes de relacionar el cuerpo con la pantalla. La respuesta va al final.",
+          "help": "Para cada tarjeta pregúntate qué necesitas saber antes.",
+          "sourceIds": [
+            "openstax-ap-1-6"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "El Sr. Jorge es un paciente simulado recostado boca arriba sobre la mesa del laboratorio. Tú estás de pie a sus pies, mirando hacia su cabeza. Caio te dice: \"Coloca el apoyo junto a su rodilla derecha\".",
+          "prompt": "¿En qué lado de tu campo visual está la rodilla derecha del Sr. Jorge?",
+          "options": [
+            {
+              "label": "A tu izquierda, como en una vista frontal.",
+              "correct": true,
+              "feedback": "Al mirar desde los pies hacia la cabeza de alguien recostado boca arriba, sus lados se invierten respecto a los tuyos, igual que de frente."
+            },
+            {
+              "label": "A tu derecha, porque está recostado.",
+              "correct": false,
+              "feedback": "Estar recostado no cambia su derecha ni su izquierda. Verifica desde dónde miras y hacia dónde está orientado."
+            },
+            {
+              "label": "A tu derecha, como en una vista de espaldas.",
+              "correct": false,
+              "feedback": "Los lados coincidirían si estuviera de espaldas hacia ti. Aquí está boca arriba. Revisa tu punto de vista."
+            },
+            {
+              "label": "No se puede saber con el paciente recostado.",
+              "correct": false,
+              "feedback": "Los términos siguen aplicándose aunque el paciente esté recostado. Usa la posición anatómica y el punto de observación indicado."
+            }
+          ],
+          "help": "Sus lados no cambian por estar de pie o recostado. Imagina levantar la cabecera de la mesa hasta ponerlo de pie: ¿quedaría de frente o de espaldas a ti?",
+          "sourceIds": [
+            "openstax-ap-1-6",
+            "burbridge-mah-tc"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Mismo cuerpo, distinta posición en pantalla",
+        "body": "Ahora puedes partir de la vista indicada para ubicar dónde aparece cada lado del cuerpo. Los lados del cuerpo no cambian, aunque cambie su posición en la pantalla.",
+        "line": {
+          "speaker": "lia",
+          "text": "Si te desorientas, vuelve siempre a la pregunta: \"¿De quién es la derecha?\""
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Un diagrama muestra a una persona de frente. ¿En qué lado de la pantalla aparece el lado izquierdo de su cuerpo?",
+          "options": [
+            {
+              "label": "A la izquierda de la pantalla.",
+              "correct": false,
+              "feedback": "En esta vista, ahí aparece el lado derecho del cuerpo. Verifica de nuevo la vista que indica el diagrama."
+            },
+            {
+              "label": "En el centro de la pantalla.",
+              "correct": false,
+              "feedback": "El centro marca la línea media del cuerpo, no uno de sus lados. Revisa qué vista indica el diagrama."
+            },
+            {
+              "label": "A la derecha de la pantalla.",
+              "correct": true,
+              "feedback": "De frente, los lados se invierten: el lado izquierdo de la persona aparece a la derecha del observador."
+            },
+            {
+              "label": "Depende del tamaño del dibujo.",
+              "correct": false,
+              "feedback": "Cambiar el tamaño del dibujo no modifica la relación entre la vista y los lados del cuerpo."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-1-6",
+            "radiopaedia-posicao-anatomica"
+          ]
+        },
+        {
+          "prompt": "Otro diagrama muestra a la persona de espaldas. ¿En qué lado de la pantalla aparece el lado izquierdo de su cuerpo?",
+          "options": [
+            {
+              "label": "A la derecha de la pantalla.",
+              "correct": false,
+              "feedback": "Ahí aparecería su izquierda en una vista frontal. De espaldas, sus lados coinciden con los tuyos."
+            },
+            {
+              "label": "En el centro de la pantalla.",
+              "correct": false,
+              "feedback": "Cambiar de vista no mueve un lado del cuerpo al centro. De espaldas, los lados coinciden."
+            },
+            {
+              "label": "A la izquierda de la pantalla.",
+              "correct": true,
+              "feedback": "De espaldas, la persona y el observador miran en la misma dirección, así que su izquierda aparece a la izquierda de la pantalla."
+            },
+            {
+              "label": "No se puede saber a partir de la vista.",
+              "correct": false,
+              "feedback": "La vista indicada te da precisamente la información necesaria para relacionar el cuerpo con la pantalla."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-1-6",
+            "radiopaedia-posicao-anatomica"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: la persona está de... así que su derecha aparece...",
+          "item": {
+            "prompt": "Un compañero dice: \"La derecha del cuerpo siempre está a la derecha de la pantalla\". El diagrama muestra a una persona de frente. ¿Qué corrige este error?",
+            "options": [
+              {
+                "label": "La vista determina dónde aparece el lado.",
+                "correct": true,
+                "feedback": "Usa siempre la vista indicada para ubicar cada lado del cuerpo en la pantalla."
+              },
+              {
+                "label": "La derecha del observador siempre manda.",
+                "correct": false,
+                "feedback": "El lado del cuerpo pertenece a la persona que observas, no al observador. Usa la vista indicada para ubicarlo."
+              },
+              {
+                "label": "La letra de la región define el lado del cuerpo.",
+                "correct": false,
+                "feedback": "Las letras y etiquetas nombran áreas de la pantalla. Verifica hacia dónde está mirando la persona."
+              },
+              {
+                "label": "El lado del cuerpo cambia con cada vista.",
+                "correct": false,
+                "feedback": "El lado del cuerpo siempre es el mismo; lo que cambia es su posición en la pantalla."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-1-6"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Una pantalla de práctica muestra a una persona de espaldas, con una flecha a la derecha de la pantalla. ¿Qué lado del cuerpo señala?",
+            "options": [
+              {
+                "label": "El lado izquierdo del cuerpo.",
+                "correct": false,
+                "feedback": "En esta vista, el lado izquierdo de la persona está a la izquierda de la pantalla. Revisa la flecha otra vez."
+              },
+              {
+                "label": "Depende de quién mire la pantalla.",
+                "correct": false,
+                "feedback": "El lado del cuerpo no cambia según quién mire. Usa la vista indicada para orientarte."
+              },
+              {
+                "label": "No se puede saber cómo coinciden los lados.",
+                "correct": false,
+                "feedback": "Una vista de espaldas indica que los lados del cuerpo coinciden con los lados de la pantalla."
+              },
+              {
+                "label": "El lado derecho del cuerpo.",
+                "correct": true,
+                "feedback": "De espaldas, la derecha de la pantalla coincide con el lado derecho del cuerpo."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-1-6"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m02-02",
+      "code": "M02.02",
+      "title": "Lateralidad y marcadores de lado",
+      "objective": "Hoy aprenderás a comprobar si un marcador de lado coincide con el lado del paciente en la vista indicada.",
+      "competency": "Comprobar el lado corporal y el marcador en distintas representaciones.",
+      "minutes": 5,
+      "diagramIdeas": [
+        "Par de diagramas de frente, A y B, idénticos salvo por la posición de la D, para la comparación de práctica.",
+        "Línea de tiempo sencilla con dos momentos: marcador radiopaco antes de la exposición y anotación digital después."
+      ],
+      "scene": {
+        "setting": "Sala de control simulada",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "¿Ves la D en la esquina de esta imagen de práctica? Es lo primero que reviso."
+          },
+          {
+            "speaker": "duda",
+            "text": "D de derecha. ¿Pero la derecha del paciente o el lado derecho de la pantalla?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "Guarda esa pregunta. La usaremos para comprobar el marcador."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Lee el marcador según el lado del paciente",
+        "body": "Un marcador de lado identifica qué lado del cuerpo muestra la imagen: D indica derecha e I indica izquierda. En equipos e imágenes internacionales también aparecen R (right) y L (left). Un marcador radiopaco se coloca en el campo antes de la exposición; una anotación digital se añade después. Usa la vista para localizar el lado del paciente en la pantalla. Si el marcador falta o no coincide con la solicitud, describe la discrepancia y avisa al equipo. No modifiques la imagen durante este ejercicio.",
+        "keyPoints": [
+          "D indica el lado derecho del cuerpo; I, el lado izquierdo (o R y L en sistemas internacionales).",
+          "Usa la vista para ubicar el lado del paciente antes de comprobar el marcador.",
+          "Si falta un marcador o es incoherente, haz una pausa, explica lo que ves y pide apoyo."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Repasa la lección anterior. En un diagrama de frente, ¿en qué lado de la pantalla aparece la mano derecha de la persona?",
+          "options": [
+            {
+              "label": "A la derecha de la pantalla.",
+              "correct": false,
+              "feedback": "Ahí aparecería en una vista de espaldas. De frente, los lados se invierten. Revisa la vista otra vez."
+            },
+            {
+              "label": "A la izquierda de la pantalla.",
+              "correct": true,
+              "feedback": "De frente, la derecha de la persona aparece a la izquierda del observador. Esa es la base para comprobar marcadores."
+            },
+            {
+              "label": "En la mitad superior de la pantalla.",
+              "correct": false,
+              "feedback": "Arriba y abajo no indican nada sobre derecha e izquierda. Vuelve a comprobar la vista frontal."
+            },
+            {
+              "label": "En cualquier lado, según el aumento.",
+              "correct": false,
+              "feedback": "El aumento cambia el tamaño, no el lado. La relación depende de la vista indicada."
+            }
+          ],
+          "help": "Recuerda el saludo de mano con alguien que está de frente a ti.",
+          "sourceIds": [
+            "openstax-ap-1-6",
+            "radiopaedia-posicao-anatomica"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Clasifica los cuatro ejemplos de marcador según el lado del cuerpo que identifican.",
+          "categories": [
+            "Lado derecho",
+            "Lado izquierdo"
+          ],
+          "items": [
+            {
+              "label": "Marcador de plomo D",
+              "category": "Lado derecho"
+            },
+            {
+              "label": "Marcador de plomo I",
+              "category": "Lado izquierdo"
+            },
+            {
+              "label": "Marcador digital D",
+              "category": "Lado derecho"
+            },
+            {
+              "label": "Marcador digital I",
+              "category": "Lado izquierdo"
+            }
+          ],
+          "feedbackCorrect": "D identifica el lado derecho del cuerpo e I identifica el lado izquierdo. Tanto el marcador de plomo como la anotación digital nombran el lado del paciente.",
+          "feedbackIncorrect": "D corresponde a derecha e I corresponde a izquierda. Un marcador de plomo y una anotación digital con la misma letra identifican el mismo lado.",
+          "help": "Fíjate en la letra de cada ejemplo: ¿se refiere al lado derecho o al izquierdo del cuerpo?",
+          "sourceIds": [
+            "chung-2020-marcadores",
+            "scor-marcadores"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "multiple-choice",
+          "role": "practice",
+          "prompt": "Dos diagramas muestran a la misma persona de frente. En el diagrama A, la D está a la izquierda de la pantalla. En el diagrama B, la D está a la derecha. ¿Cuál coloca la D en el lado derecho del cuerpo?",
+          "options": [
+            {
+              "label": "El diagrama B.",
+              "correct": false,
+              "feedback": "En el B, la D está a la derecha de la pantalla. De frente, ahí aparece el lado izquierdo del cuerpo. Ubica primero la derecha de la persona."
+            },
+            {
+              "label": "Ambos diagramas.",
+              "correct": false,
+              "feedback": "En una misma vista, el lado derecho del cuerpo solo aparece en un lugar de la pantalla. Vuelve a comprobar cuál es."
+            },
+            {
+              "label": "Ningún diagrama.",
+              "correct": false,
+              "feedback": "Uno de los dos es coherente. Piensa otra vez: de frente, ¿dónde está la derecha de la persona?"
+            },
+            {
+              "label": "El diagrama A.",
+              "correct": true,
+              "feedback": "De frente, la derecha de la persona queda a la izquierda de la pantalla, justo donde el diagrama A coloca la D."
+            }
+          ],
+          "help": "Ubica primero la derecha de la persona y luego busca la D.",
+          "sourceIds": [
+            "chung-2020-marcadores",
+            "openstax-ap-1-6"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "En la simulación, la solicitud dice \"muñeca izquierda\". La imagen de práctica muestra una muñeca con el marcador D. El laboratorio tiene retraso y Duda sugiere cambiar la letra en pantalla para ahorrar tiempo.",
+          "prompt": "¿Qué debes hacer ante esta discrepancia?",
+          "options": [
+            {
+              "label": "Cambiar la D por I en pantalla y seguir con la fila.",
+              "correct": false,
+              "feedback": "Cambiar la letra oculta la discrepancia y altera la información de la imagen. En este ejercicio no la corriges por tu cuenta."
+            },
+            {
+              "label": "Hacer una pausa, describir la discrepancia y llamar a Lia.",
+              "correct": true,
+              "feedback": "Informaste la discrepancia y pediste apoyo. Un marcador equivocado puede causar un error de lado, y el equipo decide cómo seguir."
+            },
+            {
+              "label": "Continuar, porque ambas muñecas se ven parecidas.",
+              "correct": false,
+              "feedback": "Continuar envía al flujo una imagen con un lado dudoso. Revisa de nuevo: la solicitud y el marcador no coinciden."
+            },
+            {
+              "label": "Borrar el marcador y dejar la imagen sin letra.",
+              "correct": false,
+              "feedback": "Sin marcador, nadie puede comprobar el lado después. ¿Qué necesita saber el equipo?"
+            }
+          ],
+          "help": "¿El retraso en el laboratorio cambia lo que dicen la solicitud y el marcador?",
+          "sourceIds": [
+            "chung-2020-marcadores"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "El Sr. Jorge está recostado boca arriba. Miras desde sus pies y el marcador I está a la derecha de la pantalla. Juzga cada afirmación.",
+          "statements": [
+            {
+              "text": "Para comprobar la I, usa el lado de la pantalla y no el lado del cuerpo del paciente.",
+              "correct": false,
+              "feedback": "Falso: el marcador identifica el lado del cuerpo del paciente. Usa la vista y el lado corporal, no el lado de la pantalla."
+            },
+            {
+              "text": "Visto desde sus pies, su izquierda aparece a la derecha de la pantalla, así que la I es coherente.",
+              "correct": true,
+              "feedback": "Verdadero: desde los pies de alguien recostado boca arriba, los lados se invierten respecto a los tuyos y su izquierda queda a la derecha."
+            },
+            {
+              "text": "El marcador radiopaco se anota en la imagen después de la exposición.",
+              "correct": false,
+              "feedback": "Falso: el marcador radiopaco es una pieza física colocada en el campo antes de la exposición; la anotación digital se añade después."
+            },
+            {
+              "text": "Cuando el paciente se recuesta, el cuerpo pierde derecha e izquierda y el marcador deja de servir.",
+              "correct": false,
+              "feedback": "Falso: el marcador sigue identificando un lado del cuerpo en cualquier postura. Comprueba siempre la vista."
+            }
+          ],
+          "feedbackCorrect": "Comprobaste el marcador según el lado del cuerpo y el punto de observación, no según el lado de la pantalla.",
+          "feedbackIncorrect": "Un marcador identifica un lado en cualquier postura. Al mirar desde los pies de alguien recostado boca arriba, los lados se invierten respecto a los tuyos.",
+          "help": "Antes de mirar la letra, di dónde está la izquierda del cuerpo desde ese punto de observación.",
+          "sourceIds": [
+            "chung-2020-marcadores",
+            "burbridge-mah-tc"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Informar una discrepancia de marcador",
+        "body": "Ahora puedes relacionar el marcador con el lado del cuerpo en la vista indicada y reconocer cuándo falta o no coincide. En ese caso, describes el problema y lo comunicas al equipo sin alterar la imagen.",
+        "line": {
+          "speaker": "caio",
+          "text": "Letra pequeña, verificación grande. Vale los diez segundos."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Un diagrama muestra a una persona de frente, con un marcador I a la derecha de la pantalla. ¿El marcador coincide con el lado del cuerpo que identifica?",
+          "options": [
+            {
+              "label": "Sí: ahí está el lado izquierdo del cuerpo.",
+              "correct": true,
+              "feedback": "De frente, el lado izquierdo del cuerpo aparece a la derecha de la pantalla, justo donde está la I."
+            },
+            {
+              "label": "No: la I debería estar a la izquierda de la pantalla.",
+              "correct": false,
+              "feedback": "Esta respuesta mira el lado de la pantalla, no el lado del cuerpo en una vista frontal."
+            },
+            {
+              "label": "No: solo se puede usar el marcador D.",
+              "correct": false,
+              "feedback": "La I también es un marcador de lado e indica el lado izquierdo del cuerpo."
+            },
+            {
+              "label": "Sí: la pantalla define el lado del cuerpo.",
+              "correct": false,
+              "feedback": "La conclusión coincide, pero el motivo no: el cuerpo en la vista indicada es lo que define el lado."
+            }
+          ],
+          "sourceIds": [
+            "chung-2020-marcadores",
+            "openstax-ap-1-6"
+          ]
+        },
+        {
+          "prompt": "En la simulación, llega una imagen de práctica sin ningún marcador de lado. ¿Qué debes hacer en esta situación?",
+          "options": [
+            {
+              "label": "Añadir la letra que parezca correcta.",
+              "correct": false,
+              "feedback": "Añadir una letra por suposición crea información que nadie ha verificado."
+            },
+            {
+              "label": "Describir qué falta y avisar al equipo.",
+              "correct": true,
+              "feedback": "Registraste qué faltaba y avisaste a quien decide, sin añadir información por tu cuenta."
+            },
+            {
+              "label": "Determinar el lado por la posición de un órgano.",
+              "correct": false,
+              "feedback": "La posición habitual de un órgano tiene excepciones poco frecuentes y no sustituye al marcador."
+            },
+            {
+              "label": "Seguir, porque la imagen se ve bien.",
+              "correct": false,
+              "feedback": "El aspecto de la imagen no indica el lado del cuerpo. Piensa otra vez: ¿qué falta en ella?"
+            }
+          ],
+          "sourceIds": [
+            "chung-2020-marcadores",
+            "fabian-2005-lateralidade"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: la D identifica el lado... de la persona, no el lado... de la pantalla.",
+          "item": {
+            "prompt": "Una persona está de frente a ti. Un compañero dice que el marcador D está bien ubicado porque aparece a la derecha de la pantalla. ¿Qué debes comprobar?",
+            "options": [
+              {
+                "label": "El lado de la pantalla donde aparece la D.",
+                "correct": false,
+                "feedback": "El lado de la pantalla por sí solo no confirma el marcador. De frente, los lados se invierten."
+              },
+              {
+                "label": "El tamaño de la D respecto al dibujo.",
+                "correct": false,
+                "feedback": "El tamaño de la letra no indica el lado del cuerpo. Revisa de nuevo la vista de la persona."
+              },
+              {
+                "label": "La posición habitual de un órgano.",
+                "correct": false,
+                "feedback": "Los órganos no siempre están en el lugar habitual. Usa el marcador de lado y la vista para comprobarlo."
+              },
+              {
+                "label": "El lado de la persona en la vista indicada.",
+                "correct": true,
+                "feedback": "Usa la vista para comprobar dónde cae el marcador respecto al lado de la persona."
+              }
+            ],
+            "sourceIds": [
+              "chung-2020-marcadores",
+              "fabian-2005-lateralidade"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En otra simulación, se muestra a la persona de espaldas y la D aparece a la derecha de la pantalla. ¿El marcador es coherente?",
+            "options": [
+              {
+                "label": "Sí: de espaldas, los lados coinciden.",
+                "correct": true,
+                "feedback": "De espaldas, el lado derecho del cuerpo aparece a la derecha de la pantalla, donde está la D."
+              },
+              {
+                "label": "No: la D siempre va a la izquierda.",
+                "correct": false,
+                "feedback": "A la izquierda de la pantalla solo sería coherente en una vista de frente. Revisa de nuevo la vista."
+              },
+              {
+                "label": "No: de espaldas pierde su significado.",
+                "correct": false,
+                "feedback": "El marcador sigue identificando el lado del cuerpo en cualquier vista."
+              },
+              {
+                "label": "Sí: cualquier posición sirve para la D.",
+                "correct": false,
+                "feedback": "La posición importa: debe coincidir con el lado derecho del cuerpo."
+              }
+            ],
+            "sourceIds": [
+              "chung-2020-marcadores",
+              "openstax-ap-1-6"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m02-03",
+      "code": "M02.03",
+      "title": "Planos corporales y cortes",
+      "objective": "Hoy aprenderás a nombrar el plano de un corte e indicar qué partes del cuerpo separa.",
+      "competency": "Relacionar plano, corte y orientación en un modelo revisado.",
+      "minutes": 5,
+      "diagramIdeas": [
+        "Figura en posición anatómica atravesada por tres láminas de colores, una por plano, cada una con las dos partes que separa.",
+        "Tronco esquemático con una rebanada transversal destacada hacia afuera, mostrando los bordes derecho, izquierdo, anterior y posterior."
+      ],
+      "scene": {
+        "setting": "Laboratorio didáctico con un modelo de torso desmontable",
+        "lines": [
+          {
+            "speaker": "pixel",
+            "text": "Imagina un pan de molde. Se puede rebanar de tres maneras distintas y cada rebanada muestra algo diferente."
+          },
+          {
+            "speaker": "duda",
+            "text": "¿En el cuerpo también? Siempre confundo coronal con sagital."
+          },
+          {
+            "speaker": "lia",
+            "text": "Olvida los nombres por un segundo. Pregúntate qué dos partes separa ese plano."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Qué separa cada plano",
+        "body": "Un plano es una superficie plana imaginaria que atraviesa el cuerpo. El plano sagital es vertical y separa la derecha de la izquierda; en la línea media se llama plano sagital medio. El plano coronal, o frontal, también es vertical y separa lo anterior de lo posterior. El plano transversal, o axial, es horizontal y separa lo superior de lo inferior. Un corte muestra una sección plana a través de uno de estos planos. La TC muestra cortes virtuales, y conocer el plano te permite saber qué partes del cuerpo estás viendo.",
+        "keyPoints": [
+          "Sagital: derecha e izquierda.",
+          "Coronal o frontal: anterior y posterior.",
+          "Transversal o axial: superior e inferior."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recuerda el comienzo de la unidad. En posición anatómica, ¿hacia dónde miran las palmas de las manos?",
+          "options": [
+            {
+              "label": "Hacia atrás.",
+              "correct": false,
+              "feedback": "En la postura de referencia, todo el cuerpo mira hacia adelante, incluidas las palmas."
+            },
+            {
+              "label": "Hacia los muslos.",
+              "correct": false,
+              "feedback": "Esa es una postura relajada cotidiana. Recuerda la posición de las manos en la postura anatómica de referencia."
+            },
+            {
+              "label": "Hacia adelante.",
+              "correct": true,
+              "feedback": "En posición anatómica, la persona está de pie, mirando al frente y con las palmas orientadas hacia adelante."
+            },
+            {
+              "label": "Hacia arriba.",
+              "correct": false,
+              "feedback": "En posición anatómica los brazos descansan a los lados del cuerpo. Comprueba hacia dónde miran las palmas."
+            }
+          ],
+          "help": "Piensa en la postura de referencia que sirve para todos los términos: ¿hacia dónde mira todo el cuerpo?",
+          "sourceIds": [
+            "openstax-ap-1-6",
+            "radiopaedia-posicao-anatomica"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "true-false",
+          "role": "prediction",
+          "prompt": "Juzga cada afirmación sobre los planos corporales antes de comprobarla en el modelo.",
+          "statements": [
+            {
+              "text": "El plano sagital medio pasa por la línea media del cuerpo.",
+              "correct": true,
+              "feedback": "Verdadero: el plano sagital medio es vertical y divide el cuerpo por la línea media en mitades derecha e izquierda."
+            },
+            {
+              "text": "El plano coronal, o frontal, es el que separa la parte superior del cuerpo de la parte inferior.",
+              "correct": false,
+              "feedback": "Falso: el plano coronal es vertical y separa lo anterior de lo posterior. El plano transversal separa arriba de abajo."
+            },
+            {
+              "text": "El plano transversal es horizontal y separa arriba de abajo.",
+              "correct": true,
+              "feedback": "Verdadero: el plano transversal, o axial, es horizontal y separa la parte superior de la inferior."
+            },
+            {
+              "text": "Un plano sagital es vertical y separa el lado derecho del izquierdo.",
+              "correct": true,
+              "feedback": "Verdadero: el plano sagital es vertical y divide el cuerpo en lado derecho y lado izquierdo."
+            }
+          ],
+          "feedbackCorrect": "Los planos sagitales separan derecha e izquierda, con el plano sagital medio en el centro. El coronal separa frente y espalda, y el transversal separa arriba y abajo.",
+          "feedbackIncorrect": "Vuelve a la pregunta de la Profa. Lia: ¿qué partes separa el plano? Tanto el sagital como el coronal son verticales, así que fíjate en qué queda a cada lado.",
+          "help": "Imagina una hoja de papel vertical que entra por la nariz y sale por la nuca.",
+          "sourceIds": [
+            "openstax-ap-1-6",
+            "nci-seer-terminologia"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Clasifica cada plano según el par de partes del cuerpo que separa.",
+          "categories": [
+            "Derecha e izquierda",
+            "Anterior y posterior",
+            "Superior e inferior"
+          ],
+          "items": [
+            {
+              "label": "Plano sagital",
+              "category": "Derecha e izquierda"
+            },
+            {
+              "label": "Plano coronal",
+              "category": "Anterior y posterior"
+            },
+            {
+              "label": "Plano transversal",
+              "category": "Superior e inferior"
+            },
+            {
+              "label": "Plano sagital medio",
+              "category": "Derecha e izquierda"
+            },
+            {
+              "label": "Plano frontal",
+              "category": "Anterior y posterior"
+            },
+            {
+              "label": "Plano axial",
+              "category": "Superior e inferior"
+            }
+          ],
+          "feedbackCorrect": "El plano sagital y el sagital medio separan derecha e izquierda. Coronal y frontal nombran el plano que separa anterior y posterior. Transversal y axial separan superior e inferior.",
+          "feedbackIncorrect": "Vuelve a comprobarlo: en cada plano, pregúntate qué queda a cada lado. Los dos planos verticales son los más fáciles de confundir.",
+          "help": "Dos planos son verticales y uno es horizontal. Empieza por el horizontal.",
+          "sourceIds": [
+            "openstax-ap-1-6",
+            "nci-seer-terminologia"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Un modelo corporal de pie se muestra en cortes transversales de superior a inferior. Ordena las regiones que atraviesan los cortes.",
+          "items": [
+            "Cabeza",
+            "Cuello",
+            "Tórax",
+            "Abdomen",
+            "Pelvis"
+          ],
+          "feedbackCorrect": "Los cortes transversales se apilan de arriba hacia abajo. Cada corte queda inferior al anterior.",
+          "feedbackIncorrect": "Piensa en el sentido de la secuencia: superior va hacia la cabeza e inferior hacia los pies.",
+          "help": "Empieza por la región más cercana a la parte superior de la cabeza y baja paso a paso.",
+          "sourceIds": [
+            "openstax-ap-1-6"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "Caio te muestra un corte del modelo de torso sin nombrar el plano. En él se ven estructuras de ambos lados del cuerpo y tanto de la parte anterior como de la posterior. Todas están al mismo nivel del tórax.",
+          "prompt": "¿A qué plano corresponde este corte?",
+          "options": [
+            {
+              "label": "Al plano transversal (axial).",
+              "correct": true,
+              "feedback": "El corte deja fuera lo que está por encima y por debajo de ese nivel. El plano transversal separa superior de inferior."
+            },
+            {
+              "label": "Al plano sagital.",
+              "correct": false,
+              "feedback": "Un corte sagital mostraría estructuras superiores e inferiores, no derecha e izquierda juntas. Fíjate en qué queda fuera del corte."
+            },
+            {
+              "label": "Al plano coronal (frontal).",
+              "correct": false,
+              "feedback": "Un corte coronal mostraría arriba y abajo, pero no frente y espalda al mismo tiempo. Piensa en el nivel del corte."
+            },
+            {
+              "label": "Al plano sagital medio.",
+              "correct": false,
+              "feedback": "El plano sagital medio recorre la línea media y deja derecha e izquierda en lados opuestos. Revisa qué estructuras aparecen juntas."
+            }
+          ],
+          "help": "¿Qué partes no aparecen en el corte? Busca las dos partes que el plano separa.",
+          "sourceIds": [
+            "openstax-ap-1-6",
+            "nci-seer-terminologia"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Nombrar el plano por lo que separa",
+        "body": "Observa qué separa un corte para nombrar su plano: sagital, coronal o transversal. Puedes aplicar el mismo razonamiento con modelos anatómicos e imágenes médicas.",
+        "line": {
+          "speaker": "lia",
+          "text": "Pregunta qué separa el plano antes de intentar nombrarlo."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Un corte del modelo separa la parte anterior de la parte posterior del cuerpo. ¿Qué plano realiza esta separación?",
+          "options": [
+            {
+              "label": "El plano sagital.",
+              "correct": false,
+              "feedback": "El plano sagital separa derecha de izquierda. Aquí la separación es entre la parte anterior y la posterior."
+            },
+            {
+              "label": "El plano transversal.",
+              "correct": false,
+              "feedback": "El plano transversal es horizontal y separa lo superior de lo inferior."
+            },
+            {
+              "label": "El plano sagital medio.",
+              "correct": false,
+              "feedback": "El plano sagital medio recorre la línea media y divide el cuerpo en mitades derecha e izquierda."
+            },
+            {
+              "label": "El plano coronal.",
+              "correct": true,
+              "feedback": "El plano coronal, o frontal, es el plano vertical que separa lo anterior de lo posterior."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-1-6",
+            "nci-seer-terminologia"
+          ]
+        },
+        {
+          "prompt": "Una imagen de práctica de TC muestra un corte axial. ¿Qué partes del cuerpo separa ese plano?",
+          "options": [
+            {
+              "label": "Derecha de izquierda.",
+              "correct": false,
+              "feedback": "Esa es la separación que realiza el plano sagital."
+            },
+            {
+              "label": "Superior de inferior.",
+              "correct": true,
+              "feedback": "Axial es otro nombre del plano transversal, que es horizontal y separa lo superior de lo inferior."
+            },
+            {
+              "label": "Anterior de posterior.",
+              "correct": false,
+              "feedback": "Esa es la separación que realiza el plano coronal, o frontal."
+            },
+            {
+              "label": "Superficial de profundo.",
+              "correct": false,
+              "feedback": "Superficial y profundo describen la distancia a la superficie corporal; ninguno de los tres planos hace esa separación."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-1-6",
+            "nci-seer-terminologia",
+            "burbridge-mah-tc"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: el plano sagital separa... de..., y el coronal separa... de...",
+          "item": {
+            "prompt": "Duda llama corte coronal a uno que separa los lados derecho e izquierdo del cuerpo. ¿Qué plano realiza en realidad esa separación?",
+            "options": [
+              {
+                "label": "El plano coronal.",
+                "correct": false,
+                "feedback": "Es el intercambio más frecuente. El plano coronal separa la parte anterior de la posterior."
+              },
+              {
+                "label": "El plano transversal.",
+                "correct": false,
+                "feedback": "El plano transversal es horizontal y separa lo que está arriba de lo que está abajo."
+              },
+              {
+                "label": "El plano oblicuo.",
+                "correct": false,
+                "feedback": "Un plano oblicuo corta en ángulo, sin seguir ninguna de las tres separaciones principales."
+              },
+              {
+                "label": "El plano sagital.",
+                "correct": true,
+                "feedback": "El plano sagital es el plano vertical que separa el lado derecho del lado izquierdo."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-1-6"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En otro ejercicio, un corte horizontal de un modelo de abdomen separa lo que está arriba de lo que está abajo. ¿Cómo se llama este plano?",
+            "options": [
+              {
+                "label": "Sagital o sagital medio.",
+                "correct": false,
+                "feedback": "Esos planos son verticales y separan derecha de izquierda. Revisa: el corte es horizontal."
+              },
+              {
+                "label": "Transversal o axial.",
+                "correct": true,
+                "feedback": "El plano horizontal que separa superior de inferior es el plano transversal, también llamado axial."
+              },
+              {
+                "label": "Coronal o frontal.",
+                "correct": false,
+                "feedback": "Ese plano es vertical y separa frente y espalda. Comprueba de nuevo la dirección del corte."
+              },
+              {
+                "label": "Anterior o posterior.",
+                "correct": false,
+                "feedback": "Anterior y posterior son direcciones, no nombres de planos. El corte descrito es horizontal."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-1-6",
+              "nci-seer-terminologia"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m02-04",
+      "code": "M02.04",
+      "title": "Órganos y sistemas del cuerpo",
+      "objective": "Aprende a ubicar un órgano por su cavidad, su sistema corporal y su posición respecto a una estructura vecina.",
+      "competency": "Localizar relaciones básicas entre estructuras y sistemas.",
+      "minutes": 5,
+      "diagramIdeas": [
+        "Silueta del tronco con las cavidades craneal, torácica y abdominopélvica en bloques de color y el diafragma como línea divisoria.",
+        "Esquema del tórax de frente con corazón y pulmones y flechas rotuladas: medial, lateral, superior e inferior."
+      ],
+      "scene": {
+        "setting": "Sala de estudio con un atlas de anatomía abierto",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Aprendí que el corazón está en el medio del pecho. ¿Pero en el medio de qué exactamente?"
+          },
+          {
+            "speaker": "caio",
+            "text": "En la sala de imagen describimos su cavidad, su sistema corporal y las estructuras cercanas."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Tres preguntas, entonces: ¿dónde está, con qué trabaja y qué tiene al lado?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Ubicación y función de un órgano",
+        "body": "Un órgano está formado por dos o más tejidos, y un sistema es un grupo de órganos que trabajan juntos. El corazón pertenece al sistema cardiovascular; los pulmones, al respiratorio; los riñones, al urinario. La cavidad craneal aloja el encéfalo y la cavidad torácica contiene el corazón y los pulmones. El diafragma la separa de la cavidad abdominopélvica, donde está la mayoría de los órganos digestivos. Usa pares de términos direccionales para las estructuras vecinas: superior e inferior, anterior y posterior, y medial y lateral. Medial es más cercano a la línea media; lateral, más alejado. Los pulmones son laterales al corazón.",
+        "keyPoints": [
+          "Un sistema es un grupo de órganos que trabajan juntos.",
+          "El diafragma separa la cavidad torácica de la cavidad abdominopélvica.",
+          "Usa pares de términos direccionales para describir cómo se relacionan estructuras cercanas."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recuerda la lección sobre planos. ¿Qué plano horizontal separa lo superior de lo inferior?",
+          "options": [
+            {
+              "label": "El plano sagital.",
+              "correct": false,
+              "feedback": "El plano sagital es vertical y separa derecha de izquierda. ¿Qué plano es horizontal?"
+            },
+            {
+              "label": "El plano coronal (frontal).",
+              "correct": false,
+              "feedback": "El plano coronal es vertical y separa frente y espalda. Busca el plano horizontal."
+            },
+            {
+              "label": "El plano transversal (axial).",
+              "correct": true,
+              "feedback": "El plano transversal, o axial, es horizontal y te ayuda a describir qué queda arriba y abajo de una estructura."
+            },
+            {
+              "label": "El plano sagital medio.",
+              "correct": false,
+              "feedback": "El plano sagital medio es el plano sagital vertical que pasa por la línea media."
+            }
+          ],
+          "help": "Solo uno de estos planos es horizontal.",
+          "sourceIds": [
+            "openstax-ap-1-6",
+            "nci-seer-terminologia"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "cloze",
+          "role": "practice",
+          "prompt": "Usa el banco de palabras para relacionar cada órgano con su sistema corporal.",
+          "text": "El corazón trabaja en el {{1}}, y los riñones trabajan en el {{2}}.",
+          "answers": [
+            "sistema cardiovascular",
+            "sistema urinario"
+          ],
+          "distractors": [
+            "sistema respiratorio",
+            "sistema digestivo",
+            "sistema nervioso"
+          ],
+          "feedbackCorrect": "Cada órgano trabaja junto a otros en un sistema: el corazón forma parte del sistema cardiovascular y los riñones, del sistema urinario.",
+          "feedbackIncorrect": "Piensa en la función principal de cada órgano y en qué grupo de órganos realiza ese trabajo en conjunto.",
+          "help": "Piensa en la función de cada órgano: circulación, respiración, producción de orina o digestión.",
+          "sourceIds": [
+            "openstax-ap-1-2"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "En posición anatómica, ordena estas estructuras de la más superior a la más inferior.",
+          "items": [
+            "Encéfalo",
+            "Pulmones",
+            "Diafragma",
+            "Estómago",
+            "Recto"
+          ],
+          "feedbackCorrect": "Bajaste desde la cavidad craneal hasta la cavidad torácica, cruzaste el diafragma y entraste en la cavidad abdominopélvica.",
+          "feedbackIncorrect": "Usa el diafragma como línea divisoria: las estructuras torácicas quedan arriba y las abdominopélvicas, abajo.",
+          "help": "Ubica primero el diafragma y luego coloca los órganos arriba o abajo de él.",
+          "sourceIds": [
+            "openstax-ap-1-6",
+            "nci-seer-terminologia"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Juzga cada afirmación sobre la posición del corazón.",
+          "statements": [
+            {
+              "text": "El corazón es lateral a los pulmones, más alejado de la línea media.",
+              "correct": false,
+              "feedback": "Falso: lateral significa más alejado de la línea media, y el corazón está en el centro del tórax."
+            },
+            {
+              "text": "El corazón es medial a los pulmones, más cercano a la línea media.",
+              "correct": true,
+              "feedback": "Verdadero: el corazón se sitúa entre los pulmones y más cerca de la línea media, por lo que es medial a ellos."
+            },
+            {
+              "text": "Los pulmones son laterales al corazón, en la cavidad torácica.",
+              "correct": true,
+              "feedback": "Verdadero: los pulmones están a ambos lados del corazón, más alejados de la línea media."
+            },
+            {
+              "text": "El corazón es inferior al diafragma, en la cavidad abdominopélvica.",
+              "correct": false,
+              "feedback": "Falso: el diafragma forma el piso de la cavidad torácica, y el corazón está arriba de él."
+            }
+          ],
+          "feedbackCorrect": "Medial significa más cerca de la línea media y lateral, más lejos. El corazón se ubica entre ambos pulmones.",
+          "feedbackIncorrect": "Medial significa más cerca de la línea media; lateral, más lejos. El corazón y los pulmones están en la cavidad torácica, arriba del diafragma.",
+          "help": "Usa la distancia a la línea media del cuerpo para distinguir medial de lateral.",
+          "sourceIds": [
+            "openstax-ap-1-6",
+            "openstax-ap-19-1"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "En la simulación, Caio describe un órgano sin nombrarlo: \"Está en la cavidad abdominopélvica, debajo del diafragma, y forma parte del sistema urinario\". Busca en el atlas la estructura que cumple las tres pistas.",
+          "prompt": "¿Qué estructura coincide con toda la descripción?",
+          "options": [
+            {
+              "label": "El estómago.",
+              "correct": false,
+              "feedback": "La cavidad y la posición coinciden, pero el estómago pertenece al sistema digestivo. Revisa la tercera pista."
+            },
+            {
+              "label": "Los riñones.",
+              "correct": true,
+              "feedback": "Los riñones se encuentran en la porción abdominal de la cavidad abdominopélvica, debajo del diafragma, y pertenecen al sistema urinario."
+            },
+            {
+              "label": "Los pulmones.",
+              "correct": false,
+              "feedback": "Los pulmones pertenecen al sistema respiratorio y están en la cavidad torácica, arriba del diafragma."
+            },
+            {
+              "label": "El corazón.",
+              "correct": false,
+              "feedback": "El corazón pertenece al sistema cardiovascular y está arriba del diafragma. Revisa las tres pistas una por una."
+            }
+          ],
+          "help": "La opción correcta debe cumplir las tres pistas: cavidad, posición y sistema.",
+          "sourceIds": [
+            "openstax-ap-1-2",
+            "nci-seer-terminologia"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Tres pistas para ubicar un órgano",
+        "body": "Ahora puedes localizar una estructura por su cavidad y su sistema corporal, y usar términos direccionales para describir su ubicación respecto a una estructura cercana.",
+        "line": {
+          "speaker": "pixel",
+          "text": "Ten a mano esas tres preguntas: ¿dónde está, con qué trabaja y qué tiene al lado?"
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "En el atlas de práctica, ¿qué estructura separa la cavidad torácica de la cavidad abdominopélvica?",
+          "options": [
+            {
+              "label": "El mediastino.",
+              "correct": false,
+              "feedback": "El mediastino es la región del tórax que contiene el corazón. El límite con el abdomen está más abajo."
+            },
+            {
+              "label": "El corazón.",
+              "correct": false,
+              "feedback": "El corazón es un órgano de la cavidad torácica, situado arriba del límite."
+            },
+            {
+              "label": "El estómago.",
+              "correct": false,
+              "feedback": "El estómago es un órgano de la cavidad abdominopélvica, situado debajo del límite."
+            },
+            {
+              "label": "El diafragma.",
+              "correct": true,
+              "feedback": "El diafragma forma el piso de la cavidad torácica y la separa de la cavidad abdominopélvica."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-1-6",
+            "nci-seer-terminologia"
+          ]
+        },
+        {
+          "prompt": "Un diagrama de práctica destaca los pulmones. ¿A qué sistema corporal pertenecen?",
+          "options": [
+            {
+              "label": "Al sistema respiratorio.",
+              "correct": true,
+              "feedback": "Los pulmones pertenecen al sistema respiratorio junto con la cavidad nasal y la tráquea."
+            },
+            {
+              "label": "Al sistema cardiovascular.",
+              "correct": false,
+              "feedback": "El corazón y los vasos sanguíneos forman el sistema cardiovascular. Los pulmones están cerca, pero pertenecen a otro sistema."
+            },
+            {
+              "label": "Al sistema digestivo.",
+              "correct": false,
+              "feedback": "El sistema digestivo incluye órganos como el estómago, el hígado y los intestinos."
+            },
+            {
+              "label": "Al sistema urinario.",
+              "correct": false,
+              "feedback": "El sistema urinario incluye los riñones y la vejiga urinaria."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-1-2"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: el corazón está en la cavidad..., y el estómago está... del diafragma.",
+          "item": {
+            "prompt": "Duda dice que el estómago está en la cavidad torácica. Usando el diafragma como referencia, ¿dónde está el estómago?",
+            "options": [
+              {
+                "label": "Arriba del diafragma, con el corazón y los pulmones.",
+                "correct": false,
+                "feedback": "Arriba del diafragma está la cavidad torácica, con el corazón y los pulmones. Revisa de nuevo la posición del estómago."
+              },
+              {
+                "label": "Junto al diafragma, en la cavidad craneal.",
+                "correct": false,
+                "feedback": "La cavidad craneal aloja el encéfalo. Piensa en la estructura que divide el tronco."
+              },
+              {
+                "label": "Debajo del diafragma, en la cavidad abdominopélvica.",
+                "correct": true,
+                "feedback": "El estómago es un órgano digestivo ubicado en la cavidad abdominopélvica, debajo del diafragma."
+              },
+              {
+                "label": "Dentro del diafragma, entre los pulmones.",
+                "correct": false,
+                "feedback": "Entre los pulmones está el corazón. El diafragma es la estructura que separa dos cavidades."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-1-6",
+              "nci-seer-terminologia"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Otro atlas destaca el encéfalo. ¿Qué descripción le corresponde?",
+            "options": [
+              {
+                "label": "Cavidad torácica, sistema nervioso.",
+                "correct": false,
+                "feedback": "El sistema es correcto, pero la cavidad torácica aloja el corazón y los pulmones. Revisa la cavidad."
+              },
+              {
+                "label": "Cavidad craneal, sistema esquelético.",
+                "correct": false,
+                "feedback": "La cavidad es correcta, pero el sistema esquelético incluye huesos, articulaciones y cartílagos. Revisa a qué sistema pertenece el encéfalo."
+              },
+              {
+                "label": "Cavidad craneal, sistema nervioso.",
+                "correct": true,
+                "feedback": "El encéfalo se aloja en la cavidad craneal y forma parte del sistema nervioso."
+              },
+              {
+                "label": "Cavidad vertebral, sistema muscular.",
+                "correct": false,
+                "feedback": "El conducto vertebral aloja la médula espinal, y el sistema muscular comprende músculos y tendones."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-1-6",
+              "openstax-ap-1-2"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m02-05",
+      "code": "M02.05",
+      "title": "De la anatomía a la solicitud de examen",
+      "objective": "Lee el nombre de una región en una solicitud de práctica e identifica el segmento corporal y el lado exactos que describe.",
+      "competency": "Relacionar representación anatómica y región examinada.",
+      "minutes": 5,
+      "diagramIdeas": [
+        "Miembro superior y miembro inferior esquemáticos, con los segmentos en franjas de color y una flecha de proximal a distal.",
+        "Abdomen de frente con los cuatro cuadrantes y los rótulos de derecha e izquierda del paciente."
+      ],
+      "scene": {
+        "setting": "Recepción del laboratorio de simulación",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "name": "Sra. Marta",
+            "text": "El papel dice \"pierna derecha\", pero me duele aquí arriba, en el muslo."
+          },
+          {
+            "speaker": "caio",
+            "text": "Hagamos una pausa para revisar la solicitud. En anatomía, la pierna y el muslo son regiones distintas."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Comprobemos con exactitud qué parte del cuerpo describe cada término de la solicitud."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Qué indica la solicitud en anatomía",
+        "body": "En el habla cotidiana, brazo y pierna suelen nombrar el miembro entero. En anatomía cada segmento tiene su nombre. El brazo va del hombro al codo; el antebrazo, del codo a la muñeca, seguido de la muñeca y la mano. El muslo va de la cadera a la rodilla; la pierna, de la rodilla al tobillo, seguida del tobillo y el pie. Proximal indica cercanía al tronco y distal, lejanía. Dos líneas por el ombligo dividen el abdomen en cuatro cuadrantes, siempre según el lado del paciente. Si la solicitud y el relato difieren, haz una pausa y avisa al equipo.",
+        "keyPoints": [
+          "Brazo, antebrazo, muslo y pierna son segmentos distintos.",
+          "Proximal: más cerca del tronco. Distal: más lejos.",
+          "Si el relato del paciente difiere de la solicitud, haz una pausa y pide apoyo al equipo."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "¿Qué par de términos describe lo que está más arriba o más abajo en el cuerpo?",
+          "options": [
+            {
+              "label": "Superior e inferior.",
+              "correct": true,
+              "feedback": "Superior apunta hacia la cabeza e inferior hacia los pies. Esta lección suma otro par para los miembros."
+            },
+            {
+              "label": "Medial y lateral.",
+              "correct": false,
+              "feedback": "Este par mide la distancia a la línea media del cuerpo. Busca el par que indica arriba y abajo."
+            },
+            {
+              "label": "Anterior y posterior.",
+              "correct": false,
+              "feedback": "Este par separa frente y espalda. Comprueba otra vez qué par se refiere a la altura."
+            },
+            {
+              "label": "Superficial y profundo.",
+              "correct": false,
+              "feedback": "Este par se refiere a la distancia a la superficie corporal, no a la altura."
+            }
+          ],
+          "help": "Piensa en el par que usaste para ordenar encéfalo, pulmones y estómago.",
+          "sourceIds": [
+            "openstax-ap-1-6",
+            "nci-seer-terminologia"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena los segmentos del miembro superior del más proximal al más distal.",
+          "items": [
+            "Brazo",
+            "Antebrazo",
+            "Muñeca",
+            "Mano"
+          ],
+          "feedbackCorrect": "Proximal significa más cerca del tronco. Del brazo a la mano, cada segmento queda más lejos del tronco que el anterior.",
+          "feedbackIncorrect": "Proximal significa más cerca del tronco. Empieza por el segmento unido al hombro.",
+          "help": "Empieza por el segmento que se une al tronco y termina en el extremo del miembro.",
+          "sourceIds": [
+            "openstax-ap-1-6"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "cloze",
+          "role": "practice",
+          "prompt": "Usa el banco de palabras para identificar las articulaciones que delimitan cada segmento de la solicitud.",
+          "text": "El brazo va del hombro al {{1}}, y la pierna va de la rodilla al {{2}}.",
+          "answers": [
+            "codo",
+            "tobillo"
+          ],
+          "distractors": [
+            "muñeca",
+            "cadera",
+            "antebrazo"
+          ],
+          "feedbackCorrect": "Cada término nombra un solo segmento: el brazo va del hombro al codo y la pierna, de la rodilla al tobillo.",
+          "feedbackIncorrect": "Revisa dónde termina un segmento y empieza el siguiente: el codo separa brazo y antebrazo; la rodilla separa muslo y pierna.",
+          "help": "Cada miembro tiene un segmento arriba y otro debajo de la articulación media: el codo o la rodilla.",
+          "sourceIds": [
+            "openstax-ap-1-6"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "En la simulación, la solicitud de la Sra. Marta dice \"pierna derecha\". Ella señala su muslo derecho y dice que ahí siente el dolor. Ya verificaste su identidad. Duda comenta: \"¿No es todo simplemente la pierna?\" y sugiere seguir adelante.",
+          "prompt": "¿Cómo debes actuar ante esta discrepancia?",
+          "options": [
+            {
+              "label": "Sigo con la pierna, tal como dice la solicitud.",
+              "correct": false,
+              "feedback": "Seguir deja la discrepancia sin resolver. ¿Coincide la solicitud con el lugar donde la Sra. Marta siente dolor?"
+            },
+            {
+              "label": "Cambio al muslo, que es donde siente el dolor.",
+              "correct": false,
+              "feedback": "Cambiar de región implica decidir el examen por tu cuenta. En este ejercicio, la discrepancia se lleva al equipo."
+            },
+            {
+              "label": "Hago ambas regiones para cubrirlo todo.",
+              "correct": false,
+              "feedback": "Incluir otra región añade una exposición que nadie solicitó. Piensa en quién puede tomar esa decisión."
+            },
+            {
+              "label": "Me detengo, describo la diferencia y llamo al equipo.",
+              "correct": true,
+              "feedback": "Señalaste que la solicitud y el relato describen segmentos distintos y avisaste al equipo, que decide qué región examinar."
+            }
+          ],
+          "help": "La solicitud nombra un segmento y la paciente señala otro. ¿Quién puede aclarar la discrepancia?",
+          "sourceIds": [
+            "openstax-ap-1-6"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "Un guion menciona el cuadrante superior derecho del abdomen y el paciente simulado está de pie, de frente a ti. Juzga cada afirmación.",
+          "statements": [
+            {
+              "text": "Cuando el paciente está de frente, su lado derecho aparece a tu derecha.",
+              "correct": false,
+              "feedback": "Falso: cuando el paciente está de frente, los lados se invierten y su lado derecho aparece a tu izquierda."
+            },
+            {
+              "text": "El cuadrante superior derecho está por encima de la línea del ombligo.",
+              "correct": true,
+              "feedback": "Verdadero: el abdomen se divide con dos líneas que se cruzan en el ombligo, y superior es la parte de arriba."
+            },
+            {
+              "text": "De frente, el cuadrante superior derecho queda arriba del ombligo, a tu izquierda.",
+              "correct": true,
+              "feedback": "Verdadero: arriba del ombligo por ser superior, y a tu izquierda porque de frente su lado derecho se invierte respecto al tuyo."
+            },
+            {
+              "text": "El lado del cuadrante corresponde al paciente, no al observador.",
+              "correct": true,
+              "feedback": "Verdadero: el lado siempre es el del paciente, por eso hay que comprobar la vista."
+            }
+          ],
+          "feedbackCorrect": "Combinaste las dos pistas: superior está arriba de la línea del ombligo y el lado es el del paciente, que de frente aparece a tu izquierda.",
+          "feedbackIncorrect": "Revisa las dos pistas, altura y lado: el cuadrante usa el lado del paciente, y de frente sus lados se invierten respecto a los tuyos.",
+          "help": "Resuélvelo en dos pasos: primero arriba o abajo del ombligo y después el lado del paciente.",
+          "sourceIds": [
+            "openstax-ap-1-6"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "De la solicitud a la región correcta",
+        "body": "Ahora puedes vincular la región de una solicitud de práctica con el segmento y el lado correctos del cuerpo. Haz una pausa y avisa al equipo cuando la solicitud y el relato del paciente no coincidan.",
+        "line": {
+          "speaker": "caio",
+          "text": "Pierna, muslo, brazo, antebrazo. Esas pequeñas diferencias importan al leer una solicitud."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "En un escenario de práctica, la zona de interés está entre la rodilla y el tobillo. ¿Cuál es el nombre anatómico de este segmento?",
+          "options": [
+            {
+              "label": "Muslo.",
+              "correct": false,
+              "feedback": "El muslo está arriba de la rodilla, entre la cadera y la rodilla."
+            },
+            {
+              "label": "Pie.",
+              "correct": false,
+              "feedback": "El pie está después del tobillo, en el extremo del miembro."
+            },
+            {
+              "label": "Miembro inferior.",
+              "correct": false,
+              "feedback": "El miembro inferior abarca toda la extremidad, desde el muslo hasta el pie."
+            },
+            {
+              "label": "Pierna.",
+              "correct": true,
+              "feedback": "En anatomía, la pierna es el segmento situado entre la rodilla y el tobillo."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-1-6"
+          ]
+        },
+        {
+          "prompt": "¿Cómo se ubica la muñeca en relación con el codo?",
+          "options": [
+            {
+              "label": "Proximal.",
+              "correct": false,
+              "feedback": "Proximal significa más cerca del tronco. La muñeca está más lejos del tronco que el codo."
+            },
+            {
+              "label": "Distal.",
+              "correct": true,
+              "feedback": "La muñeca está más lejos del tronco que el codo, por lo que es distal al codo."
+            },
+            {
+              "label": "Medial.",
+              "correct": false,
+              "feedback": "Medial se refiere a la distancia a la línea media, no a la posición a lo largo del miembro."
+            },
+            {
+              "label": "Posterior.",
+              "correct": false,
+              "feedback": "Posterior indica lo que está detrás. La pregunta trata sobre la posición a lo largo del miembro."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-1-6",
+            "nci-seer-terminologia"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: la pierna va de la... al..., y el antebrazo va del... a la...",
+          "item": {
+            "prompt": "El Sr. Jorge dice que se lastimó el brazo y señala entre el codo y la muñeca. ¿Cuál es el nombre anatómico de esa zona?",
+            "options": [
+              {
+                "label": "Brazo.",
+                "correct": false,
+                "feedback": "En anatomía, el brazo es solo el segmento entre el hombro y el codo. Comprueba de nuevo dónde señala."
+              },
+              {
+                "label": "Articulación de la muñeca.",
+                "correct": false,
+                "feedback": "La muñeca conecta el antebrazo con la mano; está más hacia la mano que la zona señalada."
+              },
+              {
+                "label": "Antebrazo.",
+                "correct": true,
+                "feedback": "Entre el codo y la muñeca está el antebrazo, aunque en el habla cotidiana se le llame brazo."
+              },
+              {
+                "label": "Codo.",
+                "correct": false,
+                "feedback": "El codo es la articulación entre el brazo y el antebrazo, justo arriba de la zona señalada."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-1-6"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En un diagrama del abdomen visto de frente, una flecha marca la zona debajo del ombligo, a la derecha de la pantalla. ¿Qué cuadrante es?",
+            "options": [
+              {
+                "label": "Cuadrante inferior izquierdo.",
+                "correct": true,
+                "feedback": "La flecha está debajo del ombligo y, de frente, el lado derecho de la pantalla muestra la izquierda del paciente."
+              },
+              {
+                "label": "Cuadrante inferior derecho.",
+                "correct": false,
+                "feedback": "El nivel es correcto, pero de frente los lados del paciente se invierten respecto a los tuyos."
+              },
+              {
+                "label": "Cuadrante superior izquierdo.",
+                "correct": false,
+                "feedback": "El lado es correcto, pero la flecha está debajo del ombligo. Comprueba de nuevo la altura."
+              },
+              {
+                "label": "Cuadrante superior derecho.",
+                "correct": false,
+                "feedback": "Ese cuadrante está arriba del ombligo y al otro lado de la pantalla. Revisa las dos pistas una por una."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-1-6"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m02-06",
+      "code": "M02.06",
+      "title": "Orientar una imagen nueva",
+      "objective": "Usa la vista, el plano y los marcadores para orientar una imagen que no has visto antes.",
+      "competency": "Transferir lateralidad y orientación sin etiquetas de ayuda.",
+      "minutes": 6,
+      "diagramIdeas": [
+        "Corte axial esquemático con las letras D, I, A y P en los bordes y una pequeña figura recostada que muestra el punto de observación desde los pies.",
+        "Tarjeta con las tres preguntas (vista, plano, marcador) como lista visual de verificación."
+      ],
+      "scene": {
+        "setting": "Sala de control simulada al final de la práctica",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "La última de hoy. Nunca has visto esta imagen y nadie te dirá qué es."
+          },
+          {
+            "speaker": "duda",
+            "text": "¿Sin ninguna pista? ¿Por dónde empiezo?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Empieza con las preguntas que ya usaste en esta unidad. ¿Cuáles son?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Tres preguntas para cualquier imagen",
+        "body": "Empieza por tu punto de observación: de frente, la derecha del paciente aparece a la izquierda de la pantalla; de espaldas, los lados coinciden. Luego verifica si ves el cuerpo o un corte. Un corte axial de TC suele mostrarse como si miraras desde los pies hacia la cabeza de un paciente recostado boca arriba: su derecha aparece a la izquierda de la pantalla. Por último, lee los marcadores: D e I (o R y L en sistemas internacionales) indican derecha e izquierda; A y P, anterior y posterior. Si algo no coincide entre pistas o con la solicitud, haz una pausa, describe la discrepancia y pide apoyo.",
+        "keyPoints": [
+          "Vista, plano y marcador, en ese orden.",
+          "En un corte axial habitual de TC, la derecha del paciente aparece a la izquierda de la pantalla.",
+          "Si las pistas se contradicen, haz una pausa y pide apoyo."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recuerda la lección anterior. ¿Cuál es el nombre anatómico del segmento entre el hombro y el codo?",
+          "options": [
+            {
+              "label": "Antebrazo.",
+              "correct": false,
+              "feedback": "El antebrazo está entre el codo y la muñeca. Comprueba otra vez el segmento unido al hombro."
+            },
+            {
+              "label": "Brazo.",
+              "correct": true,
+              "feedback": "El brazo es solo el segmento entre el hombro y el codo. Nombrar bien la región ayuda a orientar una imagen."
+            },
+            {
+              "label": "Miembro superior.",
+              "correct": false,
+              "feedback": "El miembro superior incluye toda la extremidad, del brazo a la mano. Aquí se pregunta por un solo segmento."
+            },
+            {
+              "label": "Muñeca.",
+              "correct": false,
+              "feedback": "La muñeca está entre el antebrazo y la mano, mucho más distal."
+            }
+          ],
+          "help": "En anatomía, el nombre cotidiano se aplica a un solo segmento.",
+          "sourceIds": [
+            "openstax-ap-1-6"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena las preguntas para orientar una imagen que no conoces.",
+          "items": [
+            "¿Desde dónde estoy mirando?",
+            "¿Es una vista del cuerpo o un corte? ¿En qué plano?",
+            "¿Qué indican los marcadores?",
+            "¿Las pistas coinciden con la solicitud de práctica?"
+          ],
+          "feedbackCorrect": "Empieza por la vista, sigue con el plano y el marcador, y al final compara con la solicitud. Cada respuesta sostiene la siguiente.",
+          "feedbackIncorrect": "Empieza por tu punto de observación: te da la referencia necesaria para interpretar el plano y los marcadores.",
+          "help": "La última pregunta depende de las tres preguntas previas.",
+          "sourceIds": [
+            "openstax-ap-1-6",
+            "burbridge-mah-tc",
+            "chung-2020-marcadores"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Clasifica las letras de orientación según la información que aportan sobre la imagen.",
+          "categories": [
+            "Derecha o izquierda del paciente",
+            "Parte anterior o posterior"
+          ],
+          "items": [
+            {
+              "label": "Letra D",
+              "category": "Derecha o izquierda del paciente"
+            },
+            {
+              "label": "Letra A",
+              "category": "Parte anterior o posterior"
+            },
+            {
+              "label": "Letra I",
+              "category": "Derecha o izquierda del paciente"
+            },
+            {
+              "label": "Letra P",
+              "category": "Parte anterior o posterior"
+            }
+          ],
+          "feedbackCorrect": "D e I identifican derecha e izquierda del paciente; A y P identifican la parte anterior y la posterior.",
+          "feedbackIncorrect": "Vuelve a comprobarlo: dos letras indican los lados del paciente y dos indican frente o espalda.",
+          "help": "Dos letras provienen de derecha e izquierda; las otras dos, de anterior y posterior.",
+          "sourceIds": [
+            "burbridge-mah-tc",
+            "chung-2020-marcadores"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "Un corte axial de práctica de TC muestra la letra D en el borde izquierdo de la pantalla, como es habitual. El ejercicio dice que cierta estructura está en el lado izquierdo del paciente, pero su flecha apunta cerca de la D en el borde izquierdo. Caio salió un minuto.",
+          "prompt": "¿Cómo debes actuar ante estas pistas contradictorias?",
+          "options": [
+            {
+              "label": "Muevo la flecha al otro lado de la pantalla y sigo.",
+              "correct": false,
+              "feedback": "Mover la flecha modifica el ejercicio por tu cuenta. Aún no sabes si el error está en la flecha o en el texto."
+            },
+            {
+              "label": "Concluyo que la D está cambiada y continúo.",
+              "correct": false,
+              "feedback": "Suponer que el marcador está mal equivale a elegir un lado sin confirmar. Recuerda: ¿quién resuelve la discrepancia?"
+            },
+            {
+              "label": "Ignoro el texto y me quedo solo con la flecha.",
+              "correct": false,
+              "feedback": "Elegir una sola pista no resuelve la contradicción entre ambas. Piensa en qué necesita saber el equipo."
+            },
+            {
+              "label": "Me detengo y describo la discrepancia al equipo.",
+              "correct": true,
+              "feedback": "El texto y la flecha señalan lados distintos del paciente. Te detuviste, describiste la discrepancia y dejaste la decisión al equipo."
+            }
+          ],
+          "help": "Determina primero qué lado del paciente describe el texto y qué lado indica la flecha.",
+          "sourceIds": [
+            "burbridge-mah-tc",
+            "chung-2020-marcadores"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "cloze",
+          "role": "transfer",
+          "prompt": "Usa el banco de palabras para completar la frase que identifica el lado del paciente a partir del marcador I y del borde de la pantalla.",
+          "text": "La I está en el borde derecho de la pantalla, así que la estructura del borde izquierdo está en el lado {{1}} del paciente.",
+          "answers": [
+            "derecho"
+          ],
+          "distractors": [
+            "izquierdo",
+            "anterior",
+            "posterior"
+          ],
+          "feedbackCorrect": "La I marca el lado izquierdo del paciente, por lo que el borde opuesto muestra su lado derecho.",
+          "feedbackIncorrect": "Revisa qué indica la I: marca el lado izquierdo del paciente. La estructura del borde opuesto está en el otro lado del cuerpo.",
+          "help": "Un marcador en un borde también te dice qué hay en el borde opuesto.",
+          "sourceIds": [
+            "burbridge-mah-tc"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Orientar la imagen antes de leerla",
+        "body": "Ahora puedes tomar una imagen nueva y orientarla con tres preguntas: vista, plano y marcador. Cuando las respuestas no coinciden, describes la discrepancia y pides apoyo.",
+        "line": {
+          "speaker": "lia",
+          "text": "Ya tienes un conjunto de preguntas para usar en la próxima imagen que veas."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Una nueva imagen de práctica muestra a una persona de espaldas, con la D a la izquierda de la pantalla. ¿El marcador coincide con la vista?",
+          "options": [
+            {
+              "label": "Sí: la D siempre queda a la izquierda de la pantalla.",
+              "correct": false,
+              "feedback": "Estar a la izquierda de la pantalla sería coherente en una vista frontal. Comprueba de nuevo la vista descrita."
+            },
+            {
+              "label": "Sí: de espaldas, los lados se invierten.",
+              "correct": false,
+              "feedback": "La inversión ocurre de frente. De espaldas, tú y la persona miran en la misma dirección."
+            },
+            {
+              "label": "No: de espaldas, la derecha queda a la derecha.",
+              "correct": true,
+              "feedback": "De espaldas, los lados del cuerpo coinciden con los de la pantalla. Una D a la izquierda no coincide con esa vista."
+            },
+            {
+              "label": "No: de espaldas no se usa marcador.",
+              "correct": false,
+              "feedback": "La conclusión coincide, pero el motivo no: el marcador vale en cualquier vista y aquí está en el lado equivocado."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-1-6",
+            "chung-2020-marcadores"
+          ]
+        },
+        {
+          "prompt": "Un corte axial de práctica de TC usa la convención habitual de visualización. ¿Dónde debes imaginarte ubicado?",
+          "options": [
+            {
+              "label": "Desde la cabeza hacia los pies.",
+              "correct": false,
+              "feedback": "Desde la cabeza, los lados del paciente coincidirían con los tuyos. La visualización habitual es desde el extremo opuesto."
+            },
+            {
+              "label": "Desde el lado derecho de la mesa.",
+              "correct": false,
+              "feedback": "Mirar de costado daría una vista lateral. Un corte axial muestra juntos los lados derecho e izquierdo."
+            },
+            {
+              "label": "Desde los pies hacia la cabeza.",
+              "correct": true,
+              "feedback": "Imagínate a los pies de la mesa: así la derecha del paciente aparece a la izquierda de la pantalla."
+            },
+            {
+              "label": "Desde arriba, mirando su rostro.",
+              "correct": false,
+              "feedback": "Desde arriba verías la parte frontal de todo el cuerpo, no un corte horizontal."
+            }
+          ],
+          "sourceIds": [
+            "burbridge-mah-tc",
+            "nibabel-convencao-radiologica"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: primero compruebo la..., luego el... y por último los...",
+          "item": {
+            "prompt": "Duda busca el corazón para deducir el lado de una imagen nueva. ¿Por cuál de las tres preguntas debería empezar?",
+            "options": [
+              {
+                "label": "Desde dónde está mirando.",
+                "correct": true,
+                "feedback": "El punto de observación da la referencia necesaria para el plano y los marcadores."
+              },
+              {
+                "label": "Dónde suelen ubicarse los órganos.",
+                "correct": false,
+                "feedback": "El corazón suele estar más hacia la izquierda, pero existen excepciones. Usa la vista y el marcador para comprobar el lado."
+              },
+              {
+                "label": "Qué tamaño tiene la imagen en pantalla.",
+                "correct": false,
+                "feedback": "El tamaño no indica cómo orientar la imagen. Vuelve a la primera de las tres preguntas."
+              },
+              {
+                "label": "Qué letra es más grande.",
+                "correct": false,
+                "feedback": "Los marcadores son la tercera pregunta, y el tamaño de la letra no cambia lo que indica."
+              }
+            ],
+            "sourceIds": [
+              "fabian-2005-lateralidade",
+              "openstax-ap-1-6"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En otra simulación, un diagrama muestra al paciente recostado boca arriba, tal como lo verías desde los pies de la mesa mirando hacia su cabeza. La D aparece a la derecha de la pantalla. ¿El marcador es coherente?",
+            "options": [
+              {
+                "label": "Sí: recostado, los lados coinciden.",
+                "correct": false,
+                "feedback": "Los lados solo coincidirían si miraras desde la cabeza. Comprueba de nuevo el punto de observación."
+              },
+              {
+                "label": "Sí: la D vale en cualquier borde.",
+                "correct": false,
+                "feedback": "El borde importa: la D debe coincidir con el lado derecho del cuerpo."
+              },
+              {
+                "label": "No: un paciente recostado no tiene lado derecho.",
+                "correct": false,
+                "feedback": "La conclusión coincide, pero el motivo no: los lados del cuerpo se mantienen en cualquier postura."
+              },
+              {
+                "label": "No: desde allí, su derecha está a la izquierda.",
+                "correct": true,
+                "feedback": "Mirar desde los pies coloca la derecha del paciente a la izquierda de la pantalla. Una D a la derecha no coincide."
+              }
+            ],
+            "sourceIds": [
+              "burbridge-mah-tc",
+              "chung-2020-marcadores"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}
