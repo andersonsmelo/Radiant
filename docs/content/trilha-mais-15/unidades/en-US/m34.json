@@ -1242,16 +1242,16 @@
           "diagramId": "aliasing-em-fase",
           "steps": [
             {
-              "caption": "The fine pattern completes three cycles.",
-              "description": "A fine curve appears with three peaks across a segment."
+              "caption": "The blue ribbon completes three cycles before sampling.",
+              "description": "A bright blue ribbon undulates beneath four probes mounted on a frame. Four coins numbered 1 to 4 remain unlit on the floor."
             },
             {
-              "caption": "The grid takes four samples per segment.",
-              "description": "Four dots equally spaced horizontally appear on the curve."
+              "caption": "Each lit coin counts one sample. The four probes are evenly spaced.",
+              "description": "The probes descend one at a time. Each touch lights a white point on the wave. A wire connects it to a coin that turns blue."
             },
             {
-              "caption": "A slower wave also passes through the points.",
-              "description": "A second curve with one cycle and inverted phase appears through all four samples."
+              "caption": "Three cycles became one apparent cycle. The four coins count samples, not cycles.",
+              "description": "The probes rise and the blue ribbon dims. An amber wave with a single cycle passes through the same four white points."
             }
           ],
           "question": "On another target the grid reads 40 points per mm and the wave has 30 cycles per mm. How many cycles per mm appear?"

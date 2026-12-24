@@ -1242,16 +1242,16 @@
           "diagramId": "aliasing-em-fase",
           "steps": [
             {
-              "caption": "El patrón fino completa tres ciclos.",
-              "description": "Aparece una curva fina con tres crestas en un tramo."
+              "caption": "La cinta azul completa tres ciclos antes del muestreo.",
+              "description": "Una cinta azul luminosa ondula bajo cuatro sondas sujetas a un pórtico. En el suelo permanecen apagadas cuatro monedas numeradas del 1 al 4."
             },
             {
-              "caption": "La rejilla recoge cuatro muestras por tramo.",
-              "description": "Aparecen cuatro puntos equidistantes en horizontal sobre la curva."
+              "caption": "Cada moneda iluminada cuenta una muestra. Las cuatro sondas están equidistantes.",
+              "description": "Las sondas bajan una a una. Cada contacto enciende un punto blanco en la onda y un hilo lo une a la moneda que se vuelve azul."
             },
             {
-              "caption": "Una onda más lenta también pasa por los puntos.",
-              "description": "Surge una segunda curva de un ciclo con fase invertida que coincide en las cuatro muestras."
+              "caption": "Los tres ciclos se convirtieron en un ciclo aparente. Las cuatro monedas cuentan muestras, no ciclos.",
+              "description": "Las sondas suben y la cinta azul se oscurece. Una onda ámbar de un solo ciclo pasa por los mismos cuatro puntos blancos."
             }
           ],
           "question": "En otro patrón la rejilla lee 40 puntos por mm y la onda tiene 30 ciclos por mm. ¿Cuántos ciclos por mm aparecen?"

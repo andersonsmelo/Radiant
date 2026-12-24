@@ -1242,16 +1242,16 @@
           "diagramId": "aliasing-em-fase",
           "steps": [
             {
-              "caption": "O padrão fino completa três ciclos.",
-              "description": "Uma curva fina aparece com três cristas em um trecho."
+              "caption": "A fita azul completa três ciclos antes da coleta.",
+              "description": "Uma fita azul luminosa ondula sob quatro sondas presas a um portal. No piso, quatro moedas numeradas de 1 a 4 permanecem apagadas."
             },
             {
-              "caption": "A grade colhe quatro amostras por trecho.",
-              "description": "Quatro pontos igualmente espaçados na horizontal aparecem sobre a curva."
+              "caption": "Cada moeda acesa conta uma amostra. As quatro sondas têm o mesmo espaçamento.",
+              "description": "As sondas descem uma a uma. Cada toque acende um ponto branco na onda e um fio liga o ponto à moeda que fica azul."
             },
             {
-              "caption": "Uma onda mais lenta também passa pelos pontos.",
-              "description": "Surge uma segunda curva de um ciclo com fase invertida, coincidindo nas quatro amostras."
+              "caption": "Os três ciclos viraram um ciclo aparente. As quatro moedas contam amostras, não ciclos.",
+              "description": "As sondas sobem e a fita azul escurece. Uma onda âmbar de um único ciclo passa pelos mesmos quatro pontos brancos."
             }
           ],
           "question": "Em outro alvo, a grade lê 40 pontos por mm e a onda tem 30 ciclos por mm. Quantos ciclos por mm aparecem?"
