@@ -82,7 +82,7 @@ export const heartsEs = {
     previewPitch: 'Con {subscriptionName}, equivocarte no cuesta vidas.',
     previewNoWait: 'Seguirías ahora, sin esperar la próxima vida. Las lecciones son las mismas en los dos planes.',
     previewLearnMore: 'Conocer Ilimitado',
-    previewStart: 'Muestra de {minutes} minutos',
+    previewStart: 'Prueba de {minutes} minutos',
     previewNoCharge: 'Solo una vez y sin cargo. Después, tus vidas vuelven completas.',
     widgetHeadsUpHearts: "{count} de {max} vidas",
     widgetHeadsUpRefill: "{hearts}; la próxima en {minutes} minutos",

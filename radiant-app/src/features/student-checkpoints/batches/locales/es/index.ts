@@ -25,10 +25,29 @@ import { RTG_2026_M26_ES } from './rtg-2026-m26';
 import { RTG_2026_M16_ES } from './rtg-2026-m16';
 import { RTG_2026_M27_ES } from './rtg-2026-m27';
 import { RTG_2026_M10_ES } from './rtg-2026-m10';
+import { RTG_2026_M28_ES } from './rtg-2026-m28';
 import { RTG_2026_M11_ES } from './rtg-2026-m11';
+import { RTG_2026_M29_ES } from './rtg-2026-m29';
 import { RTG_2026_M12_ES } from './rtg-2026-m12';
+import { RTG_2026_M30_ES } from './rtg-2026-m30';
 import { RTG_2026_M13_ES } from './rtg-2026-m13';
+import { RTG_2026_M31_ES } from './rtg-2026-m31';
 import { RTG_2026_M14_ES } from './rtg-2026-m14';
+import { RTG_2026_M32_ES } from './rtg-2026-m32';
+import { RTG_2026_M33_ES } from './rtg-2026-m33';
+import { RTG_2026_M34_ES } from './rtg-2026-m34';
+import { RTG_2026_M35_ES } from './rtg-2026-m35';
+import { RTG_2026_M36_ES } from './rtg-2026-m36';
+import { RTG_2026_M37_ES } from './rtg-2026-m37';
+import { RTG_2026_M38_ES } from './rtg-2026-m38';
+import { RTG_2026_S_TC_ES } from './rtg-2026-s-tc';
+import { RTG_2026_S_RM_ES } from './rtg-2026-s-rm';
+import { RTG_2026_S_MD_ES } from './rtg-2026-s-md';
+import { RTG_2026_S_MN_ES } from './rtg-2026-s-mn';
+import { RTG_2026_S_RT_ES } from './rtg-2026-s-rt';
+import { RTG_2026_S_IR_ES } from './rtg-2026-s-ir';
+import { RTG_2026_S_OD_ES } from './rtg-2026-s-od';
+import { RTG_2026_S_US_ES } from './rtg-2026-s-us';
 
 export { RTG_2026_ES_PRESENTATIONS };
 
@@ -56,8 +75,27 @@ export const RTG_2026_ES_OVERLAYS: Readonly<Record<string, RtgUnitLocaleOverlay>
   "batch:rtg-2026:m16": RTG_2026_M16_ES,
   "batch:rtg-2026:m27": RTG_2026_M27_ES,
   "batch:rtg-2026:m10": RTG_2026_M10_ES,
+  "batch:rtg-2026:m28": RTG_2026_M28_ES,
   "batch:rtg-2026:m11": RTG_2026_M11_ES,
+  "batch:rtg-2026:m29": RTG_2026_M29_ES,
   "batch:rtg-2026:m12": RTG_2026_M12_ES,
+  "batch:rtg-2026:m30": RTG_2026_M30_ES,
   "batch:rtg-2026:m13": RTG_2026_M13_ES,
+  "batch:rtg-2026:m31": RTG_2026_M31_ES,
   "batch:rtg-2026:m14": RTG_2026_M14_ES,
+  "batch:rtg-2026:m32": RTG_2026_M32_ES,
+  "batch:rtg-2026:m33": RTG_2026_M33_ES,
+  "batch:rtg-2026:m34": RTG_2026_M34_ES,
+  "batch:rtg-2026:m35": RTG_2026_M35_ES,
+  "batch:rtg-2026:m36": RTG_2026_M36_ES,
+  "batch:rtg-2026:m37": RTG_2026_M37_ES,
+  "batch:rtg-2026:m38": RTG_2026_M38_ES,
+  "batch:rtg-2026:s-tc": RTG_2026_S_TC_ES,
+  "batch:rtg-2026:s-rm": RTG_2026_S_RM_ES,
+  "batch:rtg-2026:s-md": RTG_2026_S_MD_ES,
+  "batch:rtg-2026:s-mn": RTG_2026_S_MN_ES,
+  "batch:rtg-2026:s-rt": RTG_2026_S_RT_ES,
+  "batch:rtg-2026:s-ir": RTG_2026_S_IR_ES,
+  "batch:rtg-2026:s-od": RTG_2026_S_OD_ES,
+  "batch:rtg-2026:s-us": RTG_2026_S_US_ES,
 };

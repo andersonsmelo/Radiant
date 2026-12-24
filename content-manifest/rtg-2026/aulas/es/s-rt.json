@@ -1,0 +1,2720 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "s-rt",
+    "code": "S-RT",
+    "title": "Profundización en radioterapia",
+    "summary": "Paciente, equipo, física, equipamiento, posicionamiento, simulación por TC, vocabulario de planificación y controles para detectar discrepancias e informarlas al equipo en simulación supervisada."
+  },
+  "sources": [
+    {
+      "id": "iaea-ssg46-2018",
+      "title": "Radiation Protection and Safety in Medical Uses of Ionizing Radiation (IAEA Safety Standards Series No. SSG-46)",
+      "publisher": "Organismo Internacional de Energía Atómica (OIEA)",
+      "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/PUB1775_web.pdf",
+      "accessedAt": "2026-11-18",
+      "use": "factual-reference",
+      "licenseNote": "Guía de seguridad para radiología, medicina nuclear y radioterapia: sala de tratamiento, fuente sellada, identificación, garantía de calidad, auditoría y eventos; consulta factual, sin reproducción de texto."
+    },
+    {
+      "id": "iaea-gsr-part3-2014",
+      "title": "Radiation Protection and Safety of Radiation Sources: International Basic Safety Standards (IAEA Safety Standards Series No. GSR Part 3)",
+      "publisher": "Organismo Internacional de Energía Atómica (OIEA)",
+      "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1578_web-57265295.pdf",
+      "accessedAt": "2026-11-18",
+      "use": "factual-reference",
+      "licenseNote": "Requisitos de protección (justificación, optimización, límites, exposición médica, pacientes embarazadas, zona controlada y vigilancia); consulta factual, sin reproducción de texto."
+    },
+    {
+      "id": "who-identificacao-paciente-2007",
+      "title": "Patient Identification (Patient Safety Solutions, volume 1, solution 2)",
+      "publisher": "Centro Colaborador de la OMS para Soluciones de Seguridad del Paciente",
+      "url": "https://cdn.who.int/media/docs/default-source/patient-safety/patient-safety-solutions/ps-solution2-patient-identification.pdf?sfvrsn=ff81d7f9_6",
+      "accessedAt": "2026-11-18",
+      "use": "factual-reference",
+      "licenseNote": "Dos identificadores sin el número de habitación; consulta factual, sin reproducción de texto."
+    },
+    {
+      "id": "inca-radioterapia",
+      "title": "Radioterapia",
+      "publisher": "Instituto Nacional de Câncer (INCA)",
+      "url": "https://www.gov.br/inca/pt-br/assuntos/cancer/tratamento/radioterapia",
+      "accessedAt": "2026-11-07",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional; consultada para finalidad, modalidades, equipo, tarjeta, marcas y rutina, con redacción propia."
+    },
+    {
+      "id": "radiologyinfo-intro-onco",
+      "title": "Introduction to Cancer Therapy (Radiation Oncology)",
+      "publisher": "RadiologyInfo.org (ACR y RSNA)",
+      "url": "https://www.radiologyinfo.org/en/info/intro_onco",
+      "accessedAt": "2026-11-07",
+      "use": "factual-reference",
+      "licenseNote": "Página educativa; consultada para funciones del equipo y simulación, con redacción propia."
+    },
+    {
+      "id": "radiologyinfo-linac",
+      "title": "Linear Accelerator",
+      "publisher": "RadiologyInfo.org (ACR y RSNA)",
+      "url": "https://www.radiologyinfo.org/en/info/linac",
+      "accessedAt": "2026-11-07",
+      "use": "factual-reference",
+      "licenseNote": "Página educativa; consultada para producción del haz, componentes, blindaje y verificaciones, con redacción propia."
+    },
+    {
+      "id": "radiologyinfo-ebt",
+      "title": "External Beam Therapy",
+      "publisher": "RadiologyInfo.org (ACR y RSNA)",
+      "url": "https://www.radiologyinfo.org/en/info/ebt",
+      "accessedAt": "2026-11-07",
+      "use": "factual-reference",
+      "licenseNote": "Página educativa; consultada para simulación, marcas, planificación y rutina diaria, con redacción propia."
+    },
+    {
+      "id": "radiologyinfo-igrt",
+      "title": "Image-Guided Radiation Therapy (IGRT)",
+      "publisher": "RadiologyInfo.org (ACR y RSNA)",
+      "url": "https://www.radiologyinfo.org/en/info/igrt",
+      "accessedAt": "2026-11-07",
+      "use": "factual-reference",
+      "licenseNote": "Página educativa; consultada para imagen diaria de verificación, comparación con la referencia y movimiento del tumor, con redacción propia."
+    },
+    {
+      "id": "radiologyinfo-imrt",
+      "title": "Intensity-Modulated Radiation Therapy (IMRT)",
+      "publisher": "RadiologyInfo.org (ACR y RSNA)",
+      "url": "https://www.radiologyinfo.org/en/info/imrt",
+      "accessedAt": "2026-11-07",
+      "use": "factual-reference",
+      "licenseNote": "Página educativa; consultada para IMRT, VMAT, funciones y verificación con maniquí, con redacción propia."
+    },
+    {
+      "id": "radiologyinfo-brachy",
+      "title": "Brachytherapy",
+      "publisher": "RadiologyInfo.org (ACR y RSNA)",
+      "url": "https://www.radiologyinfo.org/en/info/brachy",
+      "accessedAt": "2026-11-07",
+      "use": "factual-reference",
+      "licenseNote": "Página educativa; consultada para alta y baja tasa de dosis, carga diferida remota e iridio-192, con redacción propia."
+    },
+    {
+      "id": "burnet-2004-volumes",
+      "title": "Defining the tumour and target volumes for radiotherapy (Burnet e colaboradores, Cancer Imaging, 2004)",
+      "publisher": "PubMed Central, NIH",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1434601/",
+      "accessedAt": "2026-11-07",
+      "use": "factual-reference",
+      "licenseNote": "Artículo de acceso abierto; consultado para las definiciones de GTV, CTV, PTV y órganos de riesgo, con redacción propia."
+    },
+    {
+      "id": "boustani-2019-radiobiologia",
+      "title": "The 6th R of Radiobiology: Reactivation of Anti-Tumor Immune Response (Boustani e colaboradores, Cancers, 2019)",
+      "publisher": "PubMed Central, NIH",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6627091/",
+      "accessedAt": "2026-11-07",
+      "use": "factual-reference",
+      "licenseNote": "Artículo de acceso abierto; consultado en la introducción para las cinco R, daño al ADN y radicales del agua, con redacción propia."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "s-rt-01",
+      "code": "S-RT.01",
+      "title": "Paciente y equipo",
+      "objective": "Hoy aprenderás quién hace cada tarea en el servicio de radioterapia y a quién llevar lo que relata el paciente.",
+      "competency": "Relacionar funciones del equipo de radioterapia y llevar al equipo el relato del paciente.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Recepción del servicio de radioterapia",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "name": "Sra. Marta",
+            "text": "Es mi primera sesión. ¿Puede entrar mi hija conmigo a la sala?"
+          },
+          {
+            "speaker": "duda",
+            "text": "Profa. Lia, me quedé bloqueada. No sé qué puedo responder y qué corresponde al equipo."
+          },
+          {
+            "speaker": "lia",
+            "text": "Empieza por aquí: ¿quién hace qué en este servicio y qué cambia cuando la pregunta viene de la paciente?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Cada función cubre una parte del cuidado",
+        "body": "En radioterapia, el oncólogo radioterápico consulta al paciente y prescribe el tipo y la duración del tratamiento. La física médica calcula la dosis y controla la calidad de los equipos. Los profesionales de radioterapia posicionan al paciente y operan el equipo. Enfermería orienta los cuidados de apoyo, como el cuidado de la piel. Con el haz activo, solo el paciente permanece en la sala de tratamiento, mientras el equipo lo observa y habla con él desde la sala de control por cámara e intercomunicador. Como estudiante, nunca evalúas ni minimizas lo que cuenta el paciente. Ante síntomas, dudas sobre resultados o intención de faltar: escucha, detente e informa al equipo.",
+        "keyPoints": [
+          "Prescribir, calcular y posicionar son funciones distintas.",
+          "El paciente queda solo en la sala, visto y oído desde la sala de control.",
+          "Todo relato del paciente va al equipo con sus propias palabras."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recordando la unidad M13: ¿cuál es el papel de la radiación en la radioterapia?",
+          "options": [
+            {
+              "label": "Formar la imagen que va al informe radiológico",
+              "correct": false,
+              "feedback": "Eso describe la radiación en imagen diagnóstica. Repasa la diferencia entre radiación para ver y radiación para tratar."
+            },
+            {
+              "label": "Marcar la piel para guiar la alineación diaria",
+              "correct": false,
+              "feedback": "Las marcas en la piel se hacen con tinta o tatuajes, no con el haz de tratamiento. Revisa la finalidad del haz."
+            },
+            {
+              "label": "Actuar directamente sobre las células del tumor",
+              "correct": true,
+              "feedback": "Exacto. Aquí la radiación ionizante es el tratamiento: destruye células tumorales o impide que se multipliquen."
+            },
+            {
+              "label": "Medir cuánto cambió el tumor de tamaño",
+              "correct": false,
+              "feedback": "Medir cambios en el tamaño tumoral no es función del haz de tratamiento. Repasa qué hace la radiación en las células."
+            }
+          ],
+          "help": "Piensa en la diferencia entre la radiación usada para obtener imágenes y la usada para tratar.",
+          "sourceIds": [
+            "inca-radioterapia"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada función del equipo de radioterapia con lo que realiza.",
+          "pairs": [
+            {
+              "left": "Oncólogo radioterápico",
+              "right": "Consulta y define el tipo y la duración del tratamiento"
+            },
+            {
+              "left": "Física médica",
+              "right": "Calcula la dosis y controla la calidad de los equipos"
+            },
+            {
+              "left": "Profesional de radioterapia",
+              "right": "Posiciona al paciente y opera el equipo de tratamiento"
+            },
+            {
+              "left": "Enfermería",
+              "right": "Orienta los cuidados de apoyo, como el cuidado de la piel"
+            }
+          ],
+          "feedbackCorrect": "Definir, calcular, posicionar y orientar: conocer estas funciones te indica a quién llevar cada pregunta.",
+          "feedbackIncorrect": "Repasa el concepto y busca el verbo clave de cada función. Presta atención a quién calcula y quién opera.",
+          "help": "Busca el verbo de acción que describe cada función antes de unir los pares.",
+          "sourceIds": [
+            "inca-radioterapia",
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "En la puerta de la sala de tratamiento, la Sra. Marta pregunta: \"¿Puede quedarse mi hija adentro conmigo? Me da miedo estar sola\". El profesional de radioterapia está terminando de preparar la mesa de tratamiento y tú observas como estudiante.",
+          "prompt": "¿Qué haces ante su petición?",
+          "options": [
+            {
+              "label": "Dices que su hija puede entrar hasta activar el haz",
+              "correct": false,
+              "feedback": "Con el haz activo, solo la paciente queda en la sala, y quién entra antes lo decide el profesional de radioterapia. Repasa la norma de la sala."
+            },
+            {
+              "label": "Dices que solo ella queda y llamas al profesional",
+              "correct": true,
+              "feedback": "Exacto. La norma se aplica y su miedo merece atención de quien conduce la sesión: el profesional de radioterapia le explica cómo la ven y la oyen."
+            },
+            {
+              "label": "Dices que el miedo pasará y que solo se quede quieta",
+              "correct": false,
+              "feedback": "Minimizar su miedo deja a la paciente sin apoyo. Revisa a quién llevar lo que compartió."
+            },
+            {
+              "label": "Llevas a su hija a la sala de control para observar",
+              "correct": false,
+              "feedback": "Hacer pasar a alguien a la sala de control no es decisión de un estudiante. Repasa quién conduce la sesión y llámalo."
+            }
+          ],
+          "help": "Separa explicar la norma de la sala de atender su miedo, y piensa en quién conduce la sesión.",
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "inca-radioterapia"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "El Sr. Jorge ya está en la mesa de tratamiento. Mientras el profesional de radioterapia revisa la ficha de tratamiento, él te susurra: \"Desde ayer tengo un mareo raro, pero no se lo digas a nadie o me suspenden el tratamiento\".",
+          "prompt": "¿Cuál es tu acción ahora mismo?",
+          "options": [
+            {
+              "label": "Guardas el secreto, porque él lo pidió y es breve",
+              "correct": false,
+              "feedback": "Ocultar el relato deja al equipo sin información importante sobre el paciente. Repasa: todo síntoma relatado va al equipo."
+            },
+            {
+              "label": "Le dices que el mareo es común para tranquilizarlo",
+              "correct": false,
+              "feedback": "Eso es evaluar un síntoma, algo fuera del papel del estudiante. Repasa la acción correcta cuando un paciente relata un síntoma."
+            },
+            {
+              "label": "Lo anotas para contarlo al equipo al fin del turno",
+              "correct": false,
+              "feedback": "Esperar hasta el final del turno entrega la información después de la sesión. Revisa cuándo debe saberlo el equipo."
+            },
+            {
+              "label": "Avisas ya al profesional con sus palabras exactas",
+              "correct": true,
+              "feedback": "Exacto. No juzgas el síntoma: te detienes, transmites el relato tal como lo dijo y dejas que el equipo decida cómo proceder."
+            }
+          ],
+          "help": "Pregúntate quién necesita esta información y en qué momento.",
+          "sourceIds": [
+            "inca-radioterapia"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "En el pasillo, otra paciente te pregunta: \"Después de todo esto me voy a curar, ¿verdad?\". ¿Qué respuesta respeta tu papel?",
+          "options": [
+            {
+              "label": "Escuchas y llevas su pregunta al oncólogo radioterápico",
+              "correct": true,
+              "feedback": "Exacto. Escuchas sin hacer promesas, y cualquier conversación sobre resultados corresponde al médico que lleva su tratamiento."
+            },
+            {
+              "label": "Le aseguras que sí para darle ánimo en su sesión",
+              "correct": false,
+              "feedback": "Prometer un resultado está fuera del papel del estudiante y puede no cumplirse. Repasa a quién llevar esa pregunta."
+            },
+            {
+              "label": "Explicas qué suele ocurrir en casos como el suyo",
+              "correct": false,
+              "feedback": "Hablar de resultados esperados es dar un pronóstico, y eso no es tu función. Revisa qué hacer con su pregunta."
+            },
+            {
+              "label": "Dices que no puedes hablar de eso y sigues andando",
+              "correct": false,
+              "feedback": "Seguir caminando deja a la paciente desatendida. Repasa la regla: escuchar y llevar la pregunta al equipo."
+            }
+          ],
+          "help": "Separa escuchar con respeto de hacer promesas sobre resultados.",
+          "sourceIds": [
+            "inca-radioterapia"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Ya sabes a quién llevarlo",
+        "body": "Ahora puedes explicar qué hace cada función del equipo y llevar al equipo lo que comparte un paciente sin evaluar, minimizar ni prometer.",
+        "line": {
+          "speaker": "lia",
+          "text": "Escuchar bien también es trabajo. Lo que oyes solo ayuda cuando llega a quienes pueden actuar."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Una compañera pregunta quién responde por el control de calidad de los equipos en el servicio. ¿Qué respondes?",
+          "options": [
+            {
+              "label": "Enfermería, que orienta los cuidados de apoyo",
+              "correct": false,
+              "feedback": "Enfermería orienta al paciente sobre cuidados de apoyo. Repasa qué función controla los equipos."
+            },
+            {
+              "label": "Física médica, que también calcula la dosis",
+              "correct": true,
+              "feedback": "Exacto. Calcular la dosis y controlar la calidad de los equipos son responsabilidades de física médica."
+            },
+            {
+              "label": "El oncólogo radioterápico, que define el plan",
+              "correct": false,
+              "feedback": "El oncólogo radioterápico define el tipo y la duración del tratamiento. Revisa quién controla la calidad de los equipos."
+            },
+            {
+              "label": "El profesional de radioterapia, que posiciona",
+              "correct": false,
+              "feedback": "El profesional de radioterapia posiciona y opera, pero la calidad de los equipos corresponde a otra función. Repasa el concepto."
+            }
+          ],
+          "sourceIds": [
+            "inca-radioterapia"
+          ]
+        },
+        {
+          "prompt": "Durante la aplicación del tratamiento, la paciente queda sola en la sala. ¿Con qué debe contar el equipo para vigilarla?",
+          "options": [
+            {
+              "label": "Un acompañante capacitado dentro de la sala",
+              "correct": false,
+              "feedback": "Con el haz activo, solo la paciente permanece dentro de la sala. Repasa desde dónde la vigila el equipo."
+            },
+            {
+              "label": "Un profesional de radioterapia junto a la mesa",
+              "correct": false,
+              "feedback": "El profesional de radioterapia opera el equipo desde fuera de la sala. Revisa cómo la ven y la oyen."
+            },
+            {
+              "label": "Medios para verla y hablarle desde el control",
+              "correct": true,
+              "feedback": "Exacto. El equipo necesita cámara e intercomunicador para observar y hablar con la paciente desde la sala de control."
+            },
+            {
+              "label": "Una visita de enfermería en cada fracción",
+              "correct": false,
+              "feedback": "Las visitas breves no vigilan lo que ocurre mientras el haz está activo. Repasa qué requiere la sala."
+            }
+          ],
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: cuando un paciente me cuenta un síntoma, no lo evalúo, lo informo a...",
+          "item": {
+            "prompt": "En la mesa de tratamiento, la Sra. Marta menciona un dolor nuevo. ¿Qué haces con esa información?",
+            "options": [
+              {
+                "label": "La informas al equipo ahora, con sus palabras",
+                "correct": true,
+                "feedback": "Exacto. Todo síntoma relatado llega al equipo de inmediato y con las propias palabras del paciente."
+              },
+              {
+                "label": "Decides si el dolor es grave antes de avisar",
+                "correct": false,
+                "feedback": "Evaluar un síntoma no es función del estudiante. Repasa la frase: lo informas, no lo juzgas."
+              },
+              {
+                "label": "Sugieres que lo comente la semana próxima",
+                "correct": false,
+                "feedback": "Aplazarlo deja al equipo sin información clave en el momento de la sesión. Revisa cuándo avisar."
+              },
+              {
+                "label": "Le dices que el dolor no se debe al haz",
+                "correct": false,
+                "feedback": "Ese es un juicio clínico que no te corresponde hacer. Repasa qué hacer con un relato del paciente."
+              }
+            ],
+            "sourceIds": [
+              "inca-radioterapia"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Un paciente dice que piensa faltar a las sesiones de la próxima semana por trabajo. ¿Qué haces?",
+            "options": [
+              {
+                "label": "Dices que no pasa nada porque se reprograman",
+                "correct": false,
+                "feedback": "Faltar a sesiones puede afectar el tratamiento, y autorizar ausencias no es tu función. Repasa quién debe oír lo que dijo."
+              },
+              {
+                "label": "Anotas la falta en su ficha para ahorrar tiempo",
+                "correct": false,
+                "feedback": "Registrarlo por tu cuenta no resuelve nada y altera una ficha que no te corresponde. Revisa quién necesita saberlo."
+              },
+              {
+                "label": "Escuchas y transmites al equipo lo que dijo",
+                "correct": true,
+                "feedback": "Exacto. Faltar a sesiones puede afectar el tratamiento, y es el equipo quien conversa con él sobre ello."
+              },
+              {
+                "label": "Le adviertes que le darán de baja si falta",
+                "correct": false,
+                "feedback": "Una amenaza no apoya al paciente ni es una norma enseñada aquí. Repasa qué hacer cuando un paciente comparte una inquietud."
+              }
+            ],
+            "sourceIds": [
+              "inca-radioterapia"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Cuatro columnas: definir, calcular, posicionar y orientar, con la función de cada una",
+        "Sala de tratamiento y sala de control conectadas por observación y voz"
+      ]
+    },
+    {
+      "id": "s-rt-02",
+      "code": "S-RT.02",
+      "title": "Física, radiobiología y protección",
+      "objective": "Hoy aprenderás a ordenar la producción del haz, nombrar las cinco R y reconocer las barreras de seguridad de la sala de tratamiento.",
+      "competency": "Reconocer la producción del haz, el vocabulario de radiobiología y los dispositivos de protección de la sala de radioterapia.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Pasillo frente a la sala del acelerador lineal",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Esa pared es muy gruesa. ¿Por qué está construida así?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Este haz es de alta energía. Y la puerta forma parte del sistema de seguridad, no es una puerta común."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Sigamos el recorrido: ¿de dónde sale este haz, qué hace en la célula y qué protege a quienes están afuera?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "De la guía de ondas a la puerta de la sala",
+        "body": "En un acelerador lineal, las microondas aceleran electrones por una guía de ondas. Al chocar contra un blanco de metal pesado, producen rayos X de alta energía y el haz se conforma al salir. La radiación daña el ADN, incluso mediante radicales reactivos del agua. Las cinco R nombran factores biológicos en la respuesta al tratamiento fraccionado. La protección suma barreras: paredes de plomo y concreto, sala de control externa, enclavamiento de la puerta y botones de parada de emergencia. Accionar un dispositivo detiene la irradiación al instante y solo se reinicia en consola. Con fuente sellada, esta se retrae al cabezal blindado, incluso sin electricidad.",
+        "keyPoints": [
+          "Reparación: corregir daño en el ADN. Redistribución: pasar a una fase más sensible del ciclo celular.",
+          "Repoblación: proliferación entre fracciones. Reoxigenación: más oxígeno aumenta sensibilidad. Radiosensibilidad: la respuesta varía.",
+          "Puerta abierta o botón de parada accionado: la irradiación se detiene de inmediato."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recordando la unidad M13: en radioterapia de haz externo, ¿dónde se encuentra la fuente de radiación?",
+          "options": [
+            {
+              "label": "Dentro del paciente, que recibió un radiofármaco",
+              "correct": false,
+              "feedback": "Eso describe la medicina nuclear. Repasa cómo se disponen el equipo y el paciente en radioterapia de haz externo."
+            },
+            {
+              "label": "En el equipo, ubicado a distancia del paciente",
+              "correct": true,
+              "feedback": "Exacto. En radioterapia de haz externo el equipo permanece alejado del paciente, y hoy ves cómo genera el haz."
+            },
+            {
+              "label": "En las marcas de alineación sobre la piel",
+              "correct": false,
+              "feedback": "Las marcas en la piel solo guían el posicionamiento y no emiten radiación. Revisa de dónde sale el haz."
+            },
+            {
+              "label": "En aplicadores colocados junto al tumor",
+              "correct": false,
+              "feedback": "Los aplicadores en contacto con el blanco pertenecen a la braquiterapia. Repasa cómo funciona la radioterapia externa."
+            }
+          ],
+          "help": "Piensa en el nombre de la modalidad: ¿externa respecto a quién?",
+          "sourceIds": [
+            "inca-radioterapia"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena los pasos de la producción del haz de rayos X en un acelerador lineal en el orden enseñado en esta lección.",
+          "items": [
+            "Las microondas entran en la guía de ondas",
+            "Los electrones son acelerados",
+            "Los electrones chocan contra el blanco de metal pesado",
+            "Se producen rayos X de alta energía",
+            "El haz se conforma al salir del equipo"
+          ],
+          "feedbackCorrect": "Esa es la cadena: la energía de microondas acelera electrones, el blanco produce rayos X y el haz sale conformado.",
+          "feedbackIncorrect": "Revisa de nuevo: los rayos X solo existen tras el choque de los electrones contra el blanco, y conformar el haz va al final.",
+          "help": "Encuentra el paso en el que el electrón deja de ser la partícula principal en movimiento.",
+          "sourceIds": [
+            "radiologyinfo-linac"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada una de estas R de la radiobiología con lo que nombra.",
+          "pairs": [
+            {
+              "left": "Reparación",
+              "right": "Capacidad de corregir daños en el ADN"
+            },
+            {
+              "left": "Redistribución",
+              "right": "Las células pasan a una fase más sensible del ciclo"
+            },
+            {
+              "left": "Repoblación",
+              "right": "Proliferación celular entre fracciones del tratamiento"
+            },
+            {
+              "left": "Reoxigenación",
+              "right": "Mayor sensibilidad en tejido bien oxigenado"
+            }
+          ],
+          "feedbackCorrect": "Ese es el vocabulario. Nombra factores biológicos sin prescribir ninguna dosis.",
+          "feedbackIncorrect": "Repasa los puntos clave: cada R apunta a su significado en el propio nombre. Empieza por la que tengas segura.",
+          "help": "Fíjate en la raíz de cada palabra: ya señala el proceso biológico.",
+          "sourceIds": [
+            "boustani-2019-radiobiologia"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "Duda dejó su cuaderno dentro de la sala de tratamiento. El profesional de radioterapia ya cerró la puerta y la sesión está por comenzar. Ella pregunta: \"¿Puedo abrir un segundo? Si se abre, el equipo se detiene solo de todos modos\".",
+          "prompt": "¿Qué le respondes ahora?",
+          "options": [
+            {
+              "label": "Ábrela, pues el enclavamiento se encarga de todo",
+              "correct": false,
+              "feedback": "El enclavamiento detiene la irradiación si se abre la puerta, pero no es un paso de rutina. Repasa quién controla el acceso."
+            },
+            {
+              "label": "Entra rápido antes de que lo note el profesional",
+              "correct": false,
+              "feedback": "Entrar sin que lo sepa el profesional de radioterapia elimina la verificación básica de seguridad. Revisa a quién avisar."
+            },
+            {
+              "label": "Deja la puerta cerrada y avisa al profesional",
+              "correct": true,
+              "feedback": "Exacto. Quien conduce la sesión decide cuándo se abre la puerta. El cuaderno espera y una parada de seguridad nunca es un atajo."
+            },
+            {
+              "label": "Espera a que active el haz y luego abre la puerta",
+              "correct": false,
+              "feedback": "Abrir la puerta con el haz activo interrumpe el tratamiento del paciente y exige reiniciar desde la consola. Repasa el papel de la puerta."
+            }
+          ],
+          "help": "Piensa para qué sirve el enclavamiento de la puerta y quién controla la sesión.",
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Durante un recorrido ves una sala de teleterapia con fuente sellada. El edificio sufre un corte eléctrico durante una sesión. ¿Qué debe ocurrir con la fuente?",
+          "options": [
+            {
+              "label": "Quedar expuesta hasta terminar la fracción prevista",
+              "correct": false,
+              "feedback": "La fuente no puede quedar expuesta ante un corte eléctrico. Repasa para qué está diseñado el cabezal blindado."
+            },
+            {
+              "label": "Ser retirada de la sala por el personal de turno",
+              "correct": false,
+              "feedback": "Nadie retira la fuente a mano durante un corte eléctrico. Revisa adónde regresa de forma automática."
+            },
+            {
+              "label": "Cubrirse con un blindaje móvil dentro de la sala",
+              "correct": false,
+              "feedback": "La protección integrada no depende de un blindaje móvil. Repasa dónde permanece blindada la fuente."
+            },
+            {
+              "label": "Retraerse por completo dentro del cabezal blindado",
+              "correct": true,
+              "feedback": "Exacto. Sin electricidad, la fuente se retrae al cabezal blindado y solo sale al reiniciar desde la consola, igual que el enclavamiento y los botones detienen la irradiación."
+            }
+          ],
+          "help": "Piensa en qué hace el blindaje del equipo cuando no hay haz.",
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Haz, célula y barreras",
+        "body": "Ahora puedes ordenar la producción del haz, nombrar las cinco R como vocabulario de radiobiología y explicar qué ocurre cuando se acciona un dispositivo de seguridad.",
+        "line": {
+          "speaker": "caio",
+          "text": "La puerta detiene el haz, sí. Lo que mantiene segura la sala es que todos respeten la puerta."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Un compañero pregunta para qué sirven las cinco R en esta lección. ¿Qué respondes?",
+          "options": [
+            {
+              "label": "Nombran factores biológicos en la respuesta",
+              "correct": true,
+              "feedback": "Exacto. Son vocabulario para la respuesta biológica al tratamiento fraccionado, sin definir ninguna dosis."
+            },
+            {
+              "label": "Indican qué dosis prescribir a cada paciente",
+              "correct": false,
+              "feedback": "No permiten fijar dosis, y prescribir corresponde al oncólogo radioterápico. Repasa qué nombran las R."
+            },
+            {
+              "label": "Listan pasos de consola para operar un LINAC",
+              "correct": false,
+              "feedback": "Las cinco R describen procesos celulares, no el manejo de la consola. Revisa qué nombra cada término."
+            },
+            {
+              "label": "Clasifican las barreras de blindaje de la sala",
+              "correct": false,
+              "feedback": "Las barreras son paredes, puertas y botones de parada. Repasa las cinco R, que son conceptos biológicos."
+            }
+          ],
+          "sourceIds": [
+            "boustani-2019-radiobiologia"
+          ]
+        },
+        {
+          "prompt": "Se presiona un botón de parada de emergencia dentro de la sala de tratamiento. ¿Qué debe ocurrir con la irradiación?",
+          "options": [
+            {
+              "label": "Continúa hasta finalizar la fracción programada",
+              "correct": false,
+              "feedback": "Un dispositivo de seguridad accionado nunca espera a que termine la fracción. Repasa qué hace el botón de parada."
+            },
+            {
+              "label": "Reduce la tasa de dosis y suena una alarma",
+              "correct": false,
+              "feedback": "El botón no se limita a bajar la tasa: la irradiación se detiene por completo. Revisa de nuevo."
+            },
+            {
+              "label": "Se detiene y reinicia sola tras un minuto",
+              "correct": false,
+              "feedback": "Detenerse es correcto, pero el reinicio nunca es automático. Repasa desde dónde debe reiniciarse."
+            },
+            {
+              "label": "Se detiene al instante y solo reinicia en consola",
+              "correct": true,
+              "feedback": "Exacto. La irradiación se detiene de inmediato y solo puede reiniciarse desde la consola de control."
+            }
+          ],
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: cuando la puerta de la sala se abre durante la irradiación, el enclavamiento hace que la irradiación...",
+          "item": {
+            "prompt": "¿Qué hace el enclavamiento de la puerta con la irradiación cuando la puerta se abre?",
+            "options": [
+              {
+                "label": "Mantiene el haz activo y enciende un aviso",
+                "correct": false,
+                "feedback": "Una luz de aviso por sí sola no protegería a quien entra. Repasa la palabra que completa la frase."
+              },
+              {
+                "label": "Detiene la irradiación en ese mismo instante",
+                "correct": true,
+                "feedback": "Exacto. Abrir la puerta detiene la irradiación de inmediato y el reinicio depende de la consola de control."
+              },
+              {
+                "label": "Reduce la dosis prevista para otra fracción",
+                "correct": false,
+                "feedback": "La puerta no altera lo programado para otro día. Revisa su efecto real."
+              },
+              {
+                "label": "Cierra la puerta de nuevo tras unos segundos",
+                "correct": false,
+                "feedback": "El enclavamiento actúa sobre la irradiación, no cerrando la puerta. Repasa el concepto."
+              }
+            ],
+            "sourceIds": [
+              "iaea-ssg46-2018"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Un estudiante de otra carrera pregunta si la radiación daña el ADN de una sola manera. ¿Qué respalda esta lección?",
+            "options": [
+              {
+                "label": "También por radicales reactivos del agua",
+                "correct": true,
+                "feedback": "Exacto. Además del impacto directo en el ADN, la radiación forma radicales reactivos a partir del agua que también lo dañan."
+              },
+              {
+                "label": "La radiación no llega al ADN, solo a la membrana",
+                "correct": false,
+                "feedback": "La lección afirma lo contrario: la radiación daña el ADN. Repasa qué ocurre dentro de la célula."
+              },
+              {
+                "label": "El daño solo ocurre en células en reposo",
+                "correct": false,
+                "feedback": "La lección no establece esa restricción y las fases del ciclo aparecen en otra R. Revisa de nuevo."
+              },
+              {
+                "label": "El ADN se daña solo cuando se usa contraste",
+                "correct": false,
+                "feedback": "El contraste no guarda relación con lo enseñado aquí sobre el daño al ADN. Repasa el papel del agua."
+              }
+            ],
+            "sourceIds": [
+              "boustani-2019-radiobiologia"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Cadena del acelerador: microondas, electrones, blanco, rayos X, haz conformado",
+        "Plano de la sala con paredes, puerta, botones de parada de emergencia y sala de control, sin medidas"
+      ]
+    },
+    {
+      "id": "s-rt-03",
+      "code": "S-RT.03",
+      "title": "Equipamiento y modalidades",
+      "objective": "Hoy aprenderás a nombrar las partes del acelerador lineal y a distinguir la teleterapia de la braquiterapia.",
+      "competency": "Reconocer componentes del acelerador lineal y diferenciar las modalidades de radioterapia.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Recorrido guiado por las salas de tratamiento",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "En esta sala hay un brazo enorme que gira. En la siguiente, una caja conectada a catéteres. Ambas son radioterapia."
+          },
+          {
+            "speaker": "duda",
+            "text": "¿Cómo le explico a alguien cuál es cuál sin enredarme?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "Buena pregunta. ¿Dónde está la fuente de radiación respecto al paciente en cada sala?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Lejos del paciente o junto al tumor",
+        "body": "En radioterapia de haz externo (teleterapia), el equipo queda alejado del paciente. En un acelerador lineal, el gantry gira, el colimador multiláminas en el cabezal conforma el haz y la mesa de tratamiento se desplaza mientras los láseres de alineación guían. La teleterapia también puede usar una fuente sellada en cabezal blindado. En braquiterapia, la fuente queda dentro o junto al tumor. En alta tasa de dosis (HDR), un equipo de carga diferida remota guarda iridio-192 y lo envía por catéteres mientras el paciente queda solo, visto y oído por el equipo. Tras un implante temporal, la fuente se retira y el paciente no emite radiación.",
+        "keyPoints": [
+          "El gantry gira, el colimador multiláminas da forma, la mesa y los láseres alinean.",
+          "Teleterapia: a distancia. Braquiterapia: dentro o junto al tumor.",
+          "La tarjeta de tratamiento indica equipo, día y hora. Si la agenda difiere, llama al equipo."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "De la lección anterior: ¿qué produce los rayos X dentro de un acelerador lineal?",
+          "options": [
+            {
+              "label": "El gantry girando alrededor del paciente",
+              "correct": false,
+              "feedback": "El giro cambia la dirección del haz sin producir rayos X. Repasa la cadena de producción de la lección anterior."
+            },
+            {
+              "label": "El colimador, cuando se abren sus láminas",
+              "correct": false,
+              "feedback": "El colimador da forma a un haz que ya existe. Revisa dónde se producen los rayos X."
+            },
+            {
+              "label": "Los láseres de alineación montados en la sala",
+              "correct": false,
+              "feedback": "Los láseres solo ayudan a posicionar al paciente. Repasa qué ocurre después de la guía de ondas."
+            },
+            {
+              "label": "Electrones acelerados chocando contra un blanco",
+              "correct": true,
+              "feedback": "Exacto. Los electrones acelerados chocan contra un blanco de metal pesado y generan rayos X de alta energía."
+            }
+          ],
+          "help": "Vuelve al momento en que el electrón choca contra algo pesado.",
+          "sourceIds": [
+            "radiologyinfo-linac"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada parte de la sala del acelerador lineal con lo que hace.",
+          "pairs": [
+            {
+              "left": "Gantry",
+              "right": "Gira alrededor del paciente cambiando la dirección del haz"
+            },
+            {
+              "left": "Colimador multiláminas",
+              "right": "Da forma al haz según el campo planificado"
+            },
+            {
+              "left": "Mesa de tratamiento",
+              "right": "Se mueve arriba, abajo y hacia los lados"
+            },
+            {
+              "left": "Láseres de alineación",
+              "right": "Ayudan a verificar la alineación del paciente en la mesa"
+            }
+          ],
+          "feedbackCorrect": "Cada parte tiene un verbo claro: girar, conformar, mover y alinear.",
+          "feedbackIncorrect": "Repasa el concepto: dos partes actúan sobre el haz y dos sobre el posicionamiento del paciente.",
+          "help": "Separa lo que actúa sobre el haz de lo que actúa sobre la posición del paciente.",
+          "sourceIds": [
+            "radiologyinfo-linac"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "multiple-choice",
+          "role": "practice",
+          "prompt": "Un compañero dice: \"Tras una braquiterapia de implante temporal, la paciente sigue emitiendo radiación en casa\". ¿Qué respalda esta lección?",
+          "options": [
+            {
+              "label": "Debe quedar aislada en casa durante meses",
+              "correct": false,
+              "feedback": "No se requiere aislamiento tras un implante temporal porque la fuente ya no está. Repasa qué ocurre al final."
+            },
+            {
+              "label": "La fuente se retira y no emite radiación",
+              "correct": true,
+              "feedback": "Exacto. Al terminar un implante temporal, la fuente se retira y la paciente no emite radiación a otras personas."
+            },
+            {
+              "label": "Solo personal del servicio puede acercarse",
+              "correct": false,
+              "feedback": "No aplica tal restricción una vez retirada la fuente. Revisa el final del tratamiento."
+            },
+            {
+              "label": "La fuente queda dentro hasta que decaiga",
+              "correct": false,
+              "feedback": "La palabra temporal indica justo lo contrario: la fuente no permanece dentro. Repasa el concepto."
+            }
+          ],
+          "help": "Piensa qué te indica la palabra temporal respecto a la fuente.",
+          "sourceIds": [
+            "inca-radioterapia",
+            "radiologyinfo-brachy"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "El Sr. Jorge muestra su tarjeta de tratamiento, que indica Equipo 2. La agenda de hoy lo asigna al Equipo 1 y él ya se levanta para ir a la sala. La tarjeta detalla región, equipo, médico, día y hora de cada paciente.",
+          "prompt": "¿Qué haces ante esta discrepancia entre la tarjeta y la agenda?",
+          "options": [
+            {
+              "label": "Le pides que espere y avisas al profesional",
+              "correct": true,
+              "feedback": "Exacto. Los dos registros difieren y elegir entre ellos no te corresponde: te detienes y llevas ambos al equipo."
+            },
+            {
+              "label": "Lo llevas al Equipo 1 porque la agenda es nueva",
+              "correct": false,
+              "feedback": "No puedes saber cuál registro está actualizado y elegir no es tu papel. Repasa qué hacer ante una discrepancia."
+            },
+            {
+              "label": "Lo llevas al Equipo 2 porque trae la tarjeta",
+              "correct": false,
+              "feedback": "Que la lleve el paciente no hace que la tarjeta sea la referencia correcta. Revisa quién resuelve la discrepancia."
+            },
+            {
+              "label": "Corriges la tarjeta para igualarla a la agenda",
+              "correct": false,
+              "feedback": "Alterar la tarjeta oculta la discrepancia al equipo. Repasa: muestra ambos registros sin editar ninguno."
+            }
+          ],
+          "help": "Pregúntate si tienes forma de saber cuál de los dos registros es el correcto.",
+          "sourceIds": [
+            "inca-radioterapia"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "Al visitar otro servicio entras a una sala sin gantry. Un equipo se conecta por tubos a catéteres, y un compañero allí te comenta que guarda una fuente de iridio-192.",
+          "prompt": "Según lo aprendido, ¿qué equipo es este?",
+          "options": [
+            {
+              "label": "Un acelerador lineal de baja energía",
+              "correct": false,
+              "feedback": "Un acelerador lineal produce un haz con electrones y no guarda una fuente de iridio. Repasa cada modalidad."
+            },
+            {
+              "label": "Un tomógrafo de simulación de radioterapia",
+              "correct": false,
+              "feedback": "Un tomógrafo de simulación adquiere imágenes de planificación y no envía fuentes por catéteres. Revisa la función del equipo."
+            },
+            {
+              "label": "Un equipo de carga diferida remota",
+              "correct": true,
+              "feedback": "Exacto. Ese equipo guarda la fuente y la envía a catéteres ya colocados en el paciente."
+            },
+            {
+              "label": "Un cabezal blindado de teleterapia",
+              "correct": false,
+              "feedback": "Un cabezal de teleterapia permanece a distancia del paciente sin catéteres. Repasa el concepto."
+            }
+          ],
+          "help": "Los catéteres te indican dónde quedará la fuente respecto al tumor.",
+          "sourceIds": [
+            "radiologyinfo-brachy"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Dos salas, una pregunta",
+        "body": "Ahora puedes nombrar las partes del acelerador lineal, indicar dónde queda la fuente en cada modalidad y reconocer que una discrepancia entre tarjeta y agenda corresponde al equipo.",
+        "line": {
+          "speaker": "pixel",
+          "text": "Cuando dudes ante una sala, vuelve a una pregunta: ¿dónde está la fuente respecto al paciente?"
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Le explicas la sala a un compañero. ¿Qué componente en el cabezal de tratamiento da forma al haz según el campo planificado?",
+          "options": [
+            {
+              "label": "El gantry giratorio",
+              "correct": false,
+              "feedback": "El gantry cambia el ángulo desde el que llega el haz. Repasa qué se encuentra dentro del cabezal de tratamiento."
+            },
+            {
+              "label": "La mesa de tratamiento de la sala",
+              "correct": false,
+              "feedback": "La mesa desplaza al paciente, no la forma del haz. Revisa qué componente conforma el campo."
+            },
+            {
+              "label": "El colimador multiláminas",
+              "correct": true,
+              "feedback": "Exacto. Las láminas del colimador dentro del cabezal de tratamiento dan forma al haz."
+            },
+            {
+              "label": "El láser de alineación",
+              "correct": false,
+              "feedback": "Los láseres de alineación ayudan al posicionamiento y no actúan sobre el haz de tratamiento. Repasa el concepto."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-linac"
+          ]
+        },
+        {
+          "prompt": "¿Qué afirmación separa correctamente la teleterapia de la braquiterapia?",
+          "options": [
+            {
+              "label": "Una trata a distancia; la otra, junto al tumor",
+              "correct": true,
+              "feedback": "Exacto. En teleterapia el equipo queda alejado del paciente; en braquiterapia la fuente queda dentro o junto al tumor."
+            },
+            {
+              "label": "Una usa rayos X; la otra usa solo electrones",
+              "correct": false,
+              "feedback": "Tanto los rayos X como los electrones provienen de aceleradores lineales, mientras la braquiterapia usa una fuente radiactiva. Repasa el concepto."
+            },
+            {
+              "label": "Una usa equipo; la otra, solo al oncólogo",
+              "correct": false,
+              "feedback": "Ambas modalidades cuentan con equipo, incluidos física y profesionales de radioterapia. Revisa qué las separa."
+            },
+            {
+              "label": "Una tiene sala de control; la otra no tiene",
+              "correct": false,
+              "feedback": "En ambas modalidades el equipo vigila desde fuera de la sala. Repasa dónde se coloca la fuente."
+            }
+          ],
+          "sourceIds": [
+            "inca-radioterapia",
+            "radiologyinfo-brachy"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: en braquiterapia de alta tasa de dosis, la fuente se guarda dentro del...",
+          "item": {
+            "prompt": "¿Dónde se guarda la fuente de iridio-192 en braquiterapia de alta tasa de dosis?",
+            "options": [
+              {
+                "label": "Dentro del cabezal del acelerador lineal",
+                "correct": false,
+                "feedback": "Un acelerador lineal no guarda una fuente de iridio. Repasa el equipo de braquiterapia."
+              },
+              {
+                "label": "Dentro del equipo de carga diferida remota",
+                "correct": true,
+                "feedback": "Exacto. Ese equipo guarda la fuente y la envía por los catéteres durante el tratamiento."
+              },
+              {
+                "label": "Dentro de los catéteres antes de llegar",
+                "correct": false,
+                "feedback": "Los catéteres se colocan primero en el paciente y reciben la fuente solo durante el tratamiento. Revisa de nuevo."
+              },
+              {
+                "label": "En la mesa junto a los láseres de la sala",
+                "correct": false,
+                "feedback": "La mesa y los láseres apoyan el posicionamiento del paciente. Repasa la frase que completaste."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-brachy"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Un paciente de braquiterapia de alta tasa de dosis dice que tiene miedo de quedar solo en la sala. ¿Qué es correcto decirle?",
+            "options": [
+              {
+                "label": "Un profesional se queda a su lado al aplicar",
+                "correct": false,
+                "feedback": "El paciente permanece solo en la sala durante la aplicación. Repasa cómo lo vigila el equipo."
+              },
+              {
+                "label": "La aplicación es tan breve que no da miedo",
+                "correct": false,
+                "feedback": "Eso minimiza su miedo y no responde a su inquietud. Revisa qué enseñó la lección."
+              },
+              {
+                "label": "Su familia puede pasar pues no hay haz externo",
+                "correct": false,
+                "feedback": "Mientras se aplica el tratamiento, solo el paciente permanece en la sala. Repasa cómo funciona la vigilancia."
+              },
+              {
+                "label": "El equipo lo ve y lo oye, y él puede hablar",
+                "correct": true,
+                "feedback": "Exacto. Queda solo en la sala, pero el equipo lo ve, lo oye y conversa con él por el intercomunicador."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-brachy",
+              "inca-radioterapia",
+              "iaea-ssg46-2018"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Acelerador en vista lateral: gantry, cabezal con colimador multiláminas, mesa de tratamiento y láseres de alineación",
+        "Dos esquemas lado a lado: equipo alejado del paciente y fuente llegando por catéter"
+      ]
+    },
+    {
+      "id": "s-rt-04",
+      "code": "S-RT.04",
+      "title": "Posicionamiento e inmovilización",
+      "objective": "Hoy aprenderás cómo se reproduce la posición de tratamiento y qué hacer cuando algo no coincide en la mesa.",
+      "competency": "Reconocer recursos para reproducir la posición y llevar al equipo discrepancias de marcas, accesorios o postura.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de tratamiento, antes de que entre el paciente",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "El objetivo aquí es exactamente la misma posición todos los días. Idéntica de verdad, no apenas parecida."
+          },
+          {
+            "speaker": "paciente",
+            "name": "Sr. Jorge",
+            "text": "¿Esta máscara debe quedar tan ajustada? Siento que calza en cada curva de mi rostro."
+          },
+          {
+            "speaker": "duda",
+            "text": "¿Y si un día no encaja bien? ¿La ajusto yo o cómo funciona?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Reproducir exactamente la misma posición",
+        "body": "La radioterapia repite la misma posición en cada sesión. En la simulación por TC, el equipo la registra: una máscara termoplástica o molde limita el movimiento, pequeños tatuajes o marcas de tinta marcan la piel y las fotografías de posicionamiento sirven de referencia. Los tatuajes son permanentes; las marcas de tinta se borran y deben conservarse hasta terminar. El día de la sesión, el profesional de radioterapia verifica la identidad, coloca los mismos dispositivos de inmovilización, alinea las marcas con los láseres y confirma que el paciente puede permanecer quieto. Marca borrada, máscara mal ajustada, accesorio faltante o postura insostenible: nunca adaptes ni rehagas. Detente e informa al equipo.",
+        "keyPoints": [
+          "Dispositivos de inmovilización, marcas, láseres y fotografías permiten reproducir la posición.",
+          "Los tatuajes son permanentes; las marcas de tinta se borran y deben conservarse.",
+          "Todo lo que no coincida en la mesa se informa al equipo sin ajustes del estudiante."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recordando la unidad M13: ¿para qué sirven una máscara termoplástica o un molde corporal durante el tratamiento?",
+          "options": [
+            {
+              "label": "Para limitar el movimiento en la mesa",
+              "correct": true,
+              "feedback": "Exacto. Hoy ves cómo estos dispositivos ayudan a reproducir exactamente la misma posición día tras día."
+            },
+            {
+              "label": "Para blindar el rostro frente al haz",
+              "correct": false,
+              "feedback": "Los dispositivos de inmovilización no son blindaje. Repasa qué ocurre si el paciente se mueve."
+            },
+            {
+              "label": "Para adquirir la imagen de referencia",
+              "correct": false,
+              "feedback": "Las imágenes provienen del tomógrafo de simulación o del sistema de imagen, no de la máscara. Revisa su función."
+            },
+            {
+              "label": "Para mostrar la dosis diaria a física",
+              "correct": false,
+              "feedback": "Una máscara no mide ni muestra dosis. Repasa por qué se utiliza."
+            }
+          ],
+          "help": "Piensa qué cambia si el paciente se desplaza fuera de posición.",
+          "sourceIds": [
+            "radiologyinfo-ebt",
+            "radiologyinfo-imrt"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena los pasos que observas realizar al profesional de radioterapia en la mesa, en la secuencia enseñada aquí.",
+          "items": [
+            "Verificar la identidad del paciente",
+            "Colocar los mismos dispositivos de inmovilización de la simulación",
+            "Alinear las marcas de la piel con los láseres de la sala",
+            "Confirmar que el paciente puede permanecer quieto"
+          ],
+          "feedbackCorrect": "Quién es, con qué dispositivos, alineado dónde y si puede sostener la posición: esa es la secuencia enseñada.",
+          "feedbackIncorrect": "Repasa el concepto: la identidad va primero, luego la inmovilización, después la alineación y al final confirmar quietud.",
+          "help": "Pregúntate qué no tendría sentido alinear antes de completar un paso previo.",
+          "sourceIds": [
+            "radiologyinfo-ebt",
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada recurso de posicionamiento con lo que dice esta lección sobre él.",
+          "pairs": [
+            {
+              "left": "Máscara o molde",
+              "right": "Limita el movimiento del cuerpo"
+            },
+            {
+              "left": "Pequeño tatuaje",
+              "right": "Marca permanente colocada en la piel"
+            },
+            {
+              "left": "Marca de tinta en la piel",
+              "right": "Se borra y debe conservarse hasta el fin del tratamiento"
+            },
+            {
+              "left": "Fotografía de posicionamiento",
+              "right": "Sirve como referencia de posición para el equipo"
+            }
+          ],
+          "feedbackCorrect": "Cada recurso apoya la reproducibilidad a su manera, y todos quedan documentados en la simulación.",
+          "feedbackIncorrect": "Repasa el concepto: dos marcas en la piel duran distinto tiempo, y los otros dos recursos sujetan o documentan la posición.",
+          "help": "Empieza por las dos marcas de la piel: ¿cuál dura de forma permanente?",
+          "sourceIds": [
+            "radiologyinfo-ebt",
+            "inca-radioterapia"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "En la mesa de tratamiento, la marca de tinta en el pecho de la Sra. Marta casi se ha borrado. Duda susurra: \"Recuerdo dónde estaba. Podemos repasarla con un bolígrafo antes de que vuelva el profesional\".",
+          "prompt": "¿Qué haces ante la sugerencia de Duda?",
+          "options": [
+            {
+              "label": "Repasas la marca con cuidado sobre la línea tenue",
+              "correct": false,
+              "feedback": "Redibujar una marca altera la referencia de posicionamiento sin que el equipo lo sepa. Repasa: nunca rehacer, informar al equipo."
+            },
+            {
+              "label": "Dejas que Duda la repase porque recuerda el sitio",
+              "correct": false,
+              "feedback": "Pasarle la tarea a otra estudiante crea exactamente el mismo problema. Revisa quién atiende marcas borradas."
+            },
+            {
+              "label": "La dejas sin tocar y avisas al profesional",
+              "correct": true,
+              "feedback": "Exacto. La marca queda sin tocar y el profesional de radioterapia lo sabe antes de avanzar. Solo el equipo decide si remarcar."
+            },
+            {
+              "label": "La dejas sin tocar y callas para evitar atrasos",
+              "correct": false,
+              "feedback": "Quedarte callado deja al equipo sin saber que cambió la marca de referencia. Repasa qué hacer con lo que detectaste."
+            }
+          ],
+          "help": "Pregúntate quién puede verificar dónde corresponde la marca y con qué registro de referencia.",
+          "sourceIds": [
+            "radiologyinfo-ebt",
+            "inca-radioterapia"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "La ficha de tratamiento del Sr. Jorge indica un soporte bajo las rodillas, y ese soporte no está en la sala. Ya acostado, él dice: \"No pasa nada, ayer tampoco lo usaron, creo\".",
+          "prompt": "¿Cuál es tu acción ante el accesorio faltante?",
+          "options": [
+            {
+              "label": "Traes un cojín parecido de otra sala cercana",
+              "correct": false,
+              "feedback": "Usar un sustituto parecido es hacer un ajuste propio al posicionamiento documentado. Repasa qué hacer cuando algo difiere."
+            },
+            {
+              "label": "Sigues lo que él recuerda de la sesión de ayer",
+              "correct": false,
+              "feedback": "El paciente no reemplaza el registro de posicionamiento, e incluso dice \"creo\". Revisa quién resuelve esto."
+            },
+            {
+              "label": "Tachas el soporte en la ficha para que coincida",
+              "correct": false,
+              "feedback": "Alterar la ficha borra la discrepancia, y el registro no te corresponde modificarlo. Repasa la acción correcta."
+            },
+            {
+              "label": "Avisas al profesional sobre el soporte faltante",
+              "correct": true,
+              "feedback": "Exacto. La ficha y la sala no coinciden, y el equipo lo resuelve. Describes la discrepancia y esperas."
+            }
+          ],
+          "help": "Compara lo documentado con lo que hay en la sala y piensa en quién lo resuelve.",
+          "sourceIds": [
+            "radiologyinfo-ebt"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Igual cada día",
+        "body": "Ahora puedes explicar cómo cada recurso ayuda a reproducir la posición e informar al equipo cualquier discrepancia de marcas, accesorios o postura sin adaptar nada por tu cuenta.",
+        "line": {
+          "speaker": "caio",
+          "text": "Estar atento en la sala significa notar lo que no es idéntico y avisar antes de activar el haz."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Un paciente pregunta si puede lavarse la tinta de la piel porque mancha su camisa. ¿Qué coincide con la orientación correcta?",
+          "options": [
+            {
+              "label": "Lavarla, pues las marcas se redibujan cada día",
+              "correct": false,
+              "feedback": "Las marcas en la piel no deben quitarse antes de terminar el tratamiento. Repasa qué dice la lección sobre las marcas de tinta."
+            },
+            {
+              "label": "Cambiar la tinta por tatuaje esta misma semana",
+              "correct": false,
+              "feedback": "Elegir el método de marcaje no corresponde al estudiante ni al paciente solo. Revisa la orientación."
+            },
+            {
+              "label": "Aplicar crema sobre la tinta hasta el control",
+              "correct": false,
+              "feedback": "La lección no enseñó eso, y recomendar productos para la piel no es tu función. Repasa la orientación."
+            },
+            {
+              "label": "Conservar las marcas y llevar su duda al equipo",
+              "correct": true,
+              "feedback": "Exacto. Las marcas permanecen hasta terminar el tratamiento, y la orientación sobre piel y ropa corresponde al equipo."
+            }
+          ],
+          "sourceIds": [
+            "inca-radioterapia"
+          ]
+        },
+        {
+          "prompt": "Con el brazo en la posición documentada, el Sr. Jorge dice que le duele el hombro izquierdo y no puede quedarse quieto. ¿Qué haces?",
+          "options": [
+            {
+              "label": "Bajas su brazo hasta que calme el dolor de hombro",
+              "correct": false,
+              "feedback": "Moverlo por tu cuenta cambia la posición documentada. Repasa: su relato va directo al equipo."
+            },
+            {
+              "label": "Avisas al profesional sin cambiar su posición",
+              "correct": true,
+              "feedback": "Exacto. Tanto el dolor como una postura insostenible corresponden al equipo, y tú informas ambos de inmediato."
+            },
+            {
+              "label": "Le pides que aguante porque la sesión es breve",
+              "correct": false,
+              "feedback": "Pedirle que aguante minimiza lo que relató. Revisa qué hacer con su relato."
+            },
+            {
+              "label": "Colocas un cojín extra bajo su hombro izquierdo",
+              "correct": false,
+              "feedback": "Añadir un accesorio no registrado altera el montaje sin que el equipo lo sepa. Repasa tu papel en la mesa."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-ebt",
+            "inca-radioterapia"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: si la máscara no encaja como en la simulación, no la adapto, yo...",
+          "item": {
+            "prompt": "La máscara termoplástica del Sr. Jorge no cierra como suele hacerlo. ¿Cuál es tu acción?",
+            "options": [
+              {
+                "label": "Presionas más fuerte los cierres hasta trabarla",
+                "correct": false,
+                "feedback": "Forzar la máscara es adaptarla por tu cuenta. Repasa la frase que completaste."
+              },
+              {
+                "label": "La aflojas un poco y sigues con la preparación",
+                "correct": false,
+                "feedback": "Aflojarla también altera lo documentado en la simulación. Revisa qué debes hacer."
+              },
+              {
+                "label": "Te detienes y llamas al profesional para revisar",
+                "correct": true,
+                "feedback": "Exacto. Todo lo que no encaje como en la simulación se comunica al equipo antes del siguiente paso."
+              },
+              {
+                "label": "Le pides que mantenga la cabeza bien quieta",
+                "correct": false,
+                "feedback": "Pedirle quietud no corrige el ajuste ni avisa al equipo. Repasa la frase."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-ebt"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En la sala de simulación por TC, una compañera pregunta por qué tomaron fotografías de la Sra. Marta en posición de tratamiento. ¿Qué respondes?",
+            "options": [
+              {
+                "label": "Sirven como referencia de posicionamiento",
+                "correct": true,
+                "feedback": "Exacto. Las fotografías de posicionamiento ayudan al equipo a reproducir exactamente la misma posición en futuras sesiones."
+              },
+              {
+                "label": "Se necesitan para el informe de la TC",
+                "correct": false,
+                "feedback": "Las fotografías de posicionamiento no se toman para un informe radiológico. Repasa qué documentan."
+              },
+              {
+                "label": "Miden cuánto se reduce el tumor con el tiempo",
+                "correct": false,
+                "feedback": "Una fotografía externa no muestra cambios dentro del cuerpo. Revisa su finalidad."
+              },
+              {
+                "label": "Reemplazan tatuajes y marcas de tinta",
+                "correct": false,
+                "feedback": "Estos recursos se complementan en lugar de reemplazarse. Repasa el concepto."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-ebt"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Paciente en la mesa de tratamiento con máscara, marcas y líneas láser, sin referencia a dosis",
+        "Lista en cuatro pasos de la preparación en la mesa, con una desviación dirigida al equipo"
+      ]
+    },
+    {
+      "id": "s-rt-05",
+      "code": "S-RT.05",
+      "title": "Simulación, localización y verificación",
+      "objective": "Hoy aprenderás a ordenar la verificación diaria e indicar quién compara las imágenes.",
+      "competency": "Ubicar la imagen diaria de verificación frente a la referencia de simulación, sin aprobar imágenes ni mover la mesa.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Sala de control del acelerador lineal",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Mira: dos imágenes superpuestas en el monitor. Se ven casi idénticas. Ya se puede activar el haz, ¿verdad?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Espera. Mirar con atención está muy bien, pero quien responde por esa coincidencia no es el estudiante en práctica."
+          },
+          {
+            "speaker": "lia",
+            "text": "Entonces dime: ¿de dónde viene cada imagen y quién las revisa?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "De la imagen de referencia a la imagen diaria",
+        "body": "La simulación por TC se adquiere en posición de tratamiento y sirve de referencia para planificar. Los marcadores fiduciales (semillas marcadoras) ayudan a localizar el blanco. El día de la sesión: el profesional de radioterapia reposiciona con los mismos dispositivos; adquiere la imagen diaria de verificación; el equipo compara con la referencia (una guía cita al médico y a los profesionales de radioterapia; cada servicio define responsables); si hace falta, reposicionan y repiten; el profesional sale y activa el haz en consola. Tumores de pulmón, hígado, páncreas y próstata pueden moverse, y puede usarse contención de la respiración. Tú observas e informas: nunca apruebas imágenes ni mueves la mesa.",
+        "keyPoints": [
+          "La simulación por TC crea la referencia. La imagen diaria verifica la posición.",
+          "El equipo compara las imágenes según el protocolo del servicio. El estudiante observa e informa.",
+          "¿Notas una diferencia? Di lo que viste sin sacar conclusiones."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "De la lección anterior: ¿por qué se toman fotografías durante la simulación por TC?",
+          "options": [
+            {
+              "label": "Para vigilar cambios en el tamaño tumoral",
+              "correct": false,
+              "feedback": "Una fotografía externa no sigue el tamaño del tumor. Repasa qué registran las fotografías de posicionamiento."
+            },
+            {
+              "label": "Para identificar al paciente en el informe",
+              "correct": false,
+              "feedback": "Aquí no interviene un informe radiológico. Revisa la finalidad de las fotografías de posicionamiento."
+            },
+            {
+              "label": "Para servir de referencia de posicionamiento",
+              "correct": true,
+              "feedback": "Exacto. Hoy ves la otra referencia clave creada en la simulación: la TC de planificación."
+            },
+            {
+              "label": "Para darle una copia al paciente al salir",
+              "correct": false,
+              "feedback": "Las fotografías de posicionamiento no son recuerdos para el paciente. Repasa por qué las guarda el equipo."
+            }
+          ],
+          "help": "Piensa qué necesita reproducir el equipo en cada sesión de tratamiento.",
+          "sourceIds": [
+            "radiologyinfo-ebt"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena los pasos de la verificación diaria del tratamiento en la secuencia enseñada en esta lección.",
+          "items": [
+            "Reposicionar con la misma inmovilización, marcas y láseres",
+            "Adquirir la imagen diaria de verificación",
+            "Comparar con la imagen de referencia de la simulación",
+            "Reposicionar y repetir la imagen, si hace falta",
+            "El profesional sale y activa el haz desde la consola"
+          ],
+          "feedbackCorrect": "Esa es la secuencia de la lección. La activación del haz viene después de todas las verificaciones, con el profesional de radioterapia fuera de la sala.",
+          "feedbackIncorrect": "Repasa el concepto: comparar requiere primero la imagen diaria, y activar el haz siempre es el último paso.",
+          "help": "Encuentra el paso que depende de todos los demás y el que inicia el flujo.",
+          "sourceIds": [
+            "radiologyinfo-igrt",
+            "radiologyinfo-ebt"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada término con su función en esta etapa del tratamiento.",
+          "pairs": [
+            {
+              "left": "Simulación por TC",
+              "right": "Crea la referencia de planificación en posición de tratamiento"
+            },
+            {
+              "left": "Imagen diaria de verificación",
+              "right": "Permite verificar la posición justo antes de activar el haz"
+            },
+            {
+              "left": "Marcador fiducial",
+              "right": "Ayuda a localizar el blanco en las imágenes de verificación"
+            },
+            {
+              "left": "Contención de la respiración",
+              "right": "Puede solicitarse mientras se adquieren imágenes de verificación"
+            }
+          ],
+          "feedbackCorrect": "Referencia, verificación, localización e instrucciones de respiración durante la imagen: cada término tiene su función.",
+          "feedbackIncorrect": "Repasa el concepto. Dos entradas son imágenes tomadas en etapas distintas y las otras dos apoyan localización y adquisición.",
+          "help": "Empieza separando lo que ocurre antes de iniciar el tratamiento de lo que ocurre cada día.",
+          "sourceIds": [
+            "radiologyinfo-igrt",
+            "radiologyinfo-ebt",
+            "radiologyinfo-intro-onco"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "En la sala de control, la imagen diaria de verificación de la Sra. Marta aparece sobre la referencia. A tu vista, un contorno parece desplazado. El profesional de radioterapia mira otra pantalla y dice: \"En un minuto activo el haz\".",
+          "prompt": "¿Qué haces antes de que el profesional active el haz?",
+          "options": [
+            {
+              "label": "Dices lo que viste ahora y pides que verifique",
+              "correct": true,
+              "feedback": "Exacto. No sacas conclusiones sobre la imagen: dices lo que notaste y la comparación queda con quien es responsable."
+            },
+            {
+              "label": "Mueves la mesa unos milímetros desde la consola",
+              "correct": false,
+              "feedback": "Mover la mesa altera la posición del paciente sin autorización. Repasa qué hace un estudiante al notar una diferencia."
+            },
+            {
+              "label": "Callas porque revisar imágenes no es tu función",
+              "correct": false,
+              "feedback": "No aprobar imágenes no significa guardar silencio. Revisa: informar lo que notaste sí es tu función."
+            },
+            {
+              "label": "Dices al profesional que la posición parece lista",
+              "correct": false,
+              "feedback": "Los estudiantes nunca aprueban imágenes de verificación, y aquí además notaste una duda. Repasa quién compara las imágenes."
+            }
+          ],
+          "help": "Separa dos acciones: comparar para aprobar frente a señalar lo que notaste.",
+          "sourceIds": [
+            "radiologyinfo-igrt"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Un compañero del área de TC pregunta si una simulación por TC es igual a una TC diagnóstica habitual. ¿Qué respondes?",
+          "options": [
+            {
+              "label": "Es idéntica; solo cambia el nombre en la solicitud",
+              "correct": false,
+              "feedback": "Tanto la finalidad como la posición del paciente difieren. Repasa por qué se hace la simulación por TC."
+            },
+            {
+              "label": "Sirve para que el radiólogo mida el tumor",
+              "correct": false,
+              "feedback": "La TC de simulación no se adquiere para seguimiento diagnóstico. Revisa su finalidad."
+            },
+            {
+              "label": "Se hace sin paciente, usando solo un maniquí",
+              "correct": false,
+              "feedback": "El paciente está en la mesa durante la simulación en la posición de tratamiento. Repasa el concepto."
+            },
+            {
+              "label": "Se adquiere para planificar en posición de tratamiento",
+              "correct": true,
+              "feedback": "Exacto. La diferencia está en su finalidad y posición: se convierte en la imagen de referencia para planificar el tratamiento."
+            }
+          ],
+          "help": "Piensa qué ocurre con ese estudio justo después de adquirirlo.",
+          "sourceIds": [
+            "radiologyinfo-intro-onco",
+            "radiologyinfo-igrt"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Observar es parte del trabajo",
+        "body": "Ahora puedes situar la simulación por TC y la imagen diaria de verificación, ordenar el flujo de verificación e informar lo que notaste sin aprobar imágenes ni mover la mesa.",
+        "line": {
+          "speaker": "lia",
+          "text": "Una buena observación puede ser tan sencilla como: \"Noté este contorno aquí, ¿podrías revisarlo?\"."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Según la guía citada en esta lección, ¿quién compara la imagen diaria de verificación con la referencia de la simulación?",
+          "options": [
+            {
+              "label": "El médico y los profesionales de radioterapia",
+              "correct": true,
+              "feedback": "Exacto. La guía cita al médico y a los profesionales de radioterapia, y el protocolo del servicio define quién tiene la responsabilidad final."
+            },
+            {
+              "label": "Enfermería, justo antes de iniciar la sesión",
+              "correct": false,
+              "feedback": "Enfermería orienta los cuidados de apoyo y no compara imágenes de verificación. Repasa el concepto."
+            },
+            {
+              "label": "El estudiante, para practicar lectura de imagen",
+              "correct": false,
+              "feedback": "Tu función es observar, no comparar para decidir. Revisa quién realiza la comparación de imágenes."
+            },
+            {
+              "label": "Física médica, durante una auditoría externa",
+              "correct": false,
+              "feedback": "Las auditorías son revisiones periódicas aparte, no controles diarios antes de la sesión. Repasa quién trabaja en la consola."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-igrt"
+          ]
+        },
+        {
+          "prompt": "¿Por qué importa tanto la verificación por imagen en tumores de pulmón, hígado, páncreas y próstata?",
+          "options": [
+            {
+              "label": "Porque esos sitios siempre reciben dosis máxima",
+              "correct": false,
+              "feedback": "La lección no dice eso; el motivo se refiere a la ubicación, no al nivel de dosis. Repasa el concepto."
+            },
+            {
+              "label": "Porque las máscaras se usan solo en esos sitios",
+              "correct": false,
+              "feedback": "Las máscaras no definen este grupo de localizaciones. Revisa qué pueden hacer esos tumores."
+            },
+            {
+              "label": "Porque esos tumores pueden cambiar de posición",
+              "correct": true,
+              "feedback": "Exacto. Esos blancos pueden moverse, y la imagen diaria ayuda a ubicarlos antes de la administración."
+            },
+            {
+              "label": "Porque en ellos no se hace simulación por TC",
+              "correct": false,
+              "feedback": "En esos casos también se realiza simulación por TC. Repasa qué verifica la imagen diaria."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-igrt"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: si noto una diferencia en la imagen diaria de verificación, digo lo que vi y...",
+          "item": {
+            "prompt": "Notas una diferencia entre la imagen diaria de verificación y la referencia. ¿Qué completa tu acción?",
+            "options": [
+              {
+                "label": "Esperas a que termine la sesión para comentarlo",
+                "correct": false,
+                "feedback": "Después de administrar el haz, tu observación llega tarde. Repasa la frase que completaste."
+              },
+              {
+                "label": "Ajustas la posición desde la consola de control",
+                "correct": false,
+                "feedback": "Ajustar la posición del paciente no es tu función. Revisa qué completa la frase."
+              },
+              {
+                "label": "Pides al profesional que vuelva a verificarla",
+                "correct": true,
+                "feedback": "Exacto. No sacas conclusiones: informas lo que notaste y la verificación queda con quien corresponde."
+              },
+              {
+                "label": "Escribes en la ficha que la imagen está mal",
+                "correct": false,
+                "feedback": "Registrar un juicio en la ficha no es tu función. Repasa qué hacer con lo que detectaste."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-igrt"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Durante la imagen diaria, el profesional de radioterapia pide al paciente por el intercomunicador que contenga la respiración. Duda pregunta por qué. ¿Qué respalda esta lección?",
+            "options": [
+              {
+                "label": "Contener el aire puede ser parte de la imagen",
+                "correct": true,
+                "feedback": "Exacto. La contención de la respiración puede solicitarse al adquirir imágenes de verificación, guiada por el profesional de radioterapia."
+              },
+              {
+                "label": "Contener el aire baja la dosis total prescrita",
+                "correct": false,
+                "feedback": "La lección no afirma eso, y contener la respiración no modifica la dosis prescrita. Repasa cuándo ocurre esa indicación."
+              },
+              {
+                "label": "Sirve para probar si oye el intercomunicador",
+                "correct": false,
+                "feedback": "Comprobar la comunicación es distinto de esta indicación de imagen. Revisa el concepto."
+              },
+              {
+                "label": "Indica que la aplicación ya ha terminado",
+                "correct": false,
+                "feedback": "La indicación ocurre durante la imagen de verificación, antes de activar el haz. Repasa el orden de verificación."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-igrt"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Línea de tiempo: simulación por TC como referencia y varias imágenes diarias apuntando hacia ella",
+        "Sala de control con dos pantallas y una frase del estudiante: noté esto, ¿puedes revisarlo?"
+      ]
+    },
+    {
+      "id": "s-rt-06",
+      "code": "S-RT.06",
+      "title": "Introducción a la planificación y dosimetría",
+      "objective": "Hoy aprenderás el vocabulario de planificación del tratamiento y por qué existe cada paso, sin realizar cálculos.",
+      "competency": "Reconocer términos y fines de la planificación y llevar al equipo cualquier discrepancia de plan, sin calcular.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Sala de física médica durante una visita guiada",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "GTV, CTV, PTV... parece una sopa de letras. ¿Tengo que saber armar estos planes?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Armarlos, no. Pero oirás esos términos todo el día, así que ayuda saber a qué se refiere la gente."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Entonces la pregunta de hoy es otra: ¿para qué sirve cada nombre?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Nombres y fines, sin cálculos",
+        "body": "Sobre la TC de simulación se realiza el contorneo del tumor y las estructuras sanas. Física médica crea o supervisa el plan computarizado y una segunda persona realiza una doble verificación independiente. En muchos servicios, un dosimetrista colabora en el plan; en IMRT, física lo verifica en el equipo con un maniquí. Solo entonces empiezan las sesiones. El GTV es lo visible, palpable o mostrado en imagen. El CTV añade un margen para enfermedad microscópica. El PTV añade un margen para incertidumbres. Un órgano de riesgo es tejido sano cuya sensibilidad condiciona el plan. La dosis se expresa en gray (Gy), dividida en fracciones. Nunca calcules dosis para pacientes.",
+        "keyPoints": [
+          "Del GTV al PTV, cada volumen añade un margen por un motivo específico.",
+          "Todo plan de tratamiento pasa una verificación antes de la primera fracción.",
+          "Números discordantes entre registros: muéstralos al equipo sin elegir."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recordando la primera lección de esta unidad: ¿qué función define el tipo y la duración del tratamiento?",
+          "options": [
+            {
+              "label": "El profesional que opera el equipo",
+              "correct": false,
+              "feedback": "El profesional de radioterapia posiciona y opera según el plan. Repasa quién define el tratamiento."
+            },
+            {
+              "label": "El estudiante que trabaja supervisado",
+              "correct": false,
+              "feedback": "Esa decisión nunca corresponde a un estudiante. Revisa las funciones del equipo."
+            },
+            {
+              "label": "Enfermería tras la consulta inicial",
+              "correct": false,
+              "feedback": "Enfermería orienta los cuidados de apoyo. Repasa qué función consulta y prescribe."
+            },
+            {
+              "label": "El oncólogo radioterápico del servicio",
+              "correct": true,
+              "feedback": "Exacto. Hoy ves cómo esa prescripción se convierte en un plan de tratamiento junto con física médica."
+            }
+          ],
+          "help": "Vuelve al verbo definir de la primera lección.",
+          "sourceIds": [
+            "inca-radioterapia"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada término con lo que nombra en la planificación del tratamiento.",
+          "pairs": [
+            {
+              "left": "GTV",
+              "right": "Lo que se puede ver, palpar o mostrar en imagen"
+            },
+            {
+              "left": "CTV",
+              "right": "Añade un margen para enfermedad microscópica"
+            },
+            {
+              "left": "PTV",
+              "right": "Añade un margen para incertidumbres de planificación y administración"
+            },
+            {
+              "left": "Órgano de riesgo",
+              "right": "Tejido sano cuya sensibilidad condiciona el plan"
+            }
+          ],
+          "feedbackCorrect": "Ese es el vocabulario: volúmenes concéntricos que se amplían por motivos distintos, más los tejidos sanos cercanos que condicionan el plan.",
+          "feedbackIncorrect": "Repasa el concepto: los volúmenes blanco crecen desde lo visible hasta lo que cubre incertidumbres, mientras que un órgano de riesgo no es un blanco.",
+          "help": "Ordena los tres volúmenes blanco del menor al mayor antes de relacionarlos.",
+          "sourceIds": [
+            "burnet-2004-volumes"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena los pasos previos a la primera sesión de tratamiento en la secuencia enseñada en esta lección.",
+          "items": [
+            "Simulación por TC en la posición de tratamiento",
+            "Contorneo del tumor y de las estructuras sanas",
+            "Elaboración del plan computarizado de tratamiento",
+            "Doble verificación independiente del plan",
+            "Inicio de las sesiones de tratamiento"
+          ],
+          "feedbackCorrect": "Esa es la secuencia: simular, contornear, planificar, verificar de forma independiente y solo entonces iniciar sesiones.",
+          "feedbackIncorrect": "Repasa el concepto: no se puede contornear sin la simulación y ninguna sesión inicia antes de la doble verificación.",
+          "help": "Pregúntate qué necesita tener listo cada paso antes de poder realizarse.",
+          "sourceIds": [
+            "radiologyinfo-ebt",
+            "radiologyinfo-linac",
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "Durante la práctica notas que la hoja impresa de la Sra. Marta indica un número de fracciones, mientras la pantalla de la consola muestra otro. El profesional de radioterapia está al teléfono y ella acaba de anunciarse en recepción.",
+          "prompt": "¿Qué haces con los dos números discordantes que detectaste?",
+          "options": [
+            {
+              "label": "Sigues el de la pantalla porque es más nuevo",
+              "correct": false,
+              "feedback": "No puedes saber cuál registro es correcto y elegir uno no es tu función. Repasa qué hacer ante números discordantes."
+            },
+            {
+              "label": "Muestras ambos al profesional sin elegir uno",
+              "correct": true,
+              "feedback": "Exacto. Toda discrepancia del plan va al equipo tal como se encontró. Profesional de radioterapia, física y oncólogo radioterápico la resuelven."
+            },
+            {
+              "label": "Corriges la hoja impresa a mano según pantalla",
+              "correct": false,
+              "feedback": "Alterar la hoja borra el rastro de la discrepancia. Revisa: el estudiante informa, nunca edita."
+            },
+            {
+              "label": "Calculas la dosis total para ver cuál cuadra",
+              "correct": false,
+              "feedback": "Calcular dosis para pacientes está fuera del papel del estudiante. Repasa la acción ante una discrepancia de plan."
+            }
+          ],
+          "help": "Pregúntate quién está autorizado para determinar qué registro es válido.",
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "En la sala de espera, un paciente pregunta: \"¿Por qué mi vecino tiene más sesiones que yo? ¿Mi dosis está bien?\". ¿Qué haces?",
+          "options": [
+            {
+              "label": "Explicas que la dosis depende de la edad",
+              "correct": false,
+              "feedback": "Esta lección no enseñó eso y explicar una dosis individual no es tu función. Repasa quién debe oír su pregunta."
+            },
+            {
+              "label": "Comparas su ficha con la ficha del vecino",
+              "correct": false,
+              "feedback": "Comparar fichas vulnera la privacidad de otro paciente y no resuelve su inquietud. Revisa qué hacer en su lugar."
+            },
+            {
+              "label": "Escuchas y llevas su pregunta al equipo",
+              "correct": true,
+              "feedback": "Exacto. Las preguntas sobre un tratamiento individual merecen respuesta de quien lo prescribió, y tú las transmites."
+            },
+            {
+              "label": "Calculas su dosis para probar que es exacta",
+              "correct": false,
+              "feedback": "Calcular la dosis de un paciente nunca es tu función bajo ninguna circunstancia. Repasa tus límites."
+            }
+          ],
+          "help": "Piensa quién prescribió su tratamiento y qué puedes decir sin comentar fichas ajenas.",
+          "sourceIds": [
+            "inca-radioterapia",
+            "radiologyinfo-imrt"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Ya puedes seguir la conversación",
+        "body": "Ahora puedes reconocer los términos de planificación, explicar por qué existe cada paso y mostrar al equipo cualquier número discordante sin calcular ni elegir.",
+        "line": {
+          "speaker": "caio",
+          "text": "Seguir la conversación ya ayuda mucho. Hacer los cálculos corresponde a quienes responden por ellos."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Al repasar, una compañera confunde los márgenes. ¿Qué volumen incluye el margen para incertidumbres de planificación y administración?",
+          "options": [
+            {
+              "label": "El volumen GTV",
+              "correct": false,
+              "feedback": "El GTV es lo que se ve, palpa o muestra en imagen, sin margen añadido. Repasa la secuencia de volúmenes."
+            },
+            {
+              "label": "El volumen PTV",
+              "correct": true,
+              "feedback": "Exacto. El PTV añade un margen geométrico alrededor del CTV para cubrir incertidumbres de planificación y administración."
+            },
+            {
+              "label": "El volumen CTV",
+              "correct": false,
+              "feedback": "El CTV añade un margen para enfermedad microscópica, un motivo distinto. Revisa el concepto."
+            },
+            {
+              "label": "El órgano de riesgo",
+              "correct": false,
+              "feedback": "Un órgano de riesgo es tejido sano, no un margen del blanco. Repasa el concepto."
+            }
+          ],
+          "sourceIds": [
+            "burnet-2004-volumes"
+          ]
+        },
+        {
+          "prompt": "En un caso de IMRT, ves a física médica aplicar el haz sobre un maniquí en la mesa sin ningún paciente presente. ¿Cuál es la finalidad?",
+          "options": [
+            {
+              "label": "Entrenar al equipo en el movimiento de mesa",
+              "correct": false,
+              "feedback": "Entrenar no es el motivo de esa medición. Repasa dónde se ubica este paso en la planificación."
+            },
+            {
+              "label": "Probar la máscara antes de la simulación por TC",
+              "correct": false,
+              "feedback": "El ajuste de la máscara ocurre en la simulación con el paciente. Revisa qué hace el maniquí."
+            },
+            {
+              "label": "Capturar la imagen diaria de verificación",
+              "correct": false,
+              "feedback": "La imagen diaria de verificación se hace con el paciente en la mesa. Repasa el fin del maniquí."
+            },
+            {
+              "label": "Verificar la dosis planificada en el equipo",
+              "correct": true,
+              "feedback": "Exacto. El maniquí simula el cuerpo y mide la entrega real, verificando el plan antes de tratar al paciente."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-imrt"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: el GTV es lo visible; el CTV añade un margen para enfermedad microscópica; el PTV añade un margen para...",
+          "item": {
+            "prompt": "¿Qué palabra completa la frase sobre el PTV?",
+            "options": [
+              {
+                "label": "Dosis prescrita",
+                "correct": false,
+                "feedback": "Los volúmenes blanco son regiones anatómicas, mientras que la dosis es otro concepto. Repasa la frase."
+              },
+              {
+                "label": "Incertidumbres",
+                "correct": true,
+                "feedback": "Exacto. El margen del PTV cubre incertidumbres en la planificación y la administración del tratamiento."
+              },
+              {
+                "label": "Fracciones diarias",
+                "correct": false,
+                "feedback": "Las fracciones dividen el tratamiento en el tiempo en lugar de definir un margen geométrico. Revisa la frase."
+              },
+              {
+                "label": "Imágenes de control",
+                "correct": false,
+                "feedback": "Las imágenes ayudan a definir volúmenes, pero los controles no son el motivo de este margen. Repasa."
+              }
+            ],
+            "sourceIds": [
+              "burnet-2004-volumes"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Un compañero pide ayuda: \"Calcúlame la dosis total de la Sra. Marta, es solo una multiplicación sencilla\". ¿Qué haces?",
+            "options": [
+              {
+                "label": "Haces la cuenta pues es solo multiplicar",
+                "correct": false,
+                "feedback": "Aunque parezca sencillo, calcular dosis de pacientes está fuera del papel del estudiante. Repasa el límite de esta lección."
+              },
+              {
+                "label": "Haces la cuenta y la revisas junto con él",
+                "correct": false,
+                "feedback": "Dos estudiantes no constituyen una verificación del equipo. Revisa quién atiende dudas de dosis."
+              },
+              {
+                "label": "Abres su plan para ver cómo fue diseñado",
+                "correct": false,
+                "feedback": "Abrir el plan de un paciente por curiosidad no es tu tarea. Repasa cómo responder a esa solicitud."
+              },
+              {
+                "label": "Rechazas y derivas la duda a física médica",
+                "correct": true,
+                "feedback": "Exacto. Toda duda sobre dosis corresponde a física médica. Aquí aprendes los términos sin hacer cálculos para pacientes."
+              }
+            ],
+            "sourceIds": [
+              "inca-radioterapia",
+              "iaea-ssg46-2018"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Círculos concéntricos GTV, CTV y PTV, con el motivo de cada margen y un órgano de riesgo al lado, sin números",
+        "Flujo de la simulación a la primera aplicación con la etapa de doble verificación destacada"
+      ]
+    },
+    {
+      "id": "s-rt-07",
+      "code": "S-RT.07",
+      "title": "Técnicas, controles de calidad y desviaciones",
+      "objective": "Hoy aprenderás a reconocer técnicas y controles de calidad e indicar qué hacer cuando falla una prueba.",
+      "competency": "Reconocer nombres de técnicas, el ritmo de los controles de calidad y la acción ante una prueba fallida o desviación.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Sala del acelerador lineal, antes del primer paciente",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "Antes de que entre el primer paciente, el equipo pasa una prueba. Si no aprueba, la agenda espera."
+          },
+          {
+            "speaker": "duda",
+            "text": "¿Aunque la sala de espera esté llena? ¿Nadie hace una excepción?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Gran pregunta para hoy. ¿Quién decide qué pasa cuando falla un control de calidad?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Los controles tienen calendario, los fallos tienen ruta",
+        "body": "Las técnicas incluyen radioterapia conformada tridimensional, IMRT y VMAT. En IMRT se modula la intensidad del haz; en VMAT las láminas se mueven mientras gira el gantry. Elegir la técnica corresponde al oncólogo radioterápico. El programa de calidad fija los controles: pruebas de seguridad de la fuente, dosis absorbida en agua en teleterapia, integridad del cabezal de fuente sellada y auditorías externas independientes. Prueba fuera de tolerancia: detente e informa. Un defecto de seguridad o desviación mayor retira el equipo hasta su reparación y liberación por física. Todo desvío del plan se registra, investiga y notifica; los eventos significativos van a la autoridad reguladora y se informa al paciente.",
+        "keyPoints": [
+          "Los nombres de técnicas son vocabulario: elegir una nunca es función del estudiante.",
+          "Seguridad de la fuente, dosis, integridad del cabezal y auditorías forman controles por capas.",
+          "Prueba fuera de tolerancia: detenerte y avisar al profesional de radioterapia y a física médica."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "De la lección anterior: ¿qué ocurre con un plan de tratamiento antes de iniciar las sesiones?",
+          "options": [
+            {
+              "label": "Pasa por una doble verificación independiente",
+              "correct": true,
+              "feedback": "Exacto. Hoy ves que los equipos, igual que los planes, también pasan por controles periódicos de calidad."
+            },
+            {
+              "label": "El profesional de radioterapia lo rehace a diario",
+              "correct": false,
+              "feedback": "El profesional de radioterapia sigue el plan aprobado sin reescribirlo. Repasa el paso previo a la primera sesión."
+            },
+            {
+              "label": "Se envía a casa para que el paciente lo apruebe",
+              "correct": false,
+              "feedback": "La lección no dice eso; verificar el plan corresponde al equipo. Revisa el paso de verificación."
+            },
+            {
+              "label": "Se sustituye por la imagen de referencia",
+              "correct": false,
+              "feedback": "Las imágenes y los planes son distintos y no se sustituyen entre sí. Repasa la secuencia de planificación."
+            }
+          ],
+          "help": "Vuelve al penúltimo paso antes de la primera sesión de tratamiento.",
+          "sourceIds": [
+            "radiologyinfo-linac"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada control de calidad con lo que verifica.",
+          "pairs": [
+            {
+              "left": "Prueba de seguridad de la fuente",
+              "right": "Confirma antes de tratar que los dispositivos de seguridad responden"
+            },
+            {
+              "left": "Dosis absorbida en agua en teleterapia",
+              "right": "Mide la salida que el haz entrega a los pacientes"
+            },
+            {
+              "left": "Vigilancia del cabezal de fuente sellada",
+              "right": "Comprueba que la carcasa permanezca intacta y blindada"
+            },
+            {
+              "left": "Auditoría externa independiente",
+              "right": "Revisión realizada por especialistas externos al servicio"
+            }
+          ],
+          "feedbackCorrect": "Esas son las capas: controles de seguridad de la sesión, verificación de dosis, contención de la fuente y una revisión externa independiente.",
+          "feedbackIncorrect": "Repasa el concepto: cada control verifica un aspecto distinto, según el calendario del programa de calidad del servicio.",
+          "help": "Empieza por el control que protege cada sesión y por el que viene de fuera.",
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "multiple-choice",
+          "role": "practice",
+          "prompt": "Observas un tratamiento cuya ficha indica VMAT. ¿Qué coincide con lo enseñado en esta lección?",
+          "options": [
+            {
+              "label": "La mesa gira alrededor de un equipo fijo",
+              "correct": false,
+              "feedback": "El gantry gira alrededor del paciente, no la mesa alrededor del equipo. Repasa el concepto."
+            },
+            {
+              "label": "Las láminas del colimador se retiran",
+              "correct": false,
+              "feedback": "Las láminas del colimador siguen siendo centrales en esta técnica. Revisa cómo funciona VMAT."
+            },
+            {
+              "label": "El gantry gira mientras las láminas se mueven",
+              "correct": true,
+              "feedback": "Exacto. En VMAT la modulación ocurre de forma continua mientras el gantry gira. La reconoces sin recomendar ni cambiar nada."
+            },
+            {
+              "label": "Las láminas quedan fijas durante el giro",
+              "correct": false,
+              "feedback": "En VMAT las láminas del colimador cambian de posición durante el giro. Repasa lo que dice la lección."
+            }
+          ],
+          "help": "Repasa en el concepto qué cambia entre IMRT y VMAT.",
+          "sourceIds": [
+            "radiologyinfo-imrt"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "Antes del primer paciente ayudas a leer el valor del control de calidad diario. La lectura queda fuera de la tolerancia del formulario del servicio. Alguien comenta: \"Ayer estaba bien, empecemos antes de atrasarnos\".",
+          "prompt": "¿Qué haces con este resultado fuera de tolerancia?",
+          "options": [
+            {
+              "label": "Repites la prueba hasta lograr un valor válido",
+              "correct": false,
+              "feedback": "Repetir pruebas buscando un valor aceptable oculta lo ocurrido. Repasa la ruta ante una prueba fallida."
+            },
+            {
+              "label": "Anotas el valor válido de ayer para no atrasar",
+              "correct": false,
+              "feedback": "Registrar un valor distinto falsifica el registro. Revisa: los resultados se informan tal como se midieron."
+            },
+            {
+              "label": "Llamas al primer paciente pues ayer aprobó",
+              "correct": false,
+              "feedback": "La lectura de ayer no garantiza el equipo hoy. Repasa qué exige una prueba fallida."
+            },
+            {
+              "label": "Avisas al profesional y a física, y esperas",
+              "correct": true,
+              "feedback": "Exacto. Una prueba fallida significa detenerte e informar. Decidir qué hacer con el equipo corresponde a sus responsables."
+            }
+          ],
+          "help": "Piensa qué significa la lectura de hoy y quién responde por el equipo.",
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "radiologyinfo-linac"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "Al final del turno, mientras archivas fichas, notas que la ficha del Sr. Jorge incluye un accesorio que no recuerdas haber visto hoy en la mesa. Él ya se fue y su próxima sesión es mañana.",
+          "prompt": "¿Qué haces con lo que notaste en la ficha?",
+          "options": [
+            {
+              "label": "Anotas en la ficha que sí se usó el accesorio",
+              "correct": false,
+              "feedback": "Documentar algo que no presenciaste crea un registro falso. Repasa qué hacer cuando surge una duda después."
+            },
+            {
+              "label": "Avisas hoy al profesional sin editar la ficha",
+              "correct": true,
+              "feedback": "Exacto. Sin juzgar si hubo desviación, informas lo que notaste. Cualquier investigación corresponde al equipo."
+            },
+            {
+              "label": "Tachas el accesorio de la ficha para cuadrarla",
+              "correct": false,
+              "feedback": "Tacharlo borra el rastro, y la ficha no te corresponde editarla. Revisa la acción correcta."
+            },
+            {
+              "label": "Esperas hasta mañana para ver si aparece",
+              "correct": false,
+              "feedback": "Esperar retrasa información que el equipo puede necesitar hoy. Repasa cuándo informar lo que notaste."
+            }
+          ],
+          "help": "Separa lo que sabes con certeza de lo que simplemente no recuerdas haber visto.",
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "La agenda espera",
+        "body": "Ahora puedes reconocer nombres de técnicas, situar los controles de calidad e informar al equipo una prueba fallida o posible desviación sin repetir ni reescribir nada.",
+        "line": {
+          "speaker": "lia",
+          "text": "Avisar de un fallo al instante es como funciona un servicio seguro. Nadie pierde puntos por hablar."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Una compañera pregunta si ustedes, como estudiantes, pueden recomendar VMAT para un paciente atendido hoy. ¿Qué respondes?",
+          "options": [
+            {
+              "label": "Pueden recomendarla si física lo aprueba",
+              "correct": false,
+              "feedback": "Una aprobación no cambia el límite: los estudiantes no eligen técnicas de tratamiento. Repasa a quién corresponde."
+            },
+            {
+              "label": "Eso corresponde al profesional del equipo",
+              "correct": false,
+              "feedback": "El profesional de radioterapia aplica el tratamiento planificado y no prescribe técnicas. Revisa de nuevo."
+            },
+            {
+              "label": "Eso corresponde a quien posiciona al paciente",
+              "correct": false,
+              "feedback": "Posicionar es una función distinta, sin relación con elegir técnicas. Repasa el concepto."
+            },
+            {
+              "label": "Eso corresponde al oncólogo radioterápico",
+              "correct": true,
+              "feedback": "Exacto. Elegir la técnica corresponde al oncólogo radioterápico, mientras los estudiantes usan los nombres como vocabulario."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-imrt"
+          ]
+        },
+        {
+          "prompt": "Un incidente provocó que un tratamiento difiriera del plan. ¿Qué se espera del servicio después?",
+          "options": [
+            {
+              "label": "Investigar y notificar la desviación",
+              "correct": true,
+              "feedback": "Exacto. Se registra, investiga y notifica por los canales del servicio; los eventos significativos van a la autoridad reguladora según las normas locales y se informa al paciente."
+            },
+            {
+              "label": "Borrar el registro y repetir la fracción",
+              "correct": false,
+              "feedback": "Borrar un registro es justo lo contrario de lo esperado. Repasa la ruta ante una desviación."
+            },
+            {
+              "label": "Informarlo solo en la próxima auditoría",
+              "correct": false,
+              "feedback": "Esperar una auditoría deja la desviación sin investigar ahora. Revisa de nuevo."
+            },
+            {
+              "label": "No decir nada al paciente para no alarmarlo",
+              "correct": false,
+              "feedback": "El paciente afectado debe ser informado. Repasa qué se espera del servicio."
+            }
+          ],
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "iaea-gsr-part3-2014"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: un control de calidad que falla significa detenerse y...",
+          "item": {
+            "prompt": "El control diario de seguridad falló. ¿Cuál es tu parte en ese momento?",
+            "options": [
+              {
+                "label": "Repetirlo hasta obtener un valor aceptable",
+                "correct": false,
+                "feedback": "Repetirlo buscando otra lectura no informa a nadie. Repasa la frase que completaste."
+              },
+              {
+                "label": "Avisar al profesional y a física médica",
+                "correct": true,
+                "feedback": "Exacto. Detenerte e informar: quienes responden por el equipo deciden el siguiente paso."
+              },
+              {
+                "label": "Anotarlo para comentarlo al fin del turno",
+                "correct": false,
+                "feedback": "Al fin del turno ya podrían haberse tratado pacientes. Revisa de nuevo."
+              },
+              {
+                "label": "Liberar la sala tras una breve pausa",
+                "correct": false,
+                "feedback": "Liberar una sala de tratamiento nunca es decisión de un estudiante. Repasa la frase."
+              }
+            ],
+            "sourceIds": [
+              "iaea-ssg46-2018"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Durante un control sin paciente, el profesional de radioterapia muestra que un botón de parada de emergencia de la pared no detuvo el equipo. Un compañero dice: \"Hay otros botones, podemos usar la sala\". ¿Qué respalda esta lección?",
+            "options": [
+              {
+                "label": "Los demás botones bastan hasta el servicio",
+                "correct": false,
+                "feedback": "Un equipo con defecto de seguridad sale de servicio hasta ser reparado. Repasa la norma."
+              },
+              {
+                "label": "Basta registrarlo hasta la auditoría externa",
+                "correct": false,
+                "feedback": "Las auditorías son periódicas, mientras el defecto existe ahora mismo. Revisa qué respalda la lección."
+              },
+              {
+                "label": "Queda fuera de servicio hasta ser reparado",
+                "correct": true,
+                "feedback": "Exacto. Un defecto de seguridad o desviación mayor saca el equipo de servicio hasta que sea reparado y liberado por física. El equipo conduce ese proceso."
+              },
+              {
+                "label": "La puerta cerrada compensa el botón dañado",
+                "correct": false,
+                "feedback": "La puerta es otra barrera y no sustituye un botón de parada operativo. Repasa el concepto."
+              }
+            ],
+            "sourceIds": [
+              "iaea-ssg46-2018"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Cuatro capas de control: seguridad de la fuente, dosis, integridad del cabezal y auditoría independiente, con frecuencia definida por el servicio",
+        "Ruta de la prueba fallida: detenerte, avisar y esperar la decisión del equipo"
+      ]
+    },
+    {
+      "id": "s-rt-08",
+      "code": "S-RT.08",
+      "title": "Verificación y comunicación",
+      "objective": "Hoy aprenderás a detectar una discrepancia entre registros y a informarla al equipo en el orden enseñado.",
+      "competency": "Reconocer discrepancias de identidad, plan, posición, accesorios o relato y escalarlas al equipo, sin corregir ni juzgar.",
+      "minutes": 7,
+      "scene": {
+        "setting": "Sala de control, último día del módulo",
+        "lines": [
+          {
+            "speaker": "lia",
+            "text": "Hoy juntamos todo. Verás casos donde algo no coincide y tu parte sigue siendo la misma cada vez."
+          },
+          {
+            "speaker": "duda",
+            "text": "Detenerme y avisar ya lo tengo claro. ¿Pero qué digo exactamente? A veces me bloqueo al hablar con el profesional de radioterapia."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Entonces practiquemos la frase junto con la decisión: qué viste, dónde apareció y qué necesitas del equipo."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Cinco verificaciones y una secuencia clara",
+        "body": "En esta lección se verifican cinco aspectos antes de cada sesión: identidad, plan, posicionamiento, accesorios y relato del paciente. El servicio identifica a los pacientes con más de un método independiente, como nombre, fecha de nacimiento y fotografía en la ficha cuando está disponible. Si algo difiere, comunica en el orden de esta lección: detente; llama a quien conduce la sesión; indica el hecho que viste sin interpretar; indica dónde apareció; espera la respuesta del equipo. El equipo lo resuelve. Nunca editas registros ni eliges entre datos discordantes. El personal de sala notifica al responsable de protección radiológica cualquier evento que pueda afectar la exposición o el riesgo.",
+        "keyPoints": [
+          "Identidad, plan, posicionamiento, accesorios y relato: las cinco verificaciones.",
+          "Indica el hecho y dónde apareció, sin sacar conclusiones.",
+          "El equipo lo resuelve. Muestras la discrepancia sin editar."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "De la lección anterior: ¿qué exige de ti un control de calidad fallido?",
+          "options": [
+            {
+              "label": "Repetirlo hasta que la lectura mejore",
+              "correct": false,
+              "feedback": "Repetir pruebas buscando un mejor valor oculta lo ocurrido. Repasa la norma de la lección anterior."
+            },
+            {
+              "label": "Copiar el valor obtenido el día anterior",
+              "correct": false,
+              "feedback": "Copiar un número anterior falsifica el registro. Revisa qué debes hacer."
+            },
+            {
+              "label": "Detenerte y avisar a quien sea responsable",
+              "correct": true,
+              "feedback": "Exacto. Hoy llevas ese mismo hábito a los registros y relatos, y practicas cómo expresarlo."
+            },
+            {
+              "label": "Esperar hasta la próxima auditoría externa",
+              "correct": false,
+              "feedback": "Las auditorías son periódicas y nunca sustituyen informar un fallo al instante. Repasa la norma."
+            }
+          ],
+          "help": "Vuelve a la ruta de respuesta ante una prueba fallida de la lección anterior.",
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "iaea-gsr-part3-2014"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada situación con el punto de verificación al que afecta.",
+          "pairs": [
+            {
+              "left": "La fotografía de consola no coincide con el paciente",
+              "right": "Identidad"
+            },
+            {
+              "left": "Ficha y pantalla muestran distinto número de fracciones",
+              "right": "Plan"
+            },
+            {
+              "left": "Las marcas de la piel no coinciden con los láseres",
+              "right": "Posicionamiento"
+            },
+            {
+              "left": "Un soporte listado en la ficha no está en la mesa",
+              "right": "Accesorios"
+            }
+          ],
+          "feedbackCorrect": "Nombrar el punto ayuda a exponer el hecho con claridad, y en los cuatro casos la acción es igual: llevarlo al equipo.",
+          "feedbackIncorrect": "Repasa los cinco puntos de verificación en el concepto: en cada situación, pregúntate qué es lo que difiere.",
+          "help": "En cada situación, pregúntate qué no coincide: ¿la persona, el número, la alineación o el elemento?",
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "radiologyinfo-ebt"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena cómo informar una discrepancia en la secuencia enseñada en esta lección.",
+          "items": [
+            "Detener lo que estás haciendo",
+            "Llamar a quien conduce la sesión",
+            "Indicar el hecho que viste, sin interpretar",
+            "Indicar dónde apareció el dato",
+            "Esperar la respuesta del equipo"
+          ],
+          "feedbackCorrect": "Esa es la secuencia practicada en esta lección: detenerte, llamar, hecho, lugar y esperar.",
+          "feedbackIncorrect": "Repasa el concepto: primero te detienes y llamas, la respuesta del equipo va al final y el hecho va antes de dónde apareció.",
+          "help": "Empieza y termina con los dos pasos en los que no estás hablando.",
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "La agenda de hoy incluye dos pacientes con nombres parecidos. El Sr. Jorge ya está en la mesa de tratamiento. La fotografía en consola muestra otro rostro y el nombre en pantalla es casi igual al suyo. El profesional de radioterapia se dispone a activar el haz.",
+          "prompt": "¿Qué haces antes de que se active el haz?",
+          "options": [
+            {
+              "label": "Preguntas su nombre y sigues si lo confirma",
+              "correct": false,
+              "feedback": "Los nombres parecidos son justo la trampa aquí, y continuar no te corresponde. Repasa qué hacer con la fotografía."
+            },
+            {
+              "label": "Asumes que está bien pues la foto será vieja",
+              "correct": false,
+              "feedback": "Justificar la diferencia supone juzgar algo que no puedes verificar. Revisa la acción correcta."
+            },
+            {
+              "label": "Cambias en pantalla a la ficha del otro paciente",
+              "correct": false,
+              "feedback": "Cambiar registros por tu cuenta decide solo sin saber cuál es correcto. Repasa: informas, el equipo resuelve."
+            },
+            {
+              "label": "Avisas ya al profesional por la foto distinta",
+              "correct": true,
+              "feedback": "Exacto. Antes de activar el haz, una discrepancia de identidad se informa con claridad y la sesión no avanza hasta resolverla."
+            }
+          ],
+          "help": "Piensa qué punto de verificación está afectado y cuándo debe saberlo el profesional de radioterapia.",
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "who-identificacao-paciente-2007"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "La administración del tratamiento está en curso. Por el intercomunicador, la Sra. Marta dice: \"No me siento bien\". El profesional de radioterapia mira otro monitor y parece no haberla oído.",
+          "prompt": "¿Qué haces en cuanto oyes a la Sra. Marta?",
+          "options": [
+            {
+              "label": "Respondes que ya falta poco y que se relaje",
+              "correct": false,
+              "feedback": "Pedirle calma sin avisar a nadie oculta un síntoma al equipo. Repasa quién debe oír sus palabras."
+            },
+            {
+              "label": "Avisas ya al profesional con sus palabras",
+              "correct": true,
+              "feedback": "Exacto. No evalúas cómo se siente: informas al instante lo que oíste y el profesional de radioterapia decide qué sigue."
+            },
+            {
+              "label": "Esperas a que termine el haz para avisar",
+              "correct": false,
+              "feedback": "Esperar retrasa información que el equipo necesita ahora mismo. Revisa cuándo hablar."
+            },
+            {
+              "label": "Le dices que esa sensación es común y pasa",
+              "correct": false,
+              "feedback": "Decir que es común evalúa un síntoma, y esta lección no respalda esa respuesta. Repasa tu papel."
+            }
+          ],
+          "help": "Pregúntate quién puede actuar ahora mismo y qué le falta saber.",
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "inca-radioterapia"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Ya sabes qué decir",
+        "body": "Ahora puedes detectar una discrepancia en los cinco puntos de verificación e informarla al equipo en la secuencia entrenada. Esta unidad no te habilita para planificar, aplicar tratamientos ni actuar como dosimetrista: te entrena para notar y avisar.",
+        "line": {
+          "speaker": "lia",
+          "text": "Quien se detiene y habla protege al paciente. Esa es tu parte para mantener segura esta sala."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Antes de activar el haz notas que la fecha de nacimiento en la ficha difiere de la del documento del paciente. ¿Qué haces?",
+          "options": [
+            {
+              "label": "Actualizas la ficha con la fecha del documento",
+              "correct": false,
+              "feedback": "Editar un registro por tu cuenta está fuera de tu papel, incluso con el documento en mano. Repasa qué hacer con ambos datos."
+            },
+            {
+              "label": "Preguntas al paciente cuál es y la anotas",
+              "correct": false,
+              "feedback": "Anotar la respuesta sigue editando el registro por tu cuenta. Revisa cuál es tu parte."
+            },
+            {
+              "label": "Te detienes y muestras ambos al profesional",
+              "correct": true,
+              "feedback": "Exacto. Toda discrepancia de identidad va al equipo mostrando ambos registros tal como están."
+            },
+            {
+              "label": "Sigues pues nombre y fotografía coinciden",
+              "correct": false,
+              "feedback": "Dos datos coincidentes no anulan uno que difiere. Repasa la secuencia de comunicación."
+            }
+          ],
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "who-identificacao-paciente-2007"
+          ]
+        },
+        {
+          "prompt": "Al informar una discrepancia al profesional de radioterapia, ¿qué frase describe el hecho sin interpretar?",
+          "options": [
+            {
+              "label": "Creo que el sistema mezcló a los pacientes",
+              "correct": false,
+              "feedback": "Esa frase añade una explicación que no puedes confirmar. Repasa: cíñete a lo que viste."
+            },
+            {
+              "label": "La foto de consola no coincide con el paciente",
+              "correct": true,
+              "feedback": "Exacto. Esa frase expone lo observado y dónde apareció, dejando la conclusión al equipo."
+            },
+            {
+              "label": "Su posición está mal y hay que moverlo",
+              "correct": false,
+              "feedback": "Esa frase saca una conclusión e indica una acción. Revisa la diferencia entre hecho y opinión."
+            },
+            {
+              "label": "Seguro es un error sin importancia en la ficha",
+              "correct": false,
+              "feedback": "Esa frase minimiza la discrepancia sin fundamento. Repasa qué incluye un aviso claro."
+            }
+          ],
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: si algo no coincide, me detengo y llamo a...",
+          "item": {
+            "prompt": "En la secuencia enseñada, ¿a quién llamas justo después de detenerte?",
+            "options": [
+              {
+                "label": "Quien conduce la sesión",
+                "correct": true,
+                "feedback": "Exacto. Quien conduce la sesión recibe el aviso y convoca al resto del equipo si hace falta."
+              },
+              {
+                "label": "Otro compañero en práctica",
+                "correct": false,
+                "feedback": "Un compañero puede ayudarte a pensar, pero no puede resolver una discrepancia. Repasa la frase."
+              },
+              {
+                "label": "El paciente en la mesa",
+                "correct": false,
+                "feedback": "El paciente no es responsable de resolver registros discordantes. Revisa la frase."
+              },
+              {
+                "label": "La recepción del servicio",
+                "correct": false,
+                "feedback": "Recepción no conduce la sesión de tratamiento. Repasa la secuencia enseñada."
+              }
+            ],
+            "sourceIds": [
+              "iaea-ssg46-2018"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Un compañero te pide firmar que presenciaste una verificación que no viste: \"Es solo para que la ficha quede completa\". ¿Qué haces?",
+            "options": [
+              {
+                "label": "Firmas porque confías en su trabajo",
+                "correct": false,
+                "feedback": "Firmar algo que no presenciaste crea un registro falso, más allá de la confianza. Repasa tu papel."
+              },
+              {
+                "label": "Firmas con lápiz para poder borrarlo luego",
+                "correct": false,
+                "feedback": "Una marca temporal sigue dando fe de algo que nunca viste. Revisa qué debes hacer."
+              },
+              {
+                "label": "Pides a tu compañero que firme por ti",
+                "correct": false,
+                "feedback": "Cambiar firmas sigue dejando una verificación no presenciada en la ficha. Repasa quién debe saberlo."
+              },
+              {
+                "label": "Te niegas a firmar e informas al profesional",
+                "correct": true,
+                "feedback": "Exacto. Nunca registras lo que no presenciaste, y la petición se informa con claridad a quien conduce el turno."
+              }
+            ],
+            "sourceIds": [
+              "iaea-ssg46-2018"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Lista con los cinco puntos de verificación, cada uno con un ejemplo de discrepancia",
+        "Tarjeta de comunicación en cinco pasos: detenerte, llamar, hecho, lugar, esperar"
+      ]
+    }
+  ]
+}

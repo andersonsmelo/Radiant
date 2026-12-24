@@ -1,0 +1,19 @@
+TRI-A8 — execuções vermelhas de LocalizedCurriculumCatalog.test.ts (Node 20.20.2, 2026-12-24)
+
+1) Teste antigo com as 40 unidades traduzidas (procurava uma unidade sem tradução):
+  ● LocalizedCurriculumCatalog (EUA-A4) › em es, a unidade traduzida vem em espanhol e a que ainda não foi traduzida cai inteira no inglês
+    TypeError: Cannot read properties of undefined (reading 'lessonIds')
+Tests:       1 failed, 59 passed, 60 total
+
+2) Teste novo, com a queda para o inglês retirada de ProductionCurriculumCatalog.ts (a unidade sai em português):
+  ● LocalizedCurriculumCatalog (EUA-A4) › em es, unidade sem tradução cai inteira no inglês, menos o marco de fim de unidade
+Tests:       1 failed, 28 passed, 29 total
+    -         "body": "Today you will learn to separate technical tasks from clinical decisions and recognize when to ask the team for support.",
+    +         "body": "Hoje você vai conseguir separar o que é tarefa técnica, o que é decisão clínica e quando pedir apoio à equipe.",
+
+3) Teste novo, com a s-rt retirada do índice de lotes em espanhol (39 de 40):
+  ● LocalizedCurriculumCatalog (EUA-A4) › em es, as 40 unidades vêm em espanhol, com os IDs de pt-BR
+    -   "batch:rtg-2026:s-rt",
+Tests:       1 failed, 28 passed, 29 total
+
+Os dois defeitos foram desfeitos depois de cada execução. Sem eles: 29 de 29.
