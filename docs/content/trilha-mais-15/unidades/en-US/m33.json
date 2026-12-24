@@ -229,7 +229,7 @@
             "hist",
             "center"
           ],
-          "prompt": "When the bars on screen form a row, how do you find the center?",
+          "prompt": "How can you find the middle cube as you unstack the cubes without losing a reading?",
           "options": [
             {
               "label": "30",
@@ -255,16 +255,16 @@
           "diagramId": "mediana-em-fila",
           "steps": [
             {
-              "caption": "Each dot represents one pixel.",
-              "description": "Four columns appear with two, one, one and one dots."
+              "caption": "The darkest shade occurs twice.",
+              "description": "Two dark cubes are stacked behind the 40 disc. To the right, three progressively lighter cubes have discs marked 90, 150 and 220."
             },
             {
-              "caption": "Keep repeated values when sorting.",
-              "description": "Five dots line up from lowest to highest with two equal values first."
+              "caption": "In the sorted row each cube has a place, including the second 40.",
+              "description": "Five blue-edged cubes stand side by side. The discs in front read 40, 40, 90, 150 and 220."
             },
             {
-              "caption": "Two pixels lie on either side of the center.",
-              "description": "A ring surrounds the third dot in the row of five."
+              "caption": "The median is 90. Two cubes sit on either side.",
+              "description": "An amber frame highlights the middle cube and the 90 disc. Two blue brackets, each marked 2, group the pairs on either side."
             }
           ],
           "question": "Another image region yielded 14, 10, 30, 10 and 17. What is its median?"

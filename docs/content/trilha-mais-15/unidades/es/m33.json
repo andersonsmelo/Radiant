@@ -229,7 +229,7 @@
             "hist",
             "center"
           ],
-          "prompt": "Cuando las barras de la pantalla forman una fila, ¿cómo localizas el centro?",
+          "prompt": "¿Cómo encuentras el cubo central al deshacer la pila sin perder una lectura?",
           "options": [
             {
               "label": "30",
@@ -255,16 +255,16 @@
           "diagramId": "mediana-em-fila",
           "steps": [
             {
-              "caption": "Cada punto representa un píxel.",
-              "description": "Aparecen cuatro columnas con dos, uno, uno y un punto."
+              "caption": "El tono más oscuro aparece dos veces.",
+              "description": "Dos cubos oscuros están apilados detrás del disco 40. A la derecha, tres cubos cada vez más claros tienen discos con 90, 150 y 220."
             },
             {
-              "caption": "Conserva los valores repetidos al ordenar.",
-              "description": "Cinco puntos se alinean de menor a mayor, con dos valores iguales al inicio."
+              "caption": "En la fila ordenada cada cubo ocupa un lugar, incluido el segundo 40.",
+              "description": "Cinco cubos con bordes azules están alineados. Los discos delante de ellos indican 40, 40, 90, 150 y 220."
             },
             {
-              "caption": "Hay dos píxeles a cada lado del centro.",
-              "description": "Un aro rodea el tercer punto de la fila de cinco."
+              "caption": "La mediana es 90. Hay dos cubos a cada lado.",
+              "description": "Un marco ámbar destaca el cubo central y el disco 90. Dos llaves azules con el número 2 agrupan los pares laterales."
             }
           ],
           "question": "En otra región de la imagen aparecen 14, 10, 30, 10 y 17. ¿Cuál es la mediana?"

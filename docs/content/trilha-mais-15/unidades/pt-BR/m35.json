@@ -713,7 +713,7 @@
         "setting": "Troca de turno",
         "lines": [
           {
-            "speaker": "duda",
+            "speaker": "caio",
             "text": "Respondi que ouvi. A equipe sabe o que entendi?"
           },
           {
@@ -774,10 +774,10 @@
             "team",
             "check"
           ],
-          "prompt": "Duda ouviu o pedido sobre os freios. Como fazer Lia perceber exatamente o que Duda entendeu?",
+          "prompt": "Caio ouviu o pedido sobre os freios. Como fazer Lia perceber exatamente o que Caio entendeu?",
           "feedbackCorrect": "A repetição permite corrigir um alvo trocado antes de agir.",
-          "feedbackIncorrect": "Um simples “ouvi” não informa se Duda entendeu quais freios verificar.",
-          "speaker": "duda",
+          "feedbackIncorrect": "Um simples “ouvi” não informa se Caio entendeu quais freios verificar.",
+          "speaker": "caio",
           "turns": [
             {
               "line": "Basta dizer que ouvi?",
@@ -884,7 +884,7 @@
             "team",
             "check"
           ],
-          "prompt": "No esquema da maca, que caminho o pedido percorre até Lia saber que foi entendido?",
+          "prompt": "Como o robô azul confere se o robô âmbar entendeu o pedido?",
           "options": [
             {
               "label": "Pedido",
@@ -910,16 +910,16 @@
           "diagramId": "confirmacao-em-circuito",
           "steps": [
             {
-              "caption": "Lia pede a Caio que confira os freios.",
-              "description": "Uma seta liga dois círculos, da esquerda para a direita."
+              "caption": "O robô azul envia o pedido ao robô âmbar.",
+              "description": "Dois robôs se encaram. O azul lança por cima um balão com o ícone de uma lista. A lista aparece no peito do robô âmbar."
             },
             {
-              "caption": "Caio repete qual tarefa entendeu.",
-              "description": "Uma seta de retorno liga o círculo direito ao esquerdo por baixo."
+              "caption": "Quem recebeu devolve o pedido para que o colega confira o que foi entendido.",
+              "description": "O robô âmbar devolve o mesmo balão pelo caminho inferior. Pontos âmbar completam o círculo entre os robôs."
             },
             {
-              "caption": "Lia confirma que ouviu o pedido de volta como o fez.",
-              "description": "Um anel se fecha em torno das duas setas."
+              "caption": "O robô azul confirma a mensagem recebida de volta e fecha o circuito.",
+              "description": "Os caminhos formam um anel fechado, metade azul e metade âmbar. O robô azul carimba a lista com uma marca de confirmação."
             }
           ],
           "question": "Após ouvir “Lia, confira a lista”, Lia diz “Vou conferir a lista”. Que etapa é essa?"

@@ -713,7 +713,7 @@
         "setting": "Cambio de turno",
         "lines": [
           {
-            "speaker": "duda",
+            "speaker": "caio",
             "text": "Dije que escuché. ¿Sabe el equipo qué entendí?"
           },
           {
@@ -774,10 +774,10 @@
             "team",
             "check"
           ],
-          "prompt": "Duda oyó la petición sobre los frenos. ¿Cómo puede saber Lia qué entendió Duda?",
+          "prompt": "Caio oyó la petición sobre los frenos. ¿Cómo puede saber Lia qué entendió Caio?",
           "feedbackCorrect": "La repetición permite corregir el objeto antes de actuar.",
-          "feedbackIncorrect": "Un simple «escuché» no aclara qué frenos entendió Duda que debía verificar.",
-          "speaker": "duda",
+          "feedbackIncorrect": "Un simple «escuché» no aclara qué frenos entendió Caio que debía verificar.",
+          "speaker": "caio",
           "turns": [
             {
               "line": "¿Basta decir que escuché?",
@@ -884,7 +884,7 @@
             "team",
             "check"
           ],
-          "prompt": "En el esquema de la camilla, ¿qué camino sigue la petición hasta que Lia sabe que se entendió?",
+          "prompt": "¿Cómo comprueba el robot azul que el robot ámbar entendió la petición?",
           "options": [
             {
               "label": "Petición",
@@ -910,16 +910,16 @@
           "diagramId": "confirmacao-em-circuito",
           "steps": [
             {
-              "caption": "Lia pide a Caio que compruebe los frenos.",
-              "description": "Una flecha une dos círculos de izquierda a derecha."
+              "caption": "El robot azul envía la petición al robot ámbar.",
+              "description": "Dos robots están frente a frente. El azul lanza por arriba un globo con el icono de una lista. La lista aparece en el pecho del robot ámbar."
             },
             {
-              "caption": "Caio repite la tarea que entendió.",
-              "description": "Una flecha inferior vuelve del círculo derecho al izquierdo."
+              "caption": "Quien recibió la petición la devuelve para que el compañero compruebe lo entendido.",
+              "description": "El robot ámbar devuelve el mismo globo por debajo. Puntos ámbar completan el círculo entre los robots."
             },
             {
-              "caption": "Lia confirma que la repetición coincide con la petición.",
-              "description": "Un aro se cierra alrededor de ambas flechas."
+              "caption": "El robot azul confirma el mensaje devuelto y cierra el circuito.",
+              "description": "Los caminos forman un anillo cerrado, mitad azul y mitad ámbar. El robot azul estampa una marca de confirmación en la lista."
             }
           ],
           "question": "Tras oír «Lia, comprueba la lista», Lia dice «Voy a comprobar la lista». ¿Qué paso es?"

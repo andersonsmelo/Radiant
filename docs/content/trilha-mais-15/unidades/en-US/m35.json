@@ -713,7 +713,7 @@
         "setting": "Shift handoff",
         "lines": [
           {
-            "speaker": "duda",
+            "speaker": "caio",
             "text": "I said I heard. Does the team know what I understood?"
           },
           {
@@ -774,10 +774,10 @@
             "team",
             "check"
           ],
-          "prompt": "Duda heard the request about the brakes. How can Lia tell exactly what Duda understood?",
+          "prompt": "Caio heard the request about the brakes. How can Lia tell exactly what Caio understood?",
           "feedbackCorrect": "A read-back lets the sender catch a mistaken target before action.",
           "feedbackIncorrect": "Just saying “I heard” leaves the choice of brakes unclear.",
-          "speaker": "duda",
+          "speaker": "caio",
           "turns": [
             {
               "line": "Can I just say I heard?",
@@ -884,7 +884,7 @@
             "team",
             "check"
           ],
-          "prompt": "In the stretcher diagram, what path does the request follow until Lia knows it was understood?",
+          "prompt": "How does the blue robot check that the amber robot understood the request?",
           "options": [
             {
               "label": "Request",
@@ -910,16 +910,16 @@
           "diagramId": "confirmacao-em-circuito",
           "steps": [
             {
-              "caption": "Lia asks Caio to check the brakes.",
-              "description": "An arrow connects two circles from left to right."
+              "caption": "The blue robot sends the request to the amber robot.",
+              "description": "Two robots face each other. The blue one sends a bubble with a checklist icon overhead. The list appears on the amber robot’s chest."
             },
             {
-              "caption": "Caio repeats the task he understood.",
-              "description": "A lower arrow returns from the right circle to the left."
+              "caption": "The receiver sends the request back so the sender can check what was understood.",
+              "description": "The amber robot returns the same bubble along the lower path. Amber dots complete the circle between the robots."
             },
             {
-              "caption": "Lia confirms that the read-back matches her request.",
-              "description": "A ring closes around the two arrows."
+              "caption": "The blue robot confirms the returned message and closes the loop.",
+              "description": "The paths form a closed ring, half blue and half amber. The blue robot stamps a check mark on the list."
             }
           ],
           "question": "After hearing “Lia, check the list”, Lia says “I will check the list”. Which step is this?"
