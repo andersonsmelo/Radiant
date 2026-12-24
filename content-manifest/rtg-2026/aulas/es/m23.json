@@ -1,0 +1,2309 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m23",
+    "code": "M23",
+    "title": "Lectura crítica de la imagen y análisis de rechazadas",
+    "summary": "Una rutina de lectura en radiografías reales de tórax, ejemplos de artefactos por objetos y del equipo, bancos de exposición y colimación, y el registro de causas de imágenes rechazadas."
+  },
+  "sources": [
+    {
+      "id": "pmc-rejeicao-radiografia-digital",
+      "title": "Assessment of image rejection in digital radiography (radiographer survey)",
+      "publisher": "PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10375339/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página de acceso abierto consultada para datos factuales; redacción original, sin reproducción de texto."
+    },
+    {
+      "id": "pmc-lag-ghosting-painel",
+      "title": "Lag correction model and ghosting analysis for an indirect-conversion flat-panel imager",
+      "publisher": "PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5722609/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página de acceso abierto consultada para datos factuales; redacción original, sin reproducción de texto."
+    },
+    {
+      "id": "pmc-tg150-detectores",
+      "title": "Evaluation of cassette-based digital radiography detectors using standardized image quality metrics: AAPM TG-150 Draft Image Detector Tests",
+      "publisher": "PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5874089/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página de acceso abierto consultada para datos factuales; redacción original, sin reproducción de texto."
+    },
+    {
+      "id": "radiologyinfo-torax",
+      "title": "Chest X-ray (Radiography)",
+      "publisher": "RadiologyInfo.org",
+      "url": "https://www.radiologyinfo.org/en/info/chestrad",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página de acceso abierto consultada para datos factuales; redacción original, sin reproducción de texto."
+    },
+    {
+      "id": "aapm-tg116-indicador",
+      "title": "An exposure indicator for digital radiography: AAPM Task Group 116",
+      "publisher": "PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3908678/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página de acceso abierto consultada para datos factuales; redacción original, sin reproducción de texto."
+    },
+    {
+      "id": "pmc-indices-de-exposicao",
+      "title": "Digital radiography exposure indices: A review",
+      "publisher": "PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4175837/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página de acceso abierto consultada para datos factuales; redacción original, sin reproducción de texto."
+    },
+    {
+      "id": "pmc-colimacao-eletronica",
+      "title": "Electronic collimation and radiation protection in paediatric digital radiography",
+      "publisher": "PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3781259/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página de acceso abierto consultada para datos factuales; redacción original, sin reproducción de texto."
+    },
+    {
+      "id": "pmc-marcador-de-lado",
+      "title": "A clinical audit of anatomical side marker use in a pediatric medical imaging department",
+      "publisher": "PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7685512/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página de acceso abierto consultada para datos factuales; redacción original, sin reproducción de texto."
+    },
+    {
+      "id": "pmc-colimacao-torax-adulto",
+      "title": "Evaluation of X-ray Beam Collimation in Adult Chest Radiography",
+      "publisher": "PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11448963/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página de acceso abierto consultada para datos factuales; redacción original, sin reproducción de texto."
+    },
+    {
+      "id": "applied-radiology-artefatos",
+      "title": "Artifacts and misadventures in digital radiography",
+      "publisher": "Applied Radiology",
+      "url": "https://appliedradiology.com/articles/artifacts-and-misadventures-in-digital-radiography",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página de acceso abierto consultada para datos factuales; redacción original, sin reproducción de texto."
+    },
+    {
+      "id": "pmc-qa-detectores-cr-dr",
+      "title": "Artifacts found during quality assurance testing of computed radiography and digital radiography detectors",
+      "publisher": "PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3043706/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página de acceso abierto consultada para datos factuales; redacción original, sin reproducción de texto."
+    },
+    {
+      "id": "esr-caso-tranca",
+      "title": "Caceres' Corner Case 254 (hair braid superimposed over the chest)",
+      "publisher": "European Board of Radiology (myEBR blog)",
+      "url": "https://blog.myebr.org/2021/03/08/caceres-corner-case-254/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página de acceso abierto consultada para datos factuales; redacción original, sin reproducción de texto."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m23-01",
+      "code": "M23.01",
+      "title": "Una rutina de lectura",
+      "objective": "Hoy seguirás el orden de revisión técnica en una radiografía de tórax y sabrás dónde mirar en cada paso.",
+      "competency": "Aplicar la secuencia de revisión de la unidad anterior a una radiografía, indicando dónde se verifica cada paso en la imagen o el sistema.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de lectura del laboratorio didáctico",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "La radiografía de tórax de hoy es una imagen real sin nombre ni número de paciente visibles. Sirve para entrenar la vista."
+          },
+          {
+            "speaker": "duda",
+            "text": "Yo suelo ir directo a los pulmones porque llaman la atención primero. ¿Hay algún problema?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Así es fácil pasar por alto todo lo que está fuera de los pulmones. Por eso siempre revisamos en el mismo orden."
+          },
+          {
+            "speaker": "pixel",
+            "text": "¿Recuerdas el orden de verificación de la unidad anterior? Hoy se convierte en un recorrido visual sobre la radiografía."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Cinco pasos, siempre en el mismo orden",
+        "body": "En la unidad anterior verificaste criterios en un orden fijo. Ahora ese orden guía tu vista sobre la radiografía: 1) identificación y marcador de lado en las esquinas; 2) cobertura: cuando aparece un borde claro de colimación, muestra hasta dónde llegó el haz, y la región solicitada debe caber completa; 3) posicionamiento y alineación; 4) nitidez, aspecto granulado y artefactos, marcas que no pertenecen al cuerpo, revisados en toda la imagen; 5) índice de exposición, que está en el sistema, fuera de la imagen. Esta lección usa una radiografía real; las próximas muestran artefactos del equipo en diagramas.",
+        "keyPoints": [
+          "El orden es fijo: no vayas directo a los pulmones.",
+          "Cuando aparece un borde claro, muestra el límite del haz.",
+          "Revisar la calidad técnica no es diagnosticar."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la unidad anterior, ¿qué hacías cuando un criterio técnico fallaba en una imagen de práctica?",
+          "options": [
+            {
+              "label": "Repetías la imagen antes de avisar a alguien",
+              "correct": false,
+              "feedback": "Repetir implica una nueva exposición, y el equipo decide eso después de que describas el criterio."
+            },
+            {
+              "label": "Indicabas qué enfermedad sugería la imagen",
+              "correct": false,
+              "feedback": "Interpretar una imagen no es verificar la calidad técnica, y el estudiante nunca diagnostica."
+            },
+            {
+              "label": "Nombrabas el criterio y avisabas al equipo",
+              "correct": true,
+              "feedback": "Exacto: nombras el criterio que falló, describes lo que ves y lo llevas a supervisión."
+            },
+            {
+              "label": "Modificabas el registro del examen por tu cuenta",
+              "correct": false,
+              "feedback": "Cambiar registros por tu cuenta está fuera del rol estudiantil: lleva cualquier hallazgo a supervisión."
+            }
+          ],
+          "help": "Recuerda qué venía justo después de detectar un criterio que no se cumplía.",
+          "sourceIds": [
+            "pmc-rejeicao-radiografia-digital"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Etiqueta las partes de la radiografía de tórax emparejando cada ficha con su punto.",
+          "imageId": "image:rtg-2026:m23:torax-pa-roteiro-01",
+          "points": [
+            {
+              "label": "Marcador de lado",
+              "x": 0.854,
+              "y": 0.1,
+              "where": "tira con letra y círculo en la esquina superior derecha"
+            },
+            {
+              "label": "Campo pulmonar",
+              "x": 0.283,
+              "y": 0.514,
+              "where": "zona oscura entre las costillas a la izquierda de quien mira"
+            },
+            {
+              "label": "Diafragma",
+              "x": 0.25,
+              "y": 0.84,
+              "where": "curva clara que cierra la base a la izquierda de quien mira"
+            }
+          ],
+          "distractors": [
+            "Etiqueta de identificación",
+            "Electrodo con cable"
+          ],
+          "feedbackCorrect": "Así es: la marca colocada para el examen y la anatomía ocupan lugares distintos en la radiografía. Las letras junto a la L forman parte de la misma pieza de plomo. Las fichas extra no aparecen aquí.",
+          "feedbackIncorrect": "Una o más fichas están en el punto equivocado. Separa la marca de la esquina de la anatomía; hay fichas sin punto. La tira con la L es el marcador: las letras junto a ella son de esa misma pieza de plomo, sin etiqueta de identificación aparte.",
+          "help": "Empieza por lo que está en las esquinas antes de mirar la anatomía. Las letras junto a la L pertenecen a la pieza del marcador.",
+          "sourceIds": [
+            "pmc-colimacao-eletronica",
+            "pmc-marcador-de-lado"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada paso de la rutina de lectura con el lugar donde lo verificas.",
+          "feedbackCorrect": "Muy bien: cada paso tiene su propio punto para la vista, y el índice de exposición está fuera de la imagen.",
+          "feedbackIncorrect": "Repasa el concepto: las marcas van en las esquinas, la cobertura en los bordes, los artefactos en toda el área y el índice en el sistema.",
+          "help": "Para cada paso, pregúntate: ¿está dentro de la imagen, en su borde o en el sistema?",
+          "sourceIds": [
+            "pmc-rejeicao-radiografia-digital",
+            "pmc-colimacao-eletronica",
+            "pmc-indices-de-exposicao"
+          ],
+          "pairs": [
+            {
+              "left": "Identificación y marcador de lado",
+              "right": "Marcas del examen colocadas en las esquinas superiores"
+            },
+            {
+              "left": "Cobertura de la región solicitada",
+              "right": "Bordes de la imagen y límites de la anatomía solicitada"
+            },
+            {
+              "left": "Nitidez, aspecto granulado y artefactos",
+              "right": "Toda el área, incluso fuera de los pulmones"
+            },
+            {
+              "left": "Índice de exposición",
+              "right": "El valor numérico en el sistema, fuera de la imagen"
+            }
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Evalúa cada afirmación sobre la lectura de una radiografía con la rutina.",
+          "statements": [
+            {
+              "text": "El orden de revisión es el mismo en toda imagen, aunque se vea bien.",
+              "correct": true,
+              "feedback": "Verdadero: la rutina evita que te fíes solo de la primera impresión."
+            },
+            {
+              "text": "El borde claro alrededor de una imagen colimada forma parte del cuerpo del paciente.",
+              "correct": false,
+              "feedback": "Falso: ese borde claro es la zona no expuesta fuera del haz y muestra el campo usado."
+            },
+            {
+              "text": "La radiografía de esta lección es real y no muestra nombre ni número de paciente.",
+              "correct": true,
+              "feedback": "Verdadero: es una radiografía real sin nombre ni número de identificación visibles."
+            },
+            {
+              "text": "Seguir la rutina de lectura incluye indicar qué enfermedad sugiere la imagen.",
+              "correct": false,
+              "feedback": "Falso: la revisión técnica no es diagnóstico, y la interpretación corresponde a profesionales autorizados."
+            }
+          ],
+          "feedbackCorrect": "Separaste la revisión técnica de la imagen de la interpretación clínica.",
+          "feedbackIncorrect": "Vuelve a leer el concepto: la rutina verifica la calidad técnica, y el borde claro muestra el campo del haz, no anatomía.",
+          "help": "Piensa en lo que verifica la rutina técnica y en lo que deja fuera.",
+          "sourceIds": [
+            "pmc-colimacao-eletronica",
+            "pmc-rejeicao-radiografia-digital"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "conversation",
+          "role": "transfer",
+          "speaker": "duda",
+          "prompt": "Duda abrió la radiografía y miró directo a los pulmones. Ayúdala a volver a la rutina.",
+          "turns": [
+            {
+              "line": "Fui directo a los pulmones y me salté todo lo demás. ¿Por dónde vuelvo a empezar?",
+              "options": [
+                {
+                  "label": "Por identificación y marcador de lado, y sigue hasta el índice.",
+                  "correct": true,
+                  "reply": "Entendido, volveré al inicio de la lista y avanzaré paso a paso."
+                },
+                {
+                  "label": "Por lo que más llame la atención, ya que es lo más fácil de ver en pantalla.",
+                  "correct": false,
+                  "reply": "De acuerdo, seguiré con lo que llama mi atención primero y luego veré el resto."
+                },
+                {
+                  "label": "Por el diafragma, porque muestra la respiración, y deja el resto para después.",
+                  "correct": false,
+                  "reply": "Entendido, entonces empezaré revisando la respiración."
+                }
+              ]
+            },
+            {
+              "line": "¿Y qué le digo a Caio si veo algo inusual durante el paso de los artefactos?",
+              "options": [
+                {
+                  "label": "Borro la marca en el programa para que no estorbe en la pantalla.",
+                  "correct": false,
+                  "reply": "De acuerdo, la borraré para que la imagen quede limpia."
+                },
+                {
+                  "label": "Le digo qué afección probablemente tiene el paciente por esa marca.",
+                  "correct": false,
+                  "reply": "Mmm, pensé que Caio quería escuchar eso."
+                },
+                {
+                  "label": "Describe la marca y su ubicación, y llévala al equipo.",
+                  "correct": true,
+                  "reply": "Perfecto, la describiré con claridad y se la mostraré."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "Devolviste la revisión al orden fijo y dejaste las decisiones clínicas al equipo.",
+          "feedbackIncorrect": "Repasa: la rutina vuelve al primer paso, y cualquier marca inusual se describe y se lleva al equipo.",
+          "help": "Piensa en dónde comienza la rutina y quién decide qué hacer con una marca.",
+          "sourceIds": [
+            "pmc-rejeicao-radiografia-digital",
+            "pmc-colimacao-eletronica"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Lo que puedes hacer ahora",
+        "body": "Puedes revisar una radiografía de tórax en el orden fijo de verificación, saber dónde mirar en cada paso y reconocer que un borde claro muestra el campo del haz. Describes lo que ves sin diagnosticar.",
+        "line": {
+          "speaker": "lia",
+          "text": "Revisar siempre en el mismo orden evita que te saltes pasos. La prisa es lo que hace que se escapen detalles."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "En la rutina de esta lección, ¿qué pregunta guía el paso de cobertura?",
+          "options": [
+            {
+              "label": "¿La región solicitada está completa dentro del campo?",
+              "correct": true,
+              "feedback": "Sí: la cobertura verifica si toda la anatomía solicitada cabe dentro del campo del haz."
+            },
+            {
+              "label": "¿El paciente está alineado sin ninguna rotación?",
+              "correct": false,
+              "feedback": "Esa pregunta corresponde al paso de posicionamiento y alineación."
+            },
+            {
+              "label": "¿La imagen presenta un aspecto granulado excesivo?",
+              "correct": false,
+              "feedback": "El aspecto granulado corresponde al cuarto paso, junto con la nitidez y los artefactos."
+            },
+            {
+              "label": "¿El índice de exposición del sistema está en rango?",
+              "correct": false,
+              "feedback": "El índice de exposición es el último paso y se verifica en el sistema."
+            }
+          ],
+          "sourceIds": [
+            "pmc-rejeicao-radiografia-digital",
+            "pmc-colimacao-eletronica"
+          ]
+        },
+        {
+          "prompt": "Duda recorrió toda la radiografía y no encontró fallos, pero nunca abrió el valor del sistema. ¿Qué paso faltó?",
+          "options": [
+            {
+              "label": "Identificación y marcador de lado",
+              "correct": false,
+              "feedback": "Esos están en las esquinas de la imagen, que Duda ya revisó."
+            },
+            {
+              "label": "Cobertura de la región solicitada",
+              "correct": false,
+              "feedback": "La cobertura se verifica en los bordes de la imagen, que Duda ya comprobó."
+            },
+            {
+              "label": "Búsqueda de artefactos",
+              "correct": false,
+              "feedback": "Los artefactos aparecen sobre la propia imagen, y Duda ya la recorrió entera."
+            },
+            {
+              "label": "El índice de exposición",
+              "correct": true,
+              "feedback": "Sí: el índice de exposición es el último paso y está en el sistema, fuera de la imagen."
+            }
+          ],
+          "sourceIds": [
+            "pmc-indices-de-exposicao",
+            "pmc-rejeicao-radiografia-digital"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: el primer paso de la rutina de lectura verifica las marcas de...",
+          "item": {
+            "prompt": "¿Qué paso abre la revisión de una imagen en esta rutina?",
+            "options": [
+              {
+                "label": "Valor del índice de exposición del sistema",
+                "correct": false,
+                "feedback": "El índice de exposición es el último paso y se verifica fuera de la imagen."
+              },
+              {
+                "label": "Identificación y marcador de lado",
+                "correct": true,
+                "feedback": "Sí: la identificación de la imagen y el marcador de lado van antes de cualquier anatomía."
+              },
+              {
+                "label": "Artefactos externos en la imagen",
+                "correct": false,
+                "feedback": "Los artefactos se revisan en el cuarto paso, con la nitidez y el aspecto granulado."
+              },
+              {
+                "label": "Posicionamiento y alineación del paciente",
+                "correct": false,
+                "feedback": "El posicionamiento es el tercer paso, justo después de la cobertura."
+              }
+            ],
+            "sourceIds": [
+              "pmc-rejeicao-radiografia-digital",
+              "pmc-marcador-de-lado"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En un turno de práctica aparece un diagrama de rodilla en lugar de una radiografía de tórax. ¿Sigue sirviendo la rutina de esta lección?",
+            "options": [
+              {
+                "label": "No, esta rutina es solo para exámenes de tórax",
+                "correct": false,
+                "feedback": "Los pasos no dependen de la región: identificación, campo y marcas valen para toda imagen."
+              },
+              {
+                "label": "Solo el paso de búsqueda de artefactos",
+                "correct": false,
+                "feedback": "La rutina existe precisamente para evitar saltarse pasos en cualquier región anatómica."
+              },
+              {
+                "label": "Solo si la imagen de rodilla se ve mal",
+                "correct": false,
+                "feedback": "La rutina nunca depende de la primera impresión: úsala incluso en imágenes que se ven bien."
+              },
+              {
+                "label": "Sí, exactamente en el mismo orden",
+                "correct": true,
+                "feedback": "Sí: el mismo orden sirve para cualquier región; solo cambia la anatomía solicitada."
+              }
+            ],
+            "sourceIds": [
+              "pmc-rejeicao-radiografia-digital"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m23-02",
+      "code": "M23.02",
+      "title": "Lo que no pertenece al paciente",
+      "objective": "Hoy identificarás un artefacto externo en una radiografía e indicarás qué corresponde a la preparación previa.",
+      "competency": "Localizar una marca externa en una radiografía y describir su origen probable.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de imagen, radiografía en pantalla",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Hay una marca clara en la parte superior de esta radiografía. ¿Cómo sé qué pertenece al cuerpo?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Compara la forma y el trayecto de la marca con las estructuras anatómicas que ya estudiaste."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Entonces la pregunta para cada marca es: ¿forma parte del paciente o vino de afuera?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Marcas externas al cuerpo",
+        "body": "Un artefacto es una marca en la imagen que no corresponde al cuerpo del paciente. Los objetos externos figuran entre los artefactos citados como causa de repetición. Las joyas, los elementos metálicos y la ropa que interfieren con la imagen se retiran antes de la exposición. Una trenza de cabello sobre el tórax puede imitar una sombra dentro del pulmón. Ante un cable adherido al paciente, como el de un electrodo, o cabello sobre el campo, descríbelo y avisa al equipo para que decida cómo manejarlo. En la radiografía, indica dónde está la marca y su origen probable.",
+        "keyPoints": [
+          "Artefacto: una marca que no pertenece al cuerpo.",
+          "Joyas y ropa con metal se retiran antes de exponer.",
+          "Cables o cabello sobre el campo: describe y avisa al equipo."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la lección anterior, ¿qué paso de la rutina busca marcas que no pertenecen al cuerpo?",
+          "options": [
+            {
+              "label": "Los artefactos, el cuarto paso",
+              "correct": true,
+              "feedback": "Sí: el cuarto paso revisa toda la imagen en busca de cualquier marca que no pertenezca al cuerpo."
+            },
+            {
+              "label": "La cobertura, el segundo paso",
+              "correct": false,
+              "feedback": "La cobertura verifica si la región solicitada entra completa en el campo, no marcas externas."
+            },
+            {
+              "label": "El posicionamiento, el tercer paso",
+              "correct": false,
+              "feedback": "El posicionamiento trata sobre la alineación del paciente, no sobre objetos externos."
+            },
+            {
+              "label": "El índice de exposición, el último paso",
+              "correct": false,
+              "feedback": "El índice de exposición es un valor del sistema fuera de la imagen, no una marca sobre ella."
+            }
+          ],
+          "help": "Recuerda en qué posición están los artefactos dentro de la secuencia de cinco pasos.",
+          "sourceIds": [
+            "pmc-rejeicao-radiografia-digital"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "Toca la marca externa que se podría haber evitado durante la preparación del examen.",
+          "imageId": "image:rtg-2026:m23:torax-artefato-colar-01",
+          "regions": [
+            {
+              "label": "Región del hombro",
+              "x": 0.07,
+              "y": 0.09,
+              "width": 0.16,
+              "height": 0.14
+            },
+            {
+              "label": "Marca en V en el centro superior",
+              "x": 0.36,
+              "y": 0.22,
+              "width": 0.16,
+              "height": 0.16,
+              "correct": true
+            },
+            {
+              "label": "Silueta cardíaca",
+              "x": 0.51,
+              "y": 0.44,
+              "width": 0.17,
+              "height": 0.15
+            }
+          ],
+          "feedbackCorrect": "Exacto: las dos líneas claras convergen en el colgante del collar. Retirar las joyas antes del examen evita esta marca.",
+          "feedbackIncorrect": "El hombro y el corazón forman parte del cuerpo. Busca la marca clara que cruza la parte alta del tórax y se une en el centro.",
+          "help": "Compara el trayecto de la marca con la forma de los huesos y del corazón.",
+          "sourceIds": [
+            "pmc-rejeicao-radiografia-digital",
+            "radiologyinfo-torax",
+            "esr-caso-tranca"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Clasifica cada marca según su origen probable.",
+          "categories": [
+            "Ropa o joyería",
+            "Dispositivo unido al paciente"
+          ],
+          "items": [
+            {
+              "label": "Collar con colgante",
+              "category": "Ropa o joyería"
+            },
+            {
+              "label": "Botón de cuatro agujeros",
+              "category": "Ropa o joyería"
+            },
+            {
+              "label": "Pendiente de aro",
+              "category": "Ropa o joyería"
+            },
+            {
+              "label": "Electrodo con cable",
+              "category": "Dispositivo unido al paciente"
+            },
+            {
+              "label": "Cable de monitor",
+              "category": "Dispositivo unido al paciente"
+            },
+            {
+              "label": "Sensor de dedo con cable",
+              "category": "Dispositivo unido al paciente"
+            }
+          ],
+          "feedbackCorrect": "Separaste lo que lleva puesto el paciente de los dispositivos médicos conectados mediante cables.",
+          "feedbackIncorrect": "Pregúntate por cada elemento: ¿lo viste o lleva puesto el paciente, o está conectado a él por un cable?",
+          "help": "Piensa en quién coloca cada objeto y si tiene cable.",
+          "sourceIds": [
+            "radiologyinfo-torax",
+            "pmc-rejeicao-radiografia-digital"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "true-false",
+          "role": "safety",
+          "prompt": "Evalúa cada afirmación sobre objetos externos al cuerpo.",
+          "statements": [
+            {
+              "text": "Collares, botones metálicos y joyas pueden proyectar sombras sobre el campo.",
+              "correct": true,
+              "feedback": "Verdadero: las joyas, el metal y la ropa que interfieren con la imagen se retiran antes de exponer."
+            },
+            {
+              "text": "Al ver un objeto en la imagen, el estudiante decide si oculta una enfermedad.",
+              "correct": false,
+              "feedback": "Falso: juzgar qué oculta una imagen es interpretación, y esa decisión corresponde al equipo."
+            },
+            {
+              "text": "Al hallar un objeto externo, describes su ubicación y su origen probable.",
+              "correct": true,
+              "feedback": "Verdadero: la ubicación y el origen probable son exactamente lo que comunicas al equipo."
+            },
+            {
+              "text": "El estudiante despega cualquier cable adherido al paciente antes de exponer.",
+              "correct": false,
+              "feedback": "Falso: los cables adheridos forman parte del cuidado clínico. Avisa al equipo para que decida cómo manejarlos."
+            }
+          ],
+          "feedbackCorrect": "Separaste describir de decidir y dejaste intactos los cables médicos adheridos.",
+          "feedbackIncorrect": "Vuelve a leer el concepto: joyas y ropa con metal se retiran antes, mientras que cables y cabello se informan al equipo.",
+          "help": "Piensa en qué corresponde al rol estudiantil ante cada objeto.",
+          "sourceIds": [
+            "radiologyinfo-torax",
+            "pmc-rejeicao-radiografia-digital"
+          ],
+          "criticalSafety": true
+        },
+        {
+          "id": "i5",
+          "type": "conversation",
+          "role": "transfer",
+          "speaker": "paciente",
+          "prompt": "La Sra. Marta está lista para su examen. Conduce la conversación antes de la exposición.",
+          "turns": [
+            {
+              "line": "¿Puedo dejarme puesto mi collar? Es un recuerdo familiar y nunca me lo quito.",
+              "options": [
+                {
+                  "label": "Puede dejárselo puesto; luego miramos alrededor de su sombra.",
+                  "correct": false,
+                  "reply": "Qué bien, así me siento mucho más tranquila."
+                },
+                {
+                  "label": "Quíteselo para el examen; lo guardaremos en un lugar seguro.",
+                  "correct": true,
+                  "reply": "Ah, está bien. Por favor, asegúrese de que quede bien guardado."
+                },
+                {
+                  "label": "Si no se quita ese collar, detengo el examen y tendrá que retirarse.",
+                  "correct": false,
+                  "reply": "Vaya, no había necesidad de hablarme de esa manera."
+                }
+              ]
+            },
+            {
+              "line": "¿Y este cable del monitor en mi pecho? ¿Debo quitármelo?",
+              "options": [
+                {
+                  "label": "Quíteselo usted misma; es un solo cable y sale con facilidad.",
+                  "correct": false,
+                  "reply": "De acuerdo, entonces me lo quitaré ahora mismo."
+                },
+                {
+                  "label": "Sujetaré el cable detrás de su cuello con cinta y seguimos con el examen.",
+                  "correct": false,
+                  "reply": "Claro, póngalo donde le parezca que funcione mejor."
+                },
+                {
+                  "label": "Por favor, déjelo así: el equipo se ocupará del cable primero.",
+                  "correct": true,
+                  "reply": "De acuerdo, esperaré a que venga el equipo."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "Le pediste con respeto que retirara la joya antes de exponer y dejaste el cable del monitor al equipo.",
+          "feedbackIncorrect": "Repasa: las joyas se retiran con cuidado antes de exponer, y cualquier cable adherido al paciente lo maneja el equipo.",
+          "help": "Piensa en qué exige la preparación del examen y qué pertenece al cuidado clínico.",
+          "sourceIds": [
+            "radiologyinfo-torax",
+            "pmc-rejeicao-radiografia-digital"
+          ],
+          "name": "Sra. Marta"
+        }
+      ],
+      "closing": {
+        "title": "Lo que puedes hacer ahora",
+        "body": "Puedes detectar el collar en una radiografía de tórax, distinguir la anatomía de los objetos externos y saber cuándo describir otras marcas externas al equipo.",
+        "line": {
+          "speaker": "caio",
+          "text": "Describir la marca con claridad ya es la mitad del trabajo. A partir de ahí, el equipo se encarga."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "En otra radiografía, una hilera de eslabones claros baja desde arriba por el hombro hasta un vértice pulmonar sin seguir ningún hueso. ¿Cuál es el origen probable?",
+          "options": [
+            {
+              "label": "Una costilla del paciente",
+              "correct": false,
+              "feedback": "Las costillas son huesos curvos que cruzan el tórax de lado a lado, no una hilera de eslabones que baja desde arriba."
+            },
+            {
+              "label": "Una trenza de cabello",
+              "correct": true,
+              "feedback": "Sí: una hilera de eslabones que baja desde el cuello corresponde a una trenza de cabello externa al cuerpo."
+            },
+            {
+              "label": "Una línea de píxeles defectuosos del detector",
+              "correct": false,
+              "feedback": "Un defecto del detector produce una línea fina y recta, no una hilera de eslabones."
+            },
+            {
+              "label": "El borde claro de colimación",
+              "correct": false,
+              "feedback": "Un borde claro de colimación forma una banda regular en la orilla, no eslabones sobre el pulmón."
+            }
+          ],
+          "sourceIds": [
+            "esr-caso-tranca",
+            "pmc-rejeicao-radiografia-digital"
+          ]
+        },
+        {
+          "prompt": "En otra radiografía aparece una sombra redonda con cuatro pequeños agujeros sobre un pulmón. ¿Cuál es el origen probable?",
+          "options": [
+            {
+              "label": "Una costilla del paciente",
+              "correct": false,
+              "feedback": "Las costillas son huesos largos y curvos, sin agujeros."
+            },
+            {
+              "label": "Un fallo de píxeles del detector",
+              "correct": false,
+              "feedback": "Los fallos de píxeles del detector dejan líneas rectas o puntos, no un disco redondo con agujeros."
+            },
+            {
+              "label": "El contorno tenue de una exposición previa",
+              "correct": false,
+              "feedback": "Una imagen fantasma reproduce de forma tenue una exposición previa, no un pequeño disco con cuatro agujeros."
+            },
+            {
+              "label": "Un botón de la ropa",
+              "correct": true,
+              "feedback": "Sí: un disco redondo con cuatro agujeros corresponde a un botón de ropa externo al cuerpo."
+            }
+          ],
+          "sourceIds": [
+            "pmc-rejeicao-radiografia-digital"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: un collar sobre el campo es un objeto externo al...",
+          "item": {
+            "prompt": "Un collar aparece en el campo de una radiografía. ¿Qué tipo de artefacto es?",
+            "options": [
+              {
+                "label": "Una marca de fallo del detector",
+                "correct": false,
+                "feedback": "Las marcas del detector aparecen como líneas rectas o píxeles, no con forma de collar."
+              },
+              {
+                "label": "Una estructura anatómica del cuerpo",
+                "correct": false,
+                "feedback": "Un collar es una joya metálica, no forma parte del cuerpo."
+              },
+              {
+                "label": "Un objeto externo sobre el paciente",
+                "correct": true,
+                "feedback": "Sí: el collar es una joya externa al cuerpo."
+              },
+              {
+                "label": "Un corte de rejilla en un lateral",
+                "correct": false,
+                "feedback": "El corte de rejilla deja bandas claras a lo largo de un borde, no la forma de un collar."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-torax",
+              "pmc-rejeicao-radiografia-digital"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En otra radiografía aparece un pequeño disco con un cable largo sobre el lado izquierdo del pecho del paciente. ¿Qué le dices al equipo?",
+            "options": [
+              {
+                "label": "Hay un electrodo con cable sobre el lado izquierdo del pecho",
+                "correct": true,
+                "feedback": "Sí: informas la ubicación y el origen probable sin decidir el siguiente paso."
+              },
+              {
+                "label": "Ese cable es del corazón y forma parte del examen de hoy",
+                "correct": false,
+                "feedback": "El cable pertenece a un monitor, e interpretar su función queda fuera de tu rol."
+              },
+              {
+                "label": "Ya despegué el electrodo, así que podemos exponer ahora",
+                "correct": false,
+                "feedback": "Un electrodo está unido al paciente, por lo que el equipo decide cómo manejarlo."
+              },
+              {
+                "label": "No importa porque el cable es muy fino",
+                "correct": false,
+                "feedback": "Incluso una marca fina debe describirse e informarse al equipo."
+              }
+            ],
+            "sourceIds": [
+              "pmc-rejeicao-radiografia-digital"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m23-03",
+      "code": "M23.03",
+      "title": "Marcas del equipo",
+      "objective": "Hoy distinguirás en un diagrama una línea de píxeles muertos, bandas laterales y una imagen fantasma, y avisarás al equipo.",
+      "competency": "Distinguir artefactos causados por el detector o por una exposición previa e informarlos sin manipular el equipo.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de control",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Hay una línea recta que cruza este diagrama de arriba abajo. ¿Viene del paciente?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Del paciente no es. Esa marca viene del equipo. Aun así, reparar el detector no te corresponde."
+          },
+          {
+            "speaker": "pixel",
+            "text": "En el diagrama de hoy aparecen tres marcas del equipo. ¿Cuál es cuál y qué haces con ellas?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Líneas, bandas y contornos fantasma",
+        "body": "Algunos artefactos provienen del equipo de imagen. Una línea fina y recta de arriba abajo, sin coincidir con ninguna estructura corporal, puede deberse a una fila defectuosa del detector: una línea de píxeles muertos. Una rejilla antidifusora desalineada bloquea parte del haz que llega al detector; en el diagrama, este corte de rejilla se ve como bandas más claras en un borde, y el equipo investiga su causa. Una imagen fantasma (imagen residual) es una señal tenue de una exposición previa que reaparece. Describe la marca y su ubicación al equipo. Calibrar, reparar o abrir el detector corresponde al personal técnico y al servicio técnico.",
+        "keyPoints": [
+          "Línea fina y recta: puede indicar un defecto del detector.",
+          "Imagen fantasma: señal tenue de una exposición previa.",
+          "Describe e informa; nunca abras ni recalibres el detector."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la lección anterior, ¿qué hacía el estudiante al detectar un objeto externo en una imagen?",
+          "options": [
+            {
+              "label": "Describía su ubicación y avisaba al equipo",
+              "correct": true,
+              "feedback": "Sí: describir la ubicación y el origen probable y avisar al equipo se aplica a todo artefacto."
+            },
+            {
+              "label": "Borraba el objeto con el programa",
+              "correct": false,
+              "feedback": "Borrar marcas altera la imagen sin registro, algo que el estudiante nunca hace."
+            },
+            {
+              "label": "Indicaba qué enfermedad mostraba la marca",
+              "correct": false,
+              "feedback": "Diagnosticar enfermedades es interpretación clínica y está fuera del rol estudiantil."
+            },
+            {
+              "label": "Repetía la exposición de inmediato",
+              "correct": false,
+              "feedback": "Repetir implica una nueva exposición, y esa decisión corresponde al equipo."
+            }
+          ],
+          "help": "Recuerda la regla de la lección anterior cada vez que detectas una marca inesperada.",
+          "sourceIds": [
+            "pmc-rejeicao-radiografia-digital"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Etiqueta las marcas del diagrama emparejando cada ficha con su punto.",
+          "diagramId": "artefatos-do-detector",
+          "points": [
+            {
+              "label": "Línea de píxeles muertos",
+              "x": 0.78,
+              "y": 0.167,
+              "where": "trazo fino y recto arriba, a la derecha de quien mira"
+            },
+            {
+              "label": "Corte de rejilla",
+              "x": 0.2,
+              "y": 0.5,
+              "where": "bandas verticales claras en el borde izquierdo de la vista"
+            },
+            {
+              "label": "Imagen fantasma",
+              "x": 0.668,
+              "y": 0.825,
+              "where": "contorno tenue de una mano abajo a la derecha"
+            },
+            {
+              "label": "Campo pulmonar",
+              "x": 0.67,
+              "y": 0.417,
+              "where": "zona oscura entre costillas a la derecha de quien mira"
+            }
+          ],
+          "distractors": [
+            "Marcador de lado"
+          ],
+          "feedbackCorrect": "Muy bien: el trazo fino, las bandas laterales y el contorno tenue tienen su propia forma y ubicación.",
+          "feedbackIncorrect": "Una o más fichas están en el punto equivocado. Compara las formas: una línea fina y recta, bandas en el borde y un contorno tenue.",
+          "help": "Empieza por la marca que cruza la imagen en vertical como un trazo fino.",
+          "sourceIds": [
+            "pmc-lag-ghosting-painel",
+            "pmc-qa-detectores-cr-dr",
+            "applied-radiology-artefatos"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada marca del diagrama con su origen probable.",
+          "pairs": [
+            {
+              "left": "Línea fina y recta de arriba abajo",
+              "right": "Detector: fila o columna defectuosa de píxeles"
+            },
+            {
+              "left": "Contorno tenue de una mano abajo",
+              "right": "Exposición previa que reaparece en el panel"
+            },
+            {
+              "left": "Bandas verticales claras en un lateral",
+              "right": "Corte de rejilla, causa por investigar"
+            },
+            {
+              "left": "Cadena con colgante sobre el cuello",
+              "right": "Objeto externo sobre el paciente"
+            }
+          ],
+          "feedbackCorrect": "Sí: tres marcas provienen del equipo o de una exposición previa, y una proviene de un objeto externo.",
+          "feedbackIncorrect": "Compara cada patrón: una línea recta apunta al detector, un contorno tenue a una exposición previa y una cadena a un objeto externo.",
+          "help": "Pregúntate si cada marca cruza recto, repite una forma previa o parece un objeto personal.",
+          "sourceIds": [
+            "pmc-qa-detectores-cr-dr",
+            "pmc-lag-ghosting-painel",
+            "applied-radiology-artefatos",
+            "radiologyinfo-torax"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "multi-select",
+          "role": "safety",
+          "criticalSafety": true,
+          "prompt": "Selecciona todo lo que debe hacer un estudiante al ver una línea fina y recta en el diagrama.",
+          "options": [
+            {
+              "label": "Señalar la marca e indicar dónde aparece en la imagen",
+              "correct": true,
+              "feedback": "Sí: la forma y la ubicación son exactamente lo que el equipo necesita saber."
+            },
+            {
+              "label": "Abrir la carcasa del detector para limpiar la línea",
+              "correct": false,
+              "feedback": "Abrir o limpiar por dentro un detector nunca es tarea del estudiante: el mantenimiento corresponde al personal cualificado."
+            },
+            {
+              "label": "Avisar al equipo responsable del equipamiento",
+              "correct": true,
+              "feedback": "Sí: el equipo llama al servicio técnico si hace falta y decide el siguiente paso."
+            },
+            {
+              "label": "Recalibrar el detector hasta que la línea desaparezca",
+              "correct": false,
+              "feedback": "Calibrar el detector corresponde al personal técnico y al servicio técnico, no a los estudiantes."
+            },
+            {
+              "label": "Registrar el artefacto según la norma del servicio",
+              "correct": true,
+              "feedback": "Sí: registrar permite rastrear marcas repetidas y ayuda al equipo a detectar la causa."
+            }
+          ],
+          "feedbackCorrect": "Describiste, informaste y registraste la marca sin tocar el detector.",
+          "feedbackIncorrect": "Vuelve a leer el concepto: el estudiante describe, avisa y registra, pero nunca abre, limpia ni recalibra el detector.",
+          "help": "Separa lo que observas e informas de las tareas reservadas al personal técnico.",
+          "sourceIds": [
+            "pmc-tg150-detectores",
+            "applied-radiology-artefatos",
+            "pmc-qa-detectores-cr-dr"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "conversation",
+          "role": "transfer",
+          "speaker": "duda",
+          "prompt": "Duda detectó marcas en varias imágenes. Ayúdala a manejarlas.",
+          "turns": [
+            {
+              "line": "Tres imágenes seguidas tienen la misma línea fina en el mismo lugar. ¿Repito hasta que desaparezca?",
+              "options": [
+                {
+                  "label": "Describe las tres imágenes y avisa al equipo.",
+                  "correct": true,
+                  "reply": "De acuerdo, reuniré las tres y avisaré al equipo."
+                },
+                {
+                  "label": "Repite tres veces más porque podría ser pura casualidad.",
+                  "correct": false,
+                  "reply": "Supongo que repetiré, aunque ya serían seis exposiciones."
+                },
+                {
+                  "label": "Ajusta los mAs hasta que la línea se note menos en pantalla.",
+                  "correct": false,
+                  "reply": "Está bien, subiré los mAs y veré qué pasa."
+                }
+              ]
+            },
+            {
+              "line": "¿Y qué hay de este contorno tenue de mano en la imagen actual? El examen anterior fue de muñeca.",
+              "options": [
+                {
+                  "label": "Infórmalo como una lesión en la mano del paciente por ese contorno.",
+                  "correct": false,
+                  "reply": "Mmm, entonces supongo que debería avisar al paciente sobre una lesión."
+                },
+                {
+                  "label": "Borra el contorno en el programa y envía la imagen de todos modos.",
+                  "correct": false,
+                  "reply": "Podría funcionar, lo borraré y la enviaré."
+                },
+                {
+                  "label": "Anota que parece una exposición previa y avisa al equipo.",
+                  "correct": true,
+                  "reply": "Entendido, anotaré esa observación y les avisaré."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "Documentaste las marcas y dejaste que el equipo investigara en vez de repetir al azar.",
+          "feedbackIncorrect": "Repasa: las marcas repetidas se describen y se informan al equipo, y un contorno tenue de un examen previo se anota como posible imagen fantasma.",
+          "help": "Piensa en tu rol cuando una marca se repite entre exposiciones.",
+          "sourceIds": [
+            "pmc-tg150-detectores",
+            "pmc-lag-ghosting-painel"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Lo que puedes hacer ahora",
+        "body": "Puedes distinguir una línea de píxeles muertos, bandas laterales por corte de rejilla y una imagen fantasma en un diagrama, describir cada una con claridad y avisar al equipo sin abrir, limpiar por dentro ni recalibrar el detector.",
+        "line": {
+          "speaker": "caio",
+          "text": "Describir y avisar. Cuidar el detector corresponde al equipo técnico."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Durante una prueba, un detector recibió una exposición muy alta de un objeto. En las imágenes siguientes, la forma de ese objeto reaparece tenue. ¿Qué marca es?",
+          "options": [
+            {
+              "label": "Corte de rejilla en un lateral",
+              "correct": false,
+              "feedback": "El corte de rejilla produce bandas claras en un borde, no la silueta de un objeto previo."
+            },
+            {
+              "label": "Una línea de píxeles defectuosos del detector",
+              "correct": false,
+              "feedback": "Los defectos de píxeles crean líneas rectas o puntos, no el contorno de un objeto."
+            },
+            {
+              "label": "Una imagen fantasma de la exposición previa",
+              "correct": true,
+              "feedback": "Sí: la señal residual de la exposición anterior reaparece de forma tenue en las imágenes siguientes."
+            },
+            {
+              "label": "Un objeto externo apoyado sobre el paciente",
+              "correct": false,
+              "feedback": "El objeto ya no está presente: la silueta tenue proviene de la exposición previa."
+            }
+          ],
+          "sourceIds": [
+            "pmc-qa-detectores-cr-dr",
+            "pmc-lag-ghosting-painel"
+          ]
+        },
+        {
+          "prompt": "Una línea fina y recta se repite en imágenes del mismo detector. ¿Quién atiende la causa?",
+          "options": [
+            {
+              "label": "Personal cualificado, mediante calibración o mantenimiento",
+              "correct": true,
+              "feedback": "Sí: la calibración del detector y el aviso al servicio técnico corresponden al equipo responsable."
+            },
+            {
+              "label": "El estudiante, abriendo el panel del detector",
+              "correct": false,
+              "feedback": "El estudiante nunca abre la carcasa del detector."
+            },
+            {
+              "label": "El paciente, cambiando de posición en la siguiente toma",
+              "correct": false,
+              "feedback": "Esta marca proviene del equipo, así que reposicionar al paciente no la soluciona."
+            },
+            {
+              "label": "El estudiante, repitiendo hasta que desaparezca",
+              "correct": false,
+              "feedback": "Repetir al azar añade radiación innecesaria y no corrige la causa."
+            }
+          ],
+          "sourceIds": [
+            "pmc-tg150-detectores",
+            "applied-radiology-artefatos",
+            "pmc-qa-detectores-cr-dr"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: la línea fina y recta de arriba abajo en el diagrama proviene del...",
+          "item": {
+            "prompt": "¿De dónde proviene la línea fina y recta que cruza el diagrama?",
+            "options": [
+              {
+                "label": "De una costilla del paciente",
+                "correct": false,
+                "feedback": "Las costillas son huesos curvos, mientras que esta línea baja recta de arriba abajo."
+              },
+              {
+                "label": "Del detector, no del cuerpo",
+                "correct": true,
+                "feedback": "Sí: esa línea recta no corresponde a ninguna estructura anatómica del paciente."
+              },
+              {
+                "label": "De un collar sobre el campo",
+                "correct": false,
+                "feedback": "Un collar tiene forma de cadena con colgante, no de línea recta vertical."
+              },
+              {
+                "label": "Del movimiento respiratorio del paciente",
+                "correct": false,
+                "feedback": "La respiración produce borrosidad por movimiento, no una línea recta nítida de extremo a extremo."
+              }
+            ],
+            "sourceIds": [
+              "pmc-qa-detectores-cr-dr"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Aparecen bandas claras solo en un borde del diagrama. ¿Qué haces?",
+            "options": [
+              {
+                "label": "Afirmo que la causa fue movimiento del paciente",
+                "correct": false,
+                "feedback": "No puedes confirmar esa causa, y el movimiento del paciente vuelve borrosa toda la imagen."
+              },
+              {
+                "label": "Abro el detector para ver si la rejilla se movió",
+                "correct": false,
+                "feedback": "Abrir el equipamiento está fuera del alcance del estudiante."
+              },
+              {
+                "label": "Recorto el borde afectado y envío la imagen",
+                "correct": false,
+                "feedback": "Recortar oculta el artefacto y altera la imagen sin dejar registro."
+              },
+              {
+                "label": "Describo la ubicación y aviso al equipo",
+                "correct": true,
+                "feedback": "Sí: describes lo que ves y el equipo investiga la causa."
+              }
+            ],
+            "sourceIds": [
+              "pmc-tg150-detectores",
+              "applied-radiology-artefatos"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m23-04",
+      "code": "M23.04",
+      "title": "Clara, oscura o ruidosa",
+      "objective": "Hoy vincularás la subexposición y la sobreexposición con lo que ves en una imagen digital usando el banco.",
+      "competency": "Relacionar la radiación que llega al detector con el aspecto granulado de la imagen sin confundirlo con el brillo.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Banco de exposición simulado",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "En radiografía digital, el procesamiento ajusta el brillo automáticamente. Las imágenes pueden verse parecidas incluso con exposiciones muy distintas."
+          },
+          {
+            "speaker": "duda",
+            "text": "¿Entonces cómo puedo saber si faltó radiación?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Primero por lo que detecta tu vista: el aspecto granulado. Luego por el índice de exposición del sistema. Probémoslo en el banco."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Cambia solo los mAs y observa la imagen: ¿qué cambia y qué permanece igual?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "El brillo se ajusta, el aspecto granulado permanece",
+        "body": "En imagen digital, el procesamiento ajusta el brillo automáticamente. La cantidad de radiación que llega al detector determina el aspecto granulado (ruido cuántico), no el brillo: poca radiación vuelve la imagen granulada. Con demasiada radiación, la imagen puede verse uniforme y nítida, así que el índice de exposición del sistema es lo que te alerta. Los fabricantes usan índices distintos, y algunas escalas suben con la dosis mientras otras bajan. En este banco, los mAs controlan el aspecto granulado y el kVp controla el contraste. Este banco vale solo para el simulador: no define la técnica del paciente, que siempre sigue las tablas y objetivos del servicio.",
+        "keyPoints": [
+          "Poca radiación: más aspecto granulado, mientras el brillo se ajusta solo.",
+          "Una imagen uniforme no demuestra una exposición adecuada.",
+          "Las escalas del índice de exposición varían según el fabricante."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "De la lección anterior, ¿qué marca proviene del equipo y no del cuerpo ni de un objeto externo?",
+          "options": [
+            {
+              "label": "Sombra redonda con cuatro pequeños agujeros",
+              "correct": false,
+              "feedback": "Una sombra redonda con agujeros es un botón de ropa, un objeto externo."
+            },
+            {
+              "label": "Colgante de un collar sobre el campo",
+              "correct": false,
+              "feedback": "Un colgante es una joya externa al cuerpo."
+            },
+            {
+              "label": "Costilla curva perteneciente al paciente",
+              "correct": false,
+              "feedback": "Una costilla es un hueso propio del paciente, no una marca del equipo."
+            },
+            {
+              "label": "Línea fina y recta de arriba abajo",
+              "correct": true,
+              "feedback": "Sí: una línea fina y recta de arriba abajo proviene del detector."
+            }
+          ],
+          "help": "Busca la marca que no tiene forma ni de objeto personal ni de hueso.",
+          "sourceIds": [
+            "pmc-tg150-detectores"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "bench",
+          "role": "practice",
+          "prompt": "Baja los mAs a 3 o menos y compara el aspecto granulado del maniquí con tu punto de partida, sin cambiar el kVp.",
+          "simulator": "exposure",
+          "mode": "explore",
+          "controls": [
+            {
+              "id": "mas",
+              "label": "Producto corriente-tiempo",
+              "unit": "mAs",
+              "min": 1,
+              "max": 40,
+              "step": 1,
+              "initial": 10
+            }
+          ],
+          "goal": {
+            "kind": "reach",
+            "control": "mas",
+            "atMost": 3
+          },
+          "phantomLabel": "Maniquí simulado, rodilla estilizada",
+          "hints": {
+            "tooLow": "Por debajo de 3 mAs el aspecto granulado se vuelve aún más marcado: compáralo con tu punto de partida.",
+            "tooHigh": "Todavía hay demasiados mAs: baja el control y observa cómo aparece el aspecto granulado en el maniquí."
+          },
+          "feedbackCorrect": "Sí: con pocos mAs la imagen se vuelve notablemente más granulada, mientras el brillo se mantiene estable en este simulador.",
+          "feedbackIncorrect": "Todavía no llegaste: sigue bajando los mAs y compara el aspecto granulado del maniquí con el inicio.",
+          "help": "Muévelo despacio y observa el fondo del maniquí: ¿qué cambia en la textura aparte del brillo?",
+          "sourceIds": [
+            "aapm-tg116-indicador",
+            "pmc-indices-de-exposicao"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Evalúa cada afirmación sobre la exposición en una imagen digital.",
+          "statements": [
+            {
+              "text": "En imagen digital, la radiación que llega al detector define el aspecto granulado, no el brillo.",
+              "correct": true,
+              "feedback": "Verdadero: la cantidad de radiación determina el nivel de ruido, mientras el procesamiento ajusta el brillo."
+            },
+            {
+              "text": "Una imagen uniforme y limpia no demuestra que la exposición alcanzó el objetivo del servicio.",
+              "correct": true,
+              "feedback": "Verdadero: la sobreexposición o la subexposición no se juzgan de forma fiable solo a simple vista."
+            },
+            {
+              "text": "Distintos fabricantes de equipos usan índices de exposición con escalas diferentes.",
+              "correct": true,
+              "feedback": "Verdadero: lee siempre el índice del sistema en uso frente al objetivo de tu servicio."
+            },
+            {
+              "text": "Una exposición baja siempre oscurece la imagen digital, incluso después del procesamiento.",
+              "correct": false,
+              "feedback": "Falso: una exposición baja aumenta el aspecto granulado mientras el procesamiento reajusta el brillo en pantalla."
+            }
+          ],
+          "feedbackCorrect": "Separaste el aspecto granulado del brillo y no te fiaste a ciegas de una imagen uniforme.",
+          "feedbackIncorrect": "Vuelve a leer el concepto: la cantidad de radiación regula el aspecto granulado, mientras el brillo se ajusta automáticamente.",
+          "help": "Comprueba si cada afirmación se refiere al aspecto granulado o al brillo.",
+          "sourceIds": [
+            "aapm-tg116-indicador",
+            "pmc-indices-de-exposicao"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "cloze",
+          "role": "practice",
+          "prompt": "Completa la frase usando palabras del banco.",
+          "text": "El {{1}} de exposición te alerta cuando una imagen uniforme engaña, y su escala varía según el {{2}}.",
+          "answers": [
+            "índice",
+            "fabricante"
+          ],
+          "distractors": [
+            "protocolo",
+            "radiólogo",
+            "detector"
+          ],
+          "feedbackCorrect": "Sí: el índice de exposición revela lo que el ojo pasa por alto, y su escala depende del fabricante.",
+          "feedbackIncorrect": "Piensa en el valor numérico que muestra el sistema sobre la radiación en el detector y en quién define su escala.",
+          "help": "¿Qué número aparece fuera de la imagen y quién fabrica el equipo?",
+          "sourceIds": [
+            "aapm-tg116-indicador",
+            "pmc-indices-de-exposicao"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multi-select",
+          "role": "transfer",
+          "prompt": "Dos imágenes del mismo simulador: la imagen A está granulada y la B está uniforme. Selecciona toda afirmación que puedas sostener.",
+          "options": [
+            {
+              "label": "La imagen A tiene más ruido que la imagen B",
+              "correct": true,
+              "feedback": "Sí: el aspecto granulado más marcado en la imagen A es claramente visible."
+            },
+            {
+              "label": "La imagen B tiene exposición adecuada por ser uniforme",
+              "correct": false,
+              "feedback": "Una imagen uniforme no demuestra una exposición adecuada: solo el índice de exposición del sistema lo verifica."
+            },
+            {
+              "label": "El aspecto granulado de A corresponde a menos radiación",
+              "correct": true,
+              "feedback": "Sí: menos radiación llegando al detector aumenta el ruido."
+            },
+            {
+              "label": "La imagen A se ve más oscura que la B debido a los mAs",
+              "correct": false,
+              "feedback": "Los mAs influyen en el aspecto granulado, mientras el procesamiento ajusta el brillo."
+            },
+            {
+              "label": "Si la imagen A se rechaza, el equipo decide si se repite",
+              "correct": true,
+              "feedback": "Sí: repetir implica una nueva exposición, por lo que el equipo toma esa decisión."
+            }
+          ],
+          "feedbackCorrect": "Afirmaste solo lo que las imágenes respaldan y dejaste la decisión de repetir al equipo.",
+          "feedbackIncorrect": "Repasa: el aspecto granulado refleja la radiación en el detector, el brillo se ajusta solo y repetir corresponde al equipo.",
+          "help": "Separa lo que puedes ver (aspecto granulado) de lo que no puedes ver (exposición adecuada).",
+          "sourceIds": [
+            "aapm-tg116-indicador",
+            "pmc-indices-de-exposicao"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Lo que puedes hacer ahora",
+        "body": "Relacionas la poca radiación con el aspecto granulado, reconoces que los sistemas digitales ajustan el brillo automáticamente y verificas el índice de exposición antes de confiar en una imagen uniforme.",
+        "line": {
+          "speaker": "lia",
+          "text": "Una imagen con buen aspecto es alentadora, pero no es una prueba. El índice de exposición y el objetivo del servicio lo confirman."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Una imagen de práctica se ve uniforme y limpia. ¿Qué verificación sigue faltando?",
+          "options": [
+            {
+              "label": "Ninguna, porque una imagen uniforme prueba buena exposición",
+              "correct": false,
+              "feedback": "En radiografía digital, la uniformidad nunca demuestra una exposición adecuada."
+            },
+            {
+              "label": "Subir el brillo del monitor hasta ver aspecto granulado",
+              "correct": false,
+              "feedback": "El brillo de la pantalla no revela la exposición a la radiación utilizada."
+            },
+            {
+              "label": "Repetir la exposición para comparar ambas imágenes",
+              "correct": false,
+              "feedback": "Repetir supone una nueva exposición a la radiación y nunca se hace solo para comparar."
+            },
+            {
+              "label": "Comprobar el valor del índice de exposición del sistema",
+              "correct": true,
+              "feedback": "Sí: el índice de exposición revela niveles de exposición que el ojo no puede juzgar."
+            }
+          ],
+          "sourceIds": [
+            "aapm-tg116-indicador",
+            "pmc-indices-de-exposicao"
+          ]
+        },
+        {
+          "prompt": "En el sistema de un fabricante, el índice de exposición sube cuando aumenta la dosis. ¿Todos los sistemas funcionan así?",
+          "options": [
+            {
+              "label": "Sí, todo índice de exposición sube con la dosis",
+              "correct": false,
+              "feedback": "Algunos fabricantes usan escalas que bajan cuando aumenta la dosis."
+            },
+            {
+              "label": "No: el sentido de la escala varía según el fabricante",
+              "correct": true,
+              "feedback": "Sí: algunas escalas suben con la dosis mientras otras bajan."
+            },
+            {
+              "label": "Sí, porque todos los fabricantes comparten un único índice",
+              "correct": false,
+              "feedback": "Distintos fabricantes utilizan escalas diferentes para el índice de exposición."
+            },
+            {
+              "label": "No, porque el índice mide el brillo de la pantalla",
+              "correct": false,
+              "feedback": "El índice estima la radiación que llega al detector, no el brillo del monitor."
+            }
+          ],
+          "sourceIds": [
+            "pmc-indices-de-exposicao",
+            "aapm-tg116-indicador"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: con muy poca radiación en el detector, una imagen digital se vuelve más...",
+          "item": {
+            "prompt": "Con muy poca radiación llegando al detector, ¿qué notas primero en una imagen digital?",
+            "options": [
+              {
+                "label": "Más aspecto granulado",
+                "correct": true,
+                "feedback": "Sí: menos radiación en el detector aumenta el ruido mientras el brillo se ajusta."
+              },
+              {
+                "label": "Menor brillo en todos los casos",
+                "correct": false,
+                "feedback": "El procesamiento ajusta automáticamente el brillo en radiografía digital."
+              },
+              {
+                "label": "Mayor contraste entre hueso y tejido blando",
+                "correct": false,
+                "feedback": "El contraste depende más del kVp en este simulador."
+              },
+              {
+                "label": "Una línea fina y recta de arriba abajo",
+                "correct": false,
+                "feedback": "Una línea fina y recta es un defecto del detector, no un efecto de la cantidad de radiación."
+              }
+            ],
+            "sourceIds": [
+              "aapm-tg116-indicador"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Un compañero dice que una imagen clara significa exposición alta. ¿Cómo respondes?",
+            "options": [
+              {
+                "label": "Estoy de acuerdo, mayor brillo indica mayor exposición",
+                "correct": false,
+                "feedback": "En imagen digital, el procesamiento reajusta el brillo en pantalla."
+              },
+              {
+                "label": "Estoy de acuerdo, así que puedo bajar el kVp de inmediato",
+                "correct": false,
+                "feedback": "Cambiar el kVp no aclara dudas de exposición, y la técnica sigue el protocolo del servicio."
+              },
+              {
+                "label": "El brillo se ajusta solo; revisa el índice de exposición",
+                "correct": true,
+                "feedback": "Sí: el brillo lo ajusta el procesamiento, así que tu referencia es el índice de exposición."
+              },
+              {
+                "label": "No coincido, una imagen clara siempre tiene más ruido",
+                "correct": false,
+                "feedback": "El brillo y el ruido son propiedades distintas en radiografía digital."
+              }
+            ],
+            "sourceIds": [
+              "aapm-tg116-indicador",
+              "pmc-indices-de-exposicao"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m23-05",
+      "code": "M23.05",
+      "title": "Recortada o demasiado abierta",
+      "objective": "Hoy ajustarás el ancho del campo en el banco y reconocerás cuando la anatomía solicitada queda recortada en una imagen.",
+      "competency": "Ajustar el ancho de colimación en el banco y reconocer cobertura incompleta o ausencia de bordes de colimación.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Banco de colimación y sala de lectura",
+        "lines": [
+          {
+            "speaker": "lia",
+            "text": "Cuando una imagen tiene un borde claro alrededor, ese borde cuenta una historia sobre el haz de rayos X."
+          },
+          {
+            "speaker": "duda",
+            "text": "¿Un borde claro? Yo pensé que era un error."
+          },
+          {
+            "speaker": "lia",
+            "text": "Es la zona a la que no llegó el haz. Permite ver con exactitud qué tan ancho fue el campo."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Entonces, ¿qué cambia en la imagen si el campo es demasiado estrecho o si es demasiado ancho?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "El borde revela el campo",
+        "body": "El borde claro de colimación es la zona no expuesta fuera del haz: muestra el campo colimado usado. En una radiografía de tórax, la región solicitada va desde los vértices pulmonares arriba hasta más abajo de las bases; cada base pulmonar termina en una curva clara, la cúpula diafragmática. Un campo demasiado estrecho recorta la anatomía solicitada, que no se puede recuperar después. Un campo demasiado ancho expone tejido innecesariamente. Si el recorte electrónico elimina el borde, ya no puedes verificar el campo real del haz. En el banco, la rodilla estilizada y el rectángulo centrado valen solo para este simulador.",
+        "keyPoints": [
+          "Borde claro de colimación: muestra el campo del haz usado.",
+          "Cobertura torácica: desde los vértices hasta debajo de las bases.",
+          "Sin borde claro, no se puede verificar el campo real del haz."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la rutina de lectura, ¿qué paso verifica si la región solicitada entra completa dentro del campo?",
+          "options": [
+            {
+              "label": "La cobertura, el segundo paso",
+              "correct": true,
+              "feedback": "Sí: la cobertura confirma que toda la región solicitada cabe dentro del campo."
+            },
+            {
+              "label": "El posicionamiento, el tercer paso",
+              "correct": false,
+              "feedback": "El posicionamiento trata sobre la alineación del paciente."
+            },
+            {
+              "label": "El índice de exposición, el último paso",
+              "correct": false,
+              "feedback": "El índice de exposición es un valor del sistema y no muestra los límites del campo."
+            },
+            {
+              "label": "Los artefactos, el cuarto paso",
+              "correct": false,
+              "feedback": "Los artefactos tratan sobre marcas que no pertenecen al cuerpo."
+            }
+          ],
+          "help": "Piensa en el paso que viene justo después de la identificación y el marcador de lado.",
+          "sourceIds": [
+            "pmc-rejeicao-radiografia-digital",
+            "pmc-colimacao-eletronica"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "bench",
+          "role": "practice",
+          "prompt": "Estrecha el ancho del campo hasta dejar solo un pequeño margen junto a los huesos de la rodilla estilizada, sin cortar la rótula (el hueso redondo a la derecha).",
+          "simulator": "collimation",
+          "mode": "explore",
+          "controls": [
+            {
+              "id": "fieldWidth",
+              "label": "Ancho del campo",
+              "unit": "cm",
+              "min": 8,
+              "max": 27,
+              "step": 1,
+              "initial": 27
+            }
+          ],
+          "goal": {
+            "kind": "reach",
+            "control": "fieldWidth",
+            "atLeast": 17,
+            "atMost": 19
+          },
+          "phantomLabel": "Maniquí simulado, rodilla estilizada",
+          "hints": {
+            "tooLow": "Demasiado estrecho: la rótula, el hueso redondo de la derecha, está saliendo del campo. Abre un poco el ancho.",
+            "tooHigh": "Aún sobra demasiado campo a ambos lados de los huesos: estrecha el ancho despacio y vigila la rótula."
+          },
+          "feedbackCorrect": "Sí: con este ancho de campo, los huesos de la rodilla estilizada caben completos con un margen mínimo en este simulador.",
+          "feedbackIncorrect": "Todavía no llegaste: estrecha poco a poco y detente cuando la rótula quede cerca del borde del campo sin cortarse.",
+          "help": "Estrecha de 1 cm en 1 cm y observa qué hueso llega primero al borde del campo.",
+          "sourceIds": [
+            "pmc-colimacao-eletronica",
+            "pmc-colimacao-torax-adulto"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "Toca la región de la radiografía de tórax donde verificas que la base pulmonar entró en el campo.",
+          "imageId": "image:rtg-2026:m23:torax-pa-roteiro-01",
+          "regions": [
+            {
+              "label": "Marcador de lado",
+              "x": 0.814,
+              "y": 0.03,
+              "width": 0.08,
+              "height": 0.135
+            },
+            {
+              "label": "Campo pulmonar",
+              "x": 0.15,
+              "y": 0.3,
+              "width": 0.25,
+              "height": 0.32
+            },
+            {
+              "label": "Columna y mediastino",
+              "x": 0.46,
+              "y": 0.15,
+              "width": 0.13,
+              "height": 0.45
+            },
+            {
+              "label": "Diafragma",
+              "x": 0.12,
+              "y": 0.79,
+              "width": 0.28,
+              "height": 0.11,
+              "correct": true
+            }
+          ],
+          "feedbackCorrect": "Sí: el diafragma forma el límite inferior de la base pulmonar e indica si se cubrió la parte baja del tórax.",
+          "feedbackIncorrect": "Esa región no muestra la base pulmonar: busca la línea curva que cierra la parte inferior del pulmón.",
+          "help": "La base pulmonar está en el extremo inferior del pulmón, junto a una cúpula clara y curva.",
+          "sourceIds": [
+            "pmc-colimacao-torax-adulto",
+            "pmc-colimacao-eletronica"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada aspecto de la imagen con lo que indica sobre el campo del haz.",
+          "pairs": [
+            {
+              "left": "Borde claro alrededor, anatomía completa dentro",
+              "right": "Campo bien colimado con exceso mínimo"
+            },
+            {
+              "left": "La anatomía solicitada termina justo en la orilla",
+              "right": "Campo demasiado estrecho: anatomía recortada"
+            },
+            {
+              "left": "Exposición muy abierta con anatomía pequeña al centro",
+              "right": "Campo demasiado ancho, expone tejido de más"
+            },
+            {
+              "left": "Sin borde claro: se aplicó recorte electrónico",
+              "right": "No se puede verificar el campo colimado real"
+            }
+          ],
+          "feedbackCorrect": "Sí: el borde claro de colimación y los límites anatómicos revelan cómo se colimó el haz.",
+          "feedbackIncorrect": "Compara cada pista con el borde claro: este muestra el campo del haz, y el recorte electrónico borra esa evidencia.",
+          "help": "Comprueba dónde termina la anatomía en relación con el borde claro de colimación.",
+          "sourceIds": [
+            "pmc-colimacao-eletronica",
+            "pmc-colimacao-torax-adulto"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "En una radiografía de mano de práctica, el borde claro desaparece en un lado y un dedo termina en la orilla. Evalúa cada afirmación.",
+          "statements": [
+            {
+              "text": "La parte del dedo que quedó fuera del haz puede recuperarse luego en el procesamiento.",
+              "correct": false,
+              "feedback": "Falso: lo que quedó fuera del haz nunca llegó al detector, así que ningún ajuste puede recuperarlo."
+            },
+            {
+              "text": "Sin borde claro en ese lado, parte de la región solicitada puede haber quedado cortada.",
+              "correct": true,
+              "feedback": "Verdadero: una anatomía que llega hasta la orilla sin borde claro sugiere un campo demasiado estrecho."
+            },
+            {
+              "text": "Describes dónde falta el borde y dejas que el equipo decida si se repite.",
+              "correct": true,
+              "feedback": "Verdadero: informas el hallazgo de cobertura y el equipo decide si hace falta una nueva exposición."
+            },
+            {
+              "text": "Abrir el campo y repetir de inmediato es la mejor forma de ahorrar tiempo.",
+              "correct": false,
+              "feedback": "Falso: repetir sin el equipo significa administrar una nueva exposición a la radiación por tu cuenta."
+            }
+          ],
+          "feedbackCorrect": "Aplicaste la lectura del borde a otra región corporal y dejaste la decisión de repetir al equipo.",
+          "feedbackIncorrect": "Vuelve a leer el concepto: la falta de borde alerta de recorte anatómico, lo cortado no se recupera y el equipo decide si repetir.",
+          "help": "Piensa en quién informa la cobertura y quién autoriza una repetición.",
+          "sourceIds": [
+            "pmc-colimacao-torax-adulto",
+            "pmc-colimacao-eletronica"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Lo que puedes hacer ahora",
+        "body": "Puedes ajustar el ancho del campo en el banco para incluir los huesos de la rodilla estilizada, usar los bordes claros para verificar el campo colimado y detectar cuando la anatomía solicitada quedó recortada.",
+        "line": {
+          "speaker": "lia",
+          "text": "Ese borde es una pista. Sin él, pierdes la posibilidad de comprobar el campo real del haz."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Por qué ayuda un borde claro de colimación al revisar una imagen?",
+          "options": [
+            {
+              "label": "Muestra el campo real que cubrió el haz de rayos X",
+              "correct": true,
+              "feedback": "Sí: el borde no expuesto delimita el campo exacto del haz que se utilizó."
+            },
+            {
+              "label": "Delimita la capa externa de la piel del paciente",
+              "correct": false,
+              "feedback": "El borde claro enmarca el campo del haz, no la piel del paciente."
+            },
+            {
+              "label": "Indica el tamaño físico total del detector",
+              "correct": false,
+              "feedback": "El detector puede ser más grande que el haz, y el borde marca el campo del haz."
+            },
+            {
+              "label": "Señala un defecto del detector en las orillas",
+              "correct": false,
+              "feedback": "Los defectos del detector se ven como líneas o puntos, no como un marco uniforme de colimación."
+            }
+          ],
+          "sourceIds": [
+            "pmc-colimacao-eletronica"
+          ]
+        },
+        {
+          "prompt": "En el banco, el campo quedó demasiado estrecho y la rótula (el hueso redondo) quedó fuera de la imagen. ¿Qué significa eso?",
+          "options": [
+            {
+              "label": "La región quedó bien protegida y la imagen es mejor",
+              "correct": false,
+              "feedback": "Un campo que recorta anatomía solicitada deja el examen incompleto."
+            },
+            {
+              "label": "El brillo del maniquí aumentó debido al recorte",
+              "correct": false,
+              "feedback": "El recorte cambia qué anatomía aparece, no el brillo del maniquí."
+            },
+            {
+              "label": "El detector tiene una línea de píxeles muertos",
+              "correct": false,
+              "feedback": "Que falte la rótula se debe al ancho del campo, no a un fallo del detector."
+            },
+            {
+              "label": "Falta parte de la región solicitada en la imagen",
+              "correct": true,
+              "feedback": "Sí: la anatomía que queda fuera del campo no aparece y no puede recuperarse."
+            }
+          ],
+          "sourceIds": [
+            "pmc-colimacao-eletronica",
+            "pmc-colimacao-torax-adulto"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: un campo demasiado estrecho deja parte de la región solicitada...",
+          "item": {
+            "prompt": "¿Cuál es el riesgo de colimar un campo de manera demasiado estrecha?",
+            "options": [
+              {
+                "label": "Añadir más aspecto granulado en toda la imagen",
+                "correct": false,
+                "feedback": "El aspecto granulado proviene de una exposición baja, no del ancho del campo."
+              },
+              {
+                "label": "Cortar parte de la anatomía solicitada",
+                "correct": true,
+                "feedback": "Sí: la anatomía que queda fuera del haz no puede recuperarse después."
+              },
+              {
+                "label": "Quitar la escala del índice de exposición",
+                "correct": false,
+                "feedback": "El índice de exposición sigue existiendo: aquí el riesgo es la cobertura incompleta."
+              },
+              {
+                "label": "Hacer desaparecer el marcador de lado automáticamente",
+                "correct": false,
+                "feedback": "Los marcadores de lado se verifican aparte y no son el riesgo principal de cobertura aquí."
+              }
+            ],
+            "sourceIds": [
+              "pmc-colimacao-eletronica",
+              "pmc-colimacao-torax-adulto"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Se aplicó recorte electrónico en pantalla y desapareció el borde claro. ¿Qué ya no puedes hacer?",
+            "options": [
+              {
+                "label": "Ver el aspecto granulado en la imagen recortada",
+                "correct": false,
+                "feedback": "El aspecto granulado sigue siendo visible incluso después del recorte."
+              },
+              {
+                "label": "Comprobar el marcador de lado anatómico",
+                "correct": false,
+                "feedback": "Un marcador dentro del campo permanece visible y no depende del borde."
+              },
+              {
+                "label": "Verificar el campo real del haz utilizado",
+                "correct": true,
+                "feedback": "Sí: sin el borde claro de colimación, el campo real ya no es visible."
+              },
+              {
+                "label": "Leer el índice de exposición en el sistema",
+                "correct": false,
+                "feedback": "El índice de exposición sigue apareciendo en el sistema después del recorte."
+              }
+            ],
+            "sourceIds": [
+              "pmc-colimacao-eletronica"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m23-06",
+      "code": "M23.06",
+      "title": "Repetir o no",
+      "objective": "Hoy registrarás de forma objetiva la causa de una imagen rechazada y dejarás la decisión de repetir al equipo.",
+      "competency": "Registrar la causa probable de una imagen rechazada según lo visible y dejar las decisiones de repetición al equipo.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de control, fin del turno",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "Tres imágenes rechazadas hoy. Cada una entra en el registro de imágenes rechazadas con su causa."
+          },
+          {
+            "speaker": "duda",
+            "text": "¿Y si simplemente repito la toma y borro la primera? Es más rápido."
+          },
+          {
+            "speaker": "caio",
+            "text": "Más rápido, sí, y desaparece del registro. Así el servicio no aprende nada."
+          },
+          {
+            "speaker": "pixel",
+            "text": "¿Qué causa registrarías para cada imagen? ¿Y quién decide si se repite?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Registrar la causa, no buscar culpables",
+        "body": "Rechazar una imagen consiste en describir lo ocurrido, no en culpar a alguien. El análisis de imágenes rechazadas y su registro ayudan al servicio a aprender: las causas anotadas se traducen en mejores rutinas y formación. Nombra la causa según lo que ves: objeto externo, posicionamiento o movimiento, colimación, exposición o artefacto del equipo. En una encuesta a profesionales de imagen, el posicionamiento fue el motivo más citado de repetición. Repetir implica una nueva exposición a la radiación, y el equipo toma esa decisión. Tu papel es describir la marca, su ubicación y su causa probable, y registrarla según la norma del servicio.",
+        "keyPoints": [
+          "Nombra la causa a partir de lo que realmente se ve.",
+          "El registro de imágenes rechazadas sirve para aprender, no para culpar.",
+          "Repetir es una nueva exposición: decide el equipo."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la lección anterior, ¿qué mostraba el borde claro de colimación en una imagen?",
+          "options": [
+            {
+              "label": "El campo que utilizó el haz de rayos X",
+              "correct": true,
+              "feedback": "Sí: el borde no expuesto delimita el campo del haz."
+            },
+            {
+              "label": "La capa externa de la piel del paciente",
+              "correct": false,
+              "feedback": "El borde claro enmarca el campo de rayos X, no la piel."
+            },
+            {
+              "label": "Un fallo técnico del detector",
+              "correct": false,
+              "feedback": "Los fallos del detector dejan líneas o puntos, no un marco regular."
+            },
+            {
+              "label": "El índice de exposición del sistema",
+              "correct": false,
+              "feedback": "El índice de exposición es un valor del sistema, no un borde en la imagen."
+            }
+          ],
+          "help": "Recuerda lo que el borde claro te indica sobre el haz de rayos X.",
+          "sourceIds": [
+            "pmc-colimacao-eletronica"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "Estás completando el registro de imágenes rechazadas de una radiografía de tórax. Toca la marca que debe anotarse como objeto externo.",
+          "imageId": "image:rtg-2026:m23:torax-artefato-colar-01",
+          "regions": [
+            {
+              "label": "Región del hombro",
+              "x": 0.07,
+              "y": 0.09,
+              "width": 0.16,
+              "height": 0.14
+            },
+            {
+              "label": "Marca en V en el centro superior",
+              "x": 0.36,
+              "y": 0.22,
+              "width": 0.16,
+              "height": 0.16,
+              "correct": true
+            },
+            {
+              "label": "Silueta cardíaca",
+              "x": 0.51,
+              "y": 0.44,
+              "width": 0.17,
+              "height": 0.15
+            }
+          ],
+          "feedbackCorrect": "Sí: la marca en V es un collar. Regístrala como objeto externo sobre el tórax y deja que el equipo decida si se repite.",
+          "feedbackIncorrect": "El hombro y el corazón forman parte del cuerpo. Busca la marca que cruza la parte alta del tórax sin seguir la anatomía.",
+          "help": "Pregúntate si el trazo sigue la anatomía o cruza las estructuras del tórax.",
+          "sourceIds": [
+            "radiologyinfo-torax",
+            "pmc-rejeicao-radiografia-digital"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "conversation",
+          "role": "practice",
+          "speaker": "caio",
+          "prompt": "Caio te pregunta la causa de una imagen rechazada. Guía la anotación en el registro.",
+          "turns": [
+            {
+              "line": "La imagen salió con la sombra de un collar sobre el campo. ¿Cómo registras la causa?",
+              "options": [
+                {
+                  "label": "Objeto externo, un collar, sobre el campo.",
+                  "correct": true,
+                  "reply": "Bien, eso es justo lo que necesito para el registro."
+                },
+                {
+                  "label": "El paciente se negó a colaborar con la preparación del examen.",
+                  "correct": false,
+                  "reply": "Mmm, eso le echa la culpa a una persona."
+                },
+                {
+                  "label": "Error cometido por un compañero del turno anterior.",
+                  "correct": false,
+                  "reply": "Mmm, ¿y cómo podrías saber eso?"
+                }
+              ]
+            },
+            {
+              "line": "El paciente sigue aquí. ¿Deberíamos repetirla ahora?",
+              "options": [
+                {
+                  "label": "Repite rápido y borra la primera imagen del registro.",
+                  "correct": false,
+                  "reply": "Más rápido tal vez, pero entonces esa imagen desaparece del registro."
+                },
+                {
+                  "label": "Repite sin registrarla para que la tasa de rechazo se mantenga baja.",
+                  "correct": false,
+                  "reply": "Mmm, así el registro de imágenes rechazadas pierde ese dato."
+                },
+                {
+                  "label": "Describe la causa y espera la decisión del equipo.",
+                  "correct": true,
+                  "reply": "De acuerdo, el equipo toma la decisión."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "Registraste la causa con objetividad según lo visible y dejaste la decisión de repetir al equipo.",
+          "feedbackIncorrect": "Repasa: anota las causas con base en hechos visibles sin culpar, y deja las decisiones de repetición al equipo.",
+          "help": "Piensa en lo que necesita el registro de imágenes rechazadas y quién autoriza repetir.",
+          "sourceIds": [
+            "pmc-rejeicao-radiografia-digital"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "blitz",
+          "role": "practice",
+          "prompt": "Responde verdadero o falso a cada afirmación sobre imágenes rechazadas.",
+          "statements": [
+            {
+              "text": "El registro de rechazadas ayuda al servicio a aprender, no a buscar culpables.",
+              "correct": true,
+              "feedback": "Las causas registradas orientan ajustes en la rutina y en la formación del servicio."
+            },
+            {
+              "text": "Una imagen con collar sobre el campo se repite sin avisar porque es un error simple.",
+              "correct": false,
+              "feedback": "Repetir implica una nueva exposición, así que decide el equipo tras escuchar tu descripción."
+            },
+            {
+              "text": "Una línea fina y recta vertical justifica que el estudiante abra el detector.",
+              "correct": false,
+              "feedback": "El estudiante nunca abre el detector: describe la marca y avisa al equipo."
+            },
+            {
+              "text": "Las causas de rechazo registradas ayudan a mejorar la formación y las rutinas.",
+              "correct": true,
+              "feedback": "Por eso se anotan las causas en el registro, no para señalar a personas."
+            },
+            {
+              "text": "El equipo decide si repetir tras escuchar la descripción del estudiante.",
+              "correct": true,
+              "feedback": "El estudiante describe la marca, su ubicación y su causa probable, y el equipo decide."
+            },
+            {
+              "text": "Una imagen uniforme evita tener que revisar el índice de exposición.",
+              "correct": false,
+              "feedback": "Una imagen uniforme nunca prueba una exposición adecuada: comprueba siempre el índice."
+            },
+            {
+              "text": "Borrar una imagen rechazada antes de repetir hace más fiel el registro del turno.",
+              "correct": false,
+              "feedback": "Las imágenes borradas desaparecen del registro y ocultan problemas repetidos que podrían corregirse."
+            }
+          ],
+          "feedbackCorrect": "Mantuviste el criterio bajo el ritmo de la ronda, separando aprender de culpar o decidir en solitario.",
+          "feedbackIncorrect": "Repasa las afirmaciones: cada una explica el motivo en su devolución.",
+          "help": "Lee cada afirmación con atención antes de elegir.",
+          "sourceIds": [
+            "pmc-rejeicao-radiografia-digital",
+            "pmc-tg150-detectores",
+            "aapm-tg116-indicador"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "categorize",
+          "role": "transfer",
+          "prompt": "Clasifica cada causa de rechazo según cómo la atiende el servicio.",
+          "categories": [
+            "Preparación del paciente",
+            "Equipamiento"
+          ],
+          "items": [
+            {
+              "label": "Cadena en el cuello sobre el campo",
+              "category": "Preparación del paciente"
+            },
+            {
+              "label": "Botón de ropa sobre el pulmón",
+              "category": "Preparación del paciente"
+            },
+            {
+              "label": "Línea fina y recta de arriba abajo",
+              "category": "Equipamiento"
+            },
+            {
+              "label": "Contorno tenue de una exposición previa",
+              "category": "Equipamiento"
+            }
+          ],
+          "feedbackCorrect": "Separaste lo que se resuelve en la preparación del examen de lo que atiende el servicio técnico.",
+          "feedbackIncorrect": "Pregúntate por cada causa: ¿proviene de lo que lleva puesto el paciente o del equipo de imagen?",
+          "help": "Piensa en quién aborda cada causa: la preparación previa o el equipo técnico.",
+          "sourceIds": [
+            "radiologyinfo-torax",
+            "pmc-tg150-detectores",
+            "pmc-lag-ghosting-painel"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Lo que puedes hacer ahora",
+        "body": "Puedes nombrar la causa de una imagen rechazada a partir de lo que ves, anotarla según la norma del servicio y dejar la decisión de repetir al equipo.",
+        "line": {
+          "speaker": "lia",
+          "text": "El registro de imágenes rechazadas es un espejo del servicio. Existe para ayudarnos a mejorar, nunca para señalar a nadie."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Una imagen rechazada muestra bandas más claras en un borde. ¿Qué registro describe lo visible sin culpar a nadie?",
+          "options": [
+            {
+              "label": "El estudiante colocó mal la rejilla",
+              "correct": false,
+              "feedback": "Esa anotación culpa a una persona sin conocer la causa y omite describir lo visible."
+            },
+            {
+              "label": "El paciente se movió durante la exposición",
+              "correct": false,
+              "feedback": "El movimiento del paciente produce borrosidad, no bandas claras en un solo borde."
+            },
+            {
+              "label": "Bandas más claras en un borde, por investigar",
+              "correct": true,
+              "feedback": "Sí: la anotación describe lo visible y deja la investigación de la causa al equipo."
+            },
+            {
+              "label": "Objeto externo colocado sobre el campo",
+              "correct": false,
+              "feedback": "Los objetos externos adoptan forma de objeto, no de bandas claras a lo largo de un borde."
+            }
+          ],
+          "sourceIds": [
+            "pmc-rejeicao-radiografia-digital",
+            "applied-radiology-artefatos"
+          ]
+        },
+        {
+          "prompt": "Duda describió la marca y la causa probable en una imagen rechazada. ¿Quién decide si se repite?",
+          "options": [
+            {
+              "label": "La propia Duda, si la marca parece grande",
+              "correct": false,
+              "feedback": "Repetir implica una nueva exposición, y esa decisión corresponde al equipo."
+            },
+            {
+              "label": "El paciente, si pide una imagen más nítida",
+              "correct": false,
+              "feedback": "La decisión de repetir corresponde al equipo de imagen, no al paciente."
+            },
+            {
+              "label": "El equipo, a partir de su descripción",
+              "correct": true,
+              "feedback": "Sí: el estudiante describe lo que ve y el equipo decide."
+            },
+            {
+              "label": "El sistema, que repite de forma automática",
+              "correct": false,
+              "feedback": "El sistema nunca repite por sí solo: decide el equipo."
+            }
+          ],
+          "sourceIds": [
+            "pmc-rejeicao-radiografia-digital"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: el análisis de imágenes rechazadas existe para que el servicio pueda...",
+          "item": {
+            "prompt": "¿Para qué sirve el registro de imágenes rechazadas?",
+            "options": [
+              {
+                "label": "Ayudar al servicio a aprender de las causas",
+                "correct": true,
+                "feedback": "Sí: las causas registradas orientan mejoras en las rutinas y la formación."
+              },
+              {
+                "label": "Señalar quién cometió más errores",
+                "correct": false,
+                "feedback": "El registro de imágenes rechazadas nunca busca culpar a las personas."
+              },
+              {
+                "label": "Permitir que el estudiante decida cuándo repetir",
+                "correct": false,
+                "feedback": "Es el equipo quien decide cuándo repetir una exposición."
+              },
+              {
+                "label": "Archivar imágenes deficientes solo para guardarlas",
+                "correct": false,
+                "feedback": "El registro sirve para aprender de las causas, no solo para almacenar imágenes."
+              }
+            ],
+            "sourceIds": [
+              "pmc-rejeicao-radiografia-digital"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Aparece una línea fina y recta en imágenes consecutivas del mismo detector. ¿Cómo debes registrarla?",
+            "options": [
+              {
+                "label": "El paciente se movió en cada exposición",
+                "correct": false,
+                "feedback": "El movimiento no produciría exactamente la misma línea recta en cada imagen."
+              },
+              {
+                "label": "Objeto externo del paciente sobre el campo",
+                "correct": false,
+                "feedback": "Los objetos externos tienen forma de objeto, no de línea recta continua."
+              },
+              {
+                "label": "Error del estudiante al disparar la exposición",
+                "correct": false,
+                "feedback": "El registro no busca culpar a nadie, y este artefacto proviene del equipo."
+              },
+              {
+                "label": "Artefacto del equipo, informado a supervisión",
+                "correct": true,
+                "feedback": "Sí: la marca proviene del detector, y el equipo atiende las incidencias del equipamiento."
+              }
+            ],
+            "sourceIds": [
+              "pmc-tg150-detectores",
+              "pmc-rejeicao-radiografia-digital"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,2178 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m28",
+    "code": "M28",
+    "title": "Anatomía seccional II: abdomen, pelvis, cuello y columna",
+    "summary": "Completa el mapa axial con abdomen superior, pelvis y cuello en TC reales y un esquema de columna, enseñando a reconocer planos y nivel del corte sin interpretar."
+  },
+  "sources": [
+    {
+      "id": "openstax-ap-1-6",
+      "title": "Anatomical Terminology (planos e quadrantes)",
+      "publisher": "OpenStax, Anatomy and Physiology 2e",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página abierta; consultada para hechos, sin reproducción de texto ni de figuras."
+    },
+    {
+      "id": "openstax-ap-23-6",
+      "title": "Accessory Organs in Digestion: The Liver, Pancreas, and Gallbladder",
+      "publisher": "OpenStax, Anatomy and Physiology 2e",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página abierta; consultada para hechos, sin reproducción de texto ni de figuras."
+    },
+    {
+      "id": "openstax-ap-21-1",
+      "title": "Anatomy of the Lymphatic and Immune Systems (baço e ligamento gastroesplênico)",
+      "publisher": "OpenStax, Anatomy and Physiology 2e",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página abierta; consultada para hechos, sin reproducción de texto ni de figuras."
+    },
+    {
+      "id": "openstax-ap-23-5",
+      "title": "The Small and Large Intestines (reto)",
+      "publisher": "OpenStax, Anatomy and Physiology 2e",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página abierta; consultada para hechos, sin reproducción de texto ni de figuras."
+    },
+    {
+      "id": "openstax-ap-25-2",
+      "title": "Gross Anatomy of Urine Transport (bexiga)",
+      "publisher": "OpenStax, Anatomy and Physiology 2e",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-2-gross-anatomy-of-urine-transport",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página abierta; consultada para hechos, sin reproducción de texto ni de figuras."
+    },
+    {
+      "id": "openstax-ap-8-3",
+      "title": "The Pelvic Girdle and Pelvis",
+      "publisher": "OpenStax, Anatomy and Physiology 2e",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-3-the-pelvic-girdle-and-pelvis",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página abierta; consultada para hechos, sin reproducción de texto ni de figuras."
+    },
+    {
+      "id": "openstax-ap-8-4",
+      "title": "Bones of the Lower Limb (cabeça do fêmur)",
+      "publisher": "OpenStax, Anatomy and Physiology 2e",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página abierta; consultada para hechos, sin reproducción de texto ni de figuras."
+    },
+    {
+      "id": "openstax-ap-22-1",
+      "title": "Organs and Structures of the Respiratory System (traqueia e esôfago)",
+      "publisher": "OpenStax, Anatomy and Physiology 2e",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página abierta; consultada para hechos, sin reproducción de texto ni de figuras."
+    },
+    {
+      "id": "openstax-ap-22-2",
+      "title": "The Lungs (base dos pulmões e diafragma)",
+      "publisher": "OpenStax, Anatomy and Physiology 2e",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página abierta; consultada para hechos, sin reproducción de texto ni de figuras."
+    },
+    {
+      "id": "openstax-ap-17-4",
+      "title": "The Thyroid Gland",
+      "publisher": "OpenStax, Anatomy and Physiology 2e",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-4-the-thyroid-gland",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página abierta; consultada para hechos, sin reproducción de texto ni de figuras."
+    },
+    {
+      "id": "openstax-ap-7-3",
+      "title": "The Vertebral Column (corpo, disco e canal)",
+      "publisher": "OpenStax, Anatomy and Physiology 2e",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página abierta; consultada para hechos, sin reproducción de texto ni de figuras."
+    },
+    {
+      "id": "wikipedia-carotid-sheath",
+      "title": "Carotid sheath",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Carotid_sheath",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página abierta; consultada para hechos, sin reproducción de texto ni de figuras."
+    },
+    {
+      "id": "commons-tc-abdome-pelve",
+      "title": "Série de tomografia do abdome e da pelve (planos axial, coronal e sagital), Mikael Häggström, CC0",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:CT_of_a_normal_abdomen_and_pelvis,_axial_plane_13.png",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Páginas de los archivos consultadas el 19 de noviembre de 2026: licencia CC0 y descripción del plano. El orden de los cortes 13 y 33 se verificó con la línea de referencia del cuadro localizador de los archivos originales."
+    },
+    {
+      "id": "teachmeanatomy-baco",
+      "title": "The Spleen",
+      "publisher": "TeachMeAnatomy",
+      "url": "https://teachmeanatomy.info/abdomen/viscera/spleen/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página abierta; consultada para hechos (bazo en el cuadrante superior izquierdo, estómago delante y riñón izquierdo medial), sin reproducción de texto."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m28-01",
+      "code": "M28.01",
+      "title": "Abdomen superior en corte",
+      "objective": "Hoy aprenderás a localizar el hígado, el estómago, el bazo, el páncreas, el riñón y la columna en un corte axial de TC del abdomen superior.",
+      "competency": "Localizar las vísceras del abdomen superior en un corte axial de TC real e indicar el lado del paciente de cada una.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Laboratorio de imagen, estación de estudio",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Abrí un corte axial de TC del abdomen superior y hay muchísimas formas. Sé que el hígado es enorme, ¿pero qué es todo lo demás?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Guíate por los vecinos. En cada forma, pregúntate qué hay delante, qué hay detrás y de qué lado del paciente queda."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Recuerda: el lado derecho del paciente queda a la izquierda de la pantalla y la parte anterior del cuerpo queda arriba."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Vecinos del abdomen superior",
+        "body": "En un corte axial real de TC del abdomen superior, visto desde los pies, el hígado ocupa el lado derecho del paciente, a la izquierda de la imagen. El estómago se sitúa en la parte anterior y cruza la línea media hacia el lado izquierdo; lleno de líquido se ve grande. El bazo queda atrás, a la izquierda del paciente, apoyado contra la pared corporal. El páncreas es una banda detrás del estómago que termina cerca del bazo. Los riñones quedan atrás, a ambos lados de la columna. No todo corte muestra el páncreas completo.",
+        "keyPoints": [
+          "Hígado a la derecha del paciente; estómago y bazo a la izquierda.",
+          "Páncreas: banda detrás del estómago que llega cerca del bazo.",
+          "Riñones atrás, a ambos lados de la columna."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recuerda la unidad M10. Al bajar por las referencias en series axiales, ¿justo debajo de qué estructura aparece el hígado?",
+          "options": [
+            {
+              "label": "Del diafragma",
+              "correct": true,
+              "feedback": "Correcto: el hígado se sitúa justo debajo del diafragma, que es la referencia de M10."
+            },
+            {
+              "label": "Del esternón",
+              "correct": false,
+              "feedback": "El esternón está en la parte anterior del tórax y no se sitúa directamente sobre el hígado. Repasa el orden de referencias de M10."
+            },
+            {
+              "label": "Del corazón, pegado a él",
+              "correct": false,
+              "feedback": "El corazón aparece antes en la serie, pero el diafragma lo separa del hígado que queda debajo."
+            },
+            {
+              "label": "De la clavícula",
+              "correct": false,
+              "feedback": "La clavícula está en la parte superior del tórax, muy lejos del hígado."
+            }
+          ],
+          "help": "Piensa en la lista de referencias de la cabeza a los pies.",
+          "sourceIds": [
+            "openstax-ap-23-6"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Etiqueta cinco estructuras del abdomen superior tocando la etiqueta y el marcador. El lado derecho del paciente está a la izquierda de la imagen.",
+          "imageId": "image:rtg-2026:m28:tc-axial-abdome-superior-01",
+          "points": [
+            {
+              "label": "Hígado",
+              "x": 0.1727,
+              "y": 0.4526,
+              "where": "masa gris muy grande que ocupa la mitad izquierda"
+            },
+            {
+              "label": "Estómago",
+              "x": 0.7364,
+              "y": 0.4526,
+              "where": "óvalo grande gris más oscuro a la derecha del centro"
+            },
+            {
+              "label": "Bazo",
+              "x": 0.8955,
+              "y": 0.7053,
+              "where": "masa gris en el borde derecho posterior de la imagen"
+            },
+            {
+              "label": "Páncreas",
+              "x": 0.5682,
+              "y": 0.4547,
+              "where": "banda clara inclinada detrás del óvalo grande al centro"
+            },
+            {
+              "label": "Riñón derecho del paciente",
+              "x": 0.3045,
+              "y": 0.7263,
+              "where": "óvalo muy claro atrás, a la izquierda de la vértebra"
+            }
+          ],
+          "distractors": [
+            "Vejiga"
+          ],
+          "feedbackCorrect": "Buen trabajo: usaste el lado del paciente y las estructuras vecinas para localizar cada órgano.",
+          "feedbackIncorrect": "Al menos una etiqueta quedó fuera de lugar: comprueba el lado del paciente y qué estructura queda delante de cuál.",
+          "help": "Empieza por el órgano más grande: ocupa el lado derecho del paciente.",
+          "sourceIds": [
+            "openstax-ap-23-6",
+            "openstax-ap-1-6",
+            "openstax-ap-21-1",
+            "teachmeanatomy-baco"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada estructura con el lugar donde aparece en el corte.",
+          "pairs": [
+            {
+              "left": "Estómago",
+              "right": "En la parte anterior, del lado izquierdo del paciente"
+            },
+            {
+              "left": "Bazo",
+              "right": "Atrás a la izquierda, apoyado contra la pared corporal"
+            },
+            {
+              "left": "Páncreas",
+              "right": "Banda detrás del estómago, hasta cerca del bazo"
+            },
+            {
+              "left": "Vértebra",
+              "right": "Atrás en la línea media, con el conducto vertebral"
+            }
+          ],
+          "feedbackCorrect": "Exacto: puedes ubicar cada órgano por el lado del paciente y por sus vecinos.",
+          "feedbackIncorrect": "Revisa de qué lado del paciente queda cada órgano y qué se sitúa delante y detrás de él.",
+          "help": "Dos de ellos quedan a la izquierda del paciente, uno detrás del otro.",
+          "sourceIds": [
+            "openstax-ap-23-6",
+            "openstax-ap-21-1",
+            "openstax-ap-1-6",
+            "openstax-ap-7-3",
+            "teachmeanatomy-baco"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Evalúa cada afirmación sobre un corte axial del abdomen superior.",
+          "statements": [
+            {
+              "text": "El estómago aparece en la parte anterior, del lado izquierdo del paciente.",
+              "correct": true,
+              "feedback": "Verdadero: en el corte, el estómago se sitúa en la parte anterior del lado izquierdo del paciente."
+            },
+            {
+              "text": "El bazo queda delante del estómago, cerca de la pared abdominal anterior.",
+              "correct": false,
+              "feedback": "Falso: el bazo queda detrás del estómago, contra la pared posterior."
+            },
+            {
+              "text": "El páncreas aparece como una banda situada detrás del estómago.",
+              "correct": true,
+              "feedback": "Verdadero: el páncreas está detrás del estómago y su cola termina cerca del bazo."
+            },
+            {
+              "text": "El hígado se sitúa en el lado izquierdo del paciente, detrás de la columna.",
+              "correct": false,
+              "feedback": "Falso: el hígado ocupa el lado derecho del paciente y no queda detrás de la columna."
+            }
+          ],
+          "feedbackCorrect": "Separaste con claridad anterior de posterior y derecha de izquierda.",
+          "feedbackIncorrect": "Relee el concepto: el estómago queda delante, el bazo detrás y el hígado ocupa el lado derecho del paciente.",
+          "help": "En cada órgano, pregúntate: ¿delante o detrás?, ¿derecha o izquierda del paciente?",
+          "sourceIds": [
+            "openstax-ap-23-6",
+            "openstax-ap-21-1",
+            "openstax-ap-1-6",
+            "teachmeanatomy-baco"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "En un corte del abdomen superior, un gran órgano ocupa el lado derecho del paciente. En el lado izquierdo, un órgano está delante y otro detrás. ¿Cuáles son, de adelante hacia atrás?",
+          "options": [
+            {
+              "label": "Bazo y estómago",
+              "correct": false,
+              "feedback": "El orden está invertido: el estómago queda delante y el bazo queda detrás."
+            },
+            {
+              "label": "Estómago y bazo",
+              "correct": true,
+              "feedback": "Correcto: en el lado izquierdo del paciente, el estómago está delante y el bazo detrás."
+            },
+            {
+              "label": "Riñón y estómago",
+              "correct": false,
+              "feedback": "El riñón queda atrás junto a la columna y el estómago es anterior; ese par no corresponde."
+            },
+            {
+              "label": "Páncreas y bazo",
+              "correct": false,
+              "feedback": "El páncreas es una banda detrás del estómago, no el órgano anterior."
+            }
+          ],
+          "help": "Piensa en qué órgano se apoya contra la pared posterior.",
+          "sourceIds": [
+            "openstax-ap-1-6",
+            "openstax-ap-21-1",
+            "teachmeanatomy-baco"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Lo que puedes hacer ahora",
+        "body": "Puedes localizar el hígado, el estómago, el bazo, el páncreas, el riñón y la vértebra en un corte real de TC del abdomen superior indicando el lado del paciente y los vecinos de cada estructura. Localizar no es interpretar: aquí solo te orientas y ubicas estructuras.",
+        "line": {
+          "speaker": "lia",
+          "text": "Primero el lado del paciente, después los vecinos. Con esas dos comprobaciones te orientas en cualquier corte."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "En un corte del abdomen superior, ¿qué estructura aparece como una banda detrás del estómago que termina cerca del bazo?",
+          "options": [
+            {
+              "label": "Páncreas",
+              "correct": true,
+              "feedback": "Correcto: el páncreas se sitúa detrás del estómago y su cola termina cerca del bazo."
+            },
+            {
+              "label": "Riñón",
+              "correct": false,
+              "feedback": "El riñón es un óvalo posterior junto a la columna, no una banda detrás del estómago."
+            },
+            {
+              "label": "Hígado",
+              "correct": false,
+              "feedback": "El hígado ocupa el lado derecho del paciente y no queda detrás del estómago."
+            },
+            {
+              "label": "Vértebra",
+              "correct": false,
+              "feedback": "La vértebra queda atrás en la línea media y no es una banda junto al estómago."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-23-6"
+          ]
+        },
+        {
+          "prompt": "¿De qué lado del paciente se sitúa la mayor parte del estómago en la zona anterior?",
+          "options": [
+            {
+              "label": "En el lado derecho del paciente",
+              "correct": false,
+              "feedback": "El lado derecho corresponde al hígado; el estómago está en el lado opuesto."
+            },
+            {
+              "label": "En la línea media, detrás de la columna",
+              "correct": false,
+              "feedback": "Detrás de la columna está la espalda del paciente, mientras que el estómago es anterior."
+            },
+            {
+              "label": "En el lado izquierdo del paciente",
+              "correct": true,
+              "feedback": "Correcto: el estómago ocupa el espacio anterior en el lado izquierdo del paciente."
+            },
+            {
+              "label": "Directamente sobre el riñón derecho",
+              "correct": false,
+              "feedback": "El riñón derecho está atrás a la derecha, mientras que el estómago es anterior a la izquierda."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-1-6"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: el hígado ocupa el lado ... del paciente, mientras que el estómago y el bazo están en el lado opuesto.",
+          "item": {
+            "prompt": "¿Qué órgano ocupa gran parte del corte en el lado derecho del paciente?",
+            "options": [
+              {
+                "label": "El bazo",
+                "correct": false,
+                "feedback": "El bazo queda atrás a la izquierda y es mucho más pequeño que el órgano del lado derecho."
+              },
+              {
+                "label": "El hígado",
+                "correct": true,
+                "feedback": "Correcto: el hígado ocupa el lado derecho del paciente."
+              },
+              {
+                "label": "El estómago",
+                "correct": false,
+                "feedback": "El estómago queda en la parte anterior del lado izquierdo del paciente."
+              },
+              {
+                "label": "El páncreas",
+                "correct": false,
+                "feedback": "El páncreas es una banda estrecha, no la gran masa del lado derecho."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-23-6"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En una maqueta seccional, un compañero señala una banda estrecha detrás del estómago y dice que es el riñón. ¿Cómo lo corriges?",
+            "options": [
+              {
+                "label": "Es el bazo, que cruza todo el corte completo",
+                "correct": false,
+                "feedback": "El bazo es un órgano curvo en el borde posterior izquierdo y no cruza el corte."
+              },
+              {
+                "label": "Tiene razón: el riñón queda detrás del estómago",
+                "correct": false,
+                "feedback": "El riñón está junto a la columna, mientras que la banda detrás del estómago es el páncreas."
+              },
+              {
+                "label": "Es la vértebra, situada detrás del estómago",
+                "correct": false,
+                "feedback": "La vértebra queda atrás en la línea media, lejos del estómago, y es hueso."
+              },
+              {
+                "label": "Es el páncreas; el riñón queda junto a la columna",
+                "correct": true,
+                "feedback": "Correcto: la banda situada detrás del estómago es el páncreas."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-23-6",
+              "teachmeanatomy-baco"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m28-02",
+      "code": "M28.02",
+      "title": "Pelvis en corte",
+      "objective": "Hoy aprenderás a localizar la sínfisis púbica, las cabezas femorales y el cóccix en un corte axial real de TC de pelvis y ordenar la vejiga y el recto.",
+      "competency": "Localizar sínfisis púbica, acetábulo, cabeza del fémur y cóccix en un corte axial real de pelvis e indicar el orden de vejiga y recto en la línea media.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Laboratorio de imagen, estación de estudio",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Ahora tenemos un corte de pelvis. Hay dos huesos redondos a los lados, dos arcos óseos delante y varias formas en el centro. ¿Por dónde empiezo?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Empieza por los huesos, porque destacan con claridad. Luego avanza de adelante hacia atrás por la línea media."
+          },
+          {
+            "speaker": "pixel",
+            "text": "La línea media sigue un orden claro. ¿Qué queda delante y qué queda detrás?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "De adelante hacia atrás por la línea media",
+        "body": "En este corte axial real de TC de pelvis, visto desde los pies, la sínfisis púbica queda adelante en la línea media. Detrás del hueso púbico está la vejiga y, detrás de la vejiga, el recto, justo delante del cóccix. A cada lado, la cabeza del fémur encaja en el acetábulo. Como este corte es bajo en la pelvis, la vejiga y el recto solo aparecen en parte, y los órganos entre ellos varían según el sexo.",
+        "keyPoints": [
+          "Línea media, de adelante hacia atrás: sínfisis, vejiga, recto, cóccix.",
+          "La cabeza del fémur encaja en el acetábulo.",
+          "Los órganos entre la vejiga y el recto varían según el sexo."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recuerda la unidad M24. ¿Qué hueso se sitúa atrás en la línea media de la pelvis, entre los dos huesos coxales?",
+          "options": [
+            {
+              "label": "El sacro",
+              "correct": true,
+              "feedback": "Correcto: el sacro se sitúa atrás en la línea media, entre los dos huesos coxales."
+            },
+            {
+              "label": "El pubis",
+              "correct": false,
+              "feedback": "El pubis está en la parte anterior, donde ambos huesos coxales se unen en la sínfisis."
+            },
+            {
+              "label": "El isquion",
+              "correct": false,
+              "feedback": "El isquion forma parte de cada hueso coxal, no es un hueso independiente de la línea media."
+            },
+            {
+              "label": "La rótula",
+              "correct": false,
+              "feedback": "La rótula está en la rodilla, lejos de la pelvis."
+            }
+          ],
+          "help": "Piensa en el hueso que continúa la columna vertebral en la pelvis.",
+          "sourceIds": [
+            "openstax-ap-8-3"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Etiqueta cuatro estructuras de la pelvis tocando la etiqueta y el marcador. El lado derecho del paciente está a la izquierda de la imagen.",
+          "imageId": "image:rtg-2026:m28:tc-axial-pelve-01",
+          "points": [
+            {
+              "label": "Sínfisis púbica",
+              "x": 0.4882,
+              "y": 0.32,
+              "where": "unión de los dos huesos claros anteriores arriba al centro"
+            },
+            {
+              "label": "Cabeza del fémur",
+              "x": 0.7818,
+              "y": 0.4824,
+              "where": "hueso redondo muy claro en el lado derecho de la imagen"
+            },
+            {
+              "label": "Acetábulo",
+              "x": 0.3,
+              "y": 0.5529,
+              "where": "hueso curvo que rodea la esfera en el lado izquierdo"
+            },
+            {
+              "label": "Cóccix",
+              "x": 0.4909,
+              "y": 0.8235,
+              "where": "pequeño hueso claro en la línea media cerca del borde"
+            }
+          ],
+          "distractors": [
+            "Hígado"
+          ],
+          "feedbackCorrect": "Buen trabajo: encontraste el hueso anterior, el posterior y las estructuras laterales de la cadera.",
+          "feedbackIncorrect": "Al menos una etiqueta quedó fuera de lugar: empieza por los huesos claros y comprueba en qué lado está cada uno.",
+          "help": "En la línea media, la primera estructura es hueso cerca de la parte superior de la imagen.",
+          "sourceIds": [
+            "openstax-ap-25-2",
+            "openstax-ap-23-5",
+            "openstax-ap-8-3",
+            "openstax-ap-8-4"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "cloze",
+          "role": "practice",
+          "prompt": "Completa la frase sobre la línea media de la pelvis usando palabras del banco.",
+          "text": "La vejiga está detrás del hueso {{1}} y delante del {{2}}.",
+          "answers": [
+            "púbico",
+            "recto"
+          ],
+          "distractors": [
+            "sacro",
+            "isquion",
+            "fémur"
+          ],
+          "feedbackCorrect": "Correcto: la vejiga se sitúa entre el hueso púbico delante y el recto detrás.",
+          "feedbackIncorrect": "Recorre la línea media de adelante hacia atrás: hueso púbico, vejiga y después recto.",
+          "help": "¿Qué queda delante de la vejiga y qué queda detrás de ella?",
+          "sourceIds": [
+            "openstax-ap-25-2"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Evalúa cada afirmación sobre la pelvis.",
+          "statements": [
+            {
+              "text": "La vejiga está detrás del hueso púbico y delante del recto.",
+              "correct": true,
+              "feedback": "Verdadero: la vejiga se sitúa entre el hueso púbico y el recto."
+            },
+            {
+              "text": "El recto queda delante de la vejiga, cerca de la sínfisis púbica.",
+              "correct": false,
+              "feedback": "Falso: el recto queda detrás de la vejiga, delante del sacro y del cóccix."
+            },
+            {
+              "text": "La cabeza del fémur encaja en la sínfisis púbica en la parte anterior.",
+              "correct": false,
+              "feedback": "Falso: la cabeza del fémur encaja en el acetábulo, en el lado externo del hueso coxal."
+            },
+            {
+              "text": "Entre la vejiga y el recto hay órganos que varían según el sexo.",
+              "correct": true,
+              "feedback": "Verdadero: los órganos de ese espacio varían según el sexo y no son iguales en todas las personas."
+            }
+          ],
+          "feedbackCorrect": "Separaste con precisión el orden de la línea media de las estructuras laterales de la cadera.",
+          "feedbackIncorrect": "Relee el concepto: vejiga detrás del pubis, recto detrás de la vejiga y cabeza del fémur en el acetábulo.",
+          "help": "En la línea media, ¿qué aparece primero de adelante hacia atrás?",
+          "sourceIds": [
+            "openstax-ap-25-2",
+            "openstax-ap-23-5",
+            "openstax-ap-8-4"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Una descripción de un corte axial de pelvis enumera la línea media de adelante hacia atrás: hueso púbico, una estructura ovalada, el recto y un hueso pequeño. ¿Qué estructura es la ovalada?",
+          "options": [
+            {
+              "label": "El acetábulo",
+              "correct": false,
+              "feedback": "El acetábulo es una cavidad ósea lateral, no está en la línea media."
+            },
+            {
+              "label": "La cabeza del fémur",
+              "correct": false,
+              "feedback": "La cabeza del fémur se sitúa lateralmente dentro del acetábulo."
+            },
+            {
+              "label": "La vejiga",
+              "correct": true,
+              "feedback": "Correcto: la vejiga se sitúa entre el hueso púbico y el recto."
+            },
+            {
+              "label": "Todo el sacro",
+              "correct": false,
+              "feedback": "El sacro queda detrás del recto; la estructura ovalada está entre el pubis y el recto."
+            }
+          ],
+          "help": "Fíjate en los vecinos situados justo delante y detrás de la estructura ovalada.",
+          "sourceIds": [
+            "openstax-ap-25-2"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Lo que puedes hacer ahora",
+        "body": "Puedes recorrer la línea media pélvica de adelante hacia atrás y ubicar los huesos laterales de la cadera. Entre la vejiga y el recto señalas que los órganos varían según el sexo en lugar de adivinar cuáles están presentes.",
+        "line": {
+          "speaker": "lia",
+          "text": "Cuando una región varía de una persona a otra, nunca adivines qué hay allí."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "En la línea media de la pelvis, ¿qué queda justo detrás de la vejiga?",
+          "options": [
+            {
+              "label": "El hueso púbico",
+              "correct": false,
+              "feedback": "El hueso púbico queda delante de la vejiga, no detrás."
+            },
+            {
+              "label": "El recto",
+              "correct": true,
+              "feedback": "Correcto: el recto queda detrás de la vejiga, delante del sacro y del cóccix."
+            },
+            {
+              "label": "La cabeza del fémur",
+              "correct": false,
+              "feedback": "La cabeza del fémur queda en el lado lateral, dentro del acetábulo."
+            },
+            {
+              "label": "La sínfisis púbica",
+              "correct": false,
+              "feedback": "La sínfisis púbica une ambos huesos púbicos delante de la vejiga."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-25-2",
+            "openstax-ap-23-5"
+          ]
+        },
+        {
+          "prompt": "¿Dónde encaja la cabeza del fémur a cada lado de la pelvis?",
+          "options": [
+            {
+              "label": "En la sínfisis púbica",
+              "correct": false,
+              "feedback": "La sínfisis púbica une los dos pubis delante y no recibe la cabeza del fémur."
+            },
+            {
+              "label": "En el cóccix",
+              "correct": false,
+              "feedback": "El cóccix es un hueso pequeño en la línea media posterior."
+            },
+            {
+              "label": "En el agujero obturador",
+              "correct": false,
+              "feedback": "El agujero obturador es una abertura del hueso coxal, no la cavidad para la cabeza del fémur."
+            },
+            {
+              "label": "En el acetábulo",
+              "correct": true,
+              "feedback": "Correcto: la cabeza del fémur encaja en el acetábulo."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-8-4"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: en la línea media, de adelante hacia atrás, están la sínfisis púbica, la ... y el recto.",
+          "item": {
+            "prompt": "En la línea media de la pelvis, ¿qué estructura está entre la sínfisis púbica y el recto?",
+            "options": [
+              {
+                "label": "El acetábulo",
+                "correct": false,
+                "feedback": "El acetábulo está en el lado lateral, no en la línea media."
+              },
+              {
+                "label": "El sacro",
+                "correct": false,
+                "feedback": "El sacro queda detrás del recto."
+              },
+              {
+                "label": "La vejiga",
+                "correct": true,
+                "feedback": "Correcto: la vejiga se sitúa entre el hueso púbico y el recto."
+              },
+              {
+                "label": "La cabeza del fémur",
+                "correct": false,
+                "feedback": "La cabeza del fémur está lateralmente dentro del acetábulo."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-25-2"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En un esquema de otro libro, el espacio entre la vejiga y el recto aparece en blanco. Duda pregunta qué va allí. ¿Qué le respondes?",
+            "options": [
+              {
+                "label": "Los órganos varían según el sexo y el esquema los omite",
+                "correct": true,
+                "feedback": "Correcto: el espacio en blanco es intencional porque los órganos de esa región varían según el sexo."
+              },
+              {
+                "label": "Siempre hay el mismo órgano y faltó dibujarlo por error",
+                "correct": false,
+                "feedback": "Esos órganos varían según el sexo y el espacio en blanco es intencional, no un error de dibujo."
+              },
+              {
+                "label": "Solo es tejido graso y por eso los libros no lo dibujan",
+                "correct": false,
+                "feedback": "Esa afirmación no tiene base: el espacio en blanco indica variación, no solo grasa."
+              },
+              {
+                "label": "El esquema está incompleto y no sirve para estudiar",
+                "correct": false,
+                "feedback": "El espacio en blanco es intencional y está explicado: el esquema es útil, solo omite lo que varía."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-25-2"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m28-03",
+      "code": "M28.03",
+      "title": "Cuello en corte",
+      "objective": "Hoy aprenderás a localizar la tráquea, los grandes vasos y la vértebra en un corte axial real de TC de cuello, y a ubicar la tiroides y el esófago.",
+      "competency": "Localizar tráquea, carótida, yugular interna y vértebra cervical en un corte axial real de cuello y ubicar tiroides y esófago respecto a la tráquea.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Laboratorio de imagen, estación de estudio",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "El corte del cuello es pequeño y está lleno de estructuras. Hay un círculo en el centro, formas como alas alrededor y dos vasos a cada lado."
+          },
+          {
+            "speaker": "caio",
+            "text": "Ese círculo en el centro es tu referencia. A partir de ahí, mira qué lo rodea, qué queda detrás y qué discurre a los lados."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Una rodea, otra queda detrás y dos van lado a lado. ¿Quién es quién?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Usar la tráquea como referencia",
+        "body": "En un corte axial real de TC del cuello, visto desde los pies, la tráquea llena de aire está adelante en la línea media. La tiroides la rodea como una mariposa: este corte muestra ambos lóbulos, uno a cada lado, mientras el istmo que los une por delante queda a otro nivel del cuello. El esófago se sitúa discretamente detrás de la tráquea. A cada lado, la arteria carótida y la vena yugular interna discurren juntas. Atrás están la vértebra y, dentro de su conducto vertebral, la médula espinal. Aquí, la arteria es un círculo menor y la vena un óvalo mayor.",
+        "keyPoints": [
+          "Tráquea en el centro; tiroides alrededor y esófago detrás.",
+          "Arteria carótida y vena yugular interna discurren juntas a cada lado.",
+          "Vértebra y conducto vertebral quedan atrás."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recuerda la unidad M18. ¿Cuántas vértebras forman la columna cervical que atraviesa el cuello?",
+          "options": [
+            {
+              "label": "Cinco",
+              "correct": false,
+              "feedback": "Cinco es el número de vértebras lumbares, no de vértebras cervicales."
+            },
+            {
+              "label": "Siete",
+              "correct": true,
+              "feedback": "Correcto: la columna cervical tiene siete vértebras."
+            },
+            {
+              "label": "Doce",
+              "correct": false,
+              "feedback": "Doce es el número de vértebras torácicas, que se articulan con las costillas."
+            },
+            {
+              "label": "Nueve",
+              "correct": false,
+              "feedback": "Nueve no corresponde a ninguna región de la columna vertebral."
+            }
+          ],
+          "help": "Recuerda el número de vértebras por región: cervical, torácica y lumbar.",
+          "sourceIds": [
+            "openstax-ap-7-3"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Etiqueta cuatro estructuras del cuello tocando la etiqueta y el marcador. El lado derecho del paciente está a la izquierda de la imagen.",
+          "imageId": "image:rtg-2026:m28:tc-axial-pescoco-01",
+          "points": [
+            {
+              "label": "Tráquea",
+              "x": 0.4213,
+              "y": 0.2437,
+              "where": "círculo negro grande en la línea media cerca de arriba"
+            },
+            {
+              "label": "Arteria carótida",
+              "x": 0.5833,
+              "y": 0.3287,
+              "where": "círculo pequeño claro a la derecha junto a un óvalo"
+            },
+            {
+              "label": "Vena yugular interna",
+              "x": 0.2574,
+              "y": 0.335,
+              "where": "óvalo grande y claro cerca del borde izquierdo"
+            },
+            {
+              "label": "Vértebra",
+              "x": 0.4185,
+              "y": 0.475,
+              "where": "hueso ancho y claro en la línea media bajo el círculo"
+            }
+          ],
+          "feedbackCorrect": "Buen trabajo: ubicaste primero la referencia central, luego los vasos laterales y el hueso posterior.",
+          "feedbackIncorrect": "Al menos una etiqueta quedó fuera de lugar: empieza por el círculo negro lleno de aire y revisa qué va a los lados y qué queda atrás.",
+          "help": "Empieza por el círculo negro del centro que contiene aire.",
+          "sourceIds": [
+            "openstax-ap-22-1",
+            "openstax-ap-17-4",
+            "wikipedia-carotid-sheath",
+            "openstax-ap-7-3"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Clasifica cada estructura según su posición respecto a la tráquea.",
+          "categories": [
+            "Rodea la tráquea",
+            "Queda detrás, en la línea media",
+            "Discurre más afuera a cada lado"
+          ],
+          "items": [
+            {
+              "label": "Istmo de la tiroides, delante",
+              "category": "Rodea la tráquea"
+            },
+            {
+              "label": "Esófago",
+              "category": "Queda detrás, en la línea media"
+            },
+            {
+              "label": "Arteria carótida",
+              "category": "Discurre más afuera a cada lado"
+            },
+            {
+              "label": "Lóbulos tiroideos, a los lados",
+              "category": "Rodea la tráquea"
+            },
+            {
+              "label": "Cuerpo vertebral",
+              "category": "Queda detrás, en la línea media"
+            },
+            {
+              "label": "Vena yugular interna",
+              "category": "Discurre más afuera a cada lado"
+            }
+          ],
+          "feedbackCorrect": "Separaste bien lo que rodea, lo que queda detrás y lo que discurre a los lados.",
+          "feedbackIncorrect": "En cada estructura, pregúntate: ¿rodea la tráquea, queda detrás en la línea media o discurre más afuera a cada lado?",
+          "help": "La tiroides tiene una parte que cruza por delante y dos lóbulos a los lados.",
+          "sourceIds": [
+            "openstax-ap-22-1",
+            "openstax-ap-17-4",
+            "wikipedia-carotid-sheath",
+            "openstax-ap-7-3"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "multi-select",
+          "role": "practice",
+          "prompt": "Selecciona todas las estructuras que quedan detrás de la tráquea a lo largo de la línea media.",
+          "options": [
+            {
+              "label": "Istmo de la tiroides",
+              "correct": false,
+              "feedback": "El istmo cruza por delante de la tráquea conectando ambos lóbulos."
+            },
+            {
+              "label": "Esófago",
+              "correct": true,
+              "feedback": "El esófago se sitúa directamente detrás de la tráquea."
+            },
+            {
+              "label": "Arteria carótida",
+              "correct": false,
+              "feedback": "La arteria carótida discurre más afuera a cada lado, no detrás de la tráquea."
+            },
+            {
+              "label": "Cuerpo vertebral",
+              "correct": true,
+              "feedback": "El cuerpo vertebral queda atrás, detrás del esófago."
+            },
+            {
+              "label": "Conducto vertebral",
+              "correct": true,
+              "feedback": "El conducto vertebral está dentro del arco vertebral, aún más atrás."
+            },
+            {
+              "label": "Lóbulos tiroideos",
+              "correct": false,
+              "feedback": "Los lóbulos tiroideos están a los lados de la tráquea, no detrás de ella."
+            }
+          ],
+          "feedbackCorrect": "Seleccionaste todo lo alineado detrás de la tráquea y excluiste lo que la rodea o va a los lados.",
+          "feedbackIncorrect": "Relee el concepto: la tiroides rodea por fuera y los vasos van a los lados; detrás están el esófago, la vértebra y el conducto vertebral.",
+          "help": "Avanza en línea recta desde la tráquea hacia atrás y marca todo lo que cruces.",
+          "sourceIds": [
+            "openstax-ap-22-1",
+            "openstax-ap-17-4",
+            "openstax-ap-7-3"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Duda describe de memoria: \"La tiroides queda detrás de la tráquea, justo al lado del esófago\". ¿Qué corrección hace falta?",
+          "options": [
+            {
+              "label": "La tiroides queda delante; el esófago queda detrás",
+              "correct": true,
+              "feedback": "Correcto: la tiroides rodea la parte anterior y los lados de la tráquea, mientras el esófago queda detrás."
+            },
+            {
+              "label": "Es correcto: tanto tiroides como esófago van detrás",
+              "correct": false,
+              "feedback": "La tiroides está delante y a los lados de la tráquea; solo el esófago queda detrás."
+            },
+            {
+              "label": "En realidad la tráquea se sitúa detrás del esófago",
+              "correct": false,
+              "feedback": "El esófago queda detrás de la tráquea, no al revés."
+            },
+            {
+              "label": "La tiroides está dentro de la luz de la tráquea",
+              "correct": false,
+              "feedback": "La tiroides rodea la tráquea por fuera, nunca por dentro."
+            }
+          ],
+          "help": "¿Qué estructura rodea por delante y cuál queda detrás?",
+          "sourceIds": [
+            "openstax-ap-22-1",
+            "openstax-ap-17-4"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Lo que puedes hacer ahora",
+        "body": "Puedes localizar la tráquea, los grandes vasos y la vértebra en un corte axial real de TC de cuello y ubicar la tiroides y el esófago usando la tráquea como referencia. Localizar no es interpretar: aquí solo identificas cada estructura y su posición.",
+        "line": {
+          "speaker": "lia",
+          "text": "Elige una referencia y describe lo demás respecto a ella: delante, detrás o al lado."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "En un corte axial del cuello, ¿qué par de estructuras discurre junto a cada lado, más afuera de la tráquea?",
+          "options": [
+            {
+              "label": "La tráquea y el esófago",
+              "correct": false,
+              "feedback": "Ambos están en la línea media, uno detrás del otro, no hacia los lados."
+            },
+            {
+              "label": "El istmo y los lóbulos tiroideos",
+              "correct": false,
+              "feedback": "La tiroides abraza de cerca la parte anterior y los lados de la tráquea."
+            },
+            {
+              "label": "La arteria carótida y la vena yugular interna",
+              "correct": true,
+              "feedback": "Correcto: la arteria y la vena discurren juntas a cada lado, por fuera de la tiroides."
+            },
+            {
+              "label": "El cuerpo vertebral y la médula espinal",
+              "correct": false,
+              "feedback": "Ambos están atrás en la línea media, no hacia los lados."
+            }
+          ],
+          "sourceIds": [
+            "wikipedia-carotid-sheath",
+            "openstax-ap-22-1"
+          ]
+        },
+        {
+          "prompt": "¿Qué descripción corresponde a la tiroides en un corte axial del cuello?",
+          "options": [
+            {
+              "label": "Rodea la parte anterior y los lados de la tráquea",
+              "correct": true,
+              "feedback": "Correcto: la tiroides rodea la tráquea con forma de mariposa."
+            },
+            {
+              "label": "Queda detrás del esófago, junto a la vértebra",
+              "correct": false,
+              "feedback": "La vértebra queda detrás del esófago, mientras que la tiroides es anterior."
+            },
+            {
+              "label": "Es un gran vaso sanguíneo que baja a cada lado",
+              "correct": false,
+              "feedback": "Los vasos son la arteria carótida y la vena yugular; la tiroides es una glándula."
+            },
+            {
+              "label": "Se aloja dentro del conducto vertebral cervical",
+              "correct": false,
+              "feedback": "El conducto aloja la médula espinal, mientras que la tiroides está delante en el cuello."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-17-4"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: en un corte de cuello, la tiroides rodea la parte ... y los lados de la tráquea.",
+          "item": {
+            "prompt": "¿Qué parte de la tiroides cruza por delante de la tráquea?",
+            "options": [
+              {
+                "label": "El esófago",
+                "correct": false,
+                "feedback": "El esófago es un tubo detrás de la tráquea, no forma parte de la tiroides."
+              },
+              {
+                "label": "La vena yugular",
+                "correct": false,
+                "feedback": "La vena yugular discurre lateralmente a cada lado."
+              },
+              {
+                "label": "El lóbulo, detrás de la tráquea",
+                "correct": false,
+                "feedback": "Los lóbulos están a los lados de la tráquea, no detrás de ella."
+              },
+              {
+                "label": "El istmo",
+                "correct": true,
+                "feedback": "Correcto: el istmo une los dos lóbulos por delante."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-17-4"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En una maqueta seccional del cuello, un compañero dice que el tubo aplanado detrás de la tráquea es una arteria. ¿Cómo respondes?",
+            "options": [
+              {
+                "label": "Coincido, toda estructura aplanada es una arteria",
+                "correct": false,
+                "feedback": "Tener forma aplanada no lo convierte en arteria: detrás de la tráquea está el esófago."
+              },
+              {
+                "label": "La estructura detrás de la tráquea es el esófago",
+                "correct": true,
+                "feedback": "Correcto: el tubo situado detrás de la tráquea es el esófago."
+              },
+              {
+                "label": "Toda la glándula tiroides queda detrás de la tráquea",
+                "correct": false,
+                "feedback": "La tiroides está delante y a los lados de la tráquea."
+              },
+              {
+                "label": "Es la médula espinal justo detrás de la tráquea",
+                "correct": false,
+                "feedback": "La médula espinal está dentro del conducto vertebral, más atrás que el esófago."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-22-1",
+              "wikipedia-carotid-sheath"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m28-04",
+      "code": "M28.04",
+      "title": "La columna en dos planos",
+      "objective": "Hoy aprenderás a relacionar el cuerpo vertebral, el disco intervertebral y el conducto vertebral entre los planos sagital y axial.",
+      "competency": "Relacionar cuerpo vertebral, disco intervertebral, conducto vertebral y apófisis espinosa entre el corte sagital y el axial lumbar.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Laboratorio de imagen, estación de estudio",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "La misma columna aparece de dos formas distintas y me pierdo: en el corte sagital veo una pila y en el axial veo una forma arriñonada."
+          },
+          {
+            "speaker": "caio",
+            "text": "Es exactamente la misma anatomía cortada en dos direcciones. El sagital corta de arriba abajo y muestra toda la pila; el axial corta a un solo nivel."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Si un corte axial pasa por un disco, ¿qué queda delante del conducto: hueso o disco?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Una pila de lado, un anillo desde arriba",
+        "body": "En un corte sagital, la columna parece una pila: cuerpos vertebrales separados por discos, con el conducto vertebral detrás de todos ellos. En un corte axial por un disco, este queda delante del conducto con un núcleo blando en su interior. En un corte axial por un cuerpo vertebral ves la vértebra desde arriba, como en el esquema: cuerpo delante, abertura en el centro y apófisis espinosa atrás.",
+        "keyPoints": [
+          "Sagital: cuerpos y discos apilados, conducto atrás.",
+          "Axial en un disco: disco delante, conducto detrás.",
+          "Axial en un cuerpo: vértebra vista desde arriba."
+        ],
+        "visual": "vertebra-tipica"
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recuerda la unidad M24. ¿Qué parte de la vértebra se sitúa detrás del cuerpo y encierra el agujero vertebral?",
+          "options": [
+            {
+              "label": "El disco intervertebral",
+              "correct": false,
+              "feedback": "El disco está entre dos cuerpos vertebrales y no encierra la abertura detrás de uno."
+            },
+            {
+              "label": "El arco vertebral",
+              "correct": true,
+              "feedback": "Correcto: el arco sale hacia atrás por los pedículos y se cierra con las láminas alrededor del agujero."
+            },
+            {
+              "label": "La apófisis transversa",
+              "correct": false,
+              "feedback": "La apófisis transversa sale hacia los lados del arco y no cierra la abertura."
+            },
+            {
+              "label": "Otro cuerpo vertebral",
+              "correct": false,
+              "feedback": "Cada vértebra cierra su propio agujero con su arco vertebral detrás del cuerpo."
+            }
+          ],
+          "help": "Piensa en las partes de una vértebra vista desde arriba, de adelante hacia atrás.",
+          "sourceIds": [
+            "openstax-ap-7-3"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Etiqueta cuatro partes de la columna lumbar en este corte sagital tocando la etiqueta y el marcador.",
+          "diagramId": "coluna-sagital-e-axial",
+          "points": [
+            {
+              "label": "Cuerpo vertebral",
+              "alvo": "Corpo vertebral",
+              "x": 0.26,
+              "y": 0.47,
+              "where": "bloque claro grande con puntos en la pila izquierda"
+            },
+            {
+              "label": "Disco intervertebral",
+              "alvo": "Disco intervertebral",
+              "x": 0.29,
+              "y": 0.76,
+              "where": "banda azul inclinada entre dos bloques inferiores"
+            },
+            {
+              "label": "Conducto vertebral",
+              "alvo": "Canal vertebral",
+              "x": 0.6,
+              "y": 0.62,
+              "where": "banda vertical cian detrás de los bloques con fibras"
+            },
+            {
+              "label": "Apófisis espinosa",
+              "alvo": "Processo espinhoso",
+              "x": 0.77,
+              "y": 0.39,
+              "where": "pieza clara redondeada detrás de la banda cian"
+            }
+          ],
+          "feedbackCorrect": "Buen trabajo: ubicaste cada parte de la columna en el corte sagital.",
+          "feedbackIncorrect": "Al menos una etiqueta quedó fuera de lugar: revisa qué forma la pila, qué va entre los bloques y qué discurre detrás.",
+          "help": "Mira la pila de lado: bloques grandes, almohadillas azules entre ellos y el trayecto cian atrás.",
+          "sourceIds": [
+            "openstax-ap-7-3"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada estructura de la columna y su plano con cómo aparece en el corte.",
+          "pairs": [
+            {
+              "left": "Disco, corte sagital",
+              "right": "Banda entre dos cuerpos vertebrales en la pila"
+            },
+            {
+              "left": "Disco, corte axial",
+              "right": "Almohadilla arriñonada con núcleo blando al centro"
+            },
+            {
+              "left": "Conducto, corte sagital",
+              "right": "Trayecto continuo detrás de toda la pila"
+            },
+            {
+              "left": "Conducto, corte axial",
+              "right": "Espacio detrás del disco, rodeado por el arco óseo"
+            }
+          ],
+          "feedbackCorrect": "Relacionaste cada parte con su aspecto en cada plano.",
+          "feedbackIncorrect": "Piensa en qué atraviesa el corte: toda la pila en el sagital o un solo nivel en el axial.",
+          "help": "En el sagital las partes se repiten de arriba abajo; en el axial solo ves un nivel.",
+          "sourceIds": [
+            "openstax-ap-7-3"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "En un corte axial a través de un disco, ordena de adelante hacia atrás lo que ves según esta lección.",
+          "items": [
+            "El disco, adelante",
+            "El conducto vertebral, detrás del disco",
+            "El arco óseo, rodeando el conducto",
+            "La apófisis espinosa, en el extremo posterior"
+          ],
+          "feedbackCorrect": "Correcto: de adelante hacia atrás están el disco, el conducto vertebral, el arco óseo y la apófisis espinosa.",
+          "feedbackIncorrect": "Avanza desde la parte anterior del cuerpo hacia la espalda: primero está el disco y al final la apófisis espinosa.",
+          "help": "La apófisis espinosa es el relieve óseo que puedes palpar en la espalda.",
+          "sourceIds": [
+            "openstax-ap-7-3"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Imagina un corte axial por el centro de un disco intervertebral y otro por el centro del cuerpo vertebral justo debajo. En el segundo corte, ¿qué deja de aparecer delante del conducto?",
+          "options": [
+            {
+              "label": "La apófisis espinosa",
+              "correct": false,
+              "feedback": "La apófisis espinosa queda detrás del conducto, no delante."
+            },
+            {
+              "label": "El disco con su núcleo blando",
+              "correct": true,
+              "feedback": "Correcto: a la altura del cuerpo vertebral, el hueso ocupa el lugar del disco delante del conducto."
+            },
+            {
+              "label": "El cuerpo vertebral",
+              "correct": false,
+              "feedback": "El cuerpo vertebral es justo lo que ahora aparece delante del conducto."
+            },
+            {
+              "label": "Nada: el frente sigue idéntico",
+              "correct": false,
+              "feedback": "Sí cambia: el corte bajó desde el nivel del disco hacia el cuerpo vertebral."
+            }
+          ],
+          "help": "Piensa en qué estructura atraviesa el corte a cada altura de la pila.",
+          "sourceIds": [
+            "openstax-ap-7-3"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Lo que puedes hacer ahora",
+        "body": "Puedes conectar la pila del corte sagital con el nivel único del corte axial e indicar qué queda delante del conducto. Aquí solo localizas las partes; interpretar un examen corresponde a otro profesional.",
+        "line": {
+          "speaker": "lia",
+          "text": "Antes de describir una imagen de columna, di el plano y el nivel del corte. Lo demás sigue solo."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "En un corte sagital, ¿dónde se sitúa el conducto vertebral respecto a los cuerpos vertebrales?",
+          "options": [
+            {
+              "label": "Delante de los cuerpos, junto al disco",
+              "correct": false,
+              "feedback": "La cara anterior de los cuerpos está en el lado opuesto al conducto."
+            },
+            {
+              "label": "Dentro de cada cuerpo vertebral aislado",
+              "correct": false,
+              "feedback": "El conducto se forma por la alineación de los agujeros vertebrales detrás de los cuerpos."
+            },
+            {
+              "label": "Entre los cuerpos, donde está el disco",
+              "correct": false,
+              "feedback": "Los discos están entre los cuerpos, mientras el conducto discurre detrás de ellos."
+            },
+            {
+              "label": "Detrás de los cuerpos, en toda la pila",
+              "correct": true,
+              "feedback": "Correcto: el conducto discurre de forma continua detrás de la pila de cuerpos vertebrales."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-7-3"
+          ]
+        },
+        {
+          "prompt": "En un corte axial a la altura de un disco, ¿qué estructura aparece delante del conducto?",
+          "options": [
+            {
+              "label": "La apófisis espinosa",
+              "correct": false,
+              "feedback": "La apófisis espinosa apunta hacia atrás y no queda delante del conducto."
+            },
+            {
+              "label": "El disco, con núcleo blando al centro",
+              "correct": true,
+              "feedback": "Correcto: a la altura de un disco, el disco intervertebral se sitúa delante del conducto."
+            },
+            {
+              "label": "Dos costillas, una a cada lado",
+              "correct": false,
+              "feedback": "La columna lumbar no tiene costillas."
+            },
+            {
+              "label": "El conducto de una segunda vértebra",
+              "correct": false,
+              "feedback": "Un solo corte axial muestra un único conducto, no dos."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-7-3"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: en un corte sagital, los cuerpos vertebrales y los ... forman una pila.",
+          "item": {
+            "prompt": "¿Qué estructura se sitúa entre dos cuerpos vertebrales como una almohadilla?",
+            "options": [
+              {
+                "label": "El disco intervertebral",
+                "correct": true,
+                "feedback": "Correcto: el disco se sitúa entre dos cuerpos vertebrales y amortigua la carga."
+              },
+              {
+                "label": "La apófisis espinosa",
+                "correct": false,
+                "feedback": "La apófisis espinosa sobresale hacia atrás y no queda entre cuerpos."
+              },
+              {
+                "label": "El agujero vertebral",
+                "correct": false,
+                "feedback": "El agujero vertebral es la abertura dentro del arco, no una almohadilla."
+              },
+              {
+                "label": "La sínfisis púbica",
+                "correct": false,
+                "feedback": "La sínfisis púbica está en la pelvis, entre los dos huesos púbicos."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-7-3"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Duda muestra una imagen de columna con una pila vertical de bloques y discos y la llama corte axial. ¿Cómo la corriges?",
+            "options": [
+              {
+                "label": "Es coronal, pues todo corte vertical es coronal",
+                "correct": false,
+                "feedback": "Tanto sagital como coronal son verticales; una pila vista de lado es sagital."
+              },
+              {
+                "label": "Es correcto: el corte axial muestra toda la pila",
+                "correct": false,
+                "feedback": "Un corte axial muestra solo un nivel, no la pila completa."
+              },
+              {
+                "label": "Es sagital, porque muestra la pila de lado",
+                "correct": true,
+                "feedback": "Correcto: una pila vista de lado es sagital; el axial muestra un solo nivel."
+              },
+              {
+                "label": "Es axial, solo que reconstruido mucho más fino",
+                "correct": false,
+                "feedback": "El espesor de corte no cambia el plano: una vista lateral de la pila es sagital."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-1-6"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m28-05",
+      "code": "M28.05",
+      "title": "Tres planos, un cuerpo",
+      "objective": "Hoy aprenderás a reconocer los planos axial, coronal y sagital en imágenes reales de TC.",
+      "competency": "Reconocer el plano de una TC por la forma del tronco y la columna, sin nombrar estructuras finas.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Laboratorio de imagen, estación de estudio",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Me llegaron tres imágenes del mismo paciente simulado: una muestra el cuerpo de frente, otra de lado y otra desde arriba. ¿Cómo distingo cuál es cuál?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Mira la forma general y la columna. La columna se ve distinta en cada plano, y también los pulmones cuando aparecen."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Quédate con lo que salta a la vista: la forma del corte, los pulmones y la columna."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Tres planos, tres aspectos distintos",
+        "body": "El mismo volumen de TC produce cortes en tres planos. En el plano axial, el tronco aparece como un óvalo visto desde los pies; en el tórax, los pulmones forman dos grandes zonas oscuras, una a cada lado, y la columna es un bloque claro atrás. En el plano coronal, el cuerpo se ve de frente en una imagen alta, con una fila vertical clara de vértebras en el centro y lados simétricos. En el plano sagital, el cuerpo se ve de lado, con la columna como una fila curva clara desplazada del centro.",
+        "keyPoints": [
+          "Axial: tronco ovalado con la columna atrás.",
+          "Coronal: cuerpo de frente, columna centrada y lados similares.",
+          "Sagital: cuerpo de lado, columna fuera del centro."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recuerda la unidad M02. Un modelo anatómico de pie se corta de arriba abajo por un plano que pasa por ambas orejas. ¿Qué plano es?",
+          "options": [
+            {
+              "label": "El plano sagital",
+              "correct": false,
+              "feedback": "Un plano sagital pasaría entre los ojos, dividiendo derecha e izquierda."
+            },
+            {
+              "label": "El plano axial",
+              "correct": false,
+              "feedback": "Un plano axial es horizontal y divide arriba y abajo."
+            },
+            {
+              "label": "El plano coronal",
+              "correct": true,
+              "feedback": "Correcto: un plano que pasa por ambas orejas divide el cuerpo en mitades anterior y posterior."
+            },
+            {
+              "label": "Ninguno: ese corte no tiene nombre",
+              "correct": false,
+              "feedback": "Sí tiene nombre: es uno de los tres planos anatómicos que ya estudiaste."
+            }
+          ],
+          "help": "Pregúntate qué dos mitades del cuerpo quedan a cada lado del corte.",
+          "sourceIds": [
+            "openstax-ap-1-6"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "comparison",
+          "role": "practice",
+          "prompt": "Recibiste tres imágenes de TC del mismo paciente simulado. ¿Cuál está en el plano sagital?",
+          "help": "En el plano sagital el cuerpo se ve de lado y las dos mitades de la imagen no son simétricas.",
+          "sourceIds": [
+            "commons-tc-abdome-pelve",
+            "openstax-ap-1-6"
+          ],
+          "options": [
+            {
+              "label": "Imagen A",
+              "imageId": "image:rtg-2026:m28:tc-sagital-abdome-01",
+              "correct": true,
+              "feedback": "Correcto. El archivo de referencia clasifica esta TC como sagital: el cuerpo se ve de lado y la columna forma una fila curva clara fuera del centro."
+            },
+            {
+              "label": "Imagen B",
+              "imageId": "image:rtg-2026:m28:tc-axial-torax-01",
+              "correct": false,
+              "feedback": "El archivo de referencia clasifica esta TC como axial: el tronco forma un óvalo, con los pulmones como dos zonas oscuras y la columna atrás."
+            },
+            {
+              "label": "Imagen C",
+              "imageId": "image:rtg-2026:m28:tc-coronal-abdome-01",
+              "correct": false,
+              "feedback": "El archivo de referencia clasifica esta TC como coronal: el cuerpo se ve de frente en una imagen alta, con la columna centrada y lados similares."
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada plano o estructura con lo que aparece en la TC.",
+          "pairs": [
+            {
+              "left": "Plano axial",
+              "right": "Tronco ovalado, con la columna atrás"
+            },
+            {
+              "left": "Plano coronal",
+              "right": "Cuerpo visto de frente, columna en el centro"
+            },
+            {
+              "left": "Plano sagital",
+              "right": "Cuerpo visto de lado, columna fuera del centro"
+            },
+            {
+              "left": "Pulmones, corte axial de tórax",
+              "right": "Dos grandes zonas oscuras, una a cada lado"
+            }
+          ],
+          "feedbackCorrect": "Correcto: cada plano tiene un aspecto claro y los pulmones destacan en el corte axial de tórax.",
+          "feedbackIncorrect": "Piensa desde qué dirección miras el cuerpo y dónde queda la columna en la imagen.",
+          "help": "Pregúntate desde dónde ves el cuerpo en cada plano y dónde aparece la columna.",
+          "sourceIds": [
+            "openstax-ap-1-6"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Evalúa cada afirmación sobre los planos de imagen en TC.",
+          "statements": [
+            {
+              "text": "En un corte axial de tórax, los pulmones aparecen como dos zonas oscuras, una a cada lado.",
+              "correct": true,
+              "feedback": "Verdadero: en un corte axial de tórax hay una zona pulmonar oscura a cada lado."
+            },
+            {
+              "text": "En un corte coronal, la columna es un único bloque claro redondo abajo en la imagen.",
+              "correct": false,
+              "feedback": "Falso: ese bloque posterior único es axial; en un corte coronal, la columna es una fila vertical."
+            },
+            {
+              "text": "En un corte sagital, la columna queda centrada y ambas mitades son simétricas.",
+              "correct": false,
+              "feedback": "Falso: en un corte sagital el cuerpo se ve de lado, la columna queda fuera del centro y las mitades no son simétricas."
+            },
+            {
+              "text": "En un corte axial, el cuerpo aparece de lado en una imagen alta.",
+              "correct": false,
+              "feedback": "Falso: una vista lateral alta es sagital; en un corte axial el tronco es un óvalo visto desde los pies."
+            }
+          ],
+          "feedbackCorrect": "Distinguiste cada plano por la posición de la columna y la forma general del corte.",
+          "feedbackIncorrect": "Relee el concepto: la columna aparece en un lugar distinto en cada uno de los tres planos.",
+          "help": "Imagina dónde aparece la columna en cada plano.",
+          "sourceIds": [
+            "openstax-ap-1-6"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "comparison",
+          "role": "transfer",
+          "prompt": "Otra serie del mismo paciente simulado incluye dos imágenes. ¿Cuál está en el plano coronal?",
+          "help": "En el plano coronal, el cuerpo se ve de frente y la columna baja por el centro de una imagen alta.",
+          "sourceIds": [
+            "commons-tc-abdome-pelve",
+            "openstax-ap-1-6"
+          ],
+          "options": [
+            {
+              "label": "Imagen D",
+              "imageId": "image:rtg-2026:m28:tc-axial-abdome-figado-01",
+              "correct": false,
+              "feedback": "El archivo de referencia clasifica esta TC como axial: el tronco es un óvalo con la columna atrás y zonas pulmonares oscuras en los bordes."
+            },
+            {
+              "label": "Imagen E",
+              "imageId": "image:rtg-2026:m28:tc-coronal-abdome-01",
+              "correct": true,
+              "feedback": "Correcto. El archivo de referencia clasifica esta TC como coronal: el cuerpo se ve de frente, con columna vertical centrada y lados similares."
+            }
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Lo que puedes hacer ahora",
+        "body": "Puedes distinguir si una TC está en plano axial, coronal o sagital por la forma del corte y la posición de la columna. Aquí solo reconoces el plano; interpretar lo que muestra una imagen clínica está fuera de lo que practicaste.",
+        "line": {
+          "speaker": "lia",
+          "text": "Primero el plano, después la descripción. Sin el plano no puedes orientar la imagen."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Una TC muestra el cuerpo de frente en una imagen alta, con la columna bajando por el centro y lados similares. ¿Qué plano es?",
+          "options": [
+            {
+              "label": "Coronal",
+              "correct": true,
+              "feedback": "Correcto: la vista frontal con lados similares indica el plano coronal."
+            },
+            {
+              "label": "Sagital",
+              "correct": false,
+              "feedback": "En el plano sagital el cuerpo se ve de lado y la columna está fuera del centro."
+            },
+            {
+              "label": "Axial",
+              "correct": false,
+              "feedback": "Un corte axial muestra un tronco ovalado con la columna atrás, no una fila vertical."
+            },
+            {
+              "label": "Sagital medio",
+              "correct": false,
+              "feedback": "El plano sagital medio pasa justo por la línea media y sigue mostrando el cuerpo de lado."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-1-6"
+          ]
+        },
+        {
+          "prompt": "¿Qué combinación describe un corte axial de TC de tórax?",
+          "options": [
+            {
+              "label": "Cuerpo de lado, columna curva fuera del centro",
+              "correct": false,
+              "feedback": "Una vista de lado con columna curva fuera del centro describe el plano sagital."
+            },
+            {
+              "label": "Cuerpo de frente en imagen alta, columna centrada",
+              "correct": false,
+              "feedback": "Eso describe el plano coronal."
+            },
+            {
+              "label": "Una sola zona pulmonar oscura y columna delante",
+              "correct": false,
+              "feedback": "En un corte axial la columna queda atrás y hay dos zonas pulmonares, una a cada lado."
+            },
+            {
+              "label": "Tronco ovalado, dos zonas pulmonares y columna atrás",
+              "correct": true,
+              "feedback": "Correcto: tronco ovalado, pulmones a ambos lados y columna atrás identifican un corte axial de tórax."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-1-6"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: en el plano sagital, el cuerpo aparece de ... y la columna queda fuera del centro.",
+          "item": {
+            "prompt": "¿En qué plano aparece el cuerpo visto de lado?",
+            "options": [
+              {
+                "label": "Coronal",
+                "correct": false,
+                "feedback": "En el plano coronal, el cuerpo se ve de frente."
+              },
+              {
+                "label": "Sagital",
+                "correct": true,
+                "feedback": "Correcto: el plano sagital muestra el cuerpo de lado."
+              },
+              {
+                "label": "Axial",
+                "correct": false,
+                "feedback": "El plano axial muestra un tronco ovalado visto desde los pies."
+              },
+              {
+                "label": "Ninguno, solo en radiografías simples",
+                "correct": false,
+                "feedback": "Los planos de TC incluyen el sagital, que muestra el cuerpo de lado."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-1-6"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En una serie de práctica de TC de cabeza, una imagen muestra la cabeza de frente con ambos lados simétricos. ¿En qué plano está?",
+            "options": [
+              {
+                "label": "Sagital",
+                "correct": false,
+                "feedback": "El sagital mostraría la cabeza de lado, con mitades anterior y posterior distintas."
+              },
+              {
+                "label": "Axial",
+                "correct": false,
+                "feedback": "El axial mostraría la cabeza vista desde abajo como un óvalo."
+              },
+              {
+                "label": "Coronal",
+                "correct": true,
+                "feedback": "Correcto: una vista de frente con lados simétricos es coronal, tanto en cabeza como en tronco."
+              },
+              {
+                "label": "Ninguno: la cabeza no tiene planos",
+                "correct": false,
+                "feedback": "Los tres planos anatómicos se aplican a todo el cuerpo, incluida la cabeza."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-1-6"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m28-06",
+      "code": "M28.06",
+      "title": "¿A qué nivel estoy?",
+      "objective": "Hoy aprenderás a identificar el nivel corporal de un corte axial usando las referencias anatómicas visibles en él.",
+      "competency": "Indicar el nivel de un corte axial según la presencia y tamaño de los pulmones y las referencias de cuello, abdomen y pelvis.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Laboratorio de imagen, estación de estudio",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Tengo dos cortes axiales sueltos y necesito saber cuál está más alto en el cuerpo. Sin números de corte, ¿cómo lo averiguo?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Usa lo que ves con claridad: los pulmones y la columna, más las referencias que ya conoces de cada nivel."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Pulmones grandes, pulmones pequeños o sin pulmones: cada pista señala un nivel distinto."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Ubicar el nivel del corte por referencias",
+        "body": "En el tórax, los pulmones aparecen como grandes zonas oscuras. Como el diafragma tiene forma de cúpula, los órganos del abdomen superior suben al centro de los cortes cercanos a él y reducen las zonas pulmonares oscuras hacia los bordes. Esa regla vale desde el tórax medio hacia abajo; arriba cerca del cuello, los pulmones también son pequeños. Debajo del diafragma no aparecen pulmones: el corte de abdomen superior de esta lección no tiene zonas pulmonares oscuras y sus puntos negros son gas intestinal. De cabeza a pies: cuello, tórax, abdomen superior y pelvis.",
+        "keyPoints": [
+          "Del tórax medio hacia abajo: menos pulmón indica un corte más bajo.",
+          "Debajo del diafragma desaparecen los pulmones; otras referencias indican el nivel.",
+          "De cabeza a pies: cuello, tórax, abdomen superior, pelvis."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recuerda la unidad M10. Al bajar por una serie axial, ¿qué referencia aparece justo después del corazón?",
+          "options": [
+            {
+              "label": "La cúpula hepática",
+              "correct": true,
+              "feedback": "Correcto: después del corazón viene la cúpula hepática, justo debajo del diafragma."
+            },
+            {
+              "label": "Los riñones a ambos lados de la columna",
+              "correct": false,
+              "feedback": "Los riñones aparecen más abajo, por debajo de la parte superior del hígado."
+            },
+            {
+              "label": "La bifurcación de la aorta en las arterias ilíacas",
+              "correct": false,
+              "feedback": "La bifurcación de la aorta es una referencia mucho más baja, cerca de L4."
+            },
+            {
+              "label": "El cuello, con la glándula tiroides",
+              "correct": false,
+              "feedback": "El cuello está por encima del corazón, no por debajo al descender."
+            }
+          ],
+          "help": "Recuerda el orden de referencias de cabeza a pies de M10.",
+          "sourceIds": [
+            "openstax-ap-23-6"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "comparison",
+          "role": "practice",
+          "prompt": "Ambos cortes axiales de TC pertenecen a la misma serie, desde el tórax medio hacia abajo. ¿Cuál está más alto en el cuerpo?",
+          "help": "Recuerda qué ocurre con los pulmones cuando los cortes se acercan al diafragma.",
+          "sourceIds": [
+            "commons-tc-abdome-pelve",
+            "openstax-ap-22-2",
+            "openstax-ap-1-6"
+          ],
+          "options": [
+            {
+              "label": "Imagen A",
+              "imageId": "image:rtg-2026:m28:tc-axial-abdome-figado-01",
+              "correct": false,
+              "feedback": "Este corte está más abajo: las zonas pulmonares oscuras se redujeron hacia los bordes porque el corte está cerca del diafragma."
+            },
+            {
+              "label": "Imagen B",
+              "imageId": "image:rtg-2026:m28:tc-axial-torax-01",
+              "correct": true,
+              "feedback": "Correcto: las dos zonas pulmonares oscuras son mucho mayores, lo que indica que este corte está más arriba del diafragma y más alto en el cuerpo."
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "conversation",
+          "role": "practice",
+          "speaker": "duda",
+          "prompt": "Duda practica cómo reconocer el nivel a partir de cortes sueltos. Ayúdala a ubicar cada uno.",
+          "turns": [
+            {
+              "line": "Abrí un corte y veo dos grandes zonas oscuras, una a cada lado, y una columna clara atrás. ¿En qué nivel estoy?",
+              "options": [
+                {
+                  "label": "A nivel del tórax: las zonas oscuras son pulmones.",
+                  "correct": true,
+                  "reply": "Entonces estoy en el tórax. Si esas zonas se achican, ¿voy bajando?"
+                },
+                {
+                  "label": "En la pelvis, porque la columna aparece atrás en el corte.",
+                  "correct": false,
+                  "reply": "Espera, ¿vimos grandes zonas oscuras en la pelvis? Creo que no."
+                },
+                {
+                  "label": "En cualquier nivel: todo corte axial tiene zonas oscuras así.",
+                  "correct": false,
+                  "reply": "¿Entonces no se puede saber el nivel solo mirando el corte?"
+                }
+              ]
+            },
+            {
+              "line": "Otro corte de otra serie muestra la vejiga detrás del hueso púbico y ambas cabezas del fémur. ¿Qué nivel es este?",
+              "options": [
+                {
+                  "label": "En el cuello, justo al lado de la tráquea.",
+                  "correct": false,
+                  "reply": "Espera, en este corte no vi ninguna tráquea..."
+                },
+                {
+                  "label": "En la pelvis, debajo del abdomen.",
+                  "correct": true,
+                  "reply": "Entendido, entonces este corte está mucho más abajo que el tórax."
+                },
+                {
+                  "label": "En el abdomen superior, al nivel del bazo y el hígado.",
+                  "correct": false,
+                  "reply": "Mmm, aquí no vi ningún bazo, solo la vejiga y hueso."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "Usaste el tamaño pulmonar y las referencias pélvicas para identificar cada nivel de corte.",
+          "feedbackIncorrect": "Relee el concepto: pulmones grandes indican tórax, mientras vejiga y cabezas del fémur indican pelvis.",
+          "help": "Fíjate en qué referencias aparecen en cada nivel: ¿pulmones, órganos del abdomen superior o vejiga?",
+          "sourceIds": [
+            "openstax-ap-22-2",
+            "openstax-ap-25-2",
+            "openstax-ap-8-4"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "En un corte sin pulmones, Duda busca el órgano que queda atrás contra la pared corporal en el lado izquierdo del paciente. Tócalo.",
+          "imageId": "image:rtg-2026:m28:tc-axial-abdome-superior-01",
+          "regions": [
+            {
+              "label": "Hígado",
+              "x": 0.0227,
+              "y": 0.2,
+              "width": 0.3682,
+              "height": 0.6526
+            },
+            {
+              "label": "Bazo",
+              "x": 0.8091,
+              "y": 0.5895,
+              "width": 0.1682,
+              "height": 0.2842,
+              "correct": true
+            },
+            {
+              "label": "Riñón izquierdo del paciente",
+              "x": 0.6273,
+              "y": 0.6579,
+              "width": 0.1773,
+              "height": 0.1737
+            },
+            {
+              "label": "Vértebra",
+              "x": 0.4273,
+              "y": 0.6211,
+              "width": 0.1409,
+              "height": 0.3053
+            }
+          ],
+          "feedbackCorrect": "Correcto: el bazo queda atrás contra la pared en el lado izquierdo del paciente; el riñón izquierdo está más adentro junto a la columna.",
+          "feedbackIncorrect": "Esa estructura no queda atrás contra la pared en el lado izquierdo del paciente: revisa el lado y qué órgano toca la pared.",
+          "help": "Busca en el borde posterior externo del lado izquierdo del paciente.",
+          "sourceIds": [
+            "openstax-ap-21-1",
+            "openstax-ap-1-6",
+            "teachmeanatomy-baco"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "ordering",
+          "role": "transfer",
+          "prompt": "Ordena los niveles de corte de la cabeza a los pies, según lo visto en esta lección.",
+          "items": [
+            "Cuello: tráquea, tiroides y vértebra cervical",
+            "Tórax: pulmones como grandes zonas oscuras",
+            "Abdomen superior: hígado, estómago y bazo",
+            "Pelvis: vejiga, recto y cabezas del fémur"
+          ],
+          "feedbackCorrect": "Correcto: de arriba abajo van cuello, tórax, abdomen superior y pelvis.",
+          "feedbackIncorrect": "Recorre el cuerpo de arriba abajo: el cuello va justo debajo de la cabeza y la pelvis es la última.",
+          "help": "Empieza por el nivel más cercano a la cabeza.",
+          "sourceIds": [
+            "openstax-ap-1-6",
+            "openstax-ap-22-2"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Lo que puedes hacer ahora",
+        "body": "Puedes identificar el nivel corporal de un corte axial a partir de los pulmones y las referencias anatómicas: cuello, tórax, abdomen superior y pelvis. Aquí solo orientas el corte; interpretar hallazgos en una exploración real está fuera de lo practicado.",
+        "line": {
+          "speaker": "lia",
+          "text": "Nivel, plano y lados: cuando esos tres salen con naturalidad, cualquier serie de TC cobra sentido."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Desde el tórax medio hacia abajo, las zonas pulmonares oscuras se achican al acercarse al diafragma. ¿Por qué?",
+          "options": [
+            {
+              "label": "El paciente respira menos en los cortes bajos",
+              "correct": false,
+              "feedback": "El tamaño de las zonas oscuras refleja el nivel del corte, no la respiración."
+            },
+            {
+              "label": "Los órganos abdominales ocupan el centro bajo la cúpula",
+              "correct": true,
+              "feedback": "Correcto: el diafragma tiene forma de cúpula, por lo que los órganos abdominales suben al centro y empujan los pulmones hacia los bordes."
+            },
+            {
+              "label": "Los pulmones terminan cerca de la parte alta del tórax",
+              "correct": false,
+              "feedback": "Los pulmones llegan hasta el diafragma y sus bases aparecen en cortes inferiores."
+            },
+            {
+              "label": "La columna se agranda y reemplaza a los pulmones",
+              "correct": false,
+              "feedback": "La columna no crece hacia los pulmones; los órganos bajo el diafragma ocupan el centro."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-22-2",
+            "openstax-ap-23-6"
+          ]
+        },
+        {
+          "prompt": "Un corte axial sin pulmones muestra, en la línea media de adelante hacia atrás, el hueso púbico, la vejiga y el recto. ¿Qué nivel es?",
+          "options": [
+            {
+              "label": "Cuello",
+              "correct": false,
+              "feedback": "El cuello está encima del tórax y muestra tráquea y tiroides."
+            },
+            {
+              "label": "Tórax",
+              "correct": false,
+              "feedback": "El tórax muestra grandes zonas pulmonares oscuras y aquí no hay pulmones."
+            },
+            {
+              "label": "Pelvis",
+              "correct": true,
+              "feedback": "Correcto: el hueso púbico, la vejiga y el recto identifican la pelvis."
+            },
+            {
+              "label": "Abdomen superior",
+              "correct": false,
+              "feedback": "El abdomen superior muestra hígado, estómago y bazo en lugar de vejiga y recto."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-25-2",
+            "openstax-ap-23-5"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: por encima del tórax está el ..., y por debajo del abdomen superior está la pelvis.",
+          "item": {
+            "prompt": "¿Qué nivel corporal queda directamente por encima del tórax?",
+            "options": [
+              {
+                "label": "La pelvis",
+                "correct": false,
+                "feedback": "La pelvis está en la parte inferior del tronco."
+              },
+              {
+                "label": "El abdomen superior",
+                "correct": false,
+                "feedback": "El abdomen superior queda debajo del tórax, no encima."
+              },
+              {
+                "label": "Ninguno: el tórax es el nivel más alto",
+                "correct": false,
+                "feedback": "El cuello está directamente encima del tórax."
+              },
+              {
+                "label": "El cuello",
+                "correct": true,
+                "feedback": "Correcto: el cuello se sitúa por encima del tórax."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-1-6"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En la estación de trabajo, Duda dice que un corte con pequeñas zonas pulmonares oscuras y un gran órgano a la derecha del paciente debe estar cerca del diafragma. ¿Qué respuesta coincide?",
+            "options": [
+              {
+                "label": "Cerca del diafragma, entre tórax y abdomen",
+                "correct": true,
+                "feedback": "Correcto: zonas pulmonares pequeñas junto a un órgano del abdomen superior marcan la transición tórax-abdomen."
+              },
+              {
+                "label": "En el cuello, porque se ven zonas oscuras",
+                "correct": false,
+                "feedback": "El cuello no tiene pulmones; su círculo oscuro es la tráquea."
+              },
+              {
+                "label": "En la pelvis, porque hay un gran órgano",
+                "correct": false,
+                "feedback": "La pelvis no tiene pulmones ni ese gran órgano en el lado derecho."
+              },
+              {
+                "label": "En el tórax medio, con pulmones grandes",
+                "correct": false,
+                "feedback": "En el tórax medio las zonas pulmonares oscuras son grandes, no pequeñas."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-22-2",
+              "openstax-ap-23-6"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

@@ -10,6 +10,7 @@ import type { QuizQuestion } from '../../../types/quiz';
 import ReviewScreen from './ReviewScreen';
 import { PixelIllustration } from '../../../ui/characters/PixelIllustration';
 import { renderWithProviders } from '../../../test/renderWithProviders';
+import { AppLocaleContext } from '../../../localization/localization';
 
 jest.mock('../../../data/catalog', () => ({ LESSON_CATALOG: require('../../../test/fixtures/syntheticLessons').LESSON_CATALOG }));
 jest.mock('../../../data/lessons', () => ({ LESSONS: require('../../../test/fixtures/syntheticLessons').LESSONS }));
@@ -338,7 +339,7 @@ describe('T07 — fila real', () => {
     await act(async () => {});
     await screen.findByText('80 XP');
     const copy = screen.UNSAFE_getAllByType(Text).map(node => node.props.children);
-    const count = `1 item de ${lessonOrigin.unit.title}. Leva uns 1 minuto.`;
+    const count = `1 item de ${lessonOrigin.unit.title}. Leva cerca de 1 minuto.`;
     expect(screen.getByText(count)).toBeTruthy();
     expect(copy.indexOf('Revisão')).toBeLessThan(copy.indexOf(count));
     expect(copy.indexOf(count)).toBeLessThan(copy.indexOf(lessonOrigin.node.title));
@@ -353,15 +354,22 @@ describe('T07 — fila real', () => {
       mockUseReview.mockReturnValue(queueState(queue));
       renderWithProviders(<ReviewScreen />);
     await act(async () => {});
-      expect(screen.getByText(`${noun} de ${lessonOrigin.unit.title}. Leva uns ${time}.`)).toBeTruthy();
+      expect(screen.getByText(`${noun} de ${lessonOrigin.unit.title}. Leva cerca de ${time}.`)).toBeTruthy();
       expect(screen.getAllByText(lessonOrigin.node.title)).toHaveLength(count);
     });
+
+  it.each([[1, 'Cerca de 1 minuto.'], [3, 'Cerca de 2 minutos.']])('em espanhol, a estimativa de %s item(ns) concorda: %s', async (count, time) => {
+    mockUseReview.mockReturnValue(queueState(Array.from({ length: count }, (_, index) => item(lessonOrigin.lessonId, `item:${index}`))));
+    renderWithProviders(<AppLocaleContext.Provider value="es"><ReviewScreen /></AppLocaleContext.Provider>);
+    await act(async () => {});
+    expect(String(screen.getByText(/minutos?\.$/u).props.children)).toMatch(new RegExp(` de .+\\. ${time}$`, 'u'));
+  });
 
   it('mostra unidades mistas reais sem atribuir origem desconhecida à primeira unidade', async () => {
     mockUseReview.mockReturnValue(queueState([item(lessonOrigin.lessonId), item(otherUnitOrigin.lessonId, 'item:other'), item('unknown-origin', 'item:unknown')]));
     renderWithProviders(<ReviewScreen />);
     await act(async () => {});
-    expect(screen.getByText('3 itens de diferentes origens. Leva uns 2 minutos.')).toBeTruthy();
+    expect(screen.getByText('3 itens de diferentes origens. Leva cerca de 2 minutos.')).toBeTruthy();
     expect(screen.getByText(lessonOrigin.node.title)).toBeTruthy();
     expect(screen.getByText(otherUnitOrigin.node.title)).toBeTruthy();
     expect(screen.getByText('Origem desconhecida')).toBeTruthy();
@@ -383,7 +391,7 @@ describe('T07 — fila real', () => {
     await act(async () => {});
     expect(screen.getByText('Origem desconhecida')).toBeTruthy();
     expect(screen.UNSAFE_queryAllByType(Svg)).toHaveLength(0);
-    expect(screen.getByText('1 item de origem desconhecida. Leva uns 1 minuto.')).toBeTruthy();
+    expect(screen.getByText('1 item de origem desconhecida. Leva cerca de 1 minuto.')).toBeTruthy();
   });
 
   it.each([
@@ -427,7 +435,7 @@ describe('T07 — fila real', () => {
     await screen.findByText('80 XP');
     expect(screen.getByText('Nenhuma revisão pendente')).toBeTruthy();
     expect(screen.queryByText('Começar')).toBeNull();
-    expect(screen.queryByText(/Leva uns/)).toBeNull();
+    expect(screen.queryByText(/Leva cerca de/)).toBeNull();
     expect(hearts.rewardReview).not.toHaveBeenCalled();
   });
 
@@ -497,7 +505,7 @@ describe('T07 — fila real', () => {
     mockUseReview.mockReturnValue(state);
     const view = renderWithProviders(<ReviewScreen />);
     await screen.findByText('80 XP');
-    const labels = ['Revisão', `1 item de ${lessonOrigin.unit.title}. Leva uns 1 minuto.`, lessonOrigin.node.title, `${lessonOrigin.unit.title} · Última revisão sem registro`, 'Escolha uma alternativa e confirme, ou consulte a resposta com ajuda'];
+    const labels = ['Revisão', `1 item de ${lessonOrigin.unit.title}. Leva cerca de 1 minuto.`, lessonOrigin.node.title, `${lessonOrigin.unit.title} · Última revisão sem registro`, 'Escolha uma alternativa e confirme, ou consulte a resposta com ajuda'];
     const oldTexts = new Map(labels.map(label => [label, screen.getByText(label)]));
     const oldButton = screen.getByRole('button', { name: 'Começar' });
     window.fontScale = to;

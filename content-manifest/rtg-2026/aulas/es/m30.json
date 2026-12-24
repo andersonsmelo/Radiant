@@ -1,0 +1,2257 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m30",
+    "code": "M30",
+    "title": "Densitometría ósea y composición corporal",
+    "summary": "Explora la DXA: dos niveles de energía, regiones medidas, posicionamiento repetible, qué altera las mediciones, cuerpo completo y comparación seriada sin interpretar."
+  },
+  "sources": [
+    {
+      "id": "radiologyinfo-dexa",
+      "title": "Bone Density Scan (DEXA, DXA)",
+      "publisher": "RadiologyInfo.org (RSNA e ACR)",
+      "url": "https://www.radiologyinfo.org/en/info/dexa",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional para pacientes; consultada para hechos, sin reproducción de texto."
+    },
+    {
+      "id": "iscd-adult-positions",
+      "title": "ISCD Official Positions, Adult",
+      "publisher": "International Society for Clinical Densitometry",
+      "url": "https://iscd.org/learn/official-positions/adult-positions/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Guía de una sociedad profesional; consultada solo como referencia factual de lo que se mide, sin reproducción de texto."
+    },
+    {
+      "id": "dxa-practice-guideline-2025",
+      "title": "Updated practice guideline for dual-energy X-ray absorptiometry (DXA)",
+      "publisher": "Eur J Nucl Med Mol Imaging, via PubMed Central (acesso aberto)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11732917/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Artículo de acceso abierto; consultado para hechos, redacción propia."
+    },
+    {
+      "id": "dxa-pitfalls-2013",
+      "title": "Dual energy X-ray absorptiometry: Pitfalls in measurement and interpretation of bone mineral density",
+      "publisher": "Indian J Endocrinol Metab, via PubMed Central (acesso aberto)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3683192/",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Artículo de acceso abierto; consultado para hechos, redacción propia."
+    },
+    {
+      "id": "body-composition-dxa-2017",
+      "title": "Body Composition by DXA",
+      "publisher": "Bone, via PubMed Central (acesso aberto)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5659281",
+      "accessedAt": "2026-11-19",
+      "use": "factual-reference",
+      "licenseNote": "Manuscrito de acceso abierto; consultado para hechos, redacción propia."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m30-01",
+      "code": "M30.01",
+      "title": "Dos haces, dos energías",
+      "objective": "Hoy aprenderás a nombrar las partes de un densitómetro y a explicar por qué el haz utiliza dos niveles de energía.",
+      "competency": "Nombrar fuente, brazo del detector y mesa en el esquema del densitómetro y explicar por qué el haz tiene dos niveles de energía.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de densitometría ósea",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "name": "Sra. Aurora",
+            "text": "¿Me voy a acostar debajo de ese brazo grande? ¿Y por qué dicen que hay dos haces?"
+          },
+          {
+            "speaker": "caio",
+            "text": "El brazo pasa por encima de usted, y la otra parte queda debajo de la mesa. Cada una cumple su función."
+          },
+          {
+            "speaker": "pixel",
+            "text": "¿Qué va en cada lugar? ¿Y por qué necesita el equipo dos niveles de energía?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Dos piezas y dos niveles de energía",
+        "body": "En la DXA central, el paciente se acuesta en decúbito supino sobre una mesa acolchada. En este esquema, la fuente de rayos X está debajo de la mesa y el detector está en un brazo encima de ella. El haz estrecho tiene dos niveles de energía: uno es absorbido sobre todo por tejido blando y el otro por hueso. Con ambas mediciones, el software separa el hueso del tejido blando. La dosis de radiación es baja frente a otros exámenes de rayos X. El médico interpreta los resultados.",
+        "keyPoints": [
+          "Fuente debajo de la mesa; detector en el brazo superior.",
+          "Dos niveles de energía: uno se absorbe más en tejido blando y el otro en hueso.",
+          "El software calcula; el médico interpreta."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En M12 aprendiste quién interpreta los resultados de la densitometría ósea. ¿Quién es?",
+          "options": [
+            {
+              "label": "El profesional de imagen que posicionó al paciente",
+              "correct": false,
+              "feedback": "Posicionar y verificar la técnica son tu papel; interpretar los resultados no lo es."
+            },
+            {
+              "label": "El paciente, al mirar los números en la pantalla",
+              "correct": false,
+              "feedback": "La pantalla muestra la medición, pero el médico la interpreta y responde las dudas clínicas."
+            },
+            {
+              "label": "El médico, usando lo que midió el densitómetro",
+              "correct": true,
+              "feedback": "Correcto: el densitómetro mide y el médico interpreta los resultados."
+            },
+            {
+              "label": "El software del equipo, completamente por sí solo",
+              "correct": false,
+              "feedback": "El software calcula la medición, pero no interpreta el caso del paciente."
+            }
+          ],
+          "help": "Separa quién obtiene la medición de quién decide qué significa.",
+          "sourceIds": [
+            "radiologyinfo-dexa"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Etiqueta las partes del densitómetro tocando la etiqueta y el punto correspondiente.",
+          "diagramId": "dxa-dois-feixes",
+          "points": [
+            {
+              "label": "Fuente de rayos X",
+              "x": 0.5217,
+              "y": 0.776,
+              "where": "abajo, bloque azul bajo la superficie acolchada al centro",
+              "alvo": "Fonte de raios X (peça sob o tampo)"
+            },
+            {
+              "label": "Brazo del detector",
+              "x": 0.5563,
+              "y": 0.2958,
+              "where": "arriba, el bloque azul situado por encima del cuerpo",
+              "alvo": "Detector (peça no alto do braço)"
+            },
+            {
+              "label": "Haz",
+              "x": 0.5422,
+              "y": 0.5125,
+              "where": "dos líneas delgadas de color que suben en vertical",
+              "alvo": "Feixe de duas energias"
+            },
+            {
+              "label": "Paciente",
+              "x": 0.3792,
+              "y": 0.413,
+              "where": "la figura acostada boca arriba, a la altura del pecho",
+              "alvo": "Paciente deitada de costas"
+            },
+            {
+              "label": "Mesa",
+              "x": 0.7537,
+              "y": 0.7622,
+              "where": "superficie acolchada que sostiene el cuerpo, borde derecho",
+              "alvo": "Ponta da mesa"
+            }
+          ],
+          "distractors": [
+            "Rejilla antidifusora"
+          ],
+          "feedbackCorrect": "Exacto: la fuente está debajo de la mesa, el paciente en medio y el detector en el brazo superior.",
+          "feedbackIncorrect": "Una o más etiquetas quedaron fuera de lugar: sigue el recorrido de abajo hacia arriba, desde la fuente pasando por la persona hasta el detector.",
+          "help": "Empieza por la pieza bajo la superficie acolchada y sube hasta la parte superior.",
+          "sourceIds": [
+            "radiologyinfo-dexa"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Evalúa cada afirmación sobre el haz y las partes del densitómetro.",
+          "statements": [
+            {
+              "text": "En este esquema, la fuente está debajo de la mesa y el detector en el brazo superior.",
+              "correct": true,
+              "feedback": "Verdadero: el paciente se acuesta entre ambas piezas y el haz viaja de abajo hacia arriba."
+            },
+            {
+              "text": "Existen dos niveles de energía para medir el hueso dos veces y promediar ambas lecturas.",
+              "correct": false,
+              "feedback": "Falso: los dos niveles de energía separan el hueso del tejido blando por su distinta absorción, no para promediar lecturas repetidas."
+            },
+            {
+              "text": "Un nivel de energía se absorbe principalmente en tejido blando y el otro en hueso.",
+              "correct": true,
+              "feedback": "Verdadero: esa diferencia de absorción permite al software separar un tejido del otro."
+            },
+            {
+              "text": "Con el resultado en pantalla, el profesional de imagen explica su significado al paciente.",
+              "correct": false,
+              "feedback": "Falso: el médico interpreta los resultados; puedes explicar cómo funciona el estudio, no qué significan los resultados."
+            }
+          ],
+          "feedbackCorrect": "Separaste con claridad lo que hace el equipo de lo que corresponde al médico.",
+          "feedbackIncorrect": "Relee el concepto: los dos niveles de energía separan hueso de tejido blando y la interpretación corresponde al médico.",
+          "help": "Piensa en cómo responden el hueso y el tejido blando ante cada nivel de energía.",
+          "sourceIds": [
+            "radiologyinfo-dexa",
+            "body-composition-dxa-2017"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "El haz sale de una pieza, atraviesa al paciente y llega a otra. Toca la pieza a la que llega tras atravesar el cuerpo.",
+          "diagramId": "dxa-dois-feixes",
+          "regions": [
+            {
+              "label": "Pieza debajo del tablero",
+              "x": 0.4875,
+              "y": 0.7021,
+              "width": 0.1094,
+              "height": 0.1104,
+              "alvo": "Fonte de raios X (peça sob o tampo)"
+            },
+            {
+              "label": "Pieza en lo alto del brazo",
+              "x": 0.4734,
+              "y": 0.2271,
+              "width": 0.15,
+              "height": 0.1708,
+              "correct": true,
+              "alvo": "Detector (peça no alto do braço)"
+            },
+            {
+              "label": "Tronco de la paciente",
+              "x": 0.3141,
+              "y": 0.3586,
+              "width": 0.1402,
+              "height": 0.1959,
+              "alvo": "Tronco da paciente"
+            },
+            {
+              "label": "Extremo de la mesa",
+              "x": 0.6672,
+              "y": 0.6829,
+              "width": 0.1631,
+              "height": 0.1814,
+              "alvo": "Ponta da mesa"
+            }
+          ],
+          "feedbackCorrect": "Exacto: el haz sube a través del paciente y llega al detector en lo alto del brazo.",
+          "feedbackIncorrect": "Esa pieza no recibe el haz: sale de abajo de la mesa, atraviesa a la persona y llega a lo que está encima.",
+          "help": "El haz viaja hacia arriba: después de atravesar al paciente, ¿qué hay encima?",
+          "sourceIds": [
+            "radiologyinfo-dexa"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "conversation",
+          "role": "transfer",
+          "speaker": "paciente",
+          "name": "Sra. Aurora",
+          "prompt": "La Sra. Aurora está tensa por el equipo. Responde sin prometer lo que corresponde al equipo médico.",
+          "turns": [
+            {
+              "line": "Dos niveles de energía... ¿eso significa que voy a recibir el doble de radiación?",
+              "options": [
+                {
+                  "label": "Sí, es el doble, pero usted lo tolerará bien porque el estudio es rápido y sin dolor.",
+                  "correct": false,
+                  "reply": "Mmm, ¿entonces es bastante? Ahora sí me siento preocupada."
+                },
+                {
+                  "label": "Separan hueso de tejido blando, y la dosis es baja frente a otros rayos X.",
+                  "correct": true,
+                  "reply": "Ah, es solo para diferenciarlos. Eso me deja un poco más tranquila."
+                },
+                {
+                  "label": "No hay nada de radiación en este equipo, así que puede quedarse totalmente tranquila.",
+                  "correct": false,
+                  "reply": "¿Nada de radiación? Qué raro, creí que usaba rayos X."
+                }
+              ]
+            },
+            {
+              "line": "Y cuando termine, ¿la máquina me dice si mis huesos están bien?",
+              "options": [
+                {
+                  "label": "El equipo mide; el médico interpreta los resultados.",
+                  "correct": true,
+                  "reply": "Entiendo. Entonces esperaré a que el médico me los explique."
+                },
+                {
+                  "label": "Puedo mirar la pantalla con usted y explicarle qué significa cada número.",
+                  "correct": false,
+                  "reply": "Qué bien, entonces me los explica apenas terminemos."
+                },
+                {
+                  "label": "Sí, la pantalla le muestra si todo está bien si espera solo un momento.",
+                  "correct": false,
+                  "reply": "Está bien, entonces esperaré a ver qué dice la pantalla."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "Bien manejado: explicaste qué hacen los dos niveles de energía y dejaste la interpretación al médico.",
+          "feedbackIncorrect": "Revisa tus respuestas: describe la dosis como baja frente a otros exámenes de rayos X y deja la interpretación al médico.",
+          "help": "Explica qué hace el estudio sin prometer lo que corresponde al médico.",
+          "sourceIds": [
+            "radiologyinfo-dexa",
+            "body-composition-dxa-2017"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Conoces el recorrido del haz",
+        "body": "Ahora puedes nombrar la fuente, el detector y la mesa en el esquema y explicar por qué el haz utiliza dos niveles de energía, dejando la interpretación al médico.",
+        "line": {
+          "speaker": "caio",
+          "text": "Cuando sabes dónde va cada pieza, también sabes dónde mirar si algo parece fuera de lugar."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "En el esquema del densitómetro, ¿dónde se sitúa la fuente de rayos X respecto al paciente en decúbito supino?",
+          "options": [
+            {
+              "label": "Encima del paciente, dentro del brazo del detector",
+              "correct": false,
+              "feedback": "En el esquema, el brazo encima del paciente aloja el detector, no la fuente."
+            },
+            {
+              "label": "Debajo de la mesa, con el detector encima",
+              "correct": true,
+              "feedback": "Correcto: la fuente está debajo de la mesa y el haz viaja hacia arriba hasta el detector."
+            },
+            {
+              "label": "Al costado de la mesa, alineada con el hombro",
+              "correct": false,
+              "feedback": "La fuente no está al costado de la mesa: está debajo, enviando el haz hacia arriba."
+            },
+            {
+              "label": "Detrás de la mesa, fijada en el suelo de la sala",
+              "correct": false,
+              "feedback": "En el esquema, la fuente está debajo del tablero, no en el suelo detrás de la mesa."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-dexa"
+          ]
+        },
+        {
+          "prompt": "¿Qué ocurre con los dos niveles de energía al atravesar el hueso y el tejido blando?",
+          "options": [
+            {
+              "label": "Ambos tejidos absorben los dos niveles exactamente igual",
+              "correct": false,
+              "feedback": "Si ambos los absorbieran igual, el software no podría separar un tejido del otro."
+            },
+            {
+              "label": "Solo el hueso los absorbe; el tejido blando deja pasar todo",
+              "correct": false,
+              "feedback": "El tejido blando también absorbe energía: uno de los niveles se absorbe sobre todo en tejido blando."
+            },
+            {
+              "label": "El tejido blando absorbe ambos niveles y el hueso ninguno",
+              "correct": false,
+              "feedback": "Uno de los niveles de energía se absorbe principalmente en hueso, lo que lo separa del tejido blando."
+            },
+            {
+              "label": "El hueso y el tejido blando los absorben de forma distinta",
+              "correct": true,
+              "feedback": "Correcto: esa diferencia de absorción permite al software separar el hueso del tejido blando."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-dexa",
+            "body-composition-dxa-2017"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: debajo de la mesa está la fuente de rayos X, y en el brazo superior está el ...",
+          "item": {
+            "prompt": "¿Qué pieza se sitúa en el brazo por encima del paciente en decúbito supino?",
+            "options": [
+              {
+                "label": "La fuente de rayos X",
+                "correct": false,
+                "feedback": "La fuente está debajo de la mesa; en el brazo superior va otra pieza."
+              },
+              {
+                "label": "El detector",
+                "correct": true,
+                "feedback": "Correcto: el detector recibe el haz después de que atraviesa al paciente."
+              },
+              {
+                "label": "El tablero de la mesa",
+                "correct": false,
+                "feedback": "El tablero sostiene al paciente y no forma parte del brazo superior."
+              },
+              {
+                "label": "La base de la mesa",
+                "correct": false,
+                "feedback": "La base sostiene la mesa y no forma parte del brazo del detector."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-dexa"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Caio separa limaduras de hierro de la arena usando un imán. ¿En qué se parece esto al modo en que un densitómetro usa dos niveles de energía?",
+            "options": [
+              {
+                "label": "En medir el mismo material dos veces para promediar",
+                "correct": false,
+                "feedback": "El imán no repite una medición: aprovecha una diferencia entre materiales."
+              },
+              {
+                "label": "En volver más liviano el material para medirlo mejor",
+                "correct": false,
+                "feedback": "Ni el imán ni los niveles de energía cambian el peso de un material."
+              },
+              {
+                "label": "En usar una diferencia entre materiales para separarlos",
+                "correct": true,
+                "feedback": "Correcto: el imán separa por respuesta magnética, y los niveles de energía separan por diferencia de absorción."
+              },
+              {
+                "label": "En ocultar el material que estorba al hacer la medición",
+                "correct": false,
+                "feedback": "No se oculta nada: se usa la diferencia entre materiales para distinguirlos."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-dexa",
+              "body-composition-dxa-2017"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m30-02",
+      "code": "M30.02",
+      "title": "Dónde se realizan las mediciones",
+      "objective": "Hoy aprenderás a localizar las regiones medidas en la columna lumbar y en el fémur proximal.",
+      "competency": "Reconocer en una imagen de examen los recuadros de L1 a L4 y localizar las regiones del fémur proximal.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de análisis",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Hay recuadros dibujados sobre la columna y el fémur en esta imagen. ¿El equipo mide todo el hueso?"
+          },
+          {
+            "speaker": "caio",
+            "text": "No, mide dentro de regiones específicas. Cada región tiene su lugar y su nombre."
+          },
+          {
+            "speaker": "pixel",
+            "text": "¿Dónde están esas regiones y cómo sabes qué vértebra corresponde a cada recuadro?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Medir dentro de regiones",
+        "body": "Las mediciones se hacen dentro de regiones de interés (ROI) específicas. En un estudio frontal de columna lumbar se incluyen las vértebras L1 a L4, con un recuadro por vértebra. Las vértebras se cuentan de abajo hacia arriba, y la cresta ilíaca suele alinearse cerca del espacio L4 a L5. En el fémur proximal, las regiones incluyen el cuello femoral, el trocánter y la cadera total, que combina cuello, trocánter y parte del fémur. El recuadro del cuello no incluye el trocánter. En la imagen de esta lección los recuadros vienen del software; el protocolo del servicio fija los límites exactos.",
+        "keyPoints": [
+          "Columna: L1 a L4, un recuadro por vértebra.",
+          "Fémur: cuello femoral, trocánter y cadera total.",
+          "El recuadro del cuello femoral no incluye el trocánter."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Según la lección anterior, ¿qué hace el software con los dos niveles de energía del haz?",
+          "options": [
+            {
+              "label": "Mide el hueso dos veces y promedia los valores",
+              "correct": false,
+              "feedback": "Los dos niveles no repiten el barrido: hueso y tejido blando absorben cada nivel de forma distinta."
+            },
+            {
+              "label": "Aumenta el contraste de la imagen para el médico",
+              "correct": false,
+              "feedback": "El software no retoca contraste: usa los dos niveles para separar tejidos."
+            },
+            {
+              "label": "Corrige el movimiento del paciente durante el estudio",
+              "correct": false,
+              "feedback": "Dos niveles de energía no corrigen el movimiento; por eso el paciente debe quedarse quieto."
+            },
+            {
+              "label": "Separa el hueso del tejido blando en la lectura",
+              "correct": true,
+              "feedback": "Correcto: la diferencia de absorción entre ambos niveles separa el hueso del tejido blando."
+            }
+          ],
+          "help": "Recuerda cómo se comportan de forma distinta el hueso y el tejido blando con cada nivel de energía.",
+          "sourceIds": [
+            "radiologyinfo-dexa"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Etiqueta tres regiones del fémur en el panel A tocando la etiqueta y el punto correspondiente.",
+          "imageId": "image:rtg-2026:m30:dxa-quadril-coluna-01",
+          "points": [
+            {
+              "label": "Cuello femoral",
+              "x": 0.288,
+              "y": 0.592,
+              "where": "recuadro largo inclinado que cruza el hueso, panel A"
+            },
+            {
+              "label": "Trocánter mayor",
+              "x": 0.085,
+              "y": 0.472,
+              "where": "prominencia ósea externa en el costado del hueso, panel A"
+            },
+            {
+              "label": "Cadera total",
+              "x": 0.167,
+              "y": 0.86,
+              "where": "dentro del contorno a lo largo de la diáfisis, panel A"
+            }
+          ],
+          "distractors": [
+            "Cabeza del fémur"
+          ],
+          "feedbackCorrect": "Buen trabajo: en el fémur tienes el recuadro del cuello, la región del trocánter y el contorno más amplio alrededor del hueso, la cadera total.",
+          "feedbackIncorrect": "Una o más etiquetas quedaron fuera de lugar: en el fémur distingue el recuadro del cuello, la región del trocánter y el contorno amplio que rodea el hueso.",
+          "help": "En el panel A, busca primero el recuadro largo inclinado que cruza el cuello del hueso.",
+          "sourceIds": [
+            "iscd-adult-positions",
+            "dxa-practice-guideline-2025"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada región con su descripción, tal como se muestra en la imagen de esta lección.",
+          "pairs": [
+            {
+              "left": "Columna lumbar",
+              "right": "Cuatro recuadros, uno por vértebra, de L1 a L4"
+            },
+            {
+              "left": "Cuello femoral",
+              "right": "Recuadro estrecho que excluye el trocánter"
+            },
+            {
+              "left": "Trocánter",
+              "right": "Región sobre el relieve óseo externo del fémur"
+            },
+            {
+              "left": "Cadera total",
+              "right": "Combina cuello, trocánter y parte del fémur"
+            }
+          ],
+          "feedbackCorrect": "Relacionaste cada región con lo que abarca en esta imagen.",
+          "feedbackIncorrect": "Repasa el concepto: la cadera total combina las demás regiones del fémur y el recuadro del cuello excluye el trocánter.",
+          "help": "Una de las regiones del fémur agrupa a las demás.",
+          "sourceIds": [
+            "iscd-adult-positions",
+            "dxa-practice-guideline-2025"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "El recuadro del cuello femoral nunca debe superponerse a una región vecina del fémur que tiene su propia área. Toca esa región.",
+          "imageId": "image:rtg-2026:m30:dxa-quadril-coluna-01",
+          "regions": [
+            {
+              "label": "Vértebra L1",
+              "x": 0.71,
+              "y": 0.13,
+              "width": 0.145,
+              "height": 0.155
+            },
+            {
+              "label": "Cuello femoral",
+              "x": 0.25,
+              "y": 0.53,
+              "width": 0.08,
+              "height": 0.125
+            },
+            {
+              "label": "Trocánter mayor",
+              "x": 0.045,
+              "y": 0.35,
+              "width": 0.11,
+              "height": 0.21,
+              "correct": true
+            },
+            {
+              "label": "Cabeza del fémur",
+              "x": 0.3,
+              "y": 0.24,
+              "width": 0.1,
+              "height": 0.16
+            }
+          ],
+          "feedbackCorrect": "Correcto: el recuadro del cuello femoral no incluye el trocánter, que tiene su propia región.",
+          "feedbackIncorrect": "Esa no es la región vecina: la vértebra no está en el fémur, el cuello es el recuadro mismo y la cabeza del fémur no tiene región propia.",
+          "help": "Piensa en la prominencia ósea externa justo al lado del cuello femoral.",
+          "sourceIds": [
+            "dxa-practice-guideline-2025"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "categorize",
+          "role": "transfer",
+          "prompt": "En la estación de trabajo, Duda ordena tarjetas de regiones. Coloca cada tarjeta bajo el examen al que pertenece.",
+          "categories": [
+            "Columna lumbar",
+            "Fémur proximal"
+          ],
+          "items": [
+            {
+              "label": "Cuatro recuadros, de L1 a L4",
+              "category": "Columna lumbar"
+            },
+            {
+              "label": "Región del cuello",
+              "category": "Fémur proximal"
+            },
+            {
+              "label": "Referencia: cresta ilíaca cerca de L4 y L5",
+              "category": "Columna lumbar"
+            },
+            {
+              "label": "Región del trocánter",
+              "category": "Fémur proximal"
+            }
+          ],
+          "feedbackCorrect": "Clasificaste con precisión las regiones de cada estudio.",
+          "feedbackIncorrect": "Pregunta por cada tarjeta: ¿se refiere a vértebras y cómo contarlas, o a partes del fémur?",
+          "help": "Las vértebras y la cresta ilíaca van juntas; el cuello y el trocánter pertenecen al fémur.",
+          "sourceIds": [
+            "iscd-adult-positions",
+            "dxa-practice-guideline-2025"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Ya sabes dónde mide el equipo",
+        "body": "Ahora puedes localizar los recuadros de la columna lumbar de L1 a L4 y las regiones del fémur proximal, recordando que el protocolo del servicio fija los límites exactos.",
+        "line": {
+          "speaker": "lia",
+          "text": "Cuando sabes dónde se mide, es mucho más fácil notar cuando algo quedó fuera de lugar."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "En la imagen de columna lumbar, ¿qué vértebras tienen cada una su propio recuadro?",
+          "options": [
+            {
+              "label": "De L1 a L4",
+              "correct": true,
+              "feedback": "Correcto: los cuatro recuadros cubren las vértebras de L1 a L4."
+            },
+            {
+              "label": "De L2 a L5",
+              "correct": false,
+              "feedback": "El conteo incluye L1, y la quinta vértebra lumbar no tiene recuadro en esta imagen."
+            },
+            {
+              "label": "Solo la primera y la última vértebra lumbar",
+              "correct": false,
+              "feedback": "Cada vértebra de L1 a L4 tiene su propio recuadro, no solo la superior y la inferior."
+            },
+            {
+              "label": "Todas desde torácica hasta la última lumbar",
+              "correct": false,
+              "feedback": "Los recuadros abarcan de L1 a L4; las vértebras de arriba y abajo quedan fuera."
+            }
+          ],
+          "sourceIds": [
+            "iscd-adult-positions",
+            "dxa-practice-guideline-2025"
+          ]
+        },
+        {
+          "prompt": "Para verificar el nivel vertebral, la cresta ilíaca sirve de referencia. ¿Cerca de qué espacio suele alinearse?",
+          "options": [
+            {
+              "label": "Entre L1 y L2",
+              "correct": false,
+              "feedback": "Ese espacio está mucho más arriba, cerca del extremo superior de la región medida."
+            },
+            {
+              "label": "Entre L2 y L3",
+              "correct": false,
+              "feedback": "Ese espacio está en la columna lumbar alta, muy por encima de la cresta ilíaca."
+            },
+            {
+              "label": "Entre L4 y L5",
+              "correct": true,
+              "feedback": "Correcto: la cresta ilíaca suele alinearse cerca del espacio entre L4 y L5."
+            },
+            {
+              "label": "Entre L5 y el sacro",
+              "correct": false,
+              "feedback": "Ese espacio queda debajo de la cresta, cerca de la base de la columna."
+            }
+          ],
+          "sourceIds": [
+            "dxa-practice-guideline-2025"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: las vértebras lumbares se cuentan ...",
+          "item": {
+            "prompt": "¿En qué dirección se cuentan las vértebras lumbares, según la lección?",
+            "options": [
+              {
+                "label": "De arriba abajo, empezando por el cráneo",
+                "correct": false,
+                "feedback": "La lección cuenta de abajo hacia arriba, usando la cresta ilíaca como referencia."
+              },
+              {
+                "label": "De abajo hacia arriba",
+                "correct": true,
+                "feedback": "Correcto: el conteo empieza abajo, donde la cresta ilíaca ayuda a ubicar L4 y L5."
+              },
+              {
+                "label": "Del centro hacia ambos extremos",
+                "correct": false,
+                "feedback": "El conteo no empieza en el medio: sigue la columna de abajo hacia arriba."
+              },
+              {
+                "label": "De izquierda a derecha en la imagen",
+                "correct": false,
+                "feedback": "La columna se cuenta en vertical, no de un lado a otro."
+              }
+            ],
+            "sourceIds": [
+              "dxa-practice-guideline-2025"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En un modelo de columna sin etiquetas, Duda quiere ubicar L4. ¿Qué referencia ósea de la lección utiliza?",
+            "options": [
+              {
+                "label": "La cresta ilíaca, cerca de L4 y L5",
+                "correct": true,
+                "feedback": "Correcto: la cresta ilíaca es la referencia para encontrar L4 y L5."
+              },
+              {
+                "label": "El trocánter mayor en el fémur",
+                "correct": false,
+                "feedback": "El trocánter está en el fémur y no sirve para contar vértebras lumbares."
+              },
+              {
+                "label": "La cabeza del fémur dentro de la cadera",
+                "correct": false,
+                "feedback": "La cabeza del fémur forma parte de la cadera y no se usa para contar la columna."
+              },
+              {
+                "label": "El recuadro del cuello femoral, inclinado",
+                "correct": false,
+                "feedback": "Ese recuadro mide el fémur; para contar vértebras se usa otra referencia."
+              }
+            ],
+            "sourceIds": [
+              "dxa-practice-guideline-2025"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m30-03",
+      "code": "M30.03",
+      "title": "Posicionar para repetir",
+      "objective": "Hoy aprenderás a ordenar los pasos del posicionamiento del fémur y a explicar qué hace cada elemento de apoyo.",
+      "competency": "Ordenar el posicionamiento para medir el fémur y relacionar cada apoyo con su efecto en la columna y el fémur.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de densitometría ósea",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "¿No basta con que el paciente se acueste en la mesa? ¿Para qué necesitamos tantos elementos de apoyo?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Cada apoyo cumple una función. Y la posición de hoy debe poder repetirse en el examen dentro de un año."
+          },
+          {
+            "speaker": "pixel",
+            "text": "¿Qué hace cada apoyo y en qué orden posicionas al paciente para un estudio de fémur?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Cada apoyo tiene un motivo",
+        "body": "Para la columna lumbar, el paciente se acuesta en decúbito supino con caderas y rodillas flexionadas y las piernas sobre un bloque acolchado de posicionamiento, que aplana la espalda baja. La columna queda recta en el centro de la mesa. Para el fémur, el pie va en un posicionador de pie que rota la cadera hacia adentro para que el cuello femoral quede paralelo a la mesa. En este esquema, una banda sujeta el pie. Sigue esta secuencia para el fémur: acostar en decúbito supino, centrar el cuerpo, colocar el pie en el posicionador, sujetarlo y pedir que no se mueva. Mediciones precisas exigen repetir la posición cada vez.",
+        "keyPoints": [
+          "Bloque bajo las piernas: aplana la curvatura lumbar.",
+          "Posicionador de pie: rota la cadera hacia adentro.",
+          "La misma posición debe repetirse en cada examen."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la lección anterior, ¿qué vértebra corresponde al recuadro superior del esquema de columna?",
+          "options": [
+            {
+              "label": "L1",
+              "correct": true,
+              "feedback": "Correcto: el recuadro más alto cubre L1."
+            },
+            {
+              "label": "L2",
+              "correct": false,
+              "feedback": "L2 es el segundo recuadro; el superior cubre la vértebra que está encima."
+            },
+            {
+              "label": "L3",
+              "correct": false,
+              "feedback": "L3 es el tercer recuadro, en la parte media de la columna medida."
+            },
+            {
+              "label": "L5",
+              "correct": false,
+              "feedback": "L5 no tiene recuadro en el esquema y está debajo del último recuadro."
+            }
+          ],
+          "help": "Recuerda dónde empieza la numeración de los recuadros arriba.",
+          "sourceIds": [
+            "iscd-adult-positions",
+            "dxa-practice-guideline-2025"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "En el esquema derecho, toca el pie colocado en la posición enseñada para medir el fémur.",
+          "diagramId": "dxa-posicionamento",
+          "regions": [
+            {
+              "label": "Columna recta sobre la mesa",
+              "x": 0.12,
+              "y": 0,
+              "width": 0.22,
+              "height": 0.28,
+              "alvo": "Coluna reta sobre a mesa"
+            },
+            {
+              "label": "Bloque bajo las piernas",
+              "x": 0.1719,
+              "y": 0.3604,
+              "width": 0.2141,
+              "height": 0.4292,
+              "alvo": "Bloco sob as pernas"
+            },
+            {
+              "label": "Posicionador entre los pies",
+              "x": 0.6484,
+              "y": 0.7104,
+              "width": 0.1,
+              "height": 0.2,
+              "alvo": "Posicionador entre os pés"
+            },
+            {
+              "label": "Pie a la izquierda del dibujo",
+              "x": 0.5296,
+              "y": 0.5208,
+              "width": 0.08,
+              "height": 0.125,
+              "correct": true,
+              "alvo": "Pé à esquerda do desenho (girado, preso)"
+            },
+            {
+              "label": "Pie a la derecha del dibujo",
+              "x": 0.7522,
+              "y": 0.4813,
+              "width": 0.08,
+              "height": 0.1396,
+              "alvo": "Pé à direita do desenho"
+            }
+          ],
+          "feedbackCorrect": "Exacto: ese pie está rotado hacia adentro y sujeto al posicionador, tal como requiere el estudio del fémur.",
+          "feedbackIncorrect": "Ese no es el pie posicionado para el fémur: busca el pie rotado hacia adentro y sujeto al posicionador.",
+          "help": "Recuerda qué hace el posicionador con el pie y, a través de él, con la cadera.",
+          "sourceIds": [
+            "radiologyinfo-dexa",
+            "dxa-practice-guideline-2025"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Según la secuencia vista en esta lección, ordena los pasos para posicionar el fémur.",
+          "items": [
+            "Acostar al paciente en decúbito supino sobre la mesa",
+            "Centrar el cuerpo en la mesa",
+            "Colocar el pie en el posicionador, rotado hacia adentro",
+            "Sujetar el pie en su posición",
+            "Pedir al paciente que se quede quieto"
+          ],
+          "feedbackCorrect": "Seguiste la secuencia exacta, desde acostarse en la mesa hasta quedarse quieto.",
+          "feedbackIncorrect": "Repasa el orden: primero el cuerpo en la mesa, luego el pie en el posicionador y sujeto, y por último pedir inmovilidad.",
+          "help": "Primero todo el cuerpo, después el pie y al final quedarse quieto.",
+          "sourceIds": [
+            "radiologyinfo-dexa",
+            "dxa-practice-guideline-2025"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada elemento de apoyo o paso con lo que logra.",
+          "pairs": [
+            {
+              "left": "Bloque bajo las piernas",
+              "right": "Reduce la curvatura de la columna lumbar"
+            },
+            {
+              "left": "Posicionador que rota el pie",
+              "right": "Deja el cuello femoral paralelo a la mesa"
+            },
+            {
+              "left": "Columna recta en el centro",
+              "right": "Evita una columna rotada en la imagen"
+            },
+            {
+              "left": "Banda del pie en este esquema",
+              "right": "Mantiene el pie en rotación interna"
+            }
+          ],
+          "feedbackCorrect": "Cada elemento de apoyo quedó relacionado con su función.",
+          "feedbackIncorrect": "Repasa el concepto: el bloque bajo las piernas actúa sobre la curvatura lumbar, mientras el posicionador de pie controla la rotación del fémur.",
+          "help": "Separa lo que actúa sobre la columna de lo que actúa sobre el fémur.",
+          "sourceIds": [
+            "radiologyinfo-dexa",
+            "dxa-practice-guideline-2025",
+            "dxa-pitfalls-2013"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "conversation",
+          "role": "transfer",
+          "speaker": "paciente",
+          "name": "Sra. Beatriz",
+          "prompt": "La Sra. Beatriz siente molestia detrás de las rodillas por el bloque y duda. Maneja la conversación dentro de tu papel.",
+          "turns": [
+            {
+              "line": "Este bloque me presiona detrás de las rodillas. ¿Podemos quitarlo para estirar las piernas?",
+              "options": [
+                {
+                  "label": "Claro, estirar las piernas es más cómodo y la medición sale igual de todas formas.",
+                  "correct": false,
+                  "reply": "Qué bien, entonces retire el bloque por favor."
+                },
+                {
+                  "label": "Hago una pausa, escucho dónde le duele y llamo al equipo para decidir.",
+                  "correct": true,
+                  "reply": "Gracias. No quiero perjudicar el estudio."
+                },
+                {
+                  "label": "Aguante un poco más, el bloque debe quedarse para que el examen sirva.",
+                  "correct": false,
+                  "reply": "Está bien... intentaré soportarlo."
+                }
+              ]
+            },
+            {
+              "line": "La banda del pie también me aprieta. ¿Puedo aflojarla yo misma?",
+              "options": [
+                {
+                  "label": "Adelante, aflójela usted misma; nadie sabe mejor qué le resulta cómodo en el pie.",
+                  "correct": false,
+                  "reply": "De acuerdo, la suelto ahora mismo."
+                },
+                {
+                  "label": "Deje la banda puesta, falta solo un minuto y luego podrá relajarse al terminar.",
+                  "correct": false,
+                  "reply": "Está bien, puedo aguantar un poco más."
+                },
+                {
+                  "label": "Espere por favor: el equipo decide los ajustes y registraré su molestia.",
+                  "correct": true,
+                  "reply": "Está bien, esperaré a que venga el equipo."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "Bien hecho: hiciste una pausa, escuchaste y llevaste la decisión del ajuste al equipo.",
+          "feedbackIncorrect": "Revisa tus respuestas: ajustar elementos de apoyo corresponde al equipo, y lo que refiere la paciente se registra.",
+          "help": "Cuando un paciente siente molestia, ¿qué escuchas y quién decide los ajustes?",
+          "sourceIds": [
+            "radiologyinfo-dexa",
+            "dxa-practice-guideline-2025"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Ya sabes por qué importa cada apoyo",
+        "body": "Ahora puedes ordenar el posicionamiento del fémur y explicar qué hacen el bloque, el posicionador y la banda, recordando que la misma posición debe repetirse en cada examen.",
+        "line": {
+          "speaker": "caio",
+          "text": "El posicionamiento no es un trámite: es lo que permite que el estudio de hoy hable el mismo idioma que el del año próximo."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Por qué debe repetirse la misma posición en cada examen?",
+          "options": [
+            {
+              "label": "Para que el paciente se acostumbre y se relaje",
+              "correct": false,
+              "feedback": "La comodidad ayuda, pero el motivo es técnico: la precisión de la medición depende de la posición."
+            },
+            {
+              "label": "Para que cada estudio futuro tarde menos tiempo",
+              "correct": false,
+              "feedback": "La rapidez no es el motivo: mediciones precisas dependen de un posicionamiento repetible."
+            },
+            {
+              "label": "La precisión de la medición depende de la posición",
+              "correct": true,
+              "feedback": "Correcto: sin repetir la misma posición, la medición de un estudio no es comparable con la siguiente."
+            },
+            {
+              "label": "Porque el equipo no inicia si la posición no coincide",
+              "correct": false,
+              "feedback": "El equipo no bloquea el inicio por la posición: asegurar la precisión repetible depende de ti."
+            }
+          ],
+          "sourceIds": [
+            "dxa-practice-guideline-2025"
+          ]
+        },
+        {
+          "prompt": "La Sra. Beatriz está en decúbito supino con caderas y rodillas flexionadas y las piernas sobre el bloque acolchado. ¿Qué medición se está preparando?",
+          "options": [
+            {
+              "label": "Columna lumbar",
+              "correct": true,
+              "feedback": "Correcto: el bloque bajo las piernas aplana la espalda baja para un estudio de columna lumbar."
+            },
+            {
+              "label": "Fémur, con la cadera rotada",
+              "correct": false,
+              "feedback": "Para un estudio de fémur la pierna queda extendida y el pie va en el posicionador con rotación interna."
+            },
+            {
+              "label": "Cuerpo completo, dividido por regiones",
+              "correct": false,
+              "feedback": "Para cuerpo completo el paciente se acuesta extendido; el bloque bajo las piernas es para columna lumbar."
+            },
+            {
+              "label": "Ninguna: el bloque es solo para comodidad",
+              "correct": false,
+              "feedback": "El bloque no es solo comodidad: aplana la curvatura lumbar para el estudio de columna."
+            }
+          ],
+          "sourceIds": [
+            "radiologyinfo-dexa",
+            "dxa-practice-guideline-2025"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: para aplanar la columna lumbar, las piernas descansan sobre un ...",
+          "item": {
+            "prompt": "¿Qué elemento de apoyo aplana la columna lumbar durante un estudio de columna?",
+            "options": [
+              {
+                "label": "El bloque bajo las piernas",
+                "correct": true,
+                "feedback": "Correcto: el bloque eleva las piernas y aplana la pelvis y la espalda baja."
+              },
+              {
+                "label": "El posicionador que rota el pie",
+                "correct": false,
+                "feedback": "Ese posicionador se usa para el fémur, rotando la cadera hacia adentro."
+              },
+              {
+                "label": "La banda que sujeta el pie",
+                "correct": false,
+                "feedback": "La banda mantiene el pie en su lugar; no actúa sobre la curvatura lumbar."
+              },
+              {
+                "label": "El brazo superior del detector",
+                "correct": false,
+                "feedback": "El brazo sostiene el detector encima del paciente y no cambia la curvatura lumbar."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-dexa",
+              "dxa-practice-guideline-2025"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En un estudio fotográfico, un fotógrafo coloca un cojín bajo las rodillas de un modelo acostado para que su espalda baja quede plana. ¿Qué cumple una función parecida en una sala de DXA?",
+            "options": [
+              {
+                "label": "El posicionador que rota el pie",
+                "correct": false,
+                "feedback": "Eso rota la cadera hacia adentro; no aplana la curvatura de la espalda."
+              },
+              {
+                "label": "La banda que sujeta el pie",
+                "correct": false,
+                "feedback": "La banda fija el pie; no actúa sobre la espalda."
+              },
+              {
+                "label": "El brazo superior del detector",
+                "correct": false,
+                "feedback": "El brazo sostiene el detector y no modifica la alineación de la espalda."
+              },
+              {
+                "label": "El bloque bajo las piernas",
+                "correct": true,
+                "feedback": "Correcto: igual que el cojín, el bloque aplana la columna lumbar."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-dexa",
+              "dxa-practice-guideline-2025"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m30-04",
+      "code": "M30.04",
+      "title": "Qué altera la medición",
+      "objective": "Hoy aprenderás a detectar lo que no corresponde en una imagen de densitometría y a saber a quién avisar.",
+      "competency": "Detectar material denso sobre una vértebra en una imagen y reconocer cremallera, columna inclinada y recuadro desplazado, avisando al equipo.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de análisis",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "El estudio de columna salió con una mancha blanca muy brillante sobre una vértebra. ¿La borro o repito el estudio?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Ni lo uno ni lo otro. Primero mira toda la imagen y describe lo que ves."
+          },
+          {
+            "speaker": "pixel",
+            "text": "¿Qué no corresponde en la imagen? ¿Y a quién se lo comunicas?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Describe, no lo corrijas tú",
+        "body": "En un estudio de columna, revisa si hay algo que no sea hueso o esté fuera de lugar. El metal como una cremallera, un botón o joyas puede alterar la medición. La columna debe quedar recta, con las apófisis espinosas centradas en la imagen. Cada recuadro de región debe cubrir su vértebra. Pedir al paciente ropa sin metal y sin joyas antes de acostarse ayuda a evitar interferencias. Retirar un objeto, excluir una vértebra o repetir un estudio es decisión del equipo. Tu papel es describir lo que ves y avisar al equipo.",
+        "keyPoints": [
+          "Metal, columna inclinada o recuadro desplazado: descríbelo.",
+          "El equipo decide si corregir, excluir o repetir.",
+          "Ropa sin metal y sin joyas antes de acostarse."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Según la lección anterior, ¿qué elemento rota la cadera hacia adentro para un estudio de fémur?",
+          "options": [
+            {
+              "label": "El bloque bajo las piernas",
+              "correct": false,
+              "feedback": "El bloque bajo las piernas actúa sobre la columna al aplanar la espalda baja."
+            },
+            {
+              "label": "El posicionador que sujeta el pie",
+              "correct": true,
+              "feedback": "Correcto: el posicionador gira el pie y rota la cadera hacia adentro."
+            },
+            {
+              "label": "La banda alrededor de la cintura",
+              "correct": false,
+              "feedback": "No hay banda en la cintura en este montaje: la banda sujeta el pie."
+            },
+            {
+              "label": "El tablero acolchado de la mesa",
+              "correct": false,
+              "feedback": "El tablero solo sostiene al paciente y no rota la cadera."
+            }
+          ],
+          "help": "Piensa en el elemento de apoyo que mantiene el pie en su lugar.",
+          "sourceIds": [
+            "radiologyinfo-dexa",
+            "dxa-practice-guideline-2025"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "Esta imagen de columna lumbar es de un examen real. Toca lo que puede alterar la medición.",
+          "imageId": "image:rtg-2026:m30:dxa-coluna-cimento-01",
+          "regions": [
+            {
+              "label": "Mancha muy brillante sobre una vértebra",
+              "x": 0.295,
+              "y": 0.287,
+              "width": 0.28,
+              "height": 0.123,
+              "correct": true
+            },
+            {
+              "label": "Recuadro superior de la columna",
+              "x": 0.33,
+              "y": 0.09,
+              "width": 0.33,
+              "height": 0.15
+            },
+            {
+              "label": "Recuadro medio de la columna",
+              "x": 0.31,
+              "y": 0.455,
+              "width": 0.36,
+              "height": 0.15
+            },
+            {
+              "label": "Recuadro inferior de la columna",
+              "x": 0.29,
+              "y": 0.64,
+              "width": 0.4,
+              "height": 0.14
+            }
+          ],
+          "feedbackCorrect": "Exacto: una zona muy brillante sobre una vértebra es material denso, como metal o el cemento óseo de este estudio, y puede alterar la medición. Describe dónde está y avisa al equipo.",
+          "feedbackIncorrect": "Esa sección de la columna está alineada y muestra solo hueso: busca algo que no sea hueso sobre una vértebra.",
+          "help": "Busca algo que no sea hueso superpuesto sobre una vértebra.",
+          "sourceIds": [
+            "dxa-pitfalls-2013",
+            "dxa-practice-guideline-2025"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "multi-select",
+          "role": "practice",
+          "prompt": "Selecciona todas las acciones adecuadas cuando detectas una zona muy brillante sobre una vértebra.",
+          "options": [
+            {
+              "label": "Borrar la mancha de la imagen antes de mostrarla al equipo",
+              "correct": false,
+              "feedback": "Borrar oculta el problema: el equipo necesita ver la imagen tal como se adquirió."
+            },
+            {
+              "label": "Describir dónde está la mancha y qué aspecto tiene",
+              "correct": true,
+              "feedback": "Una descripción clara ayuda al equipo a entender qué apareció en el estudio."
+            },
+            {
+              "label": "Excluir esa vértebra del cálculo por tu cuenta",
+              "correct": false,
+              "feedback": "Excluir una vértebra es decisión del equipo, no del estudiante."
+            },
+            {
+              "label": "Avisar al equipo antes de tomar cualquier otra medida",
+              "correct": true,
+              "feedback": "Avisar es lo primero: el equipo decide cómo manejar la imagen."
+            },
+            {
+              "label": "Esperar hasta el final del turno para mencionar la mancha",
+              "correct": false,
+              "feedback": "Esperar deja al paciente y a la imagen sin decisión: avisa de inmediato."
+            },
+            {
+              "label": "Registrar lo que viste y lo que comunicaste al equipo",
+              "correct": true,
+              "feedback": "El registro deja constancia clara de lo observado y de a quién se avisó."
+            }
+          ],
+          "feedbackCorrect": "Describiste, avisaste y registraste sin decidir en lugar del equipo.",
+          "feedbackIncorrect": "Relee el concepto: describes, avisas y registras; borrar, excluir y esperar están fuera de tu papel.",
+          "help": "¿Qué acciones te corresponden y qué decisiones pertenecen al equipo?",
+          "sourceIds": [
+            "dxa-pitfalls-2013",
+            "dxa-practice-guideline-2025"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Clasifica cada comprobación según el momento en que ocurre.",
+          "categories": [
+            "Antes de acostarse",
+            "En la imagen adquirida"
+          ],
+          "items": [
+            {
+              "label": "Pedir retirar joyas y objetos metálicos",
+              "category": "Antes de acostarse"
+            },
+            {
+              "label": "Detectar una zona muy brillante sobre una vértebra",
+              "category": "En la imagen adquirida"
+            },
+            {
+              "label": "Revisar si la ropa tiene cremalleras o botones metálicos",
+              "category": "Antes de acostarse"
+            },
+            {
+              "label": "Ver un recuadro de región desplazado de su vértebra",
+              "category": "En la imagen adquirida"
+            },
+            {
+              "label": "Ver la columna inclinada fuera del eje central",
+              "category": "En la imagen adquirida"
+            }
+          ],
+          "feedbackCorrect": "Separaste lo que se previene antes de lo que aparece después.",
+          "feedbackIncorrect": "Pregunta por cada comprobación: ¿puede prevenirse mientras el paciente se prepara, o solo aparece en la imagen?",
+          "help": "La ropa y las joyas se revisan antes; lo demás aparece en el estudio.",
+          "sourceIds": [
+            "radiologyinfo-dexa",
+            "dxa-pitfalls-2013"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "true-false",
+          "role": "transfer",
+          "prompt": "En el estudio de fémur de la Sra. Zelia, Duda ve una fila brillante de dientes de cremallera junto al hueso. Evalúa cada una de sus afirmaciones.",
+          "statements": [
+            {
+              "text": "Una fila de dientes de cremallera puede interferir con la medición.",
+              "correct": true,
+              "feedback": "Verdadero: las cremalleras metálicas están entre los objetos que pueden interferir; el equipo evalúa el impacto."
+            },
+            {
+              "text": "Puedo excluir esa región del fémur del cálculo por mi cuenta.",
+              "correct": false,
+              "feedback": "Falso: excluir una región es decisión del equipo, no del estudiante."
+            },
+            {
+              "text": "Describo la fila de dientes y aviso al equipo para que decida.",
+              "correct": true,
+              "feedback": "Verdadero: tú describes y avisas, y el equipo decide cualquier corrección."
+            },
+            {
+              "text": "Puedo repetir el estudio ahora mismo sin avisar a nadie primero.",
+              "correct": false,
+              "feedback": "Falso: repetir implica otra exposición a radiación y requiere decisión del equipo tras tu aviso."
+            }
+          ],
+          "feedbackCorrect": "Te mantuviste dentro de tu papel: describir y avisar.",
+          "feedbackIncorrect": "Relee el concepto: retirar, excluir o repetir es siempre decisión del equipo.",
+          "help": "¿Qué hace el estudiante y qué queda en manos del equipo?",
+          "sourceIds": [
+            "dxa-pitfalls-2013",
+            "dxa-practice-guideline-2025"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Ya detectas lo que no corresponde",
+        "body": "Ahora puedes localizar material denso sobre una vértebra en una imagen, reconocer cremalleras, columnas inclinadas y recuadros desplazados en casos, y sabes qué hacer: describir y avisar al equipo.",
+        "line": {
+          "speaker": "lia",
+          "text": "Una descripción clara ahorra tiempo al equipo y protege la precisión de la medición."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "En una imagen DXA de columna lumbar, ¿cómo deben aparecer las apófisis espinosas?",
+          "options": [
+            {
+              "label": "Desplazadas hacia un lado de la mesa",
+              "correct": false,
+              "feedback": "Apófisis desplazadas indican columna fuera de eje: deben quedar en el centro de la imagen."
+            },
+            {
+              "label": "Fuera de la imagen para ver solo los cuerpos",
+              "correct": false,
+              "feedback": "Deben aparecer dentro de la imagen, centradas en el medio con la columna recta."
+            },
+            {
+              "label": "En curva siguiendo la espalda baja",
+              "correct": false,
+              "feedback": "La columna debe verse recta en la imagen, no curvada."
+            },
+            {
+              "label": "Centradas en la imagen, con la columna recta",
+              "correct": true,
+              "feedback": "Correcto: columna recta con las apófisis espinosas centradas en la imagen."
+            }
+          ],
+          "sourceIds": [
+            "dxa-pitfalls-2013"
+          ]
+        },
+        {
+          "prompt": "Duda detecta una cremallera junto a la columna y quiere excluir la vértebra del cálculo. ¿Qué le dices?",
+          "options": [
+            {
+              "label": "Exclúyela para que la lectura no salga mal",
+              "correct": false,
+              "feedback": "Excluir una vértebra es decisión del equipo, no de quien posiciona al paciente."
+            },
+            {
+              "label": "Describe lo que ves y avisa: el equipo decide",
+              "correct": true,
+              "feedback": "Correcto: describes y avisas, y el equipo decide cómo proceder."
+            },
+            {
+              "label": "Repite el estudio ahora antes de que se levante",
+              "correct": false,
+              "feedback": "Repetir es una nueva exposición y corresponde al equipo después de tu aviso."
+            },
+            {
+              "label": "Déjalo así, una cremallera no afecta la lectura",
+              "correct": false,
+              "feedback": "El metal en una imagen debe describirse y comunicarse para que el equipo evalúe su efecto."
+            }
+          ],
+          "sourceIds": [
+            "dxa-pitfalls-2013",
+            "dxa-practice-guideline-2025"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: cuando veo metal en una imagen, describo lo que veo y ...",
+          "item": {
+            "prompt": "¿Qué haces después de describir lo que viste en la imagen?",
+            "options": [
+              {
+                "label": "Borro la mancha y sigo con el turno",
+                "correct": false,
+                "feedback": "Borrar oculta el problema y deja al equipo sin saberlo."
+              },
+              {
+                "label": "Excluyo la vértebra por mi cuenta",
+                "correct": false,
+                "feedback": "Excluir una vértebra es decisión del equipo."
+              },
+              {
+                "label": "Aviso al equipo",
+                "correct": true,
+                "feedback": "Correcto: después de describir lo que ves, avisa al equipo para que decida."
+              },
+              {
+                "label": "Espero a que el paciente se haya ido",
+                "correct": false,
+                "feedback": "Esperar deja la imagen sin resolver; el aviso debe hacerse de inmediato."
+              }
+            ],
+            "sourceIds": [
+              "dxa-pitfalls-2013",
+              "dxa-practice-guideline-2025"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En una foto de identificación, un reflejo brillante cubre parte del rostro de la persona. ¿A qué idea de la lección se parece?",
+            "options": [
+              {
+                "label": "Un recuadro desplazado igual mide la zona buscada",
+                "correct": false,
+                "feedback": "No: un recuadro desplazado mide otra área, no la vértebra prevista."
+              },
+              {
+                "label": "Un objeto brillante sobre la región interfiere en su lectura",
+                "correct": true,
+                "feedback": "Correcto: igual que un reflejo en una foto, el metal sobre la región puede alterar la medición."
+              },
+              {
+                "label": "Una columna inclinada siempre mejora la imagen medida",
+                "correct": false,
+                "feedback": "Una columna inclinada es un error de posicionamiento, no una mejora."
+              },
+              {
+                "label": "La ropa holgada sin metal hace que el paciente pese más",
+                "correct": false,
+                "feedback": "La ropa holgada sin metal ayuda a mantener limpio el estudio; el peso no es el problema."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-dexa",
+              "dxa-pitfalls-2013"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m30-05",
+      "code": "M30.05",
+      "title": "Cuerpo completo y composición",
+      "objective": "Hoy aprenderás a nombrar los componentes y las regiones corporales en que una DXA de cuerpo completo divide el cuerpo.",
+      "competency": "Indicar que el estudio de cuerpo completo separa hueso, masa magra y grasa por regiones (cabeza, brazos, tronco y piernas).",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de densitometría ósea",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "name": "Sr. Lauro",
+            "text": "Me dijeron que esta vez es un examen de cuerpo completo. ¿Solo van a mirar mis huesos?"
+          },
+          {
+            "speaker": "caio",
+            "text": "El estudio abarca todo su cuerpo y separa en partes de qué está compuesto. Cada parte tiene un nombre."
+          },
+          {
+            "speaker": "pixel",
+            "text": "¿Cuáles son esas partes? ¿Y cómo se divide el cuerpo en regiones?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Tres componentes, cuatro regiones",
+        "body": "Una DXA de cuerpo completo abarca todo el cuerpo y separa tres componentes: hueso, masa magra y grasa. Las líneas de corte dividen el cuerpo en cabeza, brazos, tronco y piernas, y cada región recibe los tres valores. En la imagen de la próxima actividad, las líneas de corte también aíslan la pelvis dentro del tronco. El informe muestra la masa magra total y la masa grasa total. El posicionamiento de brazos y piernas sigue el protocolo del servicio.",
+        "keyPoints": [
+          "Tres componentes: hueso, masa magra y grasa.",
+          "Regiones: cabeza, brazos, tronco y piernas."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Según la lección anterior, ¿qué puede hacer un objeto metálico sobre una vértebra a la medición?",
+          "options": [
+            {
+              "label": "Mejorar la nitidez de la imagen de columna",
+              "correct": false,
+              "feedback": "El metal no mejora la imagen: produce interferencia."
+            },
+            {
+              "label": "Acercar el recuadro de región a la vértebra",
+              "correct": false,
+              "feedback": "El metal no mueve el recuadro; añade material denso a la imagen."
+            },
+            {
+              "label": "Alterar la medición, por lo que avisas al equipo",
+              "correct": true,
+              "feedback": "Correcto: el metal puede alterar la medición, así que lo describes y avisas al equipo."
+            },
+            {
+              "label": "Nada, porque solo el hueso aparece en el estudio",
+              "correct": false,
+              "feedback": "Los objetos densos también aparecen en el estudio y pueden interferir en la lectura."
+            }
+          ],
+          "help": "Recuerda la lista de artefactos e interferencias de la lección anterior.",
+          "sourceIds": [
+            "dxa-pitfalls-2013"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "label",
+          "role": "practice",
+          "prompt": "Etiqueta cuatro regiones corporales en el panel izquierdo tocando la etiqueta y el punto correspondiente.",
+          "imageId": "image:rtg-2026:m30:dxa-corpo-inteiro-01",
+          "points": [
+            {
+              "label": "Cabeza",
+              "x": 0.236,
+              "y": 0.075,
+              "where": "forma redonda en la parte superior del panel izquierdo"
+            },
+            {
+              "label": "Tronco",
+              "x": 0.3,
+              "y": 0.26,
+              "where": "sobre las costillas junto a la columna, panel izquierdo"
+            },
+            {
+              "label": "Brazo",
+              "x": 0.088,
+              "y": 0.235,
+              "where": "forma alargada a la izquierda del tórax, panel izquierdo"
+            },
+            {
+              "label": "Pierna",
+              "x": 0.15,
+              "y": 0.68,
+              "where": "forma alargada abajo, debajo de la V, panel izquierdo"
+            }
+          ],
+          "distractors": [
+            "Cuello"
+          ],
+          "feedbackCorrect": "Buen trabajo: las líneas de corte separan cabeza, tronco, brazos y piernas.",
+          "feedbackIncorrect": "Una o más etiquetas quedaron fuera de lugar: sigue las líneas de corte desde la línea del cuello hasta la forma en V entre los miembros inferiores.",
+          "help": "Empieza en la parte superior del panel izquierdo y sigue las líneas de corte hacia abajo.",
+          "sourceIds": [
+            "body-composition-dxa-2017"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "categorize",
+          "role": "practice",
+          "prompt": "Separa qué es un componente corporal de qué es una región corporal.",
+          "categories": [
+            "Componente",
+            "Región"
+          ],
+          "items": [
+            {
+              "label": "Masa magra",
+              "category": "Componente"
+            },
+            {
+              "label": "Piernas",
+              "category": "Región"
+            },
+            {
+              "label": "Grasa",
+              "category": "Componente"
+            },
+            {
+              "label": "Tronco",
+              "category": "Región"
+            },
+            {
+              "label": "Hueso",
+              "category": "Componente"
+            },
+            {
+              "label": "Cabeza",
+              "category": "Región"
+            }
+          ],
+          "feedbackCorrect": "Separaste con claridad de qué está hecho el cuerpo de en qué zona del cuerpo se mide.",
+          "feedbackIncorrect": "Pregunta por cada tarjeta: ¿nombra de qué tejido está hecho el cuerpo o qué zona corporal se mide?",
+          "help": "Una región es un área del cuerpo; un componente es un tipo de tejido.",
+          "sourceIds": [
+            "body-composition-dxa-2017"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Evalúa cada afirmación sobre la imagen y el estudio de cuerpo completo.",
+          "statements": [
+            {
+              "text": "El estudio separa el cuerpo en hueso, masa magra y grasa.",
+              "correct": true,
+              "feedback": "Verdadero: esos son los tres componentes que separa el examen."
+            },
+            {
+              "text": "Las líneas de corte muestran cuánto tiene el paciente de cada componente.",
+              "correct": false,
+              "feedback": "Falso: las líneas de corte solo dividen el cuerpo en regiones; no miden ningún componente."
+            },
+            {
+              "text": "Cada región, como las piernas, recibe los tres valores.",
+              "correct": true,
+              "feedback": "Verdadero: cada región se evalúa en hueso, masa magra y grasa."
+            },
+            {
+              "text": "Un estudio de cuerpo completo mide solo la columna lumbar y la cadera.",
+              "correct": false,
+              "feedback": "Falso: un estudio de cuerpo completo abarca todo el cuerpo, no solo columna y fémur."
+            }
+          ],
+          "feedbackCorrect": "Separaste bien lo que muestra la imagen de lo que no muestra.",
+          "feedbackIncorrect": "Relee el concepto: las líneas de corte dividen el cuerpo en regiones y el estudio cubre todo el cuerpo.",
+          "help": "¿Las líneas de corte miden tejidos o simplemente dividen el cuerpo en regiones?",
+          "sourceIds": [
+            "body-composition-dxa-2017"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "El Sr. Lauro, paciente simulado, tiene los brazos cruzados sobre el pecho y la mesa es estrecha. Duda quiere dejarlos cruzados para que quepa y dice que la posición de los brazos no influye. La solicitud es de cuerpo completo.",
+          "prompt": "¿Cómo respondes a la sugerencia de Duda?",
+          "options": [
+            {
+              "label": "Dejar sus brazos cruzados porque la posición no influye",
+              "correct": false,
+              "feedback": "El posicionamiento de brazos y piernas sigue el protocolo del servicio, así que sí importa."
+            },
+            {
+              "label": "Consultar al equipo qué posición exige el protocolo",
+              "correct": true,
+              "feedback": "Correcto: el posicionamiento de brazos, manos, piernas y pies sigue el protocolo del servicio."
+            },
+            {
+              "label": "Pedirle que abra los brazos todo lo que pueda",
+              "correct": false,
+              "feedback": "Abrirlos al máximo es una suposición propia, no el protocolo del servicio."
+            },
+            {
+              "label": "Cambiar el estudio de cuerpo completo por columna lumbar",
+              "correct": false,
+              "feedback": "Cambiar el examen solicitado no es decisión del estudiante, y la solicitud sigue siendo cuerpo completo."
+            }
+          ],
+          "help": "¿Quién define la posición estándar para brazos y piernas?",
+          "sourceIds": [
+            "dxa-practice-guideline-2025"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Ya separas componentes y regiones",
+        "body": "Ahora puedes explicar que un estudio de cuerpo completo separa hueso, masa magra y grasa en cabeza, brazos, tronco y piernas, y que las líneas de corte solo dividen el cuerpo en regiones.",
+        "line": {
+          "speaker": "caio",
+          "text": "La próxima vez que alguien pregunte qué hace el examen, ya tienes listos los tres componentes y las cuatro regiones."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿En cuántos componentes separa el cuerpo una DXA de cuerpo completo, según la lección?",
+          "options": [
+            {
+              "label": "Dos: masa magra y grasa, sin hueso",
+              "correct": false,
+              "feedback": "El hueso también es uno de los componentes: los tres son hueso, masa magra y grasa."
+            },
+            {
+              "label": "Tres: hueso, masa magra y grasa",
+              "correct": true,
+              "feedback": "Correcto: esos son los tres componentes separados por el estudio."
+            },
+            {
+              "label": "Cuatro, uno por cada región corporal",
+              "correct": false,
+              "feedback": "Cabeza, brazos, tronco y piernas son regiones, no componentes."
+            },
+            {
+              "label": "Solo uno: únicamente masa corporal total",
+              "correct": false,
+              "feedback": "El estudio separa tres componentes en lugar de informar un solo total."
+            }
+          ],
+          "sourceIds": [
+            "body-composition-dxa-2017"
+          ]
+        },
+        {
+          "prompt": "Según la lección, ¿qué recibe cada región corporal en un estudio de cuerpo completo?",
+          "options": [
+            {
+              "label": "Solo el valor de hueso; masa magra y grasa son totales",
+              "correct": false,
+              "feedback": "Cada región recibe los tres valores: hueso, masa magra y grasa."
+            },
+            {
+              "label": "Una cifra combinada de masa sin separar componentes",
+              "correct": false,
+              "feedback": "El estudio separa los componentes y cada región recibe los tres valores."
+            },
+            {
+              "label": "Los tres valores: hueso, masa magra y grasa",
+              "correct": true,
+              "feedback": "Correcto: cada región, como las piernas, recibe los tres valores."
+            },
+            {
+              "label": "Valores solo del tronco, sin medir las demás regiones",
+              "correct": false,
+              "feedback": "Se evalúan todas las regiones: cabeza, brazos, tronco y piernas."
+            }
+          ],
+          "sourceIds": [
+            "body-composition-dxa-2017"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la lista: hueso, masa magra y ...",
+          "item": {
+            "prompt": "¿Cuál es el tercer componente que separa un estudio de cuerpo completo?",
+            "options": [
+              {
+                "label": "Cartílago",
+                "correct": false,
+                "feedback": "El cartílago no es uno de los tres componentes separados."
+              },
+              {
+                "label": "Sangre",
+                "correct": false,
+                "feedback": "La sangre no es uno de los tres componentes separados."
+              },
+              {
+                "label": "Piel",
+                "correct": false,
+                "feedback": "La piel no es uno de los componentes: el estudio separa hueso, masa magra y uno más."
+              },
+              {
+                "label": "Grasa",
+                "correct": true,
+                "feedback": "Correcto: hueso, masa magra y grasa son los tres componentes."
+              }
+            ],
+            "sourceIds": [
+              "body-composition-dxa-2017"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En una tienda, el inventario se organiza por estante y, en cada estante, por tipo de producto. En una DXA de cuerpo completo, ¿a qué equivale el estante?",
+            "options": [
+              {
+                "label": "A la región corporal, como las piernas",
+                "correct": true,
+                "feedback": "Correcto: el estante es la ubicación, igual que una región corporal."
+              },
+              {
+                "label": "Al componente, como la grasa corporal",
+                "correct": false,
+                "feedback": "El tipo de producto equivale al componente, no al estante."
+              },
+              {
+                "label": "Al informe escrito del médico",
+                "correct": false,
+                "feedback": "El informe es el documento final, no el área medida."
+              },
+              {
+                "label": "Al hueso, mostrado en el panel izquierdo",
+                "correct": false,
+                "feedback": "El hueso es un componente, como un tipo de producto, no el estante."
+              }
+            ],
+            "sourceIds": [
+              "body-composition-dxa-2017"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m30-06",
+      "code": "M30.06",
+      "title": "Comparar con un examen previo",
+      "objective": "Hoy aprenderás a identificar qué debe repetirse para que dos exámenes puedan compararse.",
+      "competency": "Reconocer qué debe mantenerse igual (región, posición y recuadros) para comparar dos exámenes y avisar al equipo si falta algo.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Recepción del servicio",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "name": "Sr. Heitor",
+            "text": "Traje mi examen del año pasado. ¿Me van a medir igual para que el médico pueda compararlos?"
+          },
+          {
+            "speaker": "caio",
+            "text": "El médico hace la comparación. Nuestro trabajo es medir de una forma que se pueda comparar."
+          },
+          {
+            "speaker": "pixel",
+            "text": "¿Qué debe mantenerse igual de un examen al siguiente?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Repetir para poder comparar",
+        "visual": "dxa-posicionamento",
+        "body": "Para que el médico compare dos exámenes, el montaje debe repetirse: misma región, mismo lado, misma posición y mismos recuadros. En el esquema, el bloque bajo las piernas y el pie rotado hacia adentro en el posicionador son posiciones que deben replicarse. Los recuadros de cadera se copian de un examen al siguiente. El protocolo del servicio define qué lado o región explorar; ante dudas, consulta al equipo.",
+        "keyPoints": [
+          "Misma región, mismo lado, misma posición, mismos recuadros.",
+          "Recuadros de cadera: se replican en cada examen de seguimiento.",
+          "Lado y región: los define el protocolo del servicio."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Según la lección de posicionamiento, ¿qué hace el bloque bajo las piernas durante un estudio de columna?",
+          "options": [
+            {
+              "label": "Aplana la pelvis y la columna lumbar",
+              "correct": true,
+              "feedback": "Correcto: el bloque reduce la curvatura lumbar para el estudio de columna lumbar."
+            },
+            {
+              "label": "Rota la cadera hacia adentro para el fémur",
+              "correct": false,
+              "feedback": "El posicionador de pie rota la cadera hacia adentro durante el estudio de fémur."
+            },
+            {
+              "label": "Sujeta el pie para que el paciente no se mueva",
+              "correct": false,
+              "feedback": "La banda sujeta el pie en este montaje, no el bloque bajo las piernas."
+            },
+            {
+              "label": "Acerca el detector al cuerpo del paciente",
+              "correct": false,
+              "feedback": "El bloque solo sostiene las piernas; el detector está en el brazo superior."
+            }
+          ],
+          "help": "Piensa en qué ocurre con la curvatura natural de la espalda baja.",
+          "sourceIds": [
+            "radiologyinfo-dexa",
+            "dxa-practice-guideline-2025"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "hotspot",
+          "role": "practice",
+          "prompt": "El examen previo midió la cadera total. Toca el contorno que marca la región que el nuevo estudio debe volver a medir.",
+          "imageId": "image:rtg-2026:m30:dxa-quadril-coluna-01",
+          "regions": [
+            {
+              "label": "Prominencia ósea externa",
+              "x": 0.045,
+              "y": 0.35,
+              "width": 0.11,
+              "height": 0.21
+            },
+            {
+              "label": "Recuadro largo inclinado",
+              "x": 0.25,
+              "y": 0.53,
+              "width": 0.08,
+              "height": 0.125
+            },
+            {
+              "label": "Contorno amarillo en la diáfisis",
+              "x": 0.065,
+              "y": 0.78,
+              "width": 0.09,
+              "height": 0.12,
+              "correct": true
+            },
+            {
+              "label": "Recuadro superior de columna",
+              "x": 0.71,
+              "y": 0.13,
+              "width": 0.145,
+              "height": 0.155
+            },
+            {
+              "label": "Recuadro inferior de columna",
+              "x": 0.71,
+              "y": 0.66,
+              "width": 0.17,
+              "height": 0.17
+            }
+          ],
+          "feedbackCorrect": "Exacto: el contorno amarillo marca la cadera total, y el examen de seguimiento vuelve a medir esa misma región.",
+          "feedbackIncorrect": "Esa es otra región: la cadera total es el contorno que combina cuello, trocánter y el área justo debajo.",
+          "help": "¿Qué región del fémur combina las otras dos?",
+          "sourceIds": [
+            "dxa-practice-guideline-2025",
+            "iscd-adult-positions"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "true-false",
+          "role": "practice",
+          "prompt": "Evalúa cada afirmación sobre la comparación de dos exámenes.",
+          "statements": [
+            {
+              "text": "El nuevo examen debe medir las mismas regiones que el examen previo.",
+              "correct": true,
+              "feedback": "Verdadero: sin la misma región, los dos exámenes no miden lo mismo."
+            },
+            {
+              "text": "El estudiante elige qué lado de la cadera medir en un examen de seguimiento.",
+              "correct": false,
+              "feedback": "Falso: el protocolo del servicio define el lado y la región; las dudas van al equipo."
+            },
+            {
+              "text": "La posición de pies y piernas debe repetir el montaje del examen previo.",
+              "correct": true,
+              "feedback": "Verdadero: la precisión de la medición depende de repetir siempre el posicionamiento correcto."
+            },
+            {
+              "text": "Los recuadros de región de la cadera se replican en el examen de seguimiento.",
+              "correct": true,
+              "feedback": "Verdadero: replicar los recuadros mantiene constante el área medida a lo largo del tiempo."
+            }
+          ],
+          "feedbackCorrect": "Separaste lo que debe repetirse de lo que define el protocolo del servicio.",
+          "feedbackIncorrect": "Relee el concepto: región, posición y recuadros se repiten, mientras el protocolo del servicio define el lado.",
+          "help": "Piensa en qué debe mantenerse idéntico y quién determina el lado.",
+          "sourceIds": [
+            "dxa-practice-guideline-2025",
+            "iscd-adult-positions"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "context": "El Sr. Heitor trajo un estudio de otro centro sin registro de cómo se posicionó su pie. Duda sugiere posicionarlo como parezca mejor y anotar que coincide con el examen previo.",
+          "prompt": "¿Qué haces ante la sugerencia de Duda?",
+          "options": [
+            {
+              "label": "Posicionar como parezca mejor y anotar que coincide",
+              "correct": false,
+              "feedback": "Anotar \"coincide\" sin conocer la posición previa registra algo que nadie verificó."
+            },
+            {
+              "label": "Pedirle que recuerde la posición y registrar lo que diga",
+              "correct": false,
+              "feedback": "La memoria del paciente no reemplaza un registro: puede no conocer el montaje exacto."
+            },
+            {
+              "label": "Explorar solo la columna, que no exige registro previo",
+              "correct": false,
+              "feedback": "Cambiar la región solicitada no es tu decisión, y la columna también depende de la posición."
+            },
+            {
+              "label": "Avisar al equipo que falta el registro y seguir su plan",
+              "correct": true,
+              "feedback": "Correcto: falta el registro previo de posicionamiento, así que el equipo decide cómo proceder."
+            }
+          ],
+          "help": "Sin el registro previo, ¿adivinas la posición o avisas a quienes deciden?",
+          "sourceIds": [
+            "dxa-practice-guideline-2025",
+            "iscd-adult-positions"
+          ],
+          "criticalSafety": true
+        },
+        {
+          "id": "i5",
+          "type": "conversation",
+          "role": "transfer",
+          "speaker": "paciente",
+          "name": "Sr. Heitor",
+          "prompt": "El Sr. Heitor quiere saber si el examen de hoy coincidirá con el del año pasado. Responde dentro de tu papel.",
+          "turns": [
+            {
+              "line": "El médico comparará ambos exámenes, ¿verdad? ¿Me van a medir de la misma manera?",
+              "options": [
+                {
+                  "label": "Cada examen es un poco distinto y el software ajusta todo después de todos modos.",
+                  "correct": false,
+                  "reply": "¿Entonces no importa cómo me posicionen?"
+                },
+                {
+                  "label": "Reviso el registro previo para ver cómo se hizo y sigo el protocolo.",
+                  "correct": true,
+                  "reply": "Qué bien, entonces hay un registro. Eso me da confianza."
+                },
+                {
+                  "label": "Lo colocaré en la posición que le resulte más cómoda y lo demás se acomoda solo.",
+                  "correct": false,
+                  "reply": "Bueno, la comodidad importa, ¿pero qué pasa con comparar los estudios?"
+                }
+              ]
+            },
+            {
+              "line": "Hoy me duele menos la cadera izquierda. ¿Podemos explorar esa en lugar de la derecha?",
+              "options": [
+                {
+                  "label": "Sí, el lado que duele menos es siempre el mejor para medir en este estudio.",
+                  "correct": false,
+                  "reply": "Entonces exploremos el lado izquierdo y terminemos."
+                },
+                {
+                  "label": "Si usted prefiere, medimos el lado izquierdo y anoto que fue su elección.",
+                  "correct": false,
+                  "reply": "Está bien, anote que yo elegí el lado izquierdo."
+                },
+                {
+                  "label": "El protocolo define el lado. Le avisaré al equipo lo que me comentó.",
+                  "correct": true,
+                  "reply": "De acuerdo, entonces esperaré al equipo."
+                }
+              ]
+            }
+          ],
+          "feedbackCorrect": "Bien manejado: explicaste que sigues el registro y el protocolo, y llevaste la duda sobre el lado al equipo.",
+          "feedbackIncorrect": "Revisa tus respuestas: la comparación depende de repetir región y posición, y el protocolo del servicio define el lado.",
+          "help": "¿Qué define el protocolo y qué llevas al equipo?",
+          "sourceIds": [
+            "dxa-practice-guideline-2025",
+            "iscd-adult-positions"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Ya sabes qué debe repetirse",
+        "body": "Ahora puedes explicar que la región, la posición y los recuadros deben repetirse para que dos exámenes sigan siendo comparables, y llevar las decisiones de protocolo al equipo.",
+        "line": {
+          "speaker": "lia",
+          "text": "Medir con cuidado hoy prepara el estudio de mañana: la repetición constante facilita el trabajo de todos."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Para que dos exámenes de fémur sean comparables, ¿qué debe repetirse?",
+          "options": [
+            {
+              "label": "La región medida y la posición de la pierna y el pie",
+              "correct": true,
+              "feedback": "Correcto: región y posición deben repetirse para que las mediciones puedan compararse."
+            },
+            {
+              "label": "La misma ropa que usó el paciente el día del examen",
+              "correct": false,
+              "feedback": "La ropa debe no tener metal, pero la comparabilidad depende de repetir región y posición."
+            },
+            {
+              "label": "El nombre de la persona que programó la cita",
+              "correct": false,
+              "feedback": "Quién programó la cita no afecta la lectura: región y posición sí."
+            },
+            {
+              "label": "El acompañante que ingresó a la sala de imagen",
+              "correct": false,
+              "feedback": "Quién acompaña al paciente no cambia la medición; región y posición sí."
+            }
+          ],
+          "sourceIds": [
+            "dxa-practice-guideline-2025",
+            "iscd-adult-positions"
+          ]
+        },
+        {
+          "prompt": "Al repetir un estudio de fémur, ¿qué se hace con los recuadros de región de la cadera?",
+          "options": [
+            {
+              "label": "Se dibujan más grandes por precaución",
+              "correct": false,
+              "feedback": "Un recuadro más grande mide un área distinta y se pierde la comparabilidad."
+            },
+            {
+              "label": "Quedan a criterio de quien posiciona ese día",
+              "correct": false,
+              "feedback": "No es una elección diaria: los recuadros repiten los del examen previo."
+            },
+            {
+              "label": "Se cambian por recuadros de región de columna",
+              "correct": false,
+              "feedback": "Columna y cadera son regiones distintas; una no puede reemplazar a la otra."
+            },
+            {
+              "label": "Se replican a partir del examen previo",
+              "correct": true,
+              "feedback": "Correcto: replicar los recuadros mantiene constante la región medida."
+            }
+          ],
+          "sourceIds": [
+            "dxa-practice-guideline-2025"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: qué lado de la cadera medir lo define el ...",
+          "item": {
+            "prompt": "¿Qué define qué lado de la cadera se mide en un examen de seguimiento?",
+            "options": [
+              {
+                "label": "El estudiante, según el que resulte más fácil",
+                "correct": false,
+                "feedback": "El estudiante no elige el lado: eso corresponde al protocolo."
+              },
+              {
+                "label": "El protocolo del servicio",
+                "correct": true,
+                "feedback": "Correcto: el protocolo del servicio define el lado y las dudas van al equipo."
+              },
+              {
+                "label": "El paciente, según cómo se sienta ese día",
+                "correct": false,
+                "feedback": "El paciente informa cómo se siente, pero el protocolo define qué lado explorar."
+              },
+              {
+                "label": "El software, una vez terminado el estudio",
+                "correct": false,
+                "feedback": "El software calcula los resultados; elegir el lado viene antes desde el protocolo."
+              }
+            ],
+            "sourceIds": [
+              "dxa-practice-guideline-2025",
+              "iscd-adult-positions"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Duda compara la estatura de un niño en dos fechas: descalzo y erguido la primera vez, con zapatillas y encorvado la segunda. ¿Qué falló, igual que en DXA?",
+            "options": [
+              {
+                "label": "El niño creció muy poco entre ambas fechas",
+                "correct": false,
+                "feedback": "El crecimiento no es el problema: la medición no se repitió de la misma forma."
+              },
+              {
+                "label": "La cinta métrica era de un color distinto",
+                "correct": false,
+                "feedback": "El color de la cinta no importa: cambiaron las condiciones de la medición."
+              },
+              {
+                "label": "La posición y las condiciones no se repitieron",
+                "correct": true,
+                "feedback": "Correcto: sin repetir la posición, ambas mediciones no pueden compararse."
+              },
+              {
+                "label": "La segunda fecha de medición fue demasiado pronto",
+                "correct": false,
+                "feedback": "El intervalo no es el problema aquí: el posicionamiento distinto arruinó la comparación."
+              }
+            ],
+            "sourceIds": [
+              "dxa-practice-guideline-2025"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}
