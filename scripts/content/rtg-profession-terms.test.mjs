@@ -12,6 +12,12 @@ const BARRADOS = [
   ['Os técnicos de raios X da sala 2.', { locale: 'pt-BR' }, ['técnicos de raios X']],
   ['O técnico de imagem do turno.', { locale: 'pt-BR' }, ['técnico de imagem']],
   ['The technologist checks the ID.', { locale: 'en-US' }, ['technologist']],
+  ['El TSID revisa la ficha.', { locale: 'es' }, ['TSID']],
+  ['La técnica superior en imagen revisa.', { locale: 'es' }, ['técnica superior en imagen']],
+  ['El tecnólogo médico del turno.', { locale: 'es' }, ['tecnólogo médico']],
+  ['Una licenciada en producción de bioimágenes.', { locale: 'es' }, ['licenciada en producción de bioimágenes']],
+  ['Un licenciado en bioimágenes.', { locale: 'es' }, ['licenciado en bioimágenes']],
+  ['Los técnicos radiólogos del turno.', { locale: 'es' }, ['técnicos radiólogos']],
   ['Radiologic Technologists on shift.', { locale: 'en-US' }, ['Technologists']],
   ['O profissional de imagem confere.', { locale: 'pt-BR', unitId: 's-rt' }, ['profissional de imagem']],
   ['Os profissionais de bioimagem e imagem diagnóstica.', { locale: 'pt-BR', unitId: 's-rt' }, ['profissionais de bioimagem']],
@@ -33,6 +39,8 @@ const LIBERADOS = [
   ['A maintenance technician arrives at the door.', { locale: 'en-US' }],
   ['In a survey of radiographers, positioning led.', { locale: 'en-US' }],
   ['The technology of the detector changed.', { locale: 'en-US' }],
+  ['El profesional de imagen revisa la ficha.', { locale: 'es' }],
+  ['El criterio técnico decide, y el radiólogo informa.', { locale: 'es' }],
   // Cada idioma barra o seu termo: palavra do outro idioma não é dele.
   ['The tecnólogo word is Portuguese.', { locale: 'en-US' }],
 ];

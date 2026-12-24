@@ -79,7 +79,8 @@ export default function DecorationsScreen() {
               : DECORATION_SLOTS.map(({ slot }) => <View key={slot} style={styles.section}>
                 <Text key={`t6-${fontScale}`} style={styles.sectionTitle} accessibilityRole="header">{t(slotMessages[slot])}</Text>
                 {DECORATIONS.filter(d => d.slot === slot).map(item => {
-                  const feminine = item.slot === 'moldura';
+                  // Moldura é feminina e selo e cartão, masculinos; em espanhol (marco, insignia, tarjeta) é o contrário.
+                  const feminine = locale === 'es' ? item.slot !== 'moldura' : item.slot === 'moldura';
                   const { name, description } = decorationText(item, locale);
                   const isEquipped = equippedIds[slot] === item.id && available.has(item.id);
                   const exclusiveLocked = !available.has(item.id) && item.rule.kind === 'assinante';

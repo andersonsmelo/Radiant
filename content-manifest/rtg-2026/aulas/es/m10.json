@@ -1,0 +1,2097 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m10",
+    "code": "M10",
+    "title": "Anatomía seccional y fundamentos de TC",
+    "summary": "Lee el cuerpo en cortes y sigue la tomografía computarizada desde la radiografía localizadora hasta la serie reconstruida: orientación, ventanas, espesor de corte e indicadores de dosis como salida del equipo."
+  },
+  "sources": [
+    {
+      "id": "nibib-tc",
+      "title": "Computed Tomography (CT)",
+      "publisher": "National Institute of Biomedical Imaging and Bioengineering (NIBIB/NIH)",
+      "url": "https://www.nibib.nih.gov/science-education/science-topics/computed-tomography-ct",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional consultada para verificación factual, sin reproducción de texto."
+    },
+    {
+      "id": "burbridge-mah-tc",
+      "title": "Undergraduate Diagnostic Imaging Fundamentals, 3.06: Computed Tomography (CT)",
+      "publisher": "Burbridge y Mah, University of Saskatchewan / LibreTexts",
+      "url": "https://med.libretexts.org/Bookshelves/Allied_Health/Undergraduate_Diagnostic_Imaging_Fundamentals_(Burbridge_and_Mah)/03%3A_Principles_of_Imaging_Techniques/3.06%3A_Computed_Tomography_(CT)",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Libro abierto con licencia CC BY-NC-SA 4.0; consultado para verificación factual, sin aprovechar frases ni figuras."
+    },
+    {
+      "id": "aapm-lexico-tc",
+      "title": "AAPM CT Lexicon, version 2.0 (2022-03-08)",
+      "publisher": "American Association of Physicists in Medicine (AAPM)",
+      "url": "https://www.aapm.org/pubs/CTProtocols/documents/CTTerminologyLexicon.pdf",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Documento público de la AAPM; consultado para las definiciones de radiografía localizadora, modo axial y modo helicoidal, sin reproducción de texto."
+    },
+    {
+      "id": "aapm-relatorio-204",
+      "title": "Size-Specific Dose Estimates (SSDE) in Pediatric and Adult Body CT Examinations (AAPM Report No. 204, 2011)",
+      "publisher": "American Association of Physicists in Medicine (AAPM)",
+      "url": "https://www.aapm.org/pubs/reports/detail.asp?docid=143",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Página pública del informe de la AAPM; consultada para verificación factual, sin reproducción de texto."
+    },
+    {
+      "id": "radiopaedia-hounsfield",
+      "title": "Hounsfield unit",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/hounsfield-unit",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Artículo de consulta con licencia restringida; usado para verificar hechos, sin reproducción de texto."
+    },
+    {
+      "id": "radiopaedia-janelas",
+      "title": "Windowing (CT)",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/windowing-ct",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Artículo de consulta con licencia restringida; usado para verificar hechos, sin reproducción de texto."
+    },
+    {
+      "id": "radiopaedia-ctdi",
+      "title": "CT dose index",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/ct-dose-index-1",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Artículo de consulta con licencia restringida; usado para verificar hechos junto con el informe de la AAPM, sin reproducción de texto."
+    },
+    {
+      "id": "openstax-ap-19-1",
+      "title": "Anatomy and Physiology 2e, 19.1 Heart Anatomy",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Libro abierto usado solo como consulta factual, sin aprovechar frases ni figuras."
+    },
+    {
+      "id": "openstax-ap-25-3",
+      "title": "Anatomy and Physiology 2e, 25.3 Gross Anatomy of the Kidney",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-3-gross-anatomy-of-the-kidney",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Libro abierto usado solo como consulta factual, sin aprovechar frases ni figuras."
+    },
+    {
+      "id": "openstax-ap-23-6",
+      "title": "Anatomy and Physiology 2e, 23.6 Accessory Organs in Digestion: The Liver, Pancreas, and Gallbladder",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Libro abierto usado solo como consulta factual, sin aprovechar frases ni figuras."
+    },
+    {
+      "id": "openstax-ap-20-5",
+      "title": "Anatomy and Physiology 2e, 20.5 Circulatory Pathways",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Libro abierto usado solo como consulta factual, sin aprovechar frases ni figuras."
+    },
+    {
+      "id": "monnin-2017-espessura",
+      "title": "Optimal slice thickness for object detection with longitudinal partial volume effects in computed tomography (J Appl Clin Med Phys, 2017)",
+      "publisher": "Journal of Applied Clinical Medical Physics / PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5689876",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Artículo de acceso abierto en PMC; consultado por el resumen devuelto en la búsqueda para la relación entre espesor, volumen parcial y ruido, sin reproducción de texto."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m10-01",
+      "code": "M10.01",
+      "title": "Navegar por cortes axiales",
+      "objective": "Hoy aprenderás a ubicar un corte axial en la pila e identificar qué lado del paciente muestra cada borde de la pantalla.",
+      "competency": "Relacionar la secuencia espacial de los cortes con la orientación mostrada en pantalla.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Estación de práctica del laboratorio de imagen",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Abrí la serie de práctica y vi más de cien imágenes parecidas. Al desplazarme todo cambia un poco. ¿Cómo sé en qué parte del cuerpo estoy?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Imagina una pila de cortes. Cada imagen tiene su lugar en la pila. Desplazarte te lleva de un extremo al otro."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Entonces son dos preguntas: ¿a qué nivel del cuerpo está este corte y qué lado del paciente muestra cada borde?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Ubica el nivel y lee los marcadores",
+        "body": "Una serie axial de TC es una pila de cortes de la cabeza a los pies. Recorre la pila según el número y la posición de cada imagen. Para ubicar el nivel, busca referencias en este orden: el corazón entre los pulmones, el hígado justo debajo del diafragma, los riñones junto a la columna y la bifurcación de la aorta cerca de L4. Las imágenes axiales suelen mostrarse como si miraras desde los pies hacia la cabeza. La derecha del paciente aparece a la izquierda de la pantalla. En decúbito supino, la parte anterior queda arriba. Verifica las letras R, L, A y P.",
+        "keyPoints": [
+          "Una serie axial es una pila de cortes de la cabeza a los pies.",
+          "Las referencias anatómicas te permiten saber a qué nivel del cuerpo está el corte.",
+          "La derecha del paciente aparece a la izquierda de la pantalla; verifícalo con las letras."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En M02 conociste la convención habitual de visualización de un corte axial de TC. ¿Desde dónde miras al paciente en decúbito supino?",
+          "options": [
+            {
+              "label": "Desde la cabeza hacia los pies",
+              "correct": false,
+              "feedback": "Desde la cabeza, tus lados coincidirían con los del paciente. Para la convención habitual, imagínate a los pies de la mesa."
+            },
+            {
+              "label": "Desde los pies hacia la cabeza",
+              "correct": true,
+              "feedback": "Exacto. Imagínate a los pies de la mesa: así la derecha del paciente queda a tu izquierda."
+            },
+            {
+              "label": "Desde arriba, mirando de frente al rostro",
+              "correct": false,
+              "feedback": "Eso daría una vista frontal del cuerpo completo. En un corte axial, miras a lo largo del eje longitudinal del cuerpo."
+            },
+            {
+              "label": "Desde el lado derecho del paciente",
+              "correct": false,
+              "feedback": "Desde un costado verías la parte anterior y la posterior, como en un corte sagital. El corte axial sigue el eje del cuerpo."
+            }
+          ],
+          "help": "¿Dónde tendrías que colocarte para que la derecha del paciente quede a tu izquierda?",
+          "sourceIds": [
+            "burbridge-mah-tc"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Recorres una serie axial de práctica de la cabeza hacia los pies. Ordena las referencias anatómicas según este modelo simplificado.",
+          "items": [
+            "Corazón entre los dos pulmones",
+            "Cúpula del hígado justo debajo del diafragma",
+            "Riñones a cada lado de la columna vertebral",
+            "Bifurcación de la aorta en las arterias ilíacas comunes"
+          ],
+          "feedbackCorrect": "Empezaste en el tórax, pasaste el diafragma hacia el abdomen y llegaste a la bifurcación aórtica. Estas referencias ubican el corte sin depender de su número.",
+          "feedbackIncorrect": "Revisa el nivel de cada referencia: el corazón está en el tórax, el hígado junto al diafragma, los riñones más abajo y la aorta se divide cerca de L4.",
+          "help": "Empieza por encima del diafragma y termina más cerca de la pelvis.",
+          "sourceIds": [
+            "openstax-ap-19-1",
+            "openstax-ap-23-6",
+            "openstax-ap-25-3",
+            "openstax-ap-20-5"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "El paciente está en decúbito supino en un corte axial con visualización convencional. Asocia cada borde de la pantalla con la parte del cuerpo que muestra.",
+          "pairs": [
+            {
+              "left": "Borde izquierdo de la pantalla",
+              "right": "Lado derecho del paciente"
+            },
+            {
+              "left": "Borde derecho de la pantalla",
+              "right": "Lado izquierdo del paciente"
+            },
+            {
+              "left": "Borde superior de la pantalla",
+              "right": "Parte anterior del cuerpo"
+            },
+            {
+              "left": "Borde inferior de la pantalla",
+              "right": "Parte posterior, apoyada en la mesa"
+            }
+          ],
+          "feedbackCorrect": "La derecha y la izquierda del paciente aparecen invertidas respecto a las tuyas. El frente queda arriba y la espalda abajo. Verifica R, L, A y P en cada serie.",
+          "feedbackIncorrect": "Imagínate a los pies de la mesa mirando hacia la cabeza de un paciente en decúbito supino. ¿Dónde quedan su lado derecho y la parte anterior del cuerpo?",
+          "help": "Sitúate mentalmente a los pies de la mesa. ¿Dónde está el esternón del paciente? ¿Dónde está su mano derecha?",
+          "sourceIds": [
+            "burbridge-mah-tc"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "Duda se detiene en un corte axial de práctica que muestra ambos pulmones y el corazón entre ellos. Quiere ver los riñones. En esta serie, los números de imagen aumentan a medida que avanzas hacia los pies.",
+          "prompt": "¿Cómo debe desplazarse Duda para llegar a los riñones?",
+          "options": [
+            {
+              "label": "Volver a números de imagen menores, hacia el cuello",
+              "correct": false,
+              "feedback": "En esta serie, los números menores llevan hacia el cuello. Los riñones están debajo del diafragma. Revisa en qué dirección corre la pila."
+            },
+            {
+              "label": "Quedarse en este corte y cambiar el brillo de la pantalla",
+              "correct": false,
+              "feedback": "El brillo cambia el aspecto del corte actual. Para llegar a otro nivel del cuerpo necesitas recorrer la pila."
+            },
+            {
+              "label": "Buscar los riñones cerca del borde superior de este corte",
+              "correct": false,
+              "feedback": "Los riñones no aparecen a la altura del corazón. Están en cortes más bajos, a cada lado de la columna."
+            },
+            {
+              "label": "Avanzar a números mayores pasando el diafragma",
+              "correct": true,
+              "feedback": "Exacto. Los riñones están en el abdomen, debajo del diafragma. En esta serie, los números mayores avanzan hacia los pies."
+            }
+          ],
+          "help": "Decide primero si los riñones están por encima o por debajo del corazón. Luego revisa hacia dónde aumentan los números.",
+          "sourceIds": [
+            "openstax-ap-25-3",
+            "openstax-ap-19-1"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "En un corte axial de práctica, la letra R está en el borde izquierdo y la A en el superior. Ves una estructura en la esquina inferior derecha. ¿Dónde está en el paciente?",
+          "options": [
+            {
+              "label": "Anterior, en el lado derecho del paciente",
+              "correct": false,
+              "feedback": "Anterior está junto a la A, arriba, y la R está en el otro borde. Revisa ambas letras antes de describir la ubicación."
+            },
+            {
+              "label": "Anterior, en el lado izquierdo del paciente",
+              "correct": false,
+              "feedback": "El lado es correcto, pero la estructura está abajo, lejos de la A. ¿Qué borde muestra la parte posterior del cuerpo?"
+            },
+            {
+              "label": "Posterior, en el lado izquierdo del paciente",
+              "correct": true,
+              "feedback": "Exacto. El borde inferior se opone a la A, por lo que es posterior. El borde derecho se opone a la R, así que muestra el lado izquierdo del paciente."
+            },
+            {
+              "label": "Posterior, en el lado derecho del paciente",
+              "correct": false,
+              "feedback": "Posterior es correcto, pero la R marca el borde izquierdo de la pantalla. El borde derecho muestra el lado izquierdo del paciente."
+            }
+          ],
+          "help": "Usa una letra a la vez: primero decide anterior o posterior, luego derecha o izquierda del paciente.",
+          "sourceIds": [
+            "burbridge-mah-tc"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Ubicarte en una serie de TC",
+        "body": "Usa referencias anatómicas para identificar el nivel de un corte axial y decidir hacia dónde desplazarte. Verifica las letras de orientación para describir una estructura respecto al paciente.",
+        "line": {
+          "speaker": "lia",
+          "text": "Antes de describir un corte, ubica tu nivel y localiza la derecha y la parte anterior del paciente."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Recorres una serie axial de la cabeza a los pies y llegas a la bifurcación de la aorta. ¿Hacia dónde te desplazas para ver el hígado de nuevo?",
+          "options": [
+            {
+              "label": "De vuelta hacia la cabeza",
+              "correct": true,
+              "feedback": "Exacto. El hígado se encuentra justo debajo del diafragma, muy por encima del punto donde se divide la aorta."
+            },
+            {
+              "label": "Hacia adelante, rumbo a los pies",
+              "correct": false,
+              "feedback": "Seguir hacia adelante te lleva a la pelvis. El hígado está más arriba, junto al diafragma."
+            },
+            {
+              "label": "Te quedas en este corte y lo buscas ahí",
+              "correct": false,
+              "feedback": "La aorta se divide cerca de L4. El hígado queda más arriba, pegado al diafragma."
+            },
+            {
+              "label": "Cambias de serie porque el hígado no sale en axial",
+              "correct": false,
+              "feedback": "El hígado sí se ve en los cortes axiales del abdomen superior. Solo retrocede en la misma serie hasta el diafragma."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-23-6",
+            "openstax-ap-20-5"
+          ]
+        },
+        {
+          "prompt": "En un corte axial mostrado según la convención habitual, sin inversión, una estructura está en el borde izquierdo. ¿Dónde se ubica en el paciente?",
+          "options": [
+            {
+              "label": "En la parte anterior del cuerpo",
+              "correct": false,
+              "feedback": "Los bordes superior e inferior muestran anterior y posterior. El borde izquierdo indica uno de los lados del paciente."
+            },
+            {
+              "label": "En el lado izquierdo del paciente",
+              "correct": false,
+              "feedback": "La convención habitual invierte los lados respecto a tu vista. Imagínate a los pies de la mesa."
+            },
+            {
+              "label": "En el lado derecho del paciente",
+              "correct": true,
+              "feedback": "Exacto. Mirar desde los pies hacia la cabeza sitúa la derecha del paciente en el borde izquierdo de la pantalla."
+            },
+            {
+              "label": "Más cerca de la cabeza que de los pies",
+              "correct": false,
+              "feedback": "La posición del corte en la pila da el nivel en el cuerpo. El borde de la pantalla indica una dirección dentro de ese corte."
+            }
+          ],
+          "sourceIds": [
+            "burbridge-mah-tc"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: en un corte axial visto desde los pies, la derecha del paciente aparece en el borde ... de la pantalla.",
+          "item": {
+            "prompt": "En un corte axial con visualización convencional, ¿qué borde de la pantalla muestra la derecha del paciente?",
+            "options": [
+              {
+                "label": "El borde izquierdo",
+                "correct": true,
+                "feedback": "Exacto. Desde los pies de la mesa, la derecha del paciente queda a tu izquierda."
+              },
+              {
+                "label": "El borde derecho",
+                "correct": false,
+                "feedback": "Eso ocurriría si miraras desde la cabecera de la mesa. La convención habitual es la opuesta."
+              },
+              {
+                "label": "El borde superior",
+                "correct": false,
+                "feedback": "El borde superior muestra la parte anterior cuando el paciente está en decúbito supino."
+              },
+              {
+                "label": "El borde inferior",
+                "correct": false,
+                "feedback": "El borde inferior muestra la parte posterior apoyada en la mesa. Los lados van en los bordes laterales."
+              }
+            ],
+            "sourceIds": [
+              "burbridge-mah-tc"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Los planos de un edificio están apilados desde el último piso hasta la planta baja. Estás en el quinto piso y necesitas el segundo. ¿En qué se parece a recorrer una serie axial?",
+            "options": [
+              {
+                "label": "En ambos casos basta con cambiar el brillo",
+                "correct": false,
+                "feedback": "El brillo solo cambia el aspecto de la hoja actual. Para ver otro piso o nivel del cuerpo debes recorrer la pila."
+              },
+              {
+                "label": "En ambos casos el orden de las hojas no importa",
+                "correct": false,
+                "feedback": "El orden es precisamente lo que te indica dónde estás y en qué dirección avanzar."
+              },
+              {
+                "label": "En ambos casos cada hoja muestra todo el edificio",
+                "correct": false,
+                "feedback": "Un plano muestra un solo piso, igual que un corte muestra un solo nivel del cuerpo. El conjunto forma el volumen completo."
+              },
+              {
+                "label": "En ambos casos recorres la pila en el sentido correcto",
+                "correct": true,
+                "feedback": "Exacto. Cada hoja tiene su lugar en la pila. Conocer el orden te indica hacia dónde moverte en el edificio o en el cuerpo."
+              }
+            ],
+            "sourceIds": [
+              "burbridge-mah-tc"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Pila de cortes junto a un cuerpo en decúbito supino, con cuatro referencias marcadas: corazón, hígado, riñones y bifurcación de la aorta.",
+        "Corte axial esquemático con las letras R, L, A y P en los bordes y una figura observadora dibujada a los pies de la mesa."
+      ]
+    },
+    {
+      "id": "m10-02",
+      "code": "M10.02",
+      "title": "Tórax y abdomen en sección",
+      "objective": "Hoy aprenderás a localizar estructuras del tórax y del abdomen en un corte axial y volver a encontrarlas en otro plano.",
+      "competency": "Localizar estructuras del tórax y del abdomen en vistas correspondientes.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de estudio con un atlas anatómico abierto",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Encuentro el corazón en el corte del tórax. Pero cuando Caio cambia al plano coronal, parece otro cuerpo."
+          },
+          {
+            "speaker": "caio",
+            "text": "Es el mismo volumen desde otro ángulo. Lo que está atrás en el axial sigue atrás; solo cambia qué bordes de la pantalla lo muestran."
+          },
+          {
+            "speaker": "lia",
+            "text": "Antes de cambiar de plano, describe dónde está la estructura en el paciente: ¿de qué lado está y qué tiene delante, detrás, arriba o abajo?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Las relaciones anatómicas no cambian",
+        "body": "El corazón está en el mediastino entre los pulmones, detrás del esternón y delante de la columna; su vértice apunta hacia la izquierda del paciente. La aorta descendente baja junto a la columna, a la izquierda del paciente. El hígado ocupa la parte superior derecha del abdomen, justo debajo del diafragma. Los riñones están detrás, a cada lado de la columna, con el derecho algo más bajo. La vena cava inferior sube a la derecha del paciente, a la derecha de la aorta. Estas relaciones se mantienen en los planos axial, coronal y sagital. Esta es una guía simplificada; la anatomía varía entre personas.",
+        "keyPoints": [
+          "El corazón se sitúa entre los pulmones y detrás del esternón; su vértice apunta a la izquierda del paciente.",
+          "Hígado a la derecha; riñones atrás junto a la columna; aorta a la izquierda y vena cava inferior a la derecha.",
+          "La relación entre estructuras vecinas se mantiene en todos los planos."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En una visualización axial convencional, ¿en qué borde de la pantalla aparece normalmente el hígado, sabiendo que está a la derecha del paciente?",
+          "options": [
+            {
+              "label": "En el borde derecho de la pantalla",
+              "correct": false,
+              "feedback": "La convención habitual invierte los lados respecto a tu perspectiva. La derecha del paciente aparece a la izquierda de la pantalla."
+            },
+            {
+              "label": "En el borde superior de la pantalla",
+              "correct": false,
+              "feedback": "El borde superior muestra la anatomía anterior. Busca derecha e izquierda en los bordes laterales."
+            },
+            {
+              "label": "En el borde izquierdo de la pantalla",
+              "correct": true,
+              "feedback": "Exacto. El hígado está a la derecha del paciente, que aparece en el borde izquierdo de la pantalla."
+            },
+            {
+              "label": "En el borde inferior de la pantalla",
+              "correct": false,
+              "feedback": "El borde inferior muestra la parte posterior apoyada en la mesa. ¿Qué bordes muestran derecha e izquierda?"
+            }
+          ],
+          "help": "Imagina al observador a los pies de la mesa. ¿Qué lado de la pantalla muestra la derecha del paciente?",
+          "sourceIds": [
+            "burbridge-mah-tc",
+            "openstax-ap-23-6"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "multiple-choice",
+          "role": "prediction",
+          "prompt": "Antes de abrir un corte a la altura del corazón, predice qué estructura aparecerá justo delante del corazón, cerca del borde superior, en decúbito supino.",
+          "options": [
+            {
+              "label": "El esternón",
+              "correct": true,
+              "feedback": "Exacto. La cara anterior del corazón está justo detrás del esternón y los cartílagos costales."
+            },
+            {
+              "label": "La columna vertebral",
+              "correct": false,
+              "feedback": "La columna está detrás del corazón, cerca del borde inferior. Busca otra estructura ósea delante de él."
+            },
+            {
+              "label": "El hígado",
+              "correct": false,
+              "feedback": "El hígado está por debajo del diafragma. Aparece en cortes más bajos, no como referencia anterior al corazón."
+            },
+            {
+              "label": "Los riñones",
+              "correct": false,
+              "feedback": "Los riñones están en el abdomen posterior, junto a la columna, por debajo del nivel del corazón."
+            }
+          ],
+          "help": "Hay una estructura ósea delante del corazón y otra detrás. ¿Cuál es la anterior?",
+          "sourceIds": [
+            "openstax-ap-19-1"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Asocia cada estructura con su ubicación esperada en un corte axial convencional del abdomen superior.",
+          "pairs": [
+            {
+              "left": "Hígado",
+              "right": "A la izquierda de la pantalla, en el lado derecho del paciente"
+            },
+            {
+              "left": "Riñones",
+              "right": "Hacia abajo, uno a cada lado de la columna vertebral"
+            },
+            {
+              "left": "Aorta",
+              "right": "Junto a la columna, en el lado izquierdo del paciente"
+            },
+            {
+              "left": "Vena cava inferior",
+              "right": "Junto a la columna, en el lado derecho del paciente"
+            }
+          ],
+          "feedbackCorrect": "El hígado está a la derecha del paciente y los riñones atrás. Junto a la columna, la aorta queda a la izquierda del paciente y la vena cava inferior a la derecha.",
+          "feedbackIncorrect": "Nombra primero el lado en el paciente y luego pásalo a la pantalla. La aorta está a la izquierda del paciente y la vena cava inferior a la derecha.",
+          "help": "Ubica cada estructura en el paciente antes de mirar la pantalla. Recuerda que los lados se ven invertidos.",
+          "sourceIds": [
+            "openstax-ap-23-6",
+            "openstax-ap-25-3",
+            "openstax-ap-20-5",
+            "burbridge-mah-tc"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "En la simulación, Duda abre una serie axial del abdomen superior. El hígado aparece cerca del borde marcado con la letra L. La historia clínica ficticia no explica nada al respecto. Caio está en la sala contigua.",
+          "prompt": "¿Qué debe hacer Duda ante esta discrepancia?",
+          "options": [
+            {
+              "label": "Intercambiar las letras para que el hígado quede en el lado R",
+              "correct": false,
+              "feedback": "Cambiar un marcador por tu cuenta borra una pista y puede registrar el lado equivocado. Pide al equipo que lo verifique."
+            },
+            {
+              "label": "Hacer una pausa, describir el hallazgo y pedir a Caio que revise",
+              "correct": true,
+              "feedback": "Exacto. Un hígado en el lado marcado como izquierdo puede deberse a un error de orientación o a una variante anatómica. El equipo verifica la serie y decide."
+            },
+            {
+              "label": "Seguir porque la letra no cambia la anatomía que se muestra",
+              "correct": false,
+              "feedback": "La letra vincula la imagen con el lado real del paciente. Seguir arrastraría una duda de lateralidad sin resolver."
+            },
+            {
+              "label": "Anotar en la historia clínica que el paciente tiene órganos invertidos",
+              "correct": false,
+              "feedback": "Eso sería sacar una conclusión fuera del papel del estudiante. La orientación podría estar mal; describe lo que ves y pide apoyo."
+            }
+          ],
+          "help": "¿Qué esperas ver en el lado derecho del paciente? ¿Quién puede decidir qué hacer cuando la imagen muestra otra cosa?",
+          "sourceIds": [
+            "openstax-ap-23-6",
+            "burbridge-mah-tc"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "En un corte coronal de práctica, los marcadores sitúan la derecha del paciente a la izquierda y la cabeza arriba. El corte pasa por el abdomen posterior. ¿Dónde esperas ver los riñones?",
+          "options": [
+            {
+              "label": "Uno encima del otro, ambos a la derecha de la pantalla",
+              "correct": false,
+              "feedback": "Los riñones forman un par, uno a cada lado de la columna vertebral."
+            },
+            {
+              "label": "En la parte superior de la pantalla, sobre el diafragma",
+              "correct": false,
+              "feedback": "Por encima del diafragma está el tórax. Los riñones se ubican debajo, en el abdomen."
+            },
+            {
+              "label": "Solo uno, porque el plano coronal separa derecha e izquierda",
+              "correct": false,
+              "feedback": "El plano sagital separa derecha e izquierda. El plano coronal separa anterior de posterior y muestra ambos lados juntos."
+            },
+            {
+              "label": "Debajo del diafragma, uno a cada lado de la columna",
+              "correct": true,
+              "feedback": "Exacto. Los riñones se ubican junto a la columna en el abdomen posterior. Todo plano que pase por ambos mantiene esa relación."
+            }
+          ],
+          "help": "Ubica primero los riñones en el paciente. Luego piensa qué lados del cuerpo muestra un corte coronal.",
+          "sourceIds": [
+            "openstax-ap-25-3",
+            "burbridge-mah-tc"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Seguir una estructura entre planos",
+        "body": "Parte de la posición en el paciente para ubicar el corazón, el hígado, los riñones, la aorta o la vena cava inferior en un corte axial, y usa esa misma relación para reencontrarla en otro plano.",
+        "line": {
+          "speaker": "caio",
+          "text": "En la sala de imagen empiezo describiendo dónde está la estructura en el paciente. Después la busco en la pantalla."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "En un corte axial convencional de tórax, ¿hacia qué lado de la pantalla apunta el vértice cardíaco?",
+          "options": [
+            {
+              "label": "Izquierda de la pantalla, derecha del paciente",
+              "correct": false,
+              "feedback": "El vértice cardíaco apunta hacia la izquierda del paciente, que aparece en el lado opuesto de la pantalla."
+            },
+            {
+              "label": "Derecha de la pantalla, izquierda del paciente",
+              "correct": true,
+              "feedback": "Exacto. El vértice apunta hacia la izquierda del paciente, que se muestra a la derecha de la pantalla."
+            },
+            {
+              "label": "Arriba hacia el esternón, en el borde superior",
+              "correct": false,
+              "feedback": "El esternón está delante del corazón, pero el vértice se inclina hacia un lado del paciente. ¿Cuál?"
+            },
+            {
+              "label": "Abajo hacia la columna, en el borde inferior",
+              "correct": false,
+              "feedback": "La columna está detrás del corazón. El vértice apunta hacia un costado, no directamente hacia atrás."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-19-1",
+            "burbridge-mah-tc"
+          ]
+        },
+        {
+          "prompt": "En un corte axial de abdomen, ¿qué relación esperas ver junto a la columna vertebral?",
+          "options": [
+            {
+              "label": "La aorta está a la derecha de la vena cava inferior en el paciente",
+              "correct": false,
+              "feedback": "Revisa los lados de nuevo: la aorta está a la izquierda del paciente, con la vena cava inferior a su derecha."
+            },
+            {
+              "label": "La aorta y la vena cava inferior están delante del esternón",
+              "correct": false,
+              "feedback": "El esternón está en la parte anterior del tórax. Estos vasos recorren el abdomen posterior junto a la columna."
+            },
+            {
+              "label": "La aorta pasa dentro del hígado y la cava en el riñón izquierdo",
+              "correct": false,
+              "feedback": "Ambos vasos corren junto a la columna, fuera de esos órganos. Revisa la posición de cada uno respecto a la columna."
+            },
+            {
+              "label": "La aorta está a la izquierda de la vena cava inferior en el paciente",
+              "correct": true,
+              "feedback": "Exacto. La aorta desciende a la izquierda del paciente y la vena cava inferior se sitúa a su derecha."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap-20-5"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: el hígado está en el abdomen superior, en el lado ... del paciente, justo debajo del diafragma.",
+          "item": {
+            "prompt": "¿En qué lado del abdomen superior del paciente se ubica el hígado?",
+            "options": [
+              {
+                "label": "En el lado izquierdo del paciente",
+                "correct": false,
+                "feedback": "El hígado ocupa el otro lado del abdomen superior, justo debajo del diafragma."
+              },
+              {
+                "label": "En el lado derecho del paciente",
+                "correct": true,
+                "feedback": "Exacto. El hígado ocupa la parte superior derecha del abdomen, pegado al diafragma."
+              },
+              {
+                "label": "Detrás de la columna vertebral",
+                "correct": false,
+                "feedback": "Los órganos abdominales están delante de la columna. Busca el hígado hacia un lado, justo debajo del diafragma."
+              },
+              {
+                "label": "En el tórax, por encima del diafragma",
+                "correct": false,
+                "feedback": "Los pulmones y el corazón están sobre el diafragma. El hígado está justo debajo, en el abdomen."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-23-6"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Un corte sagital de práctica pasa por el centro del tórax, con A y P en bordes opuestos. ¿Entre qué estructuras esperas ver el corazón?",
+            "options": [
+              {
+                "label": "Entre el pulmón derecho y el pulmón izquierdo",
+                "correct": false,
+                "feedback": "Esa relación se ve en cortes axiales o coronales. Un corte sagital medio muestra anterior y posterior en la misma imagen."
+              },
+              {
+                "label": "Entre el hígado y los riñones",
+                "correct": false,
+                "feedback": "El hígado y los riñones están por debajo del diafragma. El corazón está arriba, en el tórax."
+              },
+              {
+                "label": "Entre el esternón y la columna vertebral",
+                "correct": true,
+                "feedback": "Exacto. En el plano sagital el corazón aparece detrás del esternón y delante de la columna vertebral."
+              },
+              {
+                "label": "Entre la aorta abdominal y la vena cava inferior",
+                "correct": false,
+                "feedback": "Esos vasos acompañan a la columna en el abdomen. El corazón está entre dos estructuras óseas en el tórax."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap-19-1"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Corte axial esquemático del tórax a la altura del corazón, con esternón, corazón, pulmones, aorta descendente y columna rotulados.",
+        "Corte axial esquemático del abdomen superior junto a un corte coronal del mismo volumen, con hígado, riñones, aorta y vena cava inferior unidos por líneas de correspondencia."
+      ]
+    },
+    {
+      "id": "m10-03",
+      "code": "M10.03",
+      "title": "Cómo adquiere imágenes la TC",
+      "objective": "Hoy aprenderás a ordenar los pasos de una exploración de TC, desde la radiografía localizadora hasta los cortes reconstruidos.",
+      "competency": "Ordenar movimiento, adquisición y reconstrucción en la cadena de la tomografía computarizada.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de control simulada de TC",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "En radiografía hacemos una sola exposición. Aquí la mesa se mueve, el anillo suena y salen cientos de imágenes. ¿Qué hace cada parte?"
+          },
+          {
+            "speaker": "caio",
+            "text": "El tubo y los detectores giran juntos dentro del anillo. La mesa desplaza al paciente por la abertura y el sistema procesa las mediciones."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Entonces el detector no entrega una imagen terminada. ¿Qué ocurre entre las mediciones y el corte en pantalla?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "De la radiografía localizadora al corte reconstruido",
+        "body": "En TC, el tubo de rayos X y los detectores quedan frente a frente dentro del gantry y giran alrededor del paciente. Tras posicionar, la primera imagen es la radiografía localizadora, también llamada topograma: sirve para marcar dónde empieza y termina el rango de exploración. En la adquisición helicoidal, la mesa avanza de forma continua mientras el conjunto gira. En la adquisición axial, la mesa permanece quieta en cada disparo y avanza entre uno y otro. Los detectores miden el haz desde muchos ángulos y el equipo reconstruye los cortes. Cada píxel representa un pequeño volumen de tejido llamado vóxel.",
+        "keyPoints": [
+          "El tubo y los detectores giran juntos mientras la mesa mueve al paciente a través del gantry.",
+          "La radiografía localizadora define dónde comienza y termina la exploración.",
+          "El equipo reconstruye los cortes a partir de las mediciones obtenidas."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En M05 separaste adquisición, procesamiento y visualización. ¿Qué etapa cambia cuando ajustas la ventana en la pantalla?",
+          "options": [
+            {
+              "label": "La adquisición, porque el detector mide de nuevo",
+              "correct": false,
+              "feedback": "Cambiar la ventana deja intactas las mediciones que ya realizó el detector."
+            },
+            {
+              "label": "El procesamiento, porque se recalculan los datos guardados",
+              "correct": false,
+              "feedback": "Los valores guardados siguen iguales. La ventana solo cambia cómo se muestran en tonos de gris."
+            },
+            {
+              "label": "Las tres, porque cada etapa modifica a las demás",
+              "correct": false,
+              "feedback": "Las etapas están separadas. Un ajuste de pantalla no altera lo que midió el detector."
+            },
+            {
+              "label": "Solo la visualización, sin cambiar los valores guardados",
+              "correct": true,
+              "feedback": "Exacto. La ventana cambia la visualización y mantiene iguales los datos adquiridos. En TC rige la misma separación."
+            }
+          ],
+          "help": "¿Ese ajuste cambia lo que se midió, lo que se guardó o solo lo que aparece en pantalla?",
+          "sourceIds": [
+            "burbridge-mah-tc",
+            "radiopaedia-janelas"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena los pasos de una TC helicoidal según la secuencia enseñada en esta lección.",
+          "items": [
+            "Verificar los datos del paciente y posicionarlo en la mesa",
+            "Adquirir la radiografía localizadora",
+            "Marcar el inicio y el fin del rango en la localizadora",
+            "Girar tubo y detectores mientras la mesa avanza",
+            "Reconstruir los cortes en el sistema"
+          ],
+          "feedbackCorrect": "Primero verificas y posicionas al paciente. Luego adquieres la localizadora, marcas el rango de exploración, realizas la adquisición helicoidal y reconstruyes los cortes.",
+          "feedbackIncorrect": "La radiografía localizadora va antes de la exploración porque sirve para marcar dónde empieza y termina. La reconstrucción es el último paso.",
+          "help": "¿Qué imagen necesitas ver antes de marcar el inicio y el fin de la exploración?",
+          "sourceIds": [
+            "aapm-lexico-tc",
+            "nibib-tc",
+            "burbridge-mah-tc"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Asocia cada parte del tomógrafo con la función que cumple durante la adquisición.",
+          "pairs": [
+            {
+              "left": "Gantry",
+              "right": "Anillo que aloja el tubo de rayos X y los detectores"
+            },
+            {
+              "left": "Tubo de rayos X",
+              "right": "Emite el haz mientras gira alrededor del paciente"
+            },
+            {
+              "left": "Detectores",
+              "right": "Miden desde el lado opuesto al tubo lo que atravesó el cuerpo"
+            },
+            {
+              "left": "Mesa de examen",
+              "right": "Desplaza al paciente a través de la abertura del gantry"
+            }
+          ],
+          "feedbackCorrect": "El gantry aloja los componentes, el tubo emite el haz, los detectores lo miden y la mesa mueve al paciente. Luego el equipo reconstruye los cortes.",
+          "feedbackIncorrect": "¿Qué componentes giran dentro del anillo? ¿Cuáles miden el haz frente al tubo? ¿Qué desplaza al paciente por la abertura?",
+          "help": "Separa qué parte genera el haz, cuál lo mide y cuál desplaza al paciente.",
+          "sourceIds": [
+            "nibib-tc",
+            "burbridge-mah-tc"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "En la simulación, la Sra. Marta ya está en la mesa para una TC con contraste intravenoso. Mientras Duda ajusta el apoyo de cabeza, la Sra. Marta comenta que tiene un problema en los riñones y que nadie le preguntó por eso. La historia clínica simulada no lo menciona. Caio está en la sala de control.",
+          "prompt": "¿Qué debe hacer Duda con esta información nueva?",
+          "options": [
+            {
+              "label": "Pausar la preparación y avisar a Caio antes de seguir",
+              "correct": true,
+              "feedback": "Exacto. El equipo evalúa la función renal antes de administrar contraste. Como estudiante, haces una pausa, comunicas lo dicho y esperas."
+            },
+            {
+              "label": "Seguir con el examen porque la historia clínica tiene prioridad",
+              "correct": false,
+              "feedback": "La historia clínica puede estar incompleta. Seguir antes de que el equipo evalúe el dato nuevo le quita la oportunidad de decidir."
+            },
+            {
+              "label": "Decir a la Sra. Marta que el estudio se hará sin contraste",
+              "correct": false,
+              "feedback": "Modificar el examen es decisión del equipo responsable. Como estudiante, no debes prometer otro examen al paciente."
+            },
+            {
+              "label": "Preguntar qué medicamentos toma y decidir si se inyecta",
+              "correct": false,
+              "feedback": "Escuchar a la paciente ayuda, pero evaluar y autorizar el contraste corresponde al equipo."
+            }
+          ],
+          "help": "Este dato no figura en la historia clínica. ¿Quién necesita conocerlo antes de cualquier inyección?",
+          "sourceIds": [
+            "nibib-tc"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Un protocolo indica que la mesa permanece quieta durante cada adquisición y avanza antes de iniciar la siguiente. ¿Qué modo describe?",
+          "options": [
+            {
+              "label": "Adquisición helicoidal",
+              "correct": false,
+              "feedback": "En el modo helicoidal la mesa avanza mientras el tubo gira. Aquí permanece quieta durante cada adquisición."
+            },
+            {
+              "label": "Adquisición axial",
+              "correct": true,
+              "feedback": "Exacto. En el modo axial la mesa se detiene durante cada adquisición y avanza entre una y otra."
+            },
+            {
+              "label": "Radiografía localizadora",
+              "correct": false,
+              "feedback": "La localizadora es una sola imagen de planificación para marcar el rango. Este protocolo describe varias adquisiciones seguidas."
+            },
+            {
+              "label": "Reconstrucción de cortes",
+              "correct": false,
+              "feedback": "La reconstrucción es un cálculo. El protocolo describe el movimiento de la mesa durante la adquisición."
+            }
+          ],
+          "help": "Compara ambos modos fijándote solo en qué hace la mesa mientras gira el tubo.",
+          "sourceIds": [
+            "aapm-lexico-tc"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Seguir la cadena de adquisición",
+        "body": "Ordena la TC desde el posicionamiento hasta la reconstrucción. Distingue la función del gantry, el tubo, los detectores, la mesa y el equipo de cálculo, y diferencia la adquisición axial de la helicoidal según el movimiento de la mesa.",
+        "line": {
+          "speaker": "pixel",
+          "text": "Cuando veas los cortes en pantalla, recuerda lo que ocurrió antes: giro, medición y reconstrucción."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Para qué se adquiere una radiografía localizadora al comienzo de una TC?",
+          "options": [
+            {
+              "label": "Para reemplazar los cortes si el paciente se mueve",
+              "correct": false,
+              "feedback": "La localizadora es una imagen de proyección y no puede reemplazar la exploración que genera cortes."
+            },
+            {
+              "label": "Para medir la dosis que recibió el paciente",
+              "correct": false,
+              "feedback": "La localizadora es una imagen de planificación previa a la exploración; no mide la dosis del paciente."
+            },
+            {
+              "label": "Para marcar el inicio y el fin de la exploración",
+              "correct": true,
+              "feedback": "Exacto. Sobre la radiografía localizadora se marca la región del cuerpo que cubrirá el rango de exploración."
+            },
+            {
+              "label": "Para elegir la ventana de visualización de cada corte",
+              "correct": false,
+              "feedback": "La ventana es un ajuste de visualización sobre los cortes ya reconstruidos. La localizadora se hace antes de explorar."
+            }
+          ],
+          "sourceIds": [
+            "aapm-lexico-tc"
+          ]
+        },
+        {
+          "prompt": "En el modo helicoidal, ¿qué hace la mesa mientras giran el tubo y los detectores?",
+          "options": [
+            {
+              "label": "Avanza de forma continua por el gantry",
+              "correct": true,
+              "feedback": "Exacto. La mesa avanza sin pausas mientras el conjunto de tubo y detectores gira."
+            },
+            {
+              "label": "Queda quieta y avanza solo entre giros",
+              "correct": false,
+              "feedback": "Eso corresponde al modo axial. En el modo helicoidal la mesa avanza durante el giro."
+            },
+            {
+              "label": "Gira junto con el tubo en sentido opuesto",
+              "correct": false,
+              "feedback": "El tubo y los detectores giran dentro del gantry; la mesa no gira."
+            },
+            {
+              "label": "Sube y baja para acercar el paciente al tubo",
+              "correct": false,
+              "feedback": "La altura de la mesa se ajusta al posicionar. Durante una adquisición helicoidal avanza a lo largo del cuerpo."
+            }
+          ],
+          "sourceIds": [
+            "aapm-lexico-tc",
+            "burbridge-mah-tc"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: los detectores miden el haz, y el ... transforma esas mediciones en cortes.",
+          "item": {
+            "prompt": "¿Qué componente de la TC transforma las mediciones de los detectores en cortes?",
+            "options": [
+              {
+                "label": "La mesa al avanzar por la abertura",
+                "correct": false,
+                "feedback": "La mesa desplaza al paciente, pero no calcula imágenes."
+              },
+              {
+                "label": "El tubo al girar alrededor del paciente",
+                "correct": false,
+                "feedback": "El tubo emite el haz. Los detectores lo miden y los cortes se calculan en una etapa posterior."
+              },
+              {
+                "label": "El sistema durante la reconstrucción",
+                "correct": true,
+                "feedback": "Exacto. El equipo calcula cada corte a partir de las mediciones tomadas desde muchos ángulos."
+              },
+              {
+                "label": "El monitor al mostrar la serie",
+                "correct": false,
+                "feedback": "El monitor muestra cortes ya reconstruidos. La reconstrucción ocurre antes de la visualización."
+              }
+            ],
+            "sourceIds": [
+              "nibib-tc"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Una impresora de etiquetas avanza la cinta sin parar mientras imprime. Otra imprime con la cinta quieta y luego la avanza. ¿Cuál se parece a la adquisición helicoidal y por qué?",
+            "options": [
+              {
+                "label": "La primera, porque la cinta avanza mientras imprime",
+                "correct": true,
+                "feedback": "Exacto. En la TC helicoidal la mesa avanza mientras el tubo gira y los detectores recogen mediciones."
+              },
+              {
+                "label": "La segunda, porque la cinta avanza solo entre impresiones",
+                "correct": false,
+                "feedback": "Avanzar entre pasos es la lógica de la adquisición axial. La helicoidal avanza sin esas pausas."
+              },
+              {
+                "label": "Ambas, porque el momento del avance no hace diferencia",
+                "correct": false,
+                "feedback": "El momento en que avanza la mesa es justo lo que distingue ambos modos. Revisa cuándo se mueve en cada uno."
+              },
+              {
+                "label": "Ninguna, porque la mesa nunca se mueve en la TC",
+                "correct": false,
+                "feedback": "La mesa se mueve en ambos modos: avanza durante la adquisición helicoidal y entre adquisiciones en el modo axial."
+              }
+            ],
+            "sourceIds": [
+              "aapm-lexico-tc"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Esquema del gantry visto de frente: tubo de un lado, arco de detectores en el lado opuesto, flecha de giro y paciente en el centro.",
+        "Línea de tiempo con cinco cuadros: posicionamiento, localizadora, rango de exploración, adquisición helicoidal y reconstrucción; debajo, comparación del movimiento de la mesa en modo helicoidal y modo axial."
+      ]
+    },
+    {
+      "id": "m10-04",
+      "code": "M10.04",
+      "title": "Reconstrucción y visualización",
+      "objective": "Hoy aprenderás a predecir cómo el espesor de corte, el plano y la ventana cambian lo que ves sin alterar los datos adquiridos.",
+      "competency": "Comparar espesor de corte, planos de reconstrucción y ventanas en series descritas.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Estación de visualización del laboratorio de imagen",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Abrí la misma serie de tórax dos veces. En una se ven los vasos del pulmón y casi todo lo demás está blanco; en la otra los pulmones están negros. ¿Hubo dos exploraciones?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Una sola. Los mismos números aparecen en distintas ventanas. Cada ventana asigna un intervalo de valores a tonos de gris."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Si los números son iguales, ¿qué selecciona la ventana y qué pasa con los valores que quedan fuera?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "De los números de TC a la imagen que ves",
+        "body": "Cada píxel guarda un valor en unidades Hounsfield (HU): el agua vale 0 HU y el aire −1000 HU. Los pulmones llenos de aire quedan muy por debajo de cero; la grasa cerca de −100 HU; los tejidos blandos decenas por encima de cero y el hueso compacto en centenas o más. El nivel de ventana fija el centro del intervalo mostrado y el ancho de ventana define su amplitud. Por encima del intervalo se ve blanco y por debajo, negro. Los cortes finos mezclan menos tejidos en un vóxel pero muestran más ruido; los gruesos hacen lo opuesto. El mismo volumen permite reconstrucciones coronales y sagitales sin nueva exposición.",
+        "keyPoints": [
+          "El agua vale 0 HU y el aire −1000 HU.",
+          "El nivel de ventana es el centro y el ancho de ventana es la amplitud del intervalo.",
+          "Los cortes finos mezclan menos tejido y muestran más ruido; otros planos salen del mismo volumen."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Cada píxel de un corte representa un pequeño volumen de tejido. ¿Cómo se llama ese volumen?",
+          "options": [
+            {
+              "label": "Vóxel",
+              "correct": true,
+              "feedback": "Exacto. Un vóxel es un píxel con espesor: representa la porción de tejido mostrada por un punto del corte."
+            },
+            {
+              "label": "Gantry",
+              "correct": false,
+              "feedback": "El gantry es el anillo que aloja el tubo y los detectores. El volumen que representa un píxel tiene otro nombre."
+            },
+            {
+              "label": "Matriz",
+              "correct": false,
+              "feedback": "La matriz es la cuadrícula de filas y columnas de píxeles del corte completo, no el volumen de un solo píxel."
+            },
+            {
+              "label": "Ventana",
+              "correct": false,
+              "feedback": "La ventana selecciona el intervalo de valores que se muestra en pantalla, no un volumen de tejido."
+            }
+          ],
+          "help": "Piensa en el píxel en tres dimensiones al añadir el espesor del corte.",
+          "sourceIds": [
+            "burbridge-mah-tc"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "multiple-choice",
+          "role": "prediction",
+          "prompt": "Una ventana tiene nivel 40 y ancho 400. ¿Qué valores se muestran en tonos de gris entre el negro y el blanco?",
+          "options": [
+            {
+              "label": "De 40 a 400",
+              "correct": false,
+              "feedback": "El nivel es el centro, no un extremo. Reparte la mitad del ancho a cada lado del nivel."
+            },
+            {
+              "label": "De −400 a 400",
+              "correct": false,
+              "feedback": "Ese intervalo mide 800 unidades y tiene centro en cero. El ancho es la amplitud total en torno al nivel."
+            },
+            {
+              "label": "De −160 a 240",
+              "correct": true,
+              "feedback": "Exacto. Resta 200 a 40 para el límite inferior y suma 200 para el superior. Por debajo de −160 se ve negro y por encima de 240, blanco."
+            },
+            {
+              "label": "De −360 a 440",
+              "correct": false,
+              "feedback": "Ahí sumaste y restaste todo el ancho completo. Usa solo la mitad del ancho a cada lado del nivel."
+            }
+          ],
+          "help": "El nivel está en el centro. ¿Qué parte del ancho va a cada lado?",
+          "sourceIds": [
+            "radiopaedia-janelas",
+            "burbridge-mah-tc"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Asocia cada material con su posición en la escala Hounsfield usada en esta lección.",
+          "pairs": [
+            {
+              "left": "Aire",
+              "right": "−1000, el extremo inferior de este esquema"
+            },
+            {
+              "left": "Agua",
+              "right": "0, el punto de referencia"
+            },
+            {
+              "left": "Grasa",
+              "right": "Cerca de −100, algo por debajo del agua"
+            },
+            {
+              "left": "Hueso compacto",
+              "right": "Centenas de unidades por encima de cero o más"
+            }
+          ],
+          "feedbackCorrect": "El aire queda en el extremo bajo, la grasa debajo del agua, el agua en cero y el hueso muy por encima. La ventana muestra un intervalo sobre esta escala.",
+          "feedbackIncorrect": "Empieza por el agua y el aire. Luego ubica la grasa algo por debajo del agua y el hueso muy por encima.",
+          "help": "Empieza por los dos valores fijos de referencia. Cuanto mayor es la atenuación, más alto es el número.",
+          "sourceIds": [
+            "radiopaedia-hounsfield",
+            "burbridge-mah-tc"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "Una misma adquisición de tórax de práctica se reconstruyó en dos series: una con cortes de 1 mm y otra con cortes de 5 mm. Duda compara ambas con la misma ventana. Una muestra un detalle pequeño con más claridad, pero con un fondo más granulado.",
+          "prompt": "¿Qué serie muestra el detalle con más claridad y fondo más granulado, y por qué?",
+          "options": [
+            {
+              "label": "La de 5 mm porque los cortes gruesos muestran más ruido",
+              "correct": false,
+              "feedback": "Un corte grueso reúne más señal y tiene menos ruido, pero pierde detalle fino al promediar distintos tejidos."
+            },
+            {
+              "label": "La de 5 mm porque usa más radiación que la de 1 mm",
+              "correct": false,
+              "feedback": "Ambas series provienen de la misma adquisición. Cambiar el espesor en la reconstrucción no altera la exposición previa."
+            },
+            {
+              "label": "La de 1 mm porque utiliza una ventana más estrecha",
+              "correct": false,
+              "feedback": "Ambas series usan la misma ventana. La diferencia proviene del espesor de corte."
+            },
+            {
+              "label": "La de 1 mm porque cada vóxel mezcla menos tejido",
+              "correct": true,
+              "feedback": "Exacto. Un corte fino promedia menos tejido por vóxel y conserva mejor los detalles pequeños, a costa de más ruido."
+            }
+          ],
+          "help": "Compara un vóxel fino y uno grueso: ¿cuánto tejido y cuánta señal reúne cada uno?",
+          "sourceIds": [
+            "monnin-2017-espessura",
+            "nibib-tc"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "En una serie axial de tórax de práctica, los pulmones se ven negros y solo se distinguen el corazón, los grandes vasos y la pared torácica. Lia pide ver los vasos dentro de los pulmones. La serie ya está archivada y el paciente simulado ya bajó de la mesa.",
+          "prompt": "¿Qué puedes hacer para mostrar los vasos pulmonares?",
+          "options": [
+            {
+              "label": "Programar otra adquisición con más radiación",
+              "correct": false,
+              "feedback": "Los valores pulmonares ya están en la serie. Es un ajuste de visualización; repetir añadiría una exposición innecesaria."
+            },
+            {
+              "label": "Abrir la serie con ventana ancha y nivel bajo",
+              "correct": true,
+              "feedback": "Exacto. Una ventana ancha con nivel negativo bajo muestra los valores del pulmón en tonos de gris a partir de los datos existentes."
+            },
+            {
+              "label": "Estrechar la ventana y subir el nivel hasta aclarar el hueso",
+              "correct": false,
+              "feedback": "Eso desplaza el intervalo a valores más altos. Los pulmones seguirían negros porque sus valores son muy negativos."
+            },
+            {
+              "label": "Reconstruir la serie con cortes mucho más gruesos",
+              "correct": false,
+              "feedback": "El espesor modifica detalle y ruido, pero mantiene el mismo intervalo mostrado, así que el pulmón seguiría fuera de la ventana."
+            }
+          ],
+          "help": "Los valores del pulmón están muy por debajo de cero. ¿Dónde debe situarse el intervalo de la ventana para incluirlos?",
+          "sourceIds": [
+            "radiopaedia-janelas",
+            "radiopaedia-hounsfield",
+            "burbridge-mah-tc"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Elegir el ajuste adecuado",
+        "body": "Calcula el intervalo mostrado a partir del ancho y el nivel de ventana. Sitúa aire, grasa, agua y hueso en la escala Hounsfield, predice cómo cambia el detalle y el ruido con el espesor de corte y aprovecha el mismo volumen para otros planos y ventanas.",
+        "line": {
+          "speaker": "lia",
+          "text": "Antes de pedir otra adquisición, comprueba si el detalle ya está en los datos y solo necesita otra visualización."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "El nivel de ventana es 50 y el ancho es 350. ¿Cómo aparece en pantalla un píxel con valor 300?",
+          "options": [
+            {
+              "label": "Gris medio porque está cerca del nivel",
+              "correct": false,
+              "feedback": "Los valores cercanos a 50 se ven gris medio. Un valor de 300 queda muy lejos del centro."
+            },
+            {
+              "label": "Negro porque está por debajo del intervalo",
+              "correct": false,
+              "feedback": "El intervalo va de −125 a 225. Revisa por qué extremo sobresale el valor 300."
+            },
+            {
+              "label": "Gris oscuro porque está dentro del intervalo",
+              "correct": false,
+              "feedback": "El intervalo termina en 225, la mitad del ancho sobre el nivel. El valor 300 ya supera ese límite."
+            },
+            {
+              "label": "Blanco porque está por encima del intervalo",
+              "correct": true,
+              "feedback": "Exacto. El intervalo va de −125 a 225, y todo valor por encima del límite superior aparece blanco."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-janelas",
+            "burbridge-mah-tc"
+          ]
+        },
+        {
+          "prompt": "El equipo genera imágenes coronales a partir de un volumen de TC ya adquirido. ¿Qué requiere esto del paciente?",
+          "options": [
+            {
+              "label": "Otra exploración con el paciente de costado",
+              "correct": false,
+              "feedback": "Las imágenes coronales se obtienen de los datos ya adquiridos, sin reposicionar ni explorar otra vez."
+            },
+            {
+              "label": "Nada: el nuevo plano usa los datos ya adquiridos",
+              "correct": true,
+              "feedback": "Exacto. Reconstruir en otro plano usa el mismo volumen almacenado sin una nueva exposición."
+            },
+            {
+              "label": "Una radiografía localizadora nueva y más larga",
+              "correct": false,
+              "feedback": "La localizadora sirve para planificar la exploración. La reconstrucción en otros planos se hace después con los cortes existentes."
+            },
+            {
+              "label": "Una segunda inyección de contraste intravenoso",
+              "correct": false,
+              "feedback": "La reconstrucción multiplanar es un cálculo sobre el volumen guardado; no requiere contraste ni otra adquisición."
+            }
+          ],
+          "sourceIds": [
+            "burbridge-mah-tc"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: el nivel de ventana es el ... del intervalo mostrado, y el ancho es su amplitud.",
+          "item": {
+            "prompt": "¿Qué indica el nivel de ventana respecto al intervalo de valores mostrado?",
+            "options": [
+              {
+                "label": "El valor más alto del intervalo",
+                "correct": false,
+                "feedback": "El valor más alto es el nivel más la mitad del ancho. El nivel solo corresponde a otro punto."
+              },
+              {
+                "label": "El valor más bajo del intervalo",
+                "correct": false,
+                "feedback": "El valor más bajo es el nivel menos la mitad del ancho. El nivel no es un extremo."
+              },
+              {
+                "label": "La amplitud total del intervalo",
+                "correct": false,
+                "feedback": "La amplitud la define el ancho de ventana. El nivel ubica el intervalo en la escala."
+              },
+              {
+                "label": "El centro del intervalo",
+                "correct": true,
+                "feedback": "Exacto. La mitad del ancho queda por encima del nivel y la otra mitad por debajo."
+              }
+            ],
+            "sourceIds": [
+              "radiopaedia-janelas",
+              "burbridge-mah-tc"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Una foto se imprime en bloques de 1 cm y luego en bloques de 5 cm, cada bloque con el color promedio del área que cubre. ¿Qué comparación con el espesor de corte en TC es correcta?",
+            "options": [
+              {
+                "label": "Los bloques grandes muestran bordes más nítidos",
+                "correct": false,
+                "feedback": "Un bloque grande promedia más parte de la foto y borra bordes finos, igual que un corte grueso."
+              },
+              {
+                "label": "El tamaño del bloque deja la imagen sin cambios",
+                "correct": false,
+                "feedback": "El tamaño importa mucho: un bloque mayor promedia más detalles distintos en un solo valor."
+              },
+              {
+                "label": "Los bloques grandes promedian más detalles juntos",
+                "correct": true,
+                "feedback": "Exacto. Como un corte grueso, un bloque grande combina más información en un valor y oculta detalles pequeños."
+              },
+              {
+                "label": "Los bloques pequeños promedian más detalles juntos",
+                "correct": false,
+                "feedback": "Un bloque pequeño cubre menos área y mezcla menos información, igual que un corte fino."
+              }
+            ],
+            "sourceIds": [
+              "monnin-2017-espessura"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Regla vertical de la escala Hounsfield con aire, pulmón, grasa, agua, tejidos blandos y hueso, y dos franjas de color: una ventana ancha de nivel bajo y una ventana estrecha de nivel cercano a cero.",
+        "El mismo volumen visto en tres planos (axial, coronal y sagital) y, al lado, un vóxel fino y un vóxel grueso atravesando el límite entre dos tejidos."
+      ]
+    },
+    {
+      "id": "m10-05",
+      "code": "M10.05",
+      "title": "Calidad de imagen e indicadores de dosis",
+      "objective": "Hoy aprenderás a explicar qué describen el CTDIvol y el DLP y a distinguirlos de las medidas de calidad de imagen.",
+      "competency": "Distinguir indicadores de dosis y calidad de imagen, sin estimar riesgo individual.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de control al final de una simulación",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "La consola muestra CTDIvol y DLP. ¿Esa es la dosis que recibió el paciente simulado?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Describen la salida del equipo para el protocolo en una referencia estándar. Sirven para comparar protocolos y vigilar nuestra práctica."
+          },
+          {
+            "speaker": "lia",
+            "text": "Esos números no dicen si la imagen quedó bien. ¿Qué términos usamos para la calidad de imagen?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Salida del equipo, calidad de imagen y visualización",
+        "body": "El informe de dosis de TC incluye dos indicadores. El CTDIvol, en mGy, describe la salida del tomógrafo en un protocolo usando un maniquí estándar: no considera el tamaño del paciente ni indica la dosis que recibió. El DLP, en mGy·cm, es el CTDIvol multiplicado por la longitud de exploración. El ruido, el contraste y la resolución describen la calidad de imagen. Menos radiación en los detectores suele aumentar el ruido. Optimizar consiste en obtener una imagen adecuada para el examen. Cambiar la ventana no modifica los indicadores de dosis.",
+        "keyPoints": [
+          "CTDIvol es la salida del equipo en mGy; no indica la dosis del paciente.",
+          "DLP es el CTDIvol por la longitud de exploración, en mGy·cm.",
+          "Ruido, contraste y resolución describen la calidad; la ventana no altera los indicadores de dosis."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En M05 aprendiste que el brillo de la pantalla no mide la exposición. ¿Qué ocurrió con los datos al cambiar la ventana en la lección anterior?",
+          "options": [
+            {
+              "label": "El tomógrafo volvió a adquirir los datos con otra técnica",
+              "correct": false,
+              "feedback": "Cambiar la ventana no enciende el tubo de rayos X. La adquisición ya terminó cuando se muestra la serie."
+            },
+            {
+              "label": "Los datos siguieron iguales y solo cambió la visualización",
+              "correct": true,
+              "feedback": "Exacto. La ventana selecciona los valores mostrados en tonos de gris, pero los números guardados no cambian."
+            },
+            {
+              "label": "Se perdieron los valores que quedaron fuera de la ventana",
+              "correct": false,
+              "feedback": "Los valores fuera del intervalo se ven negros o blancos, pero siguen guardados en el archivo; cambia la ventana para verlos."
+            },
+            {
+              "label": "Los datos guardados se filtraron y quedaron con menos ruido",
+              "correct": false,
+              "feedback": "La ventana no filtra los datos. El ruido almacenado sigue igual, aunque se note más o menos en pantalla."
+            }
+          ],
+          "help": "Distingue entre los datos guardados en el archivo y lo que muestra el monitor.",
+          "sourceIds": [
+            "burbridge-mah-tc",
+            "radiopaedia-janelas"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Asocia cada término que ves al final del examen con lo que describe.",
+          "pairs": [
+            {
+              "left": "CTDIvol",
+              "right": "Salida del tomógrafo para el protocolo, en mGy"
+            },
+            {
+              "left": "DLP",
+              "right": "CTDIvol multiplicado por la longitud de exploración, en mGy·cm"
+            },
+            {
+              "left": "Ruido",
+              "right": "Granulado aleatorio que dificulta ver diferencias sutiles"
+            },
+            {
+              "left": "Ventana",
+              "right": "Intervalo de valores mostrado en tonos de gris"
+            }
+          ],
+          "feedbackCorrect": "Dos términos describen la salida del equipo, uno la calidad de imagen y otro la visualización. Mantenerlos separados evita conclusiones erróneas.",
+          "feedbackIncorrect": "CTDIvol y DLP son indicadores de dosis, el ruido es una propiedad de la imagen y la ventana es un ajuste de visualización. Mira las unidades: solo el DLP incluye longitud.",
+          "help": "¿Cuál lleva centímetros en sus unidades? ¿Cada término habla del equipo, de la imagen o de la pantalla?",
+          "sourceIds": [
+            "radiopaedia-ctdi",
+            "aapm-relatorio-204",
+            "radiopaedia-janelas",
+            "monnin-2017-espessura"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "multiple-choice",
+          "role": "practice",
+          "prompt": "Dos protocolos de práctica tienen el mismo CTDIvol. Uno cubre solo el tórax y el otro cubre tórax y abdomen. ¿Cómo se compara el DLP?",
+          "options": [
+            {
+              "label": "Igual en ambos porque el CTDIvol es el mismo",
+              "correct": false,
+              "feedback": "El DLP depende del CTDIvol y también de la longitud del cuerpo que se explora."
+            },
+            {
+              "label": "Menor en el segundo porque la salida se reparte más",
+              "correct": false,
+              "feedback": "El CTDIvol se mantiene igual. Al explorar una longitud mayor, el producto crece."
+            },
+            {
+              "label": "Imposible saberlo sin conocer la ventana de visualización",
+              "correct": false,
+              "feedback": "La ventana es un ajuste de visualización. La magnitud que cambia aquí es la longitud de exploración."
+            },
+            {
+              "label": "Mayor en el segundo porque la exploración es más larga",
+              "correct": true,
+              "feedback": "Exacto. Con el mismo CTDIvol, una mayor longitud de exploración produce un DLP mayor. Por eso importa el rango de exploración."
+            }
+          ],
+          "help": "El DLP combina dos magnitudes. ¿Cuál cambió entre un protocolo y el otro?",
+          "sourceIds": [
+            "radiopaedia-ctdi",
+            "aapm-relatorio-204"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "Al terminar una TC simulada, el Sr. Jorge mira la consola por encima del hombro de Duda. Señala el DLP y pregunta: \"¿Esa es la radiación que recibí? ¿Con ese número podría tener cáncer?\". Caio y Lia están en la sala contigua.",
+          "prompt": "¿Cómo debe responder Duda dentro de su papel de estudiante?",
+          "options": [
+            {
+              "label": "Decir que el valor es bajo y que no corre ningún riesgo",
+              "correct": false,
+              "feedback": "Como estudiante, no puedes garantizar ausencia de riesgo individual, y ese número de la consola ni siquiera es su dosis."
+            },
+            {
+              "label": "Convertir el DLP en dosis y darle un porcentaje de riesgo",
+              "correct": false,
+              "feedback": "Estimar la dosis y el riesgo de una persona queda fuera del papel del estudiante. El DLP describe la salida del equipo."
+            },
+            {
+              "label": "Explicar qué mide el DLP y pedir apoyo al equipo",
+              "correct": true,
+              "feedback": "Exacto. El DLP describe la salida del equipo. La pregunta del Sr. Jorge sobre su riesgo personal corresponde al equipo responsable."
+            },
+            {
+              "label": "Ocultar la pantalla y decir que el dato es confidencial",
+              "correct": false,
+              "feedback": "Es una pregunta legítima para quien puede responderla. Ocultar la pantalla daña la confianza y deja la duda sin atender."
+            }
+          ],
+          "help": "¿Ese número describe a la persona o al equipo? ¿Quién puede conversar con el paciente sobre el riesgo individual?",
+          "sourceIds": [
+            "aapm-relatorio-204",
+            "radiopaedia-ctdi"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Dos series de práctica del mismo maniquí se ven parecidas en pantalla, pero la segunda tiene un CTDIvol mucho mayor. ¿Qué puedes concluir solo con eso?",
+          "options": [
+            {
+              "label": "La salida del equipo fue mayor en la segunda serie",
+              "correct": true,
+              "feedback": "Exacto. El CTDIvol describe la salida del tomógrafo. Si la primera imagen ya era adecuada, lleva la comparación al equipo."
+            },
+            {
+              "label": "La segunda serie tiene sin duda mejor calidad de imagen",
+              "correct": false,
+              "feedback": "La calidad se describe por ruido, contraste y resolución, y ambas series parecían similares en pantalla."
+            },
+            {
+              "label": "La segunda serie usó una ventana más ancha",
+              "correct": false,
+              "feedback": "La ventana no forma parte del CTDIvol. El equipo lo registra en la adquisición y la visualización no lo cambia."
+            },
+            {
+              "label": "La segunda serie usó un maniquí mucho más grande",
+              "correct": false,
+              "feedback": "El CTDIvol no considera el tamaño de lo que está sobre la mesa, y además ambas series usaron el mismo maniquí."
+            }
+          ],
+          "help": "Separa lo que mide el indicador de lo que observas en la imagen.",
+          "sourceIds": [
+            "aapm-relatorio-204",
+            "radiopaedia-ctdi"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Leer el informe de dosis en contexto",
+        "body": "El CTDIvol y el DLP describen la salida del equipo, y el DLP crece con la longitud de exploración. El ruido, el contraste y la resolución describen la calidad de imagen. Lleva al equipo las preguntas sobre riesgo personal.",
+        "line": {
+          "speaker": "lia",
+          "text": "Un número en la consola no es la dosis de una persona. Recuérdalo cuando alguien pregunte por su estudio."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Qué describe el CTDIvol registrado al finalizar una exploración de TC?",
+          "options": [
+            {
+              "label": "La salida del equipo para el protocolo",
+              "correct": true,
+              "feedback": "Exacto. Es un indicador estandarizado de la salida del tomógrafo basado en un maniquí estándar."
+            },
+            {
+              "label": "La dosis que recibió el paciente",
+              "correct": false,
+              "feedback": "El CTDIvol describe la salida del equipo sin considerar el tamaño del paciente; no indica la dosis recibida por él."
+            },
+            {
+              "label": "El riesgo de cáncer de la exploración",
+              "correct": false,
+              "feedback": "Los indicadores de consola no estiman riesgo individual. El CTDIvol describe la salida del equipo."
+            },
+            {
+              "label": "La cantidad de ruido en los cortes",
+              "correct": false,
+              "feedback": "El ruido es una característica de la imagen. El CTDIvol es un indicador de dosis registrado durante la adquisición."
+            }
+          ],
+          "sourceIds": [
+            "aapm-relatorio-204"
+          ]
+        },
+        {
+          "prompt": "Una serie se ve ruidosa. Un compañero sugiere estrechar la ventana para mejorar la adquisición. ¿Qué falla en esa idea?",
+          "options": [
+            {
+              "label": "Nada: una ventana estrecha reduce el ruido de los datos",
+              "correct": false,
+              "feedback": "La ventana deja intactos los datos guardados, incluido su ruido."
+            },
+            {
+              "label": "Nada: una ventana estrecha baja el CTDIvol registrado",
+              "correct": false,
+              "feedback": "El tomógrafo registra el CTDIvol durante la adquisición. Ningún ajuste de pantalla puede modificarlo."
+            },
+            {
+              "label": "La ventana debería ensancharse para repetir la exploración",
+              "correct": false,
+              "feedback": "Los ajustes de ventana nunca repiten una adquisición; solo cambian el aspecto de los datos existentes."
+            },
+            {
+              "label": "La ventana solo cambia la visualización, no la adquisición",
+              "correct": true,
+              "feedback": "Exacto. Es un ajuste de visualización: el ruido de los datos y los indicadores de dosis siguen iguales."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-janelas",
+            "burbridge-mah-tc"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: el DLP es el CTDIvol multiplicado por la ... de exploración.",
+          "item": {
+            "prompt": "¿Qué medida de la exploración combina el DLP con el CTDIvol?",
+            "options": [
+              {
+                "label": "El nivel de ventana utilizado",
+                "correct": false,
+                "feedback": "La ventana solo afecta la visualización. Busca la magnitud que aparece en centímetros en las unidades del DLP."
+              },
+              {
+                "label": "La longitud de exploración",
+                "correct": true,
+                "feedback": "Exacto. El DLP, en mGy·cm, resulta de multiplicar el CTDIvol por la longitud de exploración."
+              },
+              {
+                "label": "El peso del paciente",
+                "correct": false,
+                "feedback": "Estos indicadores no consideran el tamaño del paciente. El DLP usa una medida propia de la exploración."
+              },
+              {
+                "label": "La cantidad de imágenes",
+                "correct": false,
+                "feedback": "La cantidad de imágenes depende de la reconstrucción. El DLP usa la longitud del cuerpo que se exploró."
+              }
+            ],
+            "sourceIds": [
+              "radiopaedia-ctdi",
+              "aapm-relatorio-204"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "El tablero de un automóvil muestra el consumo medio de combustible del motor en un trayecto. ¿En qué se parece al CTDIvol?",
+            "options": [
+              {
+                "label": "Ambos indican lo que sintió cada pasajero en el viaje",
+                "correct": false,
+                "feedback": "El tablero informa sobre el motor, no sobre los pasajeros. De igual modo, el CTDIvol no mide al paciente individual."
+              },
+              {
+                "label": "Ambos indican si el trayecto resultó agradable",
+                "correct": false,
+                "feedback": "Si el viaje fue agradable es una cuestión de calidad aparte. El tablero solo informa cuánto combustible usó el motor."
+              },
+              {
+                "label": "Ambos cambian cuando ajustas el brillo del tablero",
+                "correct": false,
+                "feedback": "El brillo afecta solo lo que ves. Ni el consumo del motor ni el CTDIvol cambian al ajustar la pantalla."
+              },
+              {
+                "label": "Ambos describen lo que hizo la máquina",
+                "correct": true,
+                "feedback": "Exacto. El tablero informa sobre el motor y el CTDIvol sobre la salida del tomógrafo; ninguno mide a la persona."
+              }
+            ],
+            "sourceIds": [
+              "aapm-relatorio-204"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Pantalla esquemática de informe de dosis de TC con dos campos destacados, CTDIvol (mGy) y DLP (mGy·cm), y una flecha que conecta el DLP con la longitud de exploración marcada en la localizadora.",
+        "Tres cajones rotulados: indicadores de dosis, calidad de imagen y visualización, con los términos de la lección repartidos entre ellos."
+      ]
+    },
+    {
+      "id": "m10-06",
+      "code": "M10.06",
+      "title": "Verificar una serie de TC",
+      "objective": "Hoy aprenderás a verificar una serie de TC de práctica en cuatro pasos y reconocer cuándo detenerte y pedir apoyo.",
+      "competency": "Resolver un caso introductorio de adquisición y verificación de una serie de tomografía computarizada.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Sala de control, simulación de TC de abdomen",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "La serie está lista. Antes de enviarla siempre verifico cuatro cosas. Hoy te toca a ti."
+          },
+          {
+            "speaker": "duda",
+            "text": "La solicitud, el rango de exploración, la serie y los registros. Si algo no coincide, me detengo y te llamo."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Una serie puede verse muy bien y aun así estar mal. Cada parte debe coincidir con las demás y con la solicitud."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Cuatro pasos para verificar una serie",
+        "body": "Una serie de TC es técnicamente coherente cuando todas las piezas coinciden. Verifícala en cuatro pasos. Primero, comprueba que la identificación y la región de la solicitud coincidan con la consola. Segundo, confirma que el rango de exploración marcado en la radiografía localizadora cubra la región solicitada sin extensión innecesaria, porque la longitud de exploración influye en el DLP. Tercero, revisa que la serie esté completa, en secuencia y con letras de orientación acordes a la anatomía esperada. Cuarto, confirma que se hayan generado y archivado las reconstrucciones previstas y el informe de dosis de TC. Si algo no coincide, detente, descríbelo y pide apoyo.",
+        "keyPoints": [
+          "Verifica la solicitud, el rango de exploración, la serie y los registros.",
+          "Evalúa si la serie coincide con la solicitud; la apariencia por sí sola no basta.",
+          "Si algo no coincide, detente, descríbelo y pide apoyo al equipo."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recuerda la lección anterior. Una exploración cubre más cuerpo de lo necesario con el mismo CTDIvol. ¿Qué valor aumenta por ello?",
+          "options": [
+            {
+              "label": "El nivel de ventana",
+              "correct": false,
+              "feedback": "El nivel de ventana es un ajuste de visualización. No describe la adquisición ni depende de la longitud de exploración."
+            },
+            {
+              "label": "El valor Hounsfield del agua",
+              "correct": false,
+              "feedback": "El agua se define como cero en la escala. La longitud de exploración no cambia ese valor."
+            },
+            {
+              "label": "El DLP",
+              "correct": true,
+              "feedback": "Exacto. El DLP es el CTDIvol multiplicado por la longitud de exploración. Una exploración más larga da un DLP mayor."
+            },
+            {
+              "label": "El espesor de corte",
+              "correct": false,
+              "feedback": "El espesor de corte se elige en la reconstrucción. Una exploración más larga no hace más gruesos los cortes."
+            }
+          ],
+          "help": "Piensa cómo se calcula cada valor: ¿cuál incluye la longitud de exploración?",
+          "sourceIds": [
+            "radiopaedia-ctdi",
+            "aapm-relatorio-204"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena los pasos para verificar una serie de TC según la secuencia enseñada en esta lección.",
+          "items": [
+            "Comparar la identificación y la región de la solicitud con la consola",
+            "Comprobar que el rango en la localizadora cubra la región solicitada",
+            "Revisar la secuencia de cortes y las letras de orientación",
+            "Comprobar las reconstrucciones previstas y el informe de dosis de TC"
+          ],
+          "feedbackCorrect": "Ese es el orden: solicitud, rango de exploración, serie y registros. Cada paso se apoya en el anterior; no sirve revisar una serie si la solicitud no coincide.",
+          "feedbackIncorrect": "Repasa los cuatro pasos: empieza por lo que viene antes de las imágenes, la solicitud, y termina por lo que queda archivado.",
+          "help": "Sigue el orden en que ocurre todo: solicitud, planificación, imágenes y archivo.",
+          "sourceIds": [
+            "aapm-lexico-tc",
+            "burbridge-mah-tc",
+            "radiopaedia-ctdi"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "En una simulación de TC abdominal, la solicitud ficticia pide abdomen superior. En la radiografía localizadora, Duda ve que un compañero marcó un rango desde encima del diafragma hasta las rodillas del paciente simulado. La exploración aún no empezó.",
+          "prompt": "¿Qué debe hacer Duda antes de adquirir cualquier imagen?",
+          "options": [
+            {
+              "label": "Iniciar la exploración porque cubrir de más nunca perjudica",
+              "correct": false,
+              "feedback": "Cubrir de más aumenta innecesariamente la longitud de exploración y el DLP. Además, el rango debe coincidir con la solicitud."
+            },
+            {
+              "label": "Señalar la discrepancia a Caio y pedirle revisar el rango",
+              "correct": true,
+              "feedback": "Exacto. El rango de exploración no coincide con la región solicitada. Describe la discrepancia y revísala con el equipo antes de adquirir."
+            },
+            {
+              "label": "Acortar el rango por su cuenta e iniciar la exploración",
+              "correct": false,
+              "feedback": "Duda hace bien en cuestionar el rango, pero cambiarlo y adquirir sola omite la revisión. El equipo debe validar el rango."
+            },
+            {
+              "label": "Cambiar la solicitud en la consola para poner \"cuerpo completo\"",
+              "correct": false,
+              "feedback": "El rango sigue a la solicitud, no al revés. Tampoco debes modificar un registro por tu cuenta."
+            }
+          ],
+          "help": "Compara la región solicitada con el tramo marcado en la localizadora. ¿Quién debe revisar la discrepancia?",
+          "sourceIds": [
+            "aapm-lexico-tc",
+            "radiopaedia-ctdi"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "Al verificar la serie abdominal, Duda nota que la numeración salta de la imagen 40 a la 61 y falta una parte del abdomen. Mientras Caio está al teléfono, un compañero sugiere repetir toda la exploración \"para estar seguros\".",
+          "prompt": "¿Cómo debe manejar Duda la parte faltante de la serie?",
+          "options": [
+            {
+              "label": "Informar a Caio sobre el salto y esperar su decisión",
+              "correct": true,
+              "feedback": "Exacto. Repetir implica una nueva exposición. Antes de repetir nada, el equipo averigua qué causó el salto y decide qué hacer."
+            },
+            {
+              "label": "Repetir toda la exploración porque una serie incompleta no sirve",
+              "correct": false,
+              "feedback": "Repetir sin conocer la causa puede causar una segunda exposición innecesaria. El equipo decide tras investigar lo ocurrido."
+            },
+            {
+              "label": "Enviar la serie así y avisar solo si alguien pregunta",
+              "correct": false,
+              "feedback": "Enviar una serie con un vacío sin documentar traslada el problema hacia adelante. Describe la ausencia ahora."
+            },
+            {
+              "label": "Renumerar las imágenes para que la secuencia parezca continua",
+              "correct": false,
+              "feedback": "Renumerar oculta el faltante y altera el registro sin revisión, mientras esa parte del abdomen sigue ausente."
+            }
+          ],
+          "help": "Repetir una exploración implica otra exposición. ¿Qué necesita saber el equipo antes de decidir?",
+          "sourceIds": [
+            "nibib-tc",
+            "burbridge-mah-tc"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "En una simulación de TC de tórax, la solicitud y el rango coinciden, la serie está completa y las letras coinciden con la anatomía esperada. El protocolo del servicio simulado exige cortes axiales finos y gruesos, una reconstrucción coronal y el informe de dosis de TC. En el archivo, Duda encuentra ambos juegos axiales y el informe de dosis de TC.",
+          "prompt": "¿Qué falta en la lista del protocolo y cómo se obtiene?",
+          "options": [
+            {
+              "label": "El informe de dosis de TC, que requiere otra exploración",
+              "correct": false,
+              "feedback": "El informe de dosis de TC ya está archivado. Se genera con la adquisición y no requiere otra exploración."
+            },
+            {
+              "label": "La localizadora, que exige reposicionar al paciente simulado",
+              "correct": false,
+              "feedback": "La localizadora ya se usó para marcar el rango verificado. El elemento que falta es otro y no pide una nueva adquisición."
+            },
+            {
+              "label": "No falta nada porque los cortes axiales bastan siempre",
+              "correct": false,
+              "feedback": "La serie debe cumplir el protocolo del servicio, que pide un elemento más. Compara la lista con el archivo otra vez."
+            },
+            {
+              "label": "La reconstrucción coronal, a partir de los datos existentes",
+              "correct": true,
+              "feedback": "Exacto. Falta la reconstrucción coronal prevista en el archivo. Se genera del mismo volumen sin otra exposición; avisa al equipo."
+            }
+          ],
+          "help": "Compara cada punto del protocolo con el archivo. ¿Lo que falta necesita una exploración nueva?",
+          "sourceIds": [
+            "burbridge-mah-tc"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Lo que ya puedes hacer",
+        "body": "Puedes verificar una serie de práctica en cuatro pasos: solicitud, rango de exploración, serie y registros. Sabes señalar lo que no coincide y distinguir qué se resuelve con los datos existentes y qué requiere decisión del equipo.",
+        "line": {
+          "speaker": "caio",
+          "text": "Si todo coincide, puedes explicarlo paso a paso. ¿Te trabaste en uno? Detente y llámame."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Al verificar una serie de TC, ¿qué muestra que el rango de exploración coincide con la solicitud?",
+          "options": [
+            {
+              "label": "Las imágenes se ven nítidas en cualquier ventana",
+              "correct": false,
+              "feedback": "La nitidez habla de la calidad de imagen, no de si la exploración cubrió la región solicitada."
+            },
+            {
+              "label": "El rango en la localizadora cubre la región solicitada",
+              "correct": true,
+              "feedback": "Exacto. Verifica el rango de exploración en la localizadora: debe cubrir la región solicitada sin extensión innecesaria."
+            },
+            {
+              "label": "El CTDIvol es igual al del examen anterior",
+              "correct": false,
+              "feedback": "El CTDIvol describe la salida del equipo, no qué región anatómica se exploró."
+            },
+            {
+              "label": "La serie reconstruida tiene más de 100 imágenes",
+              "correct": false,
+              "feedback": "La cantidad de imágenes depende del espesor y la longitud, y por sí sola no confirma la región cubierta."
+            }
+          ],
+          "sourceIds": [
+            "aapm-lexico-tc"
+          ]
+        },
+        {
+          "prompt": "Algo no coincide durante uno de los pasos de verificación y no sabes la causa. ¿Qué haces como estudiante?",
+          "options": [
+            {
+              "label": "Corregir el registro y continuar con la serie",
+              "correct": false,
+              "feedback": "Cambiar el registro por tu cuenta puede borrar una pista o crear un error. Describe la discrepancia al equipo."
+            },
+            {
+              "label": "Repetir la adquisición para obtener una serie nueva",
+              "correct": false,
+              "feedback": "Repetir implica una nueva exposición sin conocer la causa. Esa decisión corresponde al equipo."
+            },
+            {
+              "label": "Detenerte, describir lo que hallaste y pedir apoyo",
+              "correct": true,
+              "feedback": "Exacto. Si algo no coincide en cualquier paso, detente, descríbelo y pide apoyo al equipo."
+            },
+            {
+              "label": "Enviar la serie y anotar la duda más tarde",
+              "correct": false,
+              "feedback": "Enviar la serie traslada la duda sin avisar a nadie. Describe el problema antes de enviarla."
+            }
+          ],
+          "sourceIds": [
+            "nibib-tc",
+            "burbridge-mah-tc"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: cada parte de la serie debe coincidir con las demás y con la...",
+          "item": {
+            "prompt": "Según esta lección, ¿con qué debe coincidir una serie técnicamente coherente?",
+            "options": [
+              {
+                "label": "Con la solicitud y el protocolo previsto",
+                "correct": true,
+                "feedback": "Exacto. Identificación, región, rango, orientación y registros deben coincidir con la solicitud y el protocolo."
+              },
+              {
+                "label": "Con la serie mejor lograda del servicio",
+                "correct": false,
+                "feedback": "La apariencia no es el criterio: una serie puede verse bien y no cubrir la región solicitada."
+              },
+              {
+                "label": "Con el CTDIvol más bajo jamás registrado",
+                "correct": false,
+                "feedback": "El CTDIvol describe la salida del equipo. Un valor bajo no garantiza que la serie cumpla la solicitud."
+              },
+              {
+                "label": "Con la ventana favorita de quien revisa",
+                "correct": false,
+                "feedback": "La ventana es un ajuste de visualización modificable después. Compara la serie con la solicitud y el protocolo."
+              }
+            ],
+            "sourceIds": [
+              "burbridge-mah-tc",
+              "radiopaedia-ctdi"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Llega un paquete con la etiqueta correcta, pero la guía lista cuatro artículos y la caja trae tres. No sabes por qué. ¿En qué se parece a verificar una serie de TC?",
+            "options": [
+              {
+                "label": "En ambos casos basta con completar la lista tú mismo",
+                "correct": false,
+                "feedback": "Rellenar la lista oculta la discrepancia. En un paquete o en una serie, informa a quien puede decidir."
+              },
+              {
+                "label": "En ambos casos informas la discrepancia a quien decide",
+                "correct": true,
+                "feedback": "Exacto. Tanto en una caja como en una serie, comparas lo previsto con lo recibido e informas cualquier discrepancia."
+              },
+              {
+                "label": "En ambos casos la etiqueta correcta evita más revisiones",
+                "correct": false,
+                "feedback": "La identificación correcta es solo el primer paso. El contenido del paquete y de la serie también debe coincidir."
+              },
+              {
+                "label": "En ambos casos conviene devolver todo y empezar de cero",
+                "correct": false,
+                "feedback": "Empezar de cero sin saber la causa malgasta recursos en un paquete y causa otra exposición en TC. Informa primero."
+              }
+            ],
+            "sourceIds": [
+              "burbridge-mah-tc"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Lista de verificación en cuatro cuadros seguidos: solicitud, rango en la localizadora, serie y registro, con un desvío lateral rotulado \"detenerse, describir, pedir apoyo\".",
+        "Radiografía localizadora esquemática con dos rangos marcados: uno que cubre solo el abdomen superior y otro demasiado largo, para comparar."
+      ]
+    }
+  ]
+}

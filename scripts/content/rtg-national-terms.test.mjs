@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { findNationalReferences } from './rtg-national-terms.mjs';
+import { findNationalReferences, findRegionalisms } from './rtg-national-terms.mjs';
 
 const BARRADOS = [
   ['A Lei 12.842/2013 reserva o laudo ao médico.', 'Lei 12.842'],
@@ -84,3 +84,36 @@ test('devolve os trechos na ordem em que aparecem', () => {
   assert.deepEqual(findNationalReferences('A Anvisa e a CNEN citam a RDC 611.'), ['Anvisa', 'CNEN', 'RDC 611']);
 });
 test('valor que não é texto não quebra', () => assert.deepEqual(findNationalReferences(undefined), []));
+
+// Espanhol: uma frase por termo do guia docs/content/es/guia-de-estilo-es.md, § 7.8.
+const BARRADOS_ES = [
+  ['El Real Decreto fija el límite.', 'Real Decreto'], ['Según el RD 601/2019, se registra.', 'RD 601/2019'], ['La NOM-229-SSA1 lo pide.', 'NOM-229-SSA1'],
+  ['La Ley General de Salud lo prevé.', 'Ley General de Salud'], ['La LOPDGDD protege el dato.', 'LOPDGDD'], ['La Ley 17.557 regula el equipo.', 'Ley 17.557'],
+  ...['CSN', 'COFEPRIS', 'INVIMA', 'ANMAT', 'DIGESA', 'SEGRA', 'COPTESS', 'IMSS', 'ISSSTE', 'Fonasa', 'EsSalud', 'OSDE', 'PAMI', 'SNS', 'EPS'].map((sigla) => [`Lo informa ${sigla} cada año.`, sigla]),
+  ['Las obras sociales cubren el examen.', 'obras sociales'], ['El Ministerio de Sanidad lo publica.', 'Ministerio de Sanidad'], ['El Ministerio de Salud lo publica.', 'Ministerio de Salud'],
+  ['La Secretaría de Salud avisa.', 'Secretaría de Salud'], ['Así se hace en España.', 'en España'], ['Así se hace en México.', 'en México'],
+  ['El protocolo español cambió.', 'español'], ['Dos guías españolas lo dicen.', 'españolas'], ['Un hospital mexicano lo usa.', 'mexicano'],
+  ['Cuesta R$ 10.', 'R$'], ['Cuesta US$ 10.', 'US$'], ['Cuesta MX$ 10.', 'MX$'], ['Cuesta 10 €.', '€'], ['Cuesta £10.', '£'],
+  ['A 40 in del tubo.', '40 in'], ['A 6 ft de la fuente.', '6 ft'], ['Pesa 150 lb.', '150 lb'], ['Recibe 5 rem.', '5 rem'], ['Recibe 0,5 mrem.', '0,5 mrem'], ['Absorbe 2 rad.', '2 rad'], ['Lleva 10 mCi.', '10 mCi'],
+];
+const LIBERADOS_ES = [
+  'La ley de Ohm relaciona tensión y corriente.', 'La ley del inverso del cuadrado vale para una fuente puntual.', 'El OIEA y la OMS publican guías.',
+  'Usa 80 kVp y 10 mAs a 100 cm.', 'Dos profesionales en 2 salas.', 'El 5 indica la calidad.', 'Un radio de 3 cm.', 'La dosis fue de 0,3 mSv.', 'El equipo móvil llega a la cama.',
+];
+for (const [frase, trecho] of BARRADOS_ES) {
+  test(`barra (es): ${frase}`, () => assert.deepEqual(findNationalReferences(frase, { locale: 'es' }), [trecho]));
+}
+for (const frase of LIBERADOS_ES) {
+  test(`libera (es): ${frase}`, () => assert.deepEqual([...findNationalReferences(frase, { locale: 'es' }), ...findRegionalisms(frase, { locale: 'es' })], []));
+}
+test('as regras comuns continuam valendo em espanhol, e as do espanhol não chegam aos outros idiomas', () => {
+  assert.deepEqual(findNationalReferences('La Anvisa lo publica.', { locale: 'es' }), ['Anvisa']);
+  for (const locale of ['pt-BR', 'en-US']) {
+    assert.deepEqual(findNationalReferences('SID: 40 in (100 cm).', { locale }), []);
+    assert.deepEqual(findRegionalisms('O laudo é do médico.', { locale }), []);
+  }
+});
+for (const palavra of ['vosotros', 'ordenador', 'computadora', 'mandil', 'expediente clínico', 'checar', 'chequear', 'coger', 'plática', 'laudo']) {
+  test(`regionalismo (es): ${palavra}`, () => assert.deepEqual(findRegionalisms(`Aquí dice ${palavra} en la frase.`, { locale: 'es' }), [palavra]));
+}
+test('regionalismo não casa dentro de outra palavra', () => assert.deepEqual(findRegionalisms('Recoger y escoger la ficha.', { locale: 'es' }), []));

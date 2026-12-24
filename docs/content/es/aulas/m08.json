@@ -1,0 +1,2142 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m08",
+    "code": "M08",
+    "title": "Tórax, abdomen y cabeza",
+    "summary": "Conecta las estructuras del tórax, el abdomen y el cráneo con las proyecciones introductorias, los criterios de inspiración, rotación y cobertura y la adaptación segura, desde la solicitud hasta la revisión de la imagen."
+  },
+  "sources": [
+    {
+      "id": "radiopaedia-torax-pa",
+      "title": "Chest (PA view)",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/chest-pa-view-1",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Licencia restrictiva (CC BY-NC-SA 3.0, según la página de licencias del sitio); consultado para hechos, sin reproducción de texto ni imágenes."
+    },
+    {
+      "id": "radiopaedia-torax-ap",
+      "title": "Chest (AP erect view)",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/chest-ap-erect-view-1",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Licencia restrictiva (CC BY-NC-SA 3.0, según la página de licencias del sitio); consultado para hechos, sin reproducción de texto ni imágenes."
+    },
+    {
+      "id": "radiopaedia-torax-perfil",
+      "title": "Chest (lateral view)",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/chest-lateral-view-1",
+      "accessedAt": "2026-11-07",
+      "use": "factual-reference",
+      "licenseNote": "Licencia restrictiva (CC BY-NC-SA 3.0, según la página de licencias del sitio); consultado para hechos, sin reproducción de texto ni imágenes."
+    },
+    {
+      "id": "esr-casebook-101-cap8",
+      "title": "Dr. Pepe's Diploma Casebook, Case 101: A painless approach to interpretation (Chapter 8)",
+      "publisher": "European Society of Radiology",
+      "url": "https://blog.myesr.org/dr-pepes-diploma-casebook-case-101-a-painless-approach-to-interpretation-chapter-8/",
+      "accessedAt": "2026-11-07",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional; consultada para hechos, sin reproducción de texto ni imágenes."
+    },
+    {
+      "id": "commons-torax-pa-01",
+      "title": "Normal posteroanterior (PA) chest radiograph (X-ray)",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Normal_posteroanterior_(PA)_chest_radiograph_(X-ray).jpg",
+      "accessedAt": "2026-11-07",
+      "use": "factual-reference",
+      "licenseNote": "Imagen de Mikael Häggström en CC0 1.0, usada como ilustración; el ítem solo afirma la proyección que declara la descripción del archivo."
+    },
+    {
+      "id": "commons-torax-perfil-01",
+      "title": "Normal lateral chest radiograph (X-ray)",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Normal_lateral_chest_radiograph_(X-ray).jpg",
+      "accessedAt": "2026-11-07",
+      "use": "factual-reference",
+      "licenseNote": "Imagen de Mikael Häggström en CC0 1.0, usada como ilustración; el ítem solo afirma la proyección que declara la descripción del archivo."
+    },
+    {
+      "id": "radiopaedia-abdome-ap",
+      "title": "Abdomen (AP supine view)",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/abdomen-ap-supine-view-1",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Licencia restrictiva (CC BY-NC-SA 3.0, según la página de licencias del sitio); consultado para hechos, sin reproducción de texto ni imágenes."
+    },
+    {
+      "id": "radiopaedia-cranio-pa",
+      "title": "Skull (PA view)",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/skull-pa-view-1",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Licencia restrictiva (CC BY-NC-SA 3.0, según la página de licencias del sitio); consultado para hechos, sin reproducción de texto ni imágenes."
+    },
+    {
+      "id": "radiopaedia-cranio-perfil",
+      "title": "Skull (lateral view)",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/skull-lateral-view-1",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Licencia restrictiva (CC BY-NC-SA 3.0, según la página de licencias del sitio); consultado para hechos, sin reproducción de texto ni imágenes."
+    },
+    {
+      "id": "radiopaedia-nasio",
+      "title": "Nasion",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/nasion",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Licencia restrictiva (CC BY-NC-SA 3.0, según la página de licencias del sitio); consultado para hechos, sin reproducción de texto ni imágenes."
+    },
+    {
+      "id": "openstax-ap2e-terminologia",
+      "title": "Anatomy and Physiology 2e, seção 1.6: Anatomical Terminology",
+      "publisher": "OpenStax (Rice University)",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Libro didáctico abierto (CC BY-NC-SA 4.0); consultado solo para verificar hechos anatómicos, sin reproducción de texto ni figuras."
+    },
+    {
+      "id": "openstax-ap2e-cranio",
+      "title": "Anatomy and Physiology 2e, seção 7.2: The Skull",
+      "publisher": "OpenStax (Rice University)",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Libro didáctico abierto (CC BY-NC-SA 4.0); consultado solo para verificar hechos anatómicos, sin reproducción de texto ni figuras."
+    },
+    {
+      "id": "openstax-ap2e-coracao",
+      "title": "Heart Anatomy (Anatomy and Physiology 2e, 19.1)",
+      "publisher": "OpenStax (Rice University)",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+      "accessedAt": "2026-11-07",
+      "use": "factual-reference",
+      "licenseNote": "Libro didáctico abierto (CC BY-NC-SA 4.0); consultado solo para verificar hechos de anatomía, sin reproducción de texto ni figuras."
+    },
+    {
+      "id": "openstax-ap2e-respiracao",
+      "title": "Anatomy and Physiology 2e, seção 22.3: The Process of Breathing",
+      "publisher": "OpenStax (Rice University)",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Libro didáctico abierto (CC BY-NC-SA 4.0); consultado solo para verificar hechos de fisiología, sin reproducción de texto ni figuras."
+    },
+    {
+      "id": "openstax-ap2e-figado",
+      "title": "Anatomy and Physiology 2e, seção 23.6: Accessory Organs in Digestion",
+      "publisher": "OpenStax (Rice University)",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Libro didáctico abierto (CC BY-NC-SA 4.0); consultado solo para verificar hechos anatómicos, sin reproducción de texto ni figuras."
+    },
+    {
+      "id": "openstax-ap2e-rins",
+      "title": "Anatomy and Physiology 2e, seção 25.3: Gross Anatomy of the Kidney",
+      "publisher": "OpenStax (Rice University)",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-3-gross-anatomy-of-the-kidney",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Libro didáctico abierto (CC BY-NC-SA 4.0); consultado solo para verificar hechos anatómicos, sin reproducción de texto ni figuras."
+    },
+    {
+      "id": "radiologyinfo-torax",
+      "title": "Chest X-ray (Radiography)",
+      "publisher": "RadiologyInfo.org (RSNA y ACR)",
+      "url": "https://www.radiologyinfo.org/en/info/chestrad",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional de orientación a pacientes; consultada para hechos, sin reproducción de texto ni imágenes."
+    },
+    {
+      "id": "rcr-criterios-torax-pa",
+      "title": "Adapted anatomical image criteria for PA chest radiography (modelo de auditoria)",
+      "publisher": "The Royal College of Radiologists",
+      "url": "https://www.rcr.ac.uk/career-development/audit-quality-improvement/auditlive-radiology-templates/adapted-anatomical-image-criteria-for-pa-chest-radiography/",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional que adapta los criterios europeos (EUR 16260) y del ACR; consultada para la lista de criterios, sin reproducción de texto."
+    },
+    {
+      "id": "esr-efrs-seguranca-2019",
+      "title": "Patient Safety in Medical Imaging: a joint paper of the ESR and the EFRS (Insights into Imaging, 2019)",
+      "publisher": "European Society of Radiology y EFRS, vía PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6449408/",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Artículo de acceso abierto (CC BY 4.0); consultado para hechos sobre identificación, verificación de la solicitud y comunicación, sin reproducción de texto."
+    },
+    {
+      "id": "ce-eur-16260-1996",
+      "title": "European Guidelines on Quality Criteria for Diagnostic Radiographic Images (documento EUR 16260, 1996)",
+      "publisher": "Comisión Europea, en copia alojada por la Sociedad Española de Radiología Médica",
+      "url": "https://static.seram.es/wp-content/uploads/2021/09/129_eur16260.pdf",
+      "accessedAt": "2026-11-06",
+      "use": "factual-reference",
+      "licenseNote": "Publicación institucional de la Comisión Europea; consultada para los criterios de inspiración y simetría del tórax en PA, sin reproducción de texto."
+    },
+    {
+      "id": "who-identificacao-paciente-2007",
+      "title": "Patient Identification (Patient Safety Solutions, volume 1, solution 2)",
+      "publisher": "Centro Colaborador de la OMS sobre Soluciones para la Seguridad del Paciente",
+      "url": "https://cdn.who.int/media/docs/default-source/patient-safety/patient-safety-solutions/ps-solution2-patient-identification.pdf?sfvrsn=ff81d7f9_6",
+      "accessedAt": "2026-11-18",
+      "use": "factual-reference",
+      "licenseNote": "Dos identificadores del paciente sin usar el número de habitación; consulta factual, sin reproducción de texto."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m08-01",
+      "code": "M08.01",
+      "title": "El tórax y la respiración",
+      "objective": "Distinguir una radiografía de tórax PA de una lateral y explicar cómo la anatomía y la respiración influyen en la imagen PA.",
+      "competency": "Distinguir el tórax en PA de la proyección lateral en un par de imágenes y relacionar estructuras y criterios técnicos en descripciones escritas.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Sala de rayos X del laboratorio de simulación",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "En el tórax en PA siempre decimos: \"Respire hondo y contenga el aire\". ¿Eso realmente cambia la imagen?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Sí, mucho. Al inspirar hondo, el diafragma desciende y se abren los campos pulmonares. Una inspiración escasa engaña hasta a un ojo entrenado."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Antes de dar esas instrucciones, piensa qué hay dentro del tórax y qué se mueve al respirar."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Lo que muestra la inspiración",
+        "body": "El mediastino queda entre los pulmones y aloja al corazón. Al inspirar, el diafragma se contrae y desciende, y los pulmones se expanden. En la proyección PA de referencia, el paciente está de pie, con el pecho contra el receptor y el mentón elevado. Rotar los hombros hacia adelante despeja las escápulas de los campos pulmonares. La persona contiene el aire tras inspirar. La cobertura va desde los vértices pulmonares hasta los ángulos costofrénicos. En la proyección lateral, el paciente está de lado con los brazos levantados, el haz cruza de lado a lado y se ve la columna torácica. Son ejemplos de estudio.",
+        "keyPoints": [
+          "Al inspirar, el diafragma desciende y los pulmones se expanden.",
+          "Rotar los hombros hacia adelante despeja las escápulas de los campos pulmonares.",
+          "La cobertura PA va de los vértices pulmonares a los ángulos costofrénicos. En lateral, el haz cruza de lado a lado."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Estás preparando una proyección PA de tórax en un maniquí de posicionamiento. ¿Por dónde entra y sale el haz?",
+          "options": [
+            {
+              "label": "Entra por el frente y sale por la espalda",
+              "correct": false,
+              "feedback": "Ese trayecto corresponde a una proyección AP. Lee las letras de PA en orden."
+            },
+            {
+              "label": "Entra por la espalda y sale por el frente",
+              "correct": true,
+              "feedback": "PA significa posteroanterior. El haz entra por la espalda y sale por el frente, donde el pecho apoya contra el receptor."
+            },
+            {
+              "label": "Entra por un costado y sale por el otro",
+              "correct": false,
+              "feedback": "Un haz que cruza de lado a lado produce una proyección lateral. Revisa qué indica cada letra de PA."
+            },
+            {
+              "label": "Entra desde arriba y sale hacia los pies",
+              "correct": false,
+              "feedback": "Ninguna proyección de tórax de esta lección usa un haz de arriba hacia abajo. Revisa la dirección que indica PA."
+            }
+          ],
+          "help": "Lee las letras en orden: la primera indica por dónde entra el haz.",
+          "sourceIds": [
+            "radiopaedia-torax-pa"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "comparison",
+          "role": "practice",
+          "prompt": "Te muestran dos radiografías de tórax. ¿Cuál corresponde a la proyección lateral?",
+          "help": "Recuerda el trayecto del haz y la posición del paciente en cada proyección. Compara cómo se ve el tórax en ambas imágenes.",
+          "sourceIds": [
+            "commons-torax-pa-01",
+            "commons-torax-perfil-01",
+            "radiopaedia-torax-pa",
+            "radiopaedia-torax-perfil",
+            "esr-casebook-101-cap8"
+          ],
+          "options": [
+            {
+              "label": "Radiografía A",
+              "imageId": "image:rtg-2026:m08:torax-pa-adulto-01",
+              "correct": false,
+              "feedback": "El archivo la identifica como posteroanterior: el paciente está de frente al receptor y el haz entra por la espalda. Piensa qué cambia cuando el haz cruza de lado a lado."
+            },
+            {
+              "label": "Radiografía B",
+              "imageId": "image:rtg-2026:m08:torax-perfil-adulto-01",
+              "correct": true,
+              "feedback": "El archivo la identifica como una radiografía lateral de tórax. El haz cruza el tórax de lado a lado, los brazos están elevados y se observa la columna torácica."
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena lo que ocurre después de dar las instrucciones de respiración en una proyección PA de tórax.",
+          "items": [
+            "El paciente escucha las instrucciones e inspira hondo",
+            "El diafragma se contrae y desciende",
+            "Los pulmones se expanden y ocupan más espacio",
+            "El paciente contiene el aire durante la exposición"
+          ],
+          "feedbackCorrect": "Primero van las instrucciones, luego el diafragma desciende y los pulmones se expanden, y el paciente contiene el aire durante la exposición.",
+          "feedbackIncorrect": "Empieza por lo que escucha el paciente y termina con la pausa respiratoria durante la exposición.",
+          "help": "¿Qué debe ocurrir dentro del tórax para que entre el aire?",
+          "sourceIds": [
+            "openstax-ap2e-respiracao",
+            "radiopaedia-torax-pa"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "En el laboratorio, la Profa. Lia describe una imagen de tórax en PA de un maniquí articulado. Se ven los vértices pulmonares y los ángulos costofrénicos, pero ambas escápulas se superponen a la parte externa de los campos pulmonares.",
+          "prompt": "¿Qué paso del posicionamiento de referencia faltó?",
+          "options": [
+            {
+              "label": "Elevar el mentón fuera del campo",
+              "correct": false,
+              "feedback": "Elevar el mentón evita superposiciones en la parte superior de la imagen. ¿Qué paso desplaza las escápulas?"
+            },
+            {
+              "label": "Pedir al paciente que contenga el aire",
+              "correct": false,
+              "feedback": "La inspiración modifica la altura del diafragma. Piensa cómo influyen los hombros en las escápulas."
+            },
+            {
+              "label": "Apoyar el pecho contra el receptor de imagen",
+              "correct": false,
+              "feedback": "Apoyar el pecho contra el receptor forma parte de la PA y coincide con la descripción. ¿Qué paso despeja las escápulas?"
+            },
+            {
+              "label": "Rotar los hombros hacia adelante",
+              "correct": true,
+              "feedback": "Rotar los hombros hacia adelante despeja las escápulas de los campos pulmonares en la referencia. Informa lo que observaste a tu supervisión."
+            }
+          ],
+          "help": "¿Qué paso del posicionamiento mueve la estructura mencionada en la descripción?",
+          "sourceIds": [
+            "radiopaedia-torax-pa",
+            "rcr-criterios-torax-pa"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Se tomó una imagen de tórax PA justo después de que el paciente simulado exhaló todo el aire. Comparada con una en inspiración, ¿qué mostraría?",
+          "options": [
+            {
+              "label": "Un diafragma más alto y menos campos pulmonares visibles",
+              "correct": true,
+              "feedback": "En la espiración, el diafragma se relaja y sube. El volumen torácico disminuye y queda menos campo pulmonar visible."
+            },
+            {
+              "label": "Un diafragma más bajo y más campos pulmonares visibles",
+              "correct": false,
+              "feedback": "Eso ocurre durante la inspiración, cuando el diafragma se contrae y desciende. Piensa qué pasa cuando sale el aire."
+            },
+            {
+              "label": "Escápulas superpuestas sobre los campos pulmonares",
+              "correct": false,
+              "feedback": "La superposición escapular depende de la posición de los hombros. Revisa cómo afecta la espiración al diafragma."
+            },
+            {
+              "label": "Vértices pulmonares cortados en el borde superior",
+              "correct": false,
+              "feedback": "Cortar los vértices pulmonares es un problema de cobertura. Piensa hacia dónde se mueve el diafragma en la espiración."
+            }
+          ],
+          "help": "¿Hacia dónde se mueve el diafragma al relajarse y cómo cambia el volumen del tórax?",
+          "sourceIds": [
+            "openstax-ap2e-respiracao",
+            "radiopaedia-torax-pa"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "De las instrucciones de respiración a la imagen",
+        "body": "Ahora puedes distinguir una imagen de tórax PA de una lateral, ubicar los vértices pulmonares y los ángulos costofrénicos y explicar la posición de los hombros y la apnea en PA. Si falta un criterio, describe lo que observas e informa a tu supervisión.",
+        "line": {
+          "speaker": "caio",
+          "text": "Las instrucciones de respiración forman parte del examen. Dalas con calma y comprueba que el paciente las entendió."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Qué hace el diafragma durante la inspiración profunda que se pide en una imagen de tórax PA?",
+          "options": [
+            {
+              "label": "Se relaja y asciende hacia el tórax",
+              "correct": false,
+              "feedback": "El diafragma se relaja y sube durante la espiración, cuando el aire sale de los pulmones."
+            },
+            {
+              "label": "Permanece quieto mientras solo se mueven las costillas",
+              "correct": false,
+              "feedback": "El diafragma participa activamente en la inspiración junto con las costillas."
+            },
+            {
+              "label": "Se contrae y desciende hacia el abdomen",
+              "correct": true,
+              "feedback": "Durante la inspiración, el diafragma se contrae y desciende. El tórax gana volumen y los pulmones se expanden."
+            },
+            {
+              "label": "Se contrae y asciende hacia los vértices pulmonares",
+              "correct": false,
+              "feedback": "Al contraerse, el diafragma desciende. Si subiera, el volumen torácico disminuiría."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap2e-respiracao"
+          ]
+        },
+        {
+          "prompt": "¿Qué referencias marcan los límites superior e inferior de los campos pulmonares en un tórax PA?",
+          "options": [
+            {
+              "label": "De los vértices pulmonares a los ángulos costofrénicos",
+              "correct": true,
+              "feedback": "La referencia exige los campos pulmonares completos, desde los vértices pulmonares arriba hasta los ángulos costofrénicos abajo y a los lados."
+            },
+            {
+              "label": "Desde las clavículas hasta el mediastino",
+              "correct": false,
+              "feedback": "Las clavículas están cerca de los vértices pulmonares, pero el mediastino está en el centro del tórax."
+            },
+            {
+              "label": "Desde el mentón hasta las crestas ilíacas",
+              "correct": false,
+              "feedback": "Ese campo abarcaría desde la cara hasta la pelvis, mucho más allá de una radiografía de tórax."
+            },
+            {
+              "label": "Desde las escápulas hasta el centro del corazón",
+              "correct": false,
+              "feedback": "Las escápulas deben quedar fuera de los campos pulmonares y el corazón está en el centro, por encima del límite inferior."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-torax-pa",
+            "rcr-criterios-torax-pa",
+            "openstax-ap2e-coracao"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: en el tórax PA, rotar los hombros hacia adelante despeja de los campos pulmonares las...",
+          "item": {
+            "prompt": "¿Qué estructuras salen de los campos pulmonares al rotar los hombros hacia adelante en el tórax PA?",
+            "options": [
+              {
+                "label": "Las clavículas",
+                "correct": false,
+                "feedback": "Las clavículas permanecen en la parte superior del tórax durante ese movimiento."
+              },
+              {
+                "label": "Las costillas",
+                "correct": false,
+                "feedback": "Las costillas forman la caja torácica y aparecen sin importar la posición de los hombros."
+              },
+              {
+                "label": "Las vértebras",
+                "correct": false,
+                "feedback": "Las vértebras están en la línea media y no se desplazan al mover los hombros."
+              },
+              {
+                "label": "Las escápulas",
+                "correct": true,
+                "feedback": "Rotar los hombros hacia adelante desplaza las escápulas fuera de los campos pulmonares."
+              }
+            ],
+            "sourceIds": [
+              "radiopaedia-torax-pa"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "La Sra. Marta pregunta por qué debe contener la respiración en el examen simulado de tórax. ¿Qué explicación corresponde a lo aprendido?",
+            "options": [
+              {
+                "label": "Contener el aire reduce la radiación que necesita el examen",
+                "correct": false,
+                "feedback": "Contener el aire influye en la expansión pulmonar y el movimiento, no en la radiación usada. Recuerda por qué se inspira antes."
+              },
+              {
+                "label": "Contener el aire mantiene los pulmones expandidos e inmóviles",
+                "correct": true,
+                "feedback": "Después de inspirar hondo, contener el aire mantiene los pulmones expandidos y reduce la borrosidad por movimiento."
+              },
+              {
+                "label": "Contener el aire aleja el corazón del receptor de imagen",
+                "correct": false,
+                "feedback": "La distancia entre el corazón y el receptor depende de la proyección, no de la respiración."
+              },
+              {
+                "label": "Contener el aire aparta las escápulas del campo pulmonar",
+                "correct": false,
+                "feedback": "Las escápulas se despejan al rotar los hombros hacia adelante, con o sin apnea."
+              }
+            ],
+            "sourceIds": [
+              "radiologyinfo-torax",
+              "openstax-ap2e-respiracao"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Silueta del tórax de frente con vértices pulmonares, bases, mediastino, diafragma y ángulos costofrénicos rotulados.",
+        "Par de esquemas lado a lado: diafragma bajo en la inspiración y alto en la espiración, con el campo pulmonar destacado."
+      ]
+    },
+    {
+      "id": "m08-02",
+      "code": "M08.02",
+      "title": "Rotación y cobertura del tórax",
+      "objective": "Comparar descripciones de imágenes de tórax PA para distinguir si el problema es de rotación, inspiración o cobertura.",
+      "competency": "Comparar descripciones de imágenes de tórax para identificar el problema técnico.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Estación de visualización de imágenes del laboratorio",
+        "lines": [
+          {
+            "speaker": "lia",
+            "text": "Tengo dos imágenes de tórax del maniquí. En una, las clavículas se ven desiguales respecto a la columna. En la otra, se corta una esquina del pulmón."
+          },
+          {
+            "speaker": "duda",
+            "text": "Yo diría que ambas \"salieron mal\", pero eso no le explica a nadie qué ocurrió."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Pongámosle nombre a cada fallo. ¿Qué miras para comprobar rotación, inspiración y cobertura?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Tres comprobaciones en el tórax PA",
+        "body": "Evalúa un tórax PA con tres comprobaciones. Rotación: los extremos mediales de las clavículas deben estar a igual distancia de las apófisis espinosas y al mismo nivel. Inspiración: cuenta las costillas posteriores sobre el diafragma; las referencias de estudio usan diez como señal de inspiración plena. Cobertura: revisa desde los vértices pulmonares hasta los ángulos costofrénicos, sin superposición del mentón ni de los brazos. Una inspiración escasa altera el aspecto de la silueta cardíaca y mediastínica. Describe el problema técnico a tu supervisión; interpretar la imagen es una tarea distinta.",
+        "keyPoints": [
+          "Rotación: compara la distancia de cada clavícula hasta la línea media de la columna.",
+          "Inspiración: cuenta las costillas posteriores por encima del diafragma.",
+          "Cobertura: revisa desde los vértices pulmonares hasta los ángulos costofrénicos."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "¿Cómo cambia una inspiración profunda los campos pulmonares en una imagen de tórax?",
+          "options": [
+            {
+              "label": "Reduce los campos pulmonares y eleva el diafragma",
+              "correct": false,
+              "feedback": "Campos menores y diafragma alto describen la espiración. Piensa qué ocurre cuando entra el aire."
+            },
+            {
+              "label": "Los campos no cambian, solo salen las escápulas",
+              "correct": false,
+              "feedback": "Rotar los hombros desplaza las escápulas. La inspiración sí cambia el tamaño de los campos pulmonares."
+            },
+            {
+              "label": "Amplía los campos pulmonares y desciende el diafragma",
+              "correct": true,
+              "feedback": "Al inspirar, el diafragma desciende y los pulmones se expanden, así que los campos pulmonares se ven más amplios."
+            },
+            {
+              "label": "Desplaza los campos pulmonares hacia un solo lado",
+              "correct": false,
+              "feedback": "La respiración cambia la altura del diafragma; los campos permanecen en su lado respectivo."
+            }
+          ],
+          "help": "¿Hacia dónde se mueve el diafragma cuando el paciente inspira hondo?",
+          "sourceIds": [
+            "openstax-ap2e-respiracao"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "case-decision",
+          "role": "prediction",
+          "context": "La Profa. Lia va a mostrar una imagen de tórax PA de un maniquí. El tronco quedó rotado, con el lado derecho más alejado del receptor que el lado izquierdo.",
+          "prompt": "Antes de ver la imagen, ¿qué esperas encontrar en las clavículas?",
+          "options": [
+            {
+              "label": "Distancias desiguales hasta la línea media de la columna",
+              "correct": true,
+              "feedback": "Con el tronco rotado, una clavícula se aleja de las apófisis espinosas y la otra se acerca. La referencia usa esa asimetría para detectar rotación."
+            },
+            {
+              "label": "Distancias iguales hasta la línea media de la columna",
+              "correct": false,
+              "feedback": "Las distancias iguales se esperan cuando el tronco está recto. Recuerda cómo se posicionó el maniquí."
+            },
+            {
+              "label": "Ambas clavículas por encima de los vértices pulmonares",
+              "correct": false,
+              "feedback": "La altura de las clavículas respecto a los vértices pulmonares depende de los hombros. Revisa el criterio de simetría para rotación."
+            },
+            {
+              "label": "Ambas clavículas completamente fuera de la imagen",
+              "correct": false,
+              "feedback": "La rotación altera la simetría de las clavículas frente a la columna, pero siguen apareciendo en la imagen."
+            }
+          ],
+          "help": "Imagina dos marcas simétricas al frente del tronco y una línea en la espalda. ¿Qué pasa al girar el tronco?",
+          "sourceIds": [
+            "radiopaedia-torax-pa",
+            "rcr-criterios-torax-pa",
+            "ce-eur-16260-1996"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Asocia cada descripción de imagen de tórax PA con el problema técnico que indica.",
+          "pairs": [
+            {
+              "left": "Clavículas a distancias desiguales de la columna",
+              "right": "Rotación del tronco"
+            },
+            {
+              "left": "Pocas costillas posteriores sobre el diafragma",
+              "right": "Inspiración insuficiente"
+            },
+            {
+              "left": "Un ángulo costofrénico cortado",
+              "right": "Cobertura incompleta en la parte inferior"
+            },
+            {
+              "left": "Escápulas sobre los campos pulmonares",
+              "right": "Hombros sin rotar hacia adelante"
+            }
+          ],
+          "feedbackCorrect": "Nombraste cada problema: rotación, inspiración, cobertura o posición de hombros. Así tu supervisión tiene un punto claro de partida.",
+          "feedbackIncorrect": "Revisa cada pareja. ¿La pista habla de simetría, de cuánto pulmón se ve o del borde del campo?",
+          "help": "Clasifica las pistas según simetría, cantidad de aire en los pulmones o límites del campo.",
+          "sourceIds": [
+            "radiopaedia-torax-pa",
+            "rcr-criterios-torax-pa",
+            "ce-eur-16260-1996"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "Hay dos imágenes de tórax PA del mismo maniquí lado a lado. En la A, las clavículas están al mismo nivel y a igual distancia de la columna, pero los vértices pulmonares quedan cortados. La B incluye vértices pulmonares y ángulos costofrénicos, pero una clavícula queda más lejos de la columna que la otra.",
+          "prompt": "¿Cómo describirías cada problema técnico?",
+          "options": [
+            {
+              "label": "La A muestra rotación y la B tiene cobertura incompleta",
+              "correct": false,
+              "feedback": "Los problemas están invertidos. Las clavículas están simétricas en la A y asimétricas en la B."
+            },
+            {
+              "label": "La A tiene cobertura incompleta y la B muestra rotación",
+              "correct": true,
+              "feedback": "Los vértices pulmonares ausentes en la A indican un problema de cobertura. En la B, las distancias desiguales de las clavículas indican rotación."
+            },
+            {
+              "label": "Tanto la A como la B muestran inspiración insuficiente",
+              "correct": false,
+              "feedback": "Ninguna descripción menciona las costillas posteriores sobre el diafragma, que es el dato para comprobar la inspiración."
+            },
+            {
+              "label": "La A muestra rotación y la B cumple los criterios",
+              "correct": false,
+              "feedback": "Las clavículas simétricas en la A indican ausencia de rotación. Revisa de nuevo las distancias claviculares en la B."
+            }
+          ],
+          "help": "Lee cada descripción dos veces: primero revisa la simetría y después los límites del campo.",
+          "sourceIds": [
+            "radiopaedia-torax-pa"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "Caio describe una imagen de tórax PA del simulador. Las clavículas son simétricas, se ven ambos vértices pulmonares y ángulos costofrénicos y las escápulas están despejadas. Solo cuenta siete costillas posteriores sobre el diafragma, y la silueta cardíaca parece más ancha que en la imagen previa del mismo simulador.",
+          "prompt": "¿Qué descripción técnica debes informar a tu supervisión?",
+          "options": [
+            {
+              "label": "Rotación, porque la silueta cardíaca se ve más ancha",
+              "correct": false,
+              "feedback": "Las clavículas están simétricas, así que no hay señal de rotación. Piensa qué indica el conteo de costillas."
+            },
+            {
+              "label": "Cobertura incompleta, porque faltan algunas costillas",
+              "correct": false,
+              "feedback": "Los vértices pulmonares y los ángulos costofrénicos están incluidos. Revisa qué criterio mide el conteo de costillas."
+            },
+            {
+              "label": "Imagen adecuada, sin nada técnico que informar",
+              "correct": false,
+              "feedback": "Siete costillas posteriores quedan por debajo de la referencia para inspiración plena. Conviene informarlo."
+            },
+            {
+              "label": "Inspiración insuficiente, según el conteo de costillas",
+              "correct": true,
+              "feedback": "Menos costillas posteriores sobre el diafragma indican poca inspiración, lo que puede cambiar el aspecto de la silueta cardíaca. Informa el hallazgo técnico a tu supervisión."
+            }
+          ],
+          "help": "Revisa las tres comprobaciones una por una. ¿Cuál no se cumple?",
+          "sourceIds": [
+            "radiopaedia-torax-pa",
+            "ce-eur-16260-1996"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Nombrar el problema que ves",
+        "body": "Ahora puedes distinguir rotación, inspiración y cobertura en la descripción de un tórax PA. Indica qué criterio falló e infórmalo a tu supervisión. La interpretación y la decisión de repetir la imagen corresponden al equipo.",
+        "line": {
+          "speaker": "lia",
+          "text": "\"La imagen se ve mal\" nos dice muy poco. Nombra el criterio, el lado del paciente y lo que observas."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Cómo quedan los extremos mediales de las clavículas respecto a las apófisis espinosas en un tórax PA sin rotación?",
+          "options": [
+            {
+              "label": "Superpuestos a ellas en la línea media",
+              "correct": false,
+              "feedback": "Si las clavículas se superpusieran a la línea media, ocultarían la referencia necesaria para comparar."
+            },
+            {
+              "label": "A igual distancia a ambos lados",
+              "correct": true,
+              "feedback": "Sin rotación, ambos extremos mediales de las clavículas quedan a la misma distancia de las apófisis espinosas."
+            },
+            {
+              "label": "Uno mucho más cerca de ellas que el otro",
+              "correct": false,
+              "feedback": "Que un extremo quede más cerca que el otro es señal de rotación del tronco."
+            },
+            {
+              "label": "Por encima de ellas, fuera de los campos pulmonares",
+              "correct": false,
+              "feedback": "La altura de las clavículas refleja la posición de los hombros. La rotación se verifica comparando las distancias a la columna."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-torax-pa",
+            "ce-eur-16260-1996"
+          ]
+        },
+        {
+          "prompt": "Una descripción de tórax PA dice: \"Clavículas simétricas. Diez costillas posteriores sobre el diafragma. El ángulo costofrénico izquierdo del paciente está cortado\". ¿Qué criterio falla?",
+          "options": [
+            {
+              "label": "Rotación",
+              "correct": false,
+              "feedback": "Las clavículas simétricas cumplen el criterio de ausencia de rotación."
+            },
+            {
+              "label": "Inspiración",
+              "correct": false,
+              "feedback": "Diez costillas posteriores sobre el diafragma cumplen la referencia de inspiración plena."
+            },
+            {
+              "label": "Posición de las escápulas",
+              "correct": false,
+              "feedback": "La descripción no aporta información sobre dónde quedaron las escápulas."
+            },
+            {
+              "label": "Cobertura",
+              "correct": true,
+              "feedback": "Un ángulo costofrénico cortado significa cobertura incompleta. Además, la descripción precisa el lado del paciente."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-torax-pa",
+            "rcr-criterios-torax-pa",
+            "ce-eur-16260-1996"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: para verificar la rotación en un tórax PA, comparas la distancia de cada clavícula hasta...",
+          "item": {
+            "prompt": "¿Qué referencia usas para comparar las distancias de las clavículas al comprobar la rotación en tórax PA?",
+            "options": [
+              {
+                "label": "Las apófisis espinosas en la línea media de la columna",
+                "correct": true,
+                "feedback": "La referencia compara la distancia desde cada clavícula hasta las apófisis espinosas a lo largo de la columna."
+              },
+              {
+                "label": "Los ángulos costofrénicos en la base de los pulmones",
+                "correct": false,
+                "feedback": "Los ángulos costofrénicos sirven para verificar la cobertura. Para rotación, mira hacia la línea media."
+              },
+              {
+                "label": "Las escápulas en los lados del tórax",
+                "correct": false,
+                "feedback": "La superposición escapular indica si los hombros rotaron hacia adelante. Para la rotación del tronco, compara las clavículas con la línea media."
+              },
+              {
+                "label": "El diafragma por debajo de los pulmones",
+                "correct": false,
+                "feedback": "El diafragma y el conteo de costillas sirven para verificar la inspiración."
+              }
+            ],
+            "sourceIds": [
+              "radiopaedia-torax-pa"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Duda describe una imagen de tórax PA de un maniquí en la que ambos brazos se superponen a las paredes laterales del tórax. ¿Qué criterio de referencia falla?",
+            "options": [
+              {
+                "label": "Rotación, comprobada con las clavículas",
+                "correct": false,
+                "feedback": "La descripción no da información sobre la simetría de las clavículas."
+              },
+              {
+                "label": "Inspiración, comprobada con las costillas",
+                "correct": false,
+                "feedback": "La descripción no indica cuántas costillas se ven sobre el diafragma."
+              },
+              {
+                "label": "Cobertura, con campos libres de superposición",
+                "correct": true,
+                "feedback": "La referencia exige campos pulmonares libres de superposición de los brazos en las paredes laterales del tórax."
+              },
+              {
+                "label": "Apnea durante la exposición",
+                "correct": false,
+                "feedback": "Contener la respiración reduce la borrosidad por movimiento. La descripción señala estructuras superpuestas."
+              }
+            ],
+            "sourceIds": [
+              "radiopaedia-torax-pa"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Dos esquemas del tórax de frente: uno con clavículas simétricas respecto a la línea de las apófisis espinosas y otro con el tronco rotado.",
+        "Esquema del tórax con las costillas posteriores numeradas hasta el diafragma y los cuatro límites de cobertura destacados."
+      ]
+    },
+    {
+      "id": "m08-03",
+      "code": "M08.03",
+      "title": "El abdomen y sus órganos",
+      "objective": "Ubicar los órganos abdominales por cuadrante y reconocer la cobertura necesaria en la proyección AP de abdomen de referencia.",
+      "competency": "Ubicar relaciones anatómicas del abdomen y el campo examinado en descripciones escritas.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Sala de rayos X del laboratorio de simulación",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "name": "Sr. Jorge",
+            "text": "¿Van a tomar una imagen de todo mi abdomen? Es bastante grande. ¿Cabrá todo en una sola imagen?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Buena pregunta, Sr. Jorge. El abdomen va desde justo debajo del diafragma hasta la pelvis. Comprobamos que la imagen cubra toda esa región."
+          },
+          {
+            "speaker": "pixel",
+            "text": "¿Qué cabe dentro de ese espacio? Ubiquemos primero los órganos y después revisemos el campo."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Cuadrantes, órganos y campo",
+        "body": "Dos líneas cruzadas en el ombligo dividen el abdomen en cuatro cuadrantes, nombrados según el lado del paciente. El hígado está bajo el diafragma, en el cuadrante superior derecho. El páncreas queda detrás del estómago. Los riñones se ubican junto a la pared posterior, uno a cada lado de la columna; el hígado deja el derecho algo más bajo. En la proyección AP de abdomen de referencia, el paciente yace en decúbito supino, centrado en la línea media a la altura de las crestas ilíacas. La cobertura abarca del diafragma a las ramas inferiores del pubis e incluye ambas paredes laterales. Sin rotación, costillas y crestas ilíacas son simétricas.",
+        "keyPoints": [
+          "Usa la derecha y la izquierda del paciente para nombrar los cuadrantes.",
+          "El hígado está en el cuadrante superior derecho; los riñones quedan a ambos lados de la columna.",
+          "La cobertura va del diafragma al pubis e incluye ambas paredes laterales del abdomen."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Viste descender el diafragma al inspirar. ¿Qué dos cavidades del tronco separa este músculo?",
+          "options": [
+            {
+              "label": "Las cavidades craneal y torácica",
+              "correct": false,
+              "feedback": "La cavidad craneal está en la cabeza. Piensa en dónde se ubica el diafragma dentro del tronco."
+            },
+            {
+              "label": "Las cavidades abdominal y pélvica",
+              "correct": false,
+              "feedback": "No hay un músculo que separe abdomen y pelvis como lo hace el diafragma. Mira justo por encima de él."
+            },
+            {
+              "label": "Las cavidades pleurales derecha e izquierda",
+              "correct": false,
+              "feedback": "Las cavidades pleurales están lado a lado, con el mediastino entre ellas."
+            },
+            {
+              "label": "Las cavidades torácica y abdominopélvica",
+              "correct": true,
+              "feedback": "El diafragma forma el piso de la cavidad torácica y la separa de la cavidad abdominopélvica."
+            }
+          ],
+          "help": "Imagina qué queda justo arriba y justo debajo del diafragma.",
+          "sourceIds": [
+            "openstax-ap2e-terminologia"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Asocia cada estructura con su ubicación en la referencia.",
+          "pairs": [
+            {
+              "left": "Hígado",
+              "right": "Debajo del diafragma, en el cuadrante superior derecho"
+            },
+            {
+              "left": "Riñones",
+              "right": "Junto a la pared abdominal posterior, uno a cada lado de la columna"
+            },
+            {
+              "left": "Páncreas",
+              "right": "Detrás del estómago"
+            },
+            {
+              "left": "Diafragma",
+              "right": "Encima del abdomen, en el límite con el tórax"
+            }
+          ],
+          "feedbackCorrect": "Completaste el mapa anatómico: hígado arriba a la derecha del paciente, páncreas detrás del estómago, riñones junto a la pared posterior y diafragma en el límite superior.",
+          "feedbackIncorrect": "Empieza por la estructura que marca el límite con el tórax y luego ubica el órgano del cuadrante superior derecho.",
+          "help": "Una de estas estructuras es par y se ubica a ambos lados del cuerpo.",
+          "sourceIds": [
+            "openstax-ap2e-figado",
+            "openstax-ap2e-rins",
+            "openstax-ap2e-terminologia"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena de arriba hacia abajo las referencias que cubre la proyección AP de abdomen.",
+          "items": [
+            "Diafragma",
+            "Hígado y riñones",
+            "Crestas ilíacas",
+            "Ramas inferiores del pubis"
+          ],
+          "feedbackCorrect": "La cobertura va desde el diafragma, pasando por el hígado, los riñones y las crestas ilíacas, hasta las ramas inferiores del pubis.",
+          "feedbackIncorrect": "Empieza en el límite con el tórax y termina en la referencia pélvica más baja de la lista.",
+          "help": "El punto de centraje queda entre los límites superior e inferior.",
+          "sourceIds": [
+            "radiopaedia-abdome-ap",
+            "openstax-ap2e-figado",
+            "openstax-ap2e-rins"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "En el laboratorio, la Profa. Lia describe una imagen AP de abdomen de un maniquí. Las crestas ilíacas están simétricas, ambas paredes laterales están incluidas y se ve el diafragma. El campo termina justo debajo de las crestas ilíacas y corta el pubis.",
+          "prompt": "¿Qué criterio de referencia no cumple esta imagen?",
+          "options": [
+            {
+              "label": "Cobertura inferior, incluyendo el pubis",
+              "correct": true,
+              "feedback": "La referencia exige cubrir hasta las ramas inferiores del pubis, pero la imagen termina justo bajo las crestas ilíacas. Informa la anatomía ausente a tu supervisión."
+            },
+            {
+              "label": "Cobertura superior, incluyendo el diafragma",
+              "correct": false,
+              "feedback": "El diafragma se ve arriba. Revisa dónde termina el campo en la parte inferior."
+            },
+            {
+              "label": "Simetría de crestas ilíacas, sin rotación",
+              "correct": false,
+              "feedback": "Las crestas ilíacas son simétricas, como corresponde sin rotación. Revisa los límites del campo."
+            },
+            {
+              "label": "Cobertura lateral hasta la pared abdominal",
+              "correct": false,
+              "feedback": "Ambas paredes laterales aparecen en la imagen. Revisa qué otro límite quedó fuera."
+            }
+          ],
+          "help": "Revisa los cuatro límites: superior, inferior, izquierdo y derecho.",
+          "sourceIds": [
+            "radiopaedia-abdome-ap"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Una imagen AP de abdomen sin rotación muestra un riñón ligeramente más bajo que el otro. ¿Cuál es el más bajo y por qué?",
+          "options": [
+            {
+              "label": "El izquierdo, por el estómago",
+              "correct": false,
+              "feedback": "Piensa en el órgano grande ubicado sobre el riñón más bajo. El estómago no explica esta diferencia."
+            },
+            {
+              "label": "El izquierdo, por el corazón",
+              "correct": false,
+              "feedback": "El corazón está en el tórax, sobre el diafragma. Piensa en qué lado está el hígado."
+            },
+            {
+              "label": "El derecho, por el hígado",
+              "correct": true,
+              "feedback": "El hígado está encima del riñón derecho, que queda ligeramente más bajo. Es anatomía esperada."
+            },
+            {
+              "label": "El derecho, por el páncreas",
+              "correct": false,
+              "feedback": "El páncreas está detrás del estómago. Revisa qué órgano ocupa gran parte del cuadrante superior derecho."
+            }
+          ],
+          "help": "Busca el órgano grande que ocupa uno de los cuadrantes superiores.",
+          "sourceIds": [
+            "openstax-ap2e-rins",
+            "openstax-ap2e-figado"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "De la ubicación de órganos a la cobertura",
+        "body": "Ahora puedes ubicar el hígado, el páncreas y los riñones usando los cuadrantes del paciente y verificar la cobertura del abdomen AP del diafragma al pubis. Si queda anatomía cortada, nómbrala e informa a tu supervisión.",
+        "line": {
+          "speaker": "caio",
+          "text": "En un abdomen grande, presta doble atención a la cobertura. Comprueba arriba, abajo y ambos lados."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿En qué cuadrante abdominal se ubica el hígado según la referencia?",
+          "options": [
+            {
+              "label": "Cuadrante superior derecho",
+              "correct": true,
+              "feedback": "El hígado se encuentra debajo del diafragma, en el cuadrante superior derecho del paciente."
+            },
+            {
+              "label": "Cuadrante superior izquierdo",
+              "correct": false,
+              "feedback": "El cuadrante superior izquierdo queda en el lado opuesto al hígado."
+            },
+            {
+              "label": "Cuadrante inferior derecho",
+              "correct": false,
+              "feedback": "El hígado está justo bajo el diafragma, por encima del nivel del ombligo."
+            },
+            {
+              "label": "Cuadrante inferior izquierdo",
+              "correct": false,
+              "feedback": "Ese cuadrante está debajo del ombligo y en el lado opuesto al hígado."
+            }
+          ],
+          "sourceIds": [
+            "openstax-ap2e-figado"
+          ]
+        },
+        {
+          "prompt": "¿Dónde se ubica el punto de centraje en la proyección AP de abdomen de referencia?",
+          "options": [
+            {
+              "label": "En la línea media, a la altura del diafragma",
+              "correct": false,
+              "feedback": "El diafragma marca el límite superior del campo. El haz se centra más abajo."
+            },
+            {
+              "label": "A la derecha del paciente, a la altura del hígado",
+              "correct": false,
+              "feedback": "El haz se centra sobre la línea media, no desplazado hacia un órgano."
+            },
+            {
+              "label": "En la línea media, a la altura de las crestas ilíacas",
+              "correct": true,
+              "feedback": "La referencia centra la proyección AP de abdomen en la línea media, al nivel de las crestas ilíacas."
+            },
+            {
+              "label": "En la línea media, a la altura del pubis",
+              "correct": false,
+              "feedback": "El pubis marca el borde inferior del campo, por debajo del punto de centraje."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-abdome-ap"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: las líneas que forman los cuatro cuadrantes del abdomen se cruzan en el...",
+          "item": {
+            "prompt": "¿En qué punto se cruzan las dos líneas que dividen el abdomen en cuatro cuadrantes?",
+            "options": [
+              {
+                "label": "En el diafragma",
+                "correct": false,
+                "feedback": "El diafragma es el límite superior del abdomen. Busca más cerca del centro."
+              },
+              {
+                "label": "En el ombligo",
+                "correct": true,
+                "feedback": "Una línea horizontal y una vertical se cruzan en el ombligo para formar los cuatro cuadrantes."
+              },
+              {
+                "label": "En el pubis",
+                "correct": false,
+                "feedback": "El pubis queda en el límite inferior, muy por debajo del centro de los cuadrantes."
+              },
+              {
+                "label": "En el esternón",
+                "correct": false,
+                "feedback": "El esternón está en el tórax, por encima del diafragma."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap2e-terminologia"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En la simulación, el Sr. Jorge señala por encima del ombligo, del lado de su mano izquierda. ¿Qué cuadrante te está indicando?",
+            "options": [
+              {
+                "label": "Cuadrante superior derecho",
+                "correct": false,
+                "feedback": "La altura es correcta, pero el lado se nombra según el paciente: señaló su propia izquierda."
+              },
+              {
+                "label": "Cuadrante inferior izquierdo",
+                "correct": false,
+                "feedback": "El lado es correcto, pero señaló por encima del ombligo."
+              },
+              {
+                "label": "Cuadrante inferior derecho",
+                "correct": false,
+                "feedback": "Señaló a su izquierda y por encima del ombligo. Revisa ambas partes del nombre del cuadrante."
+              },
+              {
+                "label": "Cuadrante superior izquierdo",
+                "correct": true,
+                "feedback": "Por encima del ombligo y en el lado izquierdo del paciente corresponde al cuadrante superior izquierdo."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap2e-terminologia"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Abdomen de frente con las dos líneas cruzándose en el ombligo, los cuatro cuadrantes nombrados según el paciente y el hígado, páncreas y riñones ubicados.",
+        "Rectángulo del campo del abdomen AP sobre la silueta, con diafragma, crestas ilíacas, ramas inferiores del pubis y paredes laterales marcados."
+      ]
+    },
+    {
+      "id": "m08-04",
+      "code": "M08.04",
+      "title": "El cráneo y la cara",
+      "objective": "Relacionar referencias del cráneo y la cara con las proyecciones PA y lateral, y describir cómo se orienta la cabeza en cada una.",
+      "competency": "Relacionar referencias anatómicas, proyecciones y orientación del cráneo y la cara en descripciones escritas.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Laboratorio de anatomía con cráneo didáctico",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Cráneo en PA, cráneo lateral. En el maniquí parece fácil, pero nunca encuentro el nasión."
+          },
+          {
+            "speaker": "lia",
+            "text": "Toma el cráneo didáctico. Busca primero los huesos y las aberturas. Una vez que los reconoces, el punto de centraje resulta más fácil de hallar."
+          },
+          {
+            "speaker": "pixel",
+            "text": "De acuerdo, primero las referencias anatómicas. Después vemos qué pide cada proyección."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Referencias para posicionar la cabeza",
+        "body": "El cráneo adulto tiene 22 huesos: 8 en la bóveda craneal y 14 en la cara; solo la mandíbula se mueve. De adelante hacia atrás, el contorno sigue frontal, parietales y occipital. El nasión es la depresión media entre los ojos, donde se unen el frontal y los huesos nasales. El conducto auditivo externo, abertura del oído, está en el temporal. En la proyección PA de referencia, frente y nariz apoyan en el receptor y el haz sale por el nasión. En la lateral, el plano sagital medio queda paralelo al receptor, se centra 4 cm arriba del conducto y las articulaciones temporomandibulares se superponen.",
+        "keyPoints": [
+          "El nasión se ubica en la línea media, entre los ojos.",
+          "PA: frente y nariz apoyan contra el receptor.",
+          "Lateral: el plano sagital medio queda paralelo al receptor."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "¿Qué plano divide el cuerpo en mitades derecha e izquierda y sirve para alinear la cabeza?",
+          "options": [
+            {
+              "label": "Plano sagital medio",
+              "correct": true,
+              "feedback": "El plano sagital medio recorre la línea media y divide el cuerpo en mitades derecha e izquierda. Úsalo para alinear la cabeza."
+            },
+            {
+              "label": "Plano coronal o frontal",
+              "correct": false,
+              "feedback": "El plano coronal separa la parte anterior de la posterior. Piensa qué plano recorre la línea media."
+            },
+            {
+              "label": "Plano transversal o axial",
+              "correct": false,
+              "feedback": "El plano transversal separa lo superior de lo inferior. Busca el plano que divide derecha e izquierda."
+            },
+            {
+              "label": "Un plano oblicuo del tronco",
+              "correct": false,
+              "feedback": "Un plano oblicuo cruza el cuerpo en ángulo y no lo divide en mitades derecha e izquierda iguales."
+            }
+          ],
+          "help": "Imagina un plano que atraviesa el centro de la frente y la nariz.",
+          "sourceIds": [
+            "openstax-ap2e-terminologia"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Asocia cada referencia anatómica con su ubicación en la cabeza.",
+          "pairs": [
+            {
+              "left": "Nasión",
+              "right": "En la línea media, entre los ojos"
+            },
+            {
+              "left": "Conducto auditivo externo",
+              "right": "La abertura del oído en el hueso temporal"
+            },
+            {
+              "left": "Mandíbula",
+              "right": "El hueso facial móvil que forma el maxilar inferior"
+            },
+            {
+              "left": "Huesos nasales",
+              "right": "Dos huesos pequeños en el puente de la nariz"
+            }
+          ],
+          "feedbackCorrect": "El nasión está en la línea media, el conducto auditivo se abre en el temporal, la mandíbula forma la parte inferior y los huesos nasales forman el puente de la nariz.",
+          "feedbackIncorrect": "Empieza separando la referencia ubicada en la línea media facial de la que está en el costado de la cabeza.",
+          "help": "Solo una de estas referencias es una abertura y solo una es un hueso móvil.",
+          "sourceIds": [
+            "openstax-ap2e-cranio",
+            "radiopaedia-nasio"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena de adelante hacia atrás los huesos que forman el contorno lateral del cráneo.",
+          "items": [
+            "Huesos nasales",
+            "Hueso frontal",
+            "Huesos parietales",
+            "Hueso occipital"
+          ],
+          "feedbackCorrect": "El contorno va desde los huesos nasales hasta el frontal, los parietales y el occipital. Sigue ese recorrido al verificar la cobertura en un cráneo lateral.",
+          "feedbackIncorrect": "Empieza por la nariz, sube a la frente y termina en la parte posterior de la cabeza.",
+          "help": "Empieza en la cara y termina en la parte posterior de la cabeza.",
+          "sourceIds": [
+            "openstax-ap2e-cranio"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "La Profa. Lia describe una imagen lateral de cráneo de un maniquí. Las articulaciones temporomandibulares aparecen separadas, una delante de la otra, en lugar de superponerse.",
+          "prompt": "¿Qué indica esto sobre la posición de la cabeza?",
+          "options": [
+            {
+              "label": "La frente y la nariz no tocaban el receptor",
+              "correct": false,
+              "feedback": "El apoyo de frente y nariz corresponde a la proyección PA. Piensa cómo debe quedar el plano sagital medio en una lateral."
+            },
+            {
+              "label": "El campo cortó el hueso occipital",
+              "correct": false,
+              "feedback": "Ambas articulaciones aparecen en el campo; la pista es su separación. Revisa el criterio de alineación."
+            },
+            {
+              "label": "El plano sagital medio no quedó paralelo",
+              "correct": true,
+              "feedback": "La proyección lateral exige el plano sagital medio paralelo al receptor y articulaciones superpuestas. Su separación sugiere rotación o inclinación de la cabeza."
+            },
+            {
+              "label": "La mandíbula se movió durante la exposición",
+              "correct": false,
+              "feedback": "El movimiento produciría borrosidad. Revisa cómo la posición de la cabeza hace que las dos articulaciones aparezcan separadas."
+            }
+          ],
+          "help": "Imagina dos estructuras idénticas en lados opuestos de la cabeza vistas exactamente de lado.",
+          "sourceIds": [
+            "radiopaedia-cranio-perfil"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Una descripción dice: \"Frente y nariz contra el receptor, haz saliendo por el nasión\". ¿Qué proyección es y por dónde entró el haz?",
+          "options": [
+            {
+              "label": "Lateral, entrando por un costado de la cabeza",
+              "correct": false,
+              "feedback": "En una proyección lateral el costado de la cabeza apoya contra el receptor. Compara eso con los puntos de apoyo descritos."
+            },
+            {
+              "label": "PA, entrando por la parte posterior de la cabeza",
+              "correct": true,
+              "feedback": "El apoyo de frente y nariz y la salida por el nasión describen un trayecto PA, de atrás hacia adelante."
+            },
+            {
+              "label": "AP, entrando a través de la frente",
+              "correct": false,
+              "feedback": "En una proyección AP el haz entra por adelante. Aquí el haz sale por el nasión, al frente."
+            },
+            {
+              "label": "PA, entrando a través del nasión",
+              "correct": false,
+              "feedback": "PA es correcto, pero en esta posición el haz sale por el nasión, no entra por él."
+            }
+          ],
+          "help": "Fíjate qué parte de la cabeza toca el receptor y dónde queda el receptor frente al tubo de rayos X.",
+          "sourceIds": [
+            "radiopaedia-cranio-pa",
+            "radiopaedia-nasio"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "De las referencias a la posición de la cabeza",
+        "body": "Ahora puedes ubicar el nasión, el conducto auditivo externo, la mandíbula y los huesos del contorno craneal, y describir la alineación de la cabeza en PA y lateral. Informa cualquier problema técnico a tu supervisión.",
+        "line": {
+          "speaker": "lia",
+          "text": "Ubica la referencia en el cráneo didáctico antes de pasar al equipo. Así resulta mucho más fácil describir la imagen."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Qué partes de la cabeza tocan el receptor en la proyección PA de cráneo de referencia?",
+          "options": [
+            {
+              "label": "La nuca y la parte superior de la cabeza",
+              "correct": false,
+              "feedback": "Con la nuca contra el receptor, la cara miraría hacia el tubo. Revisa el sentido de la PA."
+            },
+            {
+              "label": "Una oreja y la sien del mismo lado",
+              "correct": false,
+              "feedback": "Apoyar oreja y sien gira la cabeza de lado, como en una proyección lateral."
+            },
+            {
+              "label": "El mentón y la punta de la nariz",
+              "correct": false,
+              "feedback": "Apoyar el mentón aleja la frente del receptor. Revisa los puntos de apoyo de la referencia."
+            },
+            {
+              "label": "La frente y la nariz",
+              "correct": true,
+              "feedback": "La frente y la nariz apoyan contra el receptor en la proyección PA de referencia."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-cranio-pa"
+          ]
+        },
+        {
+          "prompt": "En la proyección lateral de cráneo de referencia, el centraje queda unos 4 cm arriba de ¿qué referencia?",
+          "options": [
+            {
+              "label": "El nasión",
+              "correct": false,
+              "feedback": "El nasión es el punto de salida del haz en PA, sobre la línea media de la cara."
+            },
+            {
+              "label": "El conducto auditivo externo",
+              "correct": true,
+              "feedback": "La referencia centra unos 4 cm por encima del conducto auditivo externo en una lateral."
+            },
+            {
+              "label": "El ángulo de la mandíbula",
+              "correct": false,
+              "feedback": "El ángulo de la mandíbula queda bastante por debajo del punto de centraje del cráneo lateral."
+            },
+            {
+              "label": "El canto externo del ojo",
+              "correct": false,
+              "feedback": "El canto externo del ojo está en la parte anterior de la cara, lejos del centro de un cráneo lateral."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-cranio-perfil"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: en una proyección lateral de cráneo, el plano sagital medio queda... al receptor.",
+          "item": {
+            "prompt": "¿Cómo se alinea el plano sagital medio con el receptor en una proyección lateral de cráneo?",
+            "options": [
+              {
+                "label": "Perpendicular al receptor",
+                "correct": false,
+                "feedback": "Así la cabeza quedaría de frente al receptor. En la lateral, el costado de la cabeza apoya contra él."
+              },
+              {
+                "label": "Con un ángulo de 45°",
+                "correct": false,
+                "feedback": "Ese ángulo produciría una posición oblicua, no lateral."
+              },
+              {
+                "label": "Paralelo al receptor",
+                "correct": true,
+                "feedback": "El plano sagital medio queda paralelo al receptor en la proyección lateral."
+              },
+              {
+                "label": "Apoyado contra el receptor",
+                "correct": false,
+                "feedback": "El plano sagital medio es un plano imaginario que atraviesa el centro de la cabeza."
+              }
+            ],
+            "sourceIds": [
+              "radiopaedia-cranio-perfil"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En la simulación, el Sr. Jorge pregunta en qué hueso está la abertura del oído que usaste como referencia. ¿Qué le respondes?",
+            "options": [
+              {
+                "label": "En el hueso temporal",
+                "correct": true,
+                "feedback": "El conducto auditivo externo, la abertura del oído, está en el hueso temporal, en el costado del cráneo."
+              },
+              {
+                "label": "En el hueso frontal",
+                "correct": false,
+                "feedback": "El hueso frontal forma la frente, en la parte anterior del cráneo."
+              },
+              {
+                "label": "En el hueso occipital",
+                "correct": false,
+                "feedback": "El hueso occipital forma la parte posterior del cráneo, detrás del oído."
+              },
+              {
+                "label": "En la mandíbula",
+                "correct": false,
+                "feedback": "La mandíbula es el hueso inferior de la cara, debajo del oído."
+              }
+            ],
+            "sourceIds": [
+              "openstax-ap2e-cranio"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Cráneo en vista lateral con huesos nasales, frontal, parietal, occipital, temporal, conducto auditivo externo y mandíbula rotulados, y el punto 4 cm arriba del conducto.",
+        "Dos esquemas vistos desde arriba: cabeza en PA (frente y nariz en el receptor) y en lateral (plano sagital medio paralelo al receptor)."
+      ]
+    },
+    {
+      "id": "m08-05",
+      "code": "M08.05",
+      "title": "Adaptarse al paciente y al entorno",
+      "objective": "Elegir adaptaciones seguras de posicionamiento y comunicación cuando la configuración habitual no sirve para el paciente.",
+      "competency": "Elegir comunicación y adaptación técnica segura ante variaciones de contexto y de paciente.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Unidad de hospitalización simulada con equipo portátil",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "name": "Sra. Marta",
+            "text": "Hoy no puedo ponerme de pie. Además me pongo nerviosa cuando me piden que contenga el aire."
+          },
+          {
+            "speaker": "caio",
+            "text": "No se preocupe, Sra. Marta. Tomaremos la imagen con usted sentada en la cama. Primero ensayemos juntos las instrucciones de respiración."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Cuando el estándar no sirve, ¿qué cambia en la imagen y en cómo lo explicamos?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Adaptar el plan y mantener los criterios",
+        "body": "Si el paciente no puede ponerse de pie, la referencia describe un tórax AP sentado lo más erguido posible, con la espalda contra el receptor y apoyo de almohadas si hace falta. Como el corazón queda más lejos del receptor, la silueta mediastínica se magnifica; el corazón no se ve del mismo tamaño en AP y en PA. Adapta también tus palabras: usa lenguaje sencillo, verifica la comprensión, ensaya la apnea y avisa cuándo volver a respirar. Un paciente grande puede requerir dos imágenes para cubrir el abdomen. Ante un posible embarazo, haz una pausa y avisa al equipo antes de exponer.",
+        "keyPoints": [
+          "Si el paciente no puede ponerse de pie, la referencia de tórax AP indica sentarlo lo más erguido posible.",
+          "La geometría AP magnifica la silueta cardíaca.",
+          "Si la paciente puede estar embarazada, haz una pausa y avisa al equipo."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recuerda la geometría: ¿qué pasa con la imagen de un objeto al alejarlo del receptor si lo demás no cambia?",
+          "options": [
+            {
+              "label": "Se ve más pequeña",
+              "correct": false,
+              "feedback": "Piensa de nuevo en qué ocurre cuando un objeto se aleja del receptor de imagen."
+            },
+            {
+              "label": "Se ve más grande",
+              "correct": true,
+              "feedback": "Alejar el objeto del receptor produce magnificación. Eso ocurre con el corazón en una proyección AP de tórax."
+            },
+            {
+              "label": "Se ve del mismo tamaño",
+              "correct": false,
+              "feedback": "La distancia al receptor modifica el tamaño en la imagen. Recuerda la geometría del haz."
+            },
+            {
+              "label": "Se ve invertida",
+              "correct": false,
+              "feedback": "La distancia al receptor afecta el tamaño; la imagen mantiene su orientación."
+            }
+          ],
+          "help": "El haz diverge desde el tubo. Piensa en una sombra cuando alejas un objeto de la pared.",
+          "sourceIds": [
+            "radiopaedia-torax-ap"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Asocia cada situación con la adaptación descrita en la referencia.",
+          "pairs": [
+            {
+              "left": "El paciente no puede ponerse de pie",
+              "right": "Tórax AP, sentado lo más erguido posible"
+            },
+            {
+              "left": "El paciente no se sostiene sentado sin apoyo",
+              "right": "Usar almohadas como soporte"
+            },
+            {
+              "left": "Abdomen de un paciente grande",
+              "right": "Dos imágenes para cubrir todo el abdomen"
+            },
+            {
+              "left": "Las instrucciones de respiración ponen nervioso al paciente",
+              "right": "Ensayar las instrucciones antes en lenguaje sencillo"
+            }
+          ],
+          "feedbackCorrect": "Cada situación cuenta con una adaptación en la referencia. Informa al equipo lo observado y tu propuesta; el equipo decide cómo proceder.",
+          "feedbackIncorrect": "Separa cuáles casos tratan de posicionamiento, cuáles de tamaño de campo y cuáles de comunicación.",
+          "help": "Una de las situaciones se resuelve únicamente mediante la conversación.",
+          "sourceIds": [
+            "radiopaedia-torax-ap",
+            "radiopaedia-abdome-ap",
+            "esr-efrs-seguranca-2019"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena los pasos para dar las instrucciones de respiración según lo enseñado en esta lección.",
+          "items": [
+            "Explicar el examen en lenguaje sencillo",
+            "Comprobar que el paciente entendió",
+            "Pedir al paciente que inspire y contenga el aire",
+            "Esperar la exposición mientras contiene el aire",
+            "Avisar al paciente que ya puede respirar"
+          ],
+          "feedbackCorrect": "Explicas y verificas la comprensión, pides la apnea para la exposición y avisas cuándo puede volver a respirar.",
+          "feedbackIncorrect": "Explica y comprueba la comprensión antes de dar la indicación. Avisar que puede respirar va al final.",
+          "help": "Dale tiempo al paciente para comprender la indicación antes de pedirle que contenga el aire.",
+          "sourceIds": [
+            "radiopaedia-torax-ap",
+            "esr-efrs-seguranca-2019"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "En la simulación, la Sra. Marta está sentada en la cama para un tórax AP. Su historia clínica indica 34 años. Mientras Duda acomoda las almohadas, la Sra. Marta dice: \"Tengo retraso menstrual. ¿Hay algún problema?\". El equipo ya está listo y la unidad tiene mucha actividad.",
+          "prompt": "¿Qué debes hacer ahora?",
+          "options": [
+            {
+              "label": "Seguir porque el tórax queda lejos del abdomen",
+              "correct": false,
+              "feedback": "El equipo evalúa ese riesgo. Seguir adelante le quitaría la oportunidad de decidir."
+            },
+            {
+              "label": "Decirle que no hay riesgo y pedirle que se relaje",
+              "correct": false,
+              "feedback": "Tranquilizarla así sería emitir un juicio clínico. ¿Quién necesita conocer lo que te dijo?"
+            },
+            {
+              "label": "Cancelar el examen y enviarla a casa",
+              "correct": false,
+              "feedback": "La decisión de cancelar también corresponde al equipo. Haz una pausa, informa lo que dijo y pide apoyo."
+            },
+            {
+              "label": "Hacer una pausa y avisar al equipo antes de exponer",
+              "correct": true,
+              "feedback": "El equipo debe conocer un posible embarazo antes de la exposición. Haz una pausa, informa lo que dijo la paciente y espera indicaciones según el protocolo."
+            }
+          ],
+          "help": "¿Quién necesita saber lo que dijo antes de continuar con el examen?",
+          "sourceIds": [
+            "radiologyinfo-torax"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "En la simulación, el Sr. Jorge usa audífono y silla de ruedas y no puede ponerse de pie. La solicitud es para un examen de tórax. Caio te pide proponer una posición y una forma de dar las instrucciones; el equipo tomará la decisión final.",
+          "prompt": "¿Qué plan coincide con lo que aprendiste?",
+          "options": [
+            {
+              "label": "Sentarlo lo más erguido posible y ensayar antes las instrucciones",
+              "correct": true,
+              "feedback": "Sentarlo erguido es la adaptación de referencia si no puede ponerse de pie, y ensayar las instrucciones permite verificar la comprensión. Comparte la propuesta con el equipo."
+            },
+            {
+              "label": "Pedir a dos colegas que lo sostengan de pie y darle las instrucciones muy fuerte",
+              "correct": false,
+              "feedback": "Sostenerlo de pie implica riesgo de caída y hablar más fuerte no garantiza comprensión. Recuerda la adaptación sentado."
+            },
+            {
+              "label": "Sentarlo y omitir las instrucciones de respiración para no confundirlo",
+              "correct": false,
+              "feedback": "La imagen requiere apnea tras inspiración. Adapta la manera de explicar las instrucciones para que pueda seguirlas."
+            },
+            {
+              "label": "Colocarlo en decúbito prono y hacer gestos durante la exposición",
+              "correct": false,
+              "feedback": "La referencia indica posición sentada. Dar la indicación durante la exposición no deja tiempo para comprobar la comprensión."
+            }
+          ],
+          "help": "Busca dos adaptaciones: una de posicionamiento y otra de comunicación.",
+          "sourceIds": [
+            "radiopaedia-torax-ap",
+            "esr-efrs-seguranca-2019"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Adaptar el plan y cuidar al paciente",
+        "body": "Ahora puedes reconocer cuándo el estándar no sirve, explicar por qué un tórax AP magnifica la silueta cardíaca y adaptar las instrucciones de respiración. Si el paciente menciona un posible embarazo o tienes dudas, haz una pausa y avisa al equipo.",
+        "line": {
+          "speaker": "caio",
+          "text": "Adaptarse al paciente es parte del trabajo. Pregunta primero y mantén informado al equipo."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Por qué la silueta cardíaca se ve más grande en un tórax AP que en un PA?",
+          "options": [
+            {
+              "label": "Porque el paciente inspira menos estando sentado",
+              "correct": false,
+              "feedback": "La inspiración influye en la imagen, pero la magnificación de este ejemplo proviene de la geometría de proyección."
+            },
+            {
+              "label": "Porque el examen portátil usa un haz de mayor energía",
+              "correct": false,
+              "feedback": "La referencia atribuye esta magnificación a la distancia respecto al receptor."
+            },
+            {
+              "label": "Porque el corazón queda más lejos del receptor",
+              "correct": true,
+              "feedback": "En AP, el corazón queda más alejado del receptor, por lo que la silueta mediastínica se ve magnificada."
+            },
+            {
+              "label": "Porque las escápulas se superponen al mediastino",
+              "correct": false,
+              "feedback": "La posición de las escápulas no cambia el tamaño de la silueta cardíaca."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-torax-ap"
+          ]
+        },
+        {
+          "prompt": "En la simulación, la Sra. Marta no entendió \"inspire y contenga el aire\" la primera vez. ¿Qué haces antes de exponer?",
+          "options": [
+            {
+              "label": "Reformular las instrucciones y comprobar si entendió",
+              "correct": true,
+              "feedback": "Usa lenguaje sencillo y comprueba la comprensión antes de dar la indicación, para que logre contener el aire en inspiración plena."
+            },
+            {
+              "label": "Repetir exactamente las mismas palabras más fuerte",
+              "correct": false,
+              "feedback": "Subir el volumen no aclara lo que no se entendió. Prueba con palabras más sencillas y verifica."
+            },
+            {
+              "label": "Omitir las instrucciones y seguir con el examen",
+              "correct": false,
+              "feedback": "Sin las instrucciones, la paciente puede perder la apnea necesaria para esta proyección."
+            },
+            {
+              "label": "Pedir al acompañante que sujete el tórax de la paciente",
+              "correct": false,
+              "feedback": "Sujetar el tórax no aclara la indicación y expone a otra persona cerca del haz."
+            }
+          ],
+          "sourceIds": [
+            "esr-efrs-seguranca-2019",
+            "radiopaedia-torax-ap"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: si el paciente no puede ponerse de pie, la referencia de tórax AP indica sentarlo lo más... posible.",
+          "item": {
+            "prompt": "¿Cómo se posiciona al paciente simulado para un tórax AP cuando no puede ponerse de pie?",
+            "options": [
+              {
+                "label": "Acostado de lado con los brazos levantados",
+                "correct": false,
+                "feedback": "La referencia para el tórax AP portátil describe al paciente sentado."
+              },
+              {
+                "label": "Sentado lo más erguido posible",
+                "correct": true,
+                "feedback": "En la referencia, el paciente se sienta lo más erguido posible con la espalda contra el receptor."
+              },
+              {
+                "label": "De pie con el pecho contra el receptor",
+                "correct": false,
+                "feedback": "De pie con el pecho contra el receptor corresponde a PA, pero este paciente no puede ponerse de pie."
+              },
+              {
+                "label": "Acostado en decúbito prono sobre el receptor",
+                "correct": false,
+                "feedback": "En decúbito prono el pecho toca el receptor; la referencia AP indica apoyar la espalda contra él."
+              }
+            ],
+            "sourceIds": [
+              "radiopaedia-torax-ap"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En un abdomen AP simulado de un paciente grande, una sola imagen no abarca del diafragma al pubis. ¿Qué adaptación describe la referencia?",
+            "options": [
+              {
+                "label": "Aumentar la distancia hasta que quepa todo el campo",
+                "correct": false,
+                "feedback": "La referencia describe dividir la cobertura abdominal en más de una imagen para este caso."
+              },
+              {
+                "label": "Aceptar la imagen aunque falte la parte inferior",
+                "correct": false,
+                "feedback": "Si falta anatomía inferior, la cobertura es incompleta. Informa al equipo qué quedó fuera."
+              },
+              {
+                "label": "Tomar dos imágenes para cubrir todo el abdomen",
+                "correct": true,
+                "feedback": "La referencia indica dos imágenes para cubrir todo el abdomen en pacientes grandes. Confirma el plan con el equipo."
+              },
+              {
+                "label": "Cambiar el examen de abdomen por un tórax AP",
+                "correct": false,
+                "feedback": "Cambiar de examen modifica la solicitud y deja el abdomen sin cubrir. Esa decisión no corresponde al estudiante."
+              }
+            ],
+            "sourceIds": [
+              "radiopaedia-abdome-ap"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Dos esquemas laterales del tronco: PA con el corazón cerca del receptor y AP con el corazón lejos, mostrando la silueta mayor en AP.",
+        "Línea de tiempo de la conversación: explicar, comprobar, pedir apnea, exposición y avisar que puede respirar."
+      ]
+    },
+    {
+      "id": "m08-06",
+      "code": "M08.06",
+      "title": "De la solicitud a la revisión de la imagen",
+      "objective": "Seguir un caso nuevo desde la solicitud hasta la revisión de la imagen, comprobando identidad, región y adecuación técnica.",
+      "competency": "Integrar identificación, región examinada y adecuación técnica en un caso nuevo.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Recepción y sala de rayos X del laboratorio",
+        "lines": [
+          {
+            "speaker": "lia",
+            "text": "Hoy recorreremos un caso completo. Llegó una solicitud de tórax PA para el Sr. Jorge. ¿Por dónde empiezas?"
+          },
+          {
+            "speaker": "duda",
+            "text": "Estaba por llamar \"¿Sr. Jorge?\" y hacerlo pasar. Entonces vi que hay dos Jorge en la lista."
+          },
+          {
+            "speaker": "pixel",
+            "text": "La primera verificación es la identidad del paciente. Después revisamos la solicitud. Recorramos todo el caso."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Cuatro verificaciones de principio a fin",
+        "body": "Empieza por la persona: pídele su nombre completo y fecha de nacimiento y compáralos con la solicitud y la pulsera. Que el paciente diga sus propios datos; una pregunta de sí o no como \"¿Es usted el Sr. Jorge?\" no verifica la identidad. Luego comprueba que el examen, la región y el lado de la solicitud coincidan con la persona. Antes de exponer, confirma posición, marcador de lado e instrucciones de respiración. Por último, revisa cobertura, rotación e inspiración. Si algo no coincide en cualquier etapa, haz una pausa, describe la discrepancia y pide apoyo al equipo sin alterar el registro.",
+        "keyPoints": [
+          "Verifica paciente, solicitud, preparación e imagen.",
+          "Pide al paciente que diga su nombre completo y fecha de nacimiento.",
+          "Ante una discrepancia, haz una pausa, descríbela y pide apoyo."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Recuerda la primera unidad: ¿cómo verificas la identidad de un paciente antes del examen?",
+          "options": [
+            {
+              "label": "Llamándolo por su primer nombre en la sala de espera",
+              "correct": false,
+              "feedback": "Más de una persona puede compartir el nombre y alguien podría responder por error. Pide al paciente dos identificadores."
+            },
+            {
+              "label": "Comprobando su número de cama o de habitación",
+              "correct": false,
+              "feedback": "La cama o la habitación indican una ubicación. ¿Qué datos debe proporcionar el propio paciente?"
+            },
+            {
+              "label": "Pidiéndole que diga su nombre completo y fecha de nacimiento",
+              "correct": true,
+              "feedback": "El paciente dice ambos identificadores y tú los comparas con la solicitud y la pulsera."
+            },
+            {
+              "label": "Preguntando \"¿Usted es el Sr. Jorge?\" y esperando respuesta",
+              "correct": false,
+              "feedback": "Una pregunta de sí o no puede inducir a asentir por error. Pídele que diga sus propios datos."
+            }
+          ],
+          "help": "Deja que el paciente aporte la información con sus propias palabras.",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019",
+            "who-identificacao-paciente-2007"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena las cuatro verificaciones en secuencia.",
+          "items": [
+            "Paciente: pedirle que diga sus identificadores",
+            "Solicitud: examen, región y lado",
+            "Preparación: posición, marcador e instrucciones",
+            "Imagen: cobertura, rotación e inspiración"
+          ],
+          "feedbackCorrect": "Paciente, solicitud, preparación e imagen. Cada verificación ayuda a detectar fallos antes del paso siguiente.",
+          "feedbackIncorrect": "Verifica la identidad antes de revisar la solicitud en detalle. La revisión de la imagen va al final.",
+          "help": "La primera verificación ocurre antes de que el paciente entre en la sala.",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Asocia cada situación con la verificación que debe detectarla.",
+          "pairs": [
+            {
+              "left": "Dos pacientes comparten el mismo nombre",
+              "right": "Verificación de identidad del paciente"
+            },
+            {
+              "left": "La solicitud dice tórax, pero el paciente dice rodilla",
+              "right": "Verificación de la solicitud"
+            },
+            {
+              "left": "Falta el marcador de lado durante la preparación",
+              "right": "Verificación de la preparación"
+            },
+            {
+              "left": "Un ángulo costofrénico quedó cortado",
+              "right": "Revisión de la imagen"
+            }
+          ],
+          "feedbackCorrect": "Cada situación pertenece a una verificación distinta. Saber en qué paso detectaste el fallo facilita explicárselo al equipo.",
+          "feedbackIncorrect": "En cada caso, pregúntate si se refiere a la identidad, la solicitud, la preparación o la imagen terminada.",
+          "help": "Uno de estos problemas solo puede verse después de tomar la imagen.",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019",
+            "radiopaedia-torax-pa"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "Llega una solicitud de abdomen AP para \"Marta Souza\", nacida en 1961 según la historia clínica simulada. La paciente dice el mismo nombre pero otra fecha de nacimiento. Tiene prisa. Un colega de recepción comenta: \"Seguro es un error de escritura. Cámbialo en el sistema y sigue\".",
+          "prompt": "¿Cuál es el siguiente paso seguro?",
+          "options": [
+            {
+              "label": "Cambiar la fecha en el sistema y seguir con el examen",
+              "correct": false,
+              "feedback": "Alterar el registro por tu cuenta oculta la discrepancia y deja la identidad sin confirmar."
+            },
+            {
+              "label": "Hacer una pausa, describir la discrepancia y pedir apoyo",
+              "correct": true,
+              "feedback": "Si uno de los identificadores no coincide, el examen no empieza. Informa lo encontrado al equipo para que aclare la identidad y el registro."
+            },
+            {
+              "label": "Seguir con el examen porque el nombre coincide",
+              "correct": false,
+              "feedback": "Un solo identificador no basta: dos personas pueden tener el mismo nombre y distinta fecha de nacimiento. ¿Qué exige la discrepancia?"
+            },
+            {
+              "label": "Pedirle que confirme la fecha que figura en la ficha",
+              "correct": false,
+              "feedback": "Leer la fecha convierte la verificación en una pregunta de sí o no. Haz una pausa y pide apoyo al equipo para aclarar la discrepancia."
+            }
+          ],
+          "help": "Uno de los dos identificadores no coincide. ¿Quién puede resolverlo antes de iniciar el examen?",
+          "sourceIds": [
+            "esr-efrs-seguranca-2019",
+            "who-identificacao-paciente-2007"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "En la simulación, se verificaron la identidad del Sr. Jorge y su solicitud de tórax PA. El equipo acordó la preparación y el marcador de lado. En la imagen del simulador, las clavículas están a igual distancia de la columna, hay diez costillas posteriores sobre el diafragma y se ven los vértices pulmonares, pero el ángulo costofrénico derecho del paciente está cortado.",
+          "prompt": "¿Cómo cierras la revisión de este caso?",
+          "options": [
+            {
+              "label": "Registrar la imagen como adecuada porque no hay rotación",
+              "correct": false,
+              "feedback": "Las clavículas cumplen el criterio de rotación, pero revisa también la cobertura de los ángulos costofrénicos."
+            },
+            {
+              "label": "Repetir la imagen por tu cuenta con un campo más amplio",
+              "correct": false,
+              "feedback": "Tu supervisión decide si se repite. Céntrate en informar el hallazgo técnico."
+            },
+            {
+              "label": "Informar inspiración insuficiente a tu supervisión",
+              "correct": false,
+              "feedback": "La referencia toma diez costillas posteriores sobre el diafragma como inspiración plena. Revisa qué otro criterio falla."
+            },
+            {
+              "label": "Informar cobertura incompleta a tu supervisión",
+              "correct": true,
+              "feedback": "Rotación e inspiración cumplen la referencia, pero falta un ángulo costofrénico. Informa la cobertura incompleta y el lado del paciente a tu supervisión, que decide cómo seguir."
+            }
+          ],
+          "help": "Comprueba rotación, inspiración y cobertura. ¿Qué criterio no se cumple?",
+          "sourceIds": [
+            "radiopaedia-torax-pa",
+            "rcr-criterios-torax-pa",
+            "ce-eur-16260-1996",
+            "esr-efrs-seguranca-2019"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "El caso completo, de principio a fin",
+        "body": "Ahora puedes abordar un caso nuevo en cuatro verificaciones: paciente, solicitud, preparación e imagen. Usa los criterios de tórax, abdomen y cráneo para describir lo que muestra la imagen. Si algo no coincide, haz una pausa, explica lo encontrado y pide apoyo.",
+        "line": {
+          "speaker": "lia",
+          "text": "Cerraste la unidad verificando antes de actuar. Lleva ese hábito a la próxima unidad."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Al verificar la solicitud de examen, ¿qué debe coincidir con la persona que tienes delante?",
+          "options": [
+            {
+              "label": "Cobertura, rotación e inspiración",
+              "correct": false,
+              "feedback": "Cobertura, rotación e inspiración corresponden al último paso, la revisión de la imagen."
+            },
+            {
+              "label": "Examen, región anatómica y lado",
+              "correct": true,
+              "feedback": "Verifica que el examen solicitado, la región anatómica y el lado coincidan con la persona presente."
+            },
+            {
+              "label": "Nombre de la madre y dirección",
+              "correct": false,
+              "feedback": "Esos son datos de identificación. Este paso comprueba el examen solicitado, la región y el lado."
+            },
+            {
+              "label": "Peso, estatura y edad",
+              "correct": false,
+              "feedback": "Ninguno de esos datos te confirma si el examen, la región y el lado solicitados son correctos."
+            }
+          ],
+          "sourceIds": [
+            "esr-efrs-seguranca-2019"
+          ]
+        },
+        {
+          "prompt": "Al revisar una imagen AP de abdomen en el simulador, notas que falta el diafragma. ¿Cuál es tu siguiente paso como estudiante?",
+          "options": [
+            {
+              "label": "Borrar la imagen y repetirla sin avisar a nadie",
+              "correct": false,
+              "feedback": "Borrar y repetir la imagen oculta el problema y omite la decisión de la supervisión."
+            },
+            {
+              "label": "Aceptar la imagen porque incluye todo el pubis",
+              "correct": false,
+              "feedback": "El límite inferior está incluido, pero debes informar que falta el límite superior."
+            },
+            {
+              "label": "Anotar en la solicitud que el examen salió normal",
+              "correct": false,
+              "feedback": "Decir que un examen es normal es interpretar la imagen, lo cual está fuera del papel del estudiante."
+            },
+            {
+              "label": "Informar a tu supervisión qué límite quedó fuera",
+              "correct": true,
+              "feedback": "Informa que el diafragma quedó cortado. Tu supervisión decide cómo proceder."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-abdome-ap",
+            "esr-efrs-seguranca-2019"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la frase: si algo no coincide, haces una pausa, describes la discrepancia y...",
+          "item": {
+            "prompt": "Cuando detectas una discrepancia entre la solicitud y lo que observas, ¿qué sigue después de pausar y describirla?",
+            "options": [
+              {
+                "label": "Pedir apoyo al equipo",
+                "correct": true,
+                "feedback": "Haz una pausa, describe la discrepancia y pide apoyo al equipo."
+              },
+              {
+                "label": "Corregir el registro",
+                "correct": false,
+                "feedback": "Modificar el registro por tu cuenta oculta la discrepancia sin resolverla."
+              },
+              {
+                "label": "Seguir adelante con el examen",
+                "correct": false,
+                "feedback": "Continuar traslada una discrepancia sin resolver hacia la imagen."
+              },
+              {
+                "label": "Despedir al paciente",
+                "correct": false,
+                "feedback": "Esa decisión corresponde al equipo, no al estudiante."
+              }
+            ],
+            "sourceIds": [
+              "esr-efrs-seguranca-2019"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En el laboratorio, la solicitud simulada pide un cráneo lateral. Un compañero posiciona el maniquí con frente y nariz contra el receptor. ¿Cuándo debes detectarlo y qué haces?",
+            "options": [
+              {
+                "label": "En la revisión de la imagen, tras exponer, y luego repetirla",
+                "correct": false,
+                "feedback": "Comprobar solo después de exponer genera una exposición que podía evitarse."
+              },
+              {
+                "label": "En la verificación de identidad, pidiendo otro dato",
+                "correct": false,
+                "feedback": "El problema está en la posición de la cabeza; la identidad del paciente no está en duda."
+              },
+              {
+                "label": "En la verificación de preparación, pausando antes de exponer",
+                "correct": true,
+                "feedback": "Frente y nariz contra el receptor corresponden a PA. Detecta la discrepancia en la preparación e infórmala antes de exponer."
+              },
+              {
+                "label": "En la verificación de solicitud, cambiándola a PA",
+                "correct": false,
+                "feedback": "Cambiar la solicitud para ajustarla a la posición implica alterar el registro por tu cuenta."
+              }
+            ],
+            "sourceIds": [
+              "radiopaedia-cranio-pa",
+              "radiopaedia-cranio-perfil",
+              "esr-efrs-seguranca-2019"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Recorrido con cuatro estaciones (paciente, solicitud, preparación, imagen), cada una con lo que se compara y una salida lateral \"pausar, describir, pedir apoyo\".",
+        "Tarjeta de solicitud ficticia junto a una pulsera ficticia, con los dos identificadores destacados."
+      ]
+    }
+  ]
+}

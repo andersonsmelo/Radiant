@@ -1,0 +1,2105 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m06",
+    "code": "M06",
+    "title": "Geometría, técnica y calidad de imagen",
+    "summary": "De la geometría de fuente, objeto y detector a la evaluación de la imagen: cómo la distancia, la alineación, la exposición, el campo y el movimiento cambian la calidad y cuándo llamar al equipo."
+  },
+  "sources": [
+    {
+      "id": "iaea-rpop-unnecessary-exposure",
+      "title": "Preventing unnecessary exposure in radiography",
+      "publisher": "Organismo Internacional de Energía Atómica (OIEA), Radiation Protection of Patients (RPOP)",
+      "url": "https://www.iaea.org/resources/rpop/health-professionals/radiology/radiography/unnecessary-exposure",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional del OIEA; consultada para datos sobre kV, rango dinámico digital e indicador de exposición, sin reproducción de texto."
+    },
+    {
+      "id": "iaea-rpop-good-practices",
+      "title": "Good practices in radiography",
+      "publisher": "Organismo Internacional de Energía Atómica (OIEA), Radiation Protection of Patients (RPOP)",
+      "url": "https://www.iaea.org/resources/rpop/health-professionals/radiology/radiography/good-practices",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional del OIEA; consultada para datos sobre análisis de imágenes rechazadas y tamaño del campo, sin reproducción de texto."
+    },
+    {
+      "id": "iaea-rpop-digital-radiography",
+      "title": "Digital radiography",
+      "publisher": "Organismo Internacional de Energía Atómica (OIEA), Radiation Protection of Patients (RPOP)",
+      "url": "https://www.iaea.org/resources/rpop/health-professionals/radiology/radiography/digital-radiography",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional del OIEA; consultada para datos sobre sobreexposición inadvertida, repeticiones sin registro y saturación, sin reproducción de texto."
+    },
+    {
+      "id": "iaea-rpop-optimization",
+      "title": "Optimization in radiography",
+      "publisher": "Organismo Internacional de Energía Atómica (OIEA), Radiation Protection of Patients (RPOP)",
+      "url": "https://www.iaea.org/resources/rpop/health-professionals/radiology/radiography/optimization",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional del OIEA; consultada para datos sobre tablas de técnicas y selección de kV, sin reproducción de texto."
+    },
+    {
+      "id": "iaea-hhc-handbook-ch06",
+      "title": "Diagnostic Radiology Physics: A Handbook for Teachers and Students, capítulo 6, Projection Radiography (slides)",
+      "publisher": "Organismo Internacional de Energía Atómica (OIEA), Human Health Campus",
+      "url": "https://humanhealth.iaea.org/HHW/MedicalPhysics/TheMedicalPhysicist/Studentscorner/HandbookforTeachersandStudents/Chapter_06.pdf",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Material didáctico del OIEA; consultadas las diapositivas 18 a 24 para magnificación, distorsión de forma, ley del inverso del cuadrado y punto focal, sin reproducción de texto ni figuras."
+    },
+    {
+      "id": "statpearls-image-production-procedures",
+      "title": "X-ray Image Production Procedures (StatPearls, NBK564352)",
+      "publisher": "StatPearls Publishing, NCBI Bookshelf",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK564352/",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Licencia CC BY-NC-ND 4.0; consultado solo para datos sobre kVp, mAs, ruido, distorsión, punto focal y rejilla, con redacción propia."
+    },
+    {
+      "id": "statpearls-image-production-quality",
+      "title": "Radiographic Image Production and Quality (StatPearls, NBK553145)",
+      "publisher": "StatPearls Publishing, NCBI Bookshelf",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK553145/",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Licencia CC BY-NC-ND 4.0; consultado solo para datos sobre distorsión de tamaño y forma, marcadores, borrosidad, ruido y artefactos, con redacción propia."
+    },
+    {
+      "id": "statpearls-image-acquisition",
+      "title": "X-ray Image Acquisition (StatPearls, NBK563236)",
+      "publisher": "StatPearls Publishing, NCBI Bookshelf",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK563236/",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Licencia CC BY-NC-ND 4.0; consultado solo para datos sobre movimiento, colimación y evaluación técnica de la imagen, con redacción propia."
+    },
+    {
+      "id": "bomer-2013-electronic-collimation",
+      "title": "Electronic collimation and radiation protection in paediatric digital radiography: revival of the silver lining",
+      "publisher": "Insights into Imaging (Springer), vía PubMed Central PMC3781259",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3781259/",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Artículo de acceso abierto; consultado para datos sobre colimación, radiación dispersa y recorte electrónico, sin reproducción de texto ni imágenes."
+    },
+    {
+      "id": "ringin-2025-beam-geometry",
+      "title": "Optimising Beam Geometry in Orthopaedic X-Rays: A Phantom Study",
+      "publisher": "Journal of Medical Radiation Sciences (Wiley), vía PubMed Central PMC12420662",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12420662/",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Artículo de acceso abierto; consultado para la tendencia de acortamiento y elongación en estudio con maniquí, sin reproducción de texto, cifras ni figuras."
+    },
+    {
+      "id": "jones-2015-paediatric-extremities",
+      "title": "Optimization of image quality and patient dose in radiographs of paediatric extremities using direct digital radiography",
+      "publisher": "British Journal of Radiology, vía PubMed Central PMC4628445",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4628445/",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Artículo disponible en PubMed Central; consultado para la relación entre movimiento, tiempo de exposición y nitidez, sin reproducción de texto."
+    },
+    {
+      "id": "suny-upstate-exposure-issues",
+      "title": "Exposure Issues (digital radiography tutorial)",
+      "publisher": "SUNY Upstate Medical University, Departamento de Radiología",
+      "url": "https://www.upstate.edu/radiology/education/rsna/radiography/issues.php",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Página educativa universitaria; consultada para datos sobre subexposición, ruido, sobreexposición inadvertida y saturación, sin reproducción de texto ni figuras."
+    },
+    {
+      "id": "openstax-university-physics-v1-16-4",
+      "title": "University Physics Volume 1, seção 16.4 Energy and Power of a Wave",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/16-4-energy-and-power-of-a-wave",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Libro abierto de OpenStax; consultado solo para la disminución de la intensidad con el cuadrado de la distancia en una onda esférica, con redacción propia."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m06-01",
+      "code": "M06.01",
+      "title": "Fuente, objeto y detector",
+      "objective": "Predice cómo las distancias entre fuente, objeto y detector cambian el tamaño proyectado y la intensidad del haz.",
+      "competency": "Relacionar distancia y geometría en un modelo validado.",
+      "minutes": 5,
+      "diagramIdeas": [
+        "Esquema lateral con punto focal, objeto y detector, mostrando el haz divergente y la proyección para dos posiciones del objeto.",
+        "Dos cuadrados a distancias d y 2d de la fuente, con la misma radiación cubriendo un área cuatro veces mayor."
+      ],
+      "scene": {
+        "setting": "Laboratorio didáctico, estación de geometría de proyección",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Subí el bloque de prueba lejos del detector y su sombra se agrandó. El bloque no creció, ¿verdad?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Es el mismo bloque. En la sala de imagen siempre vigilamos dónde están el tubo, el objeto y el detector."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Tres posiciones, dos distancias. ¿Cuál cambiaste, Duda?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Cómo se abre el haz",
+        "body": "El haz de rayos X se abre desde una pequeña área del tubo llamada punto focal. Esa divergencia produce magnificación del objeto. Aumentar la distancia objeto-receptor de imagen (DORI) aumenta la magnificación. Aumentar la distancia foco-receptor de imagen (DFRI) la reduce si el objeto no se mueve. Un punto focal menor favorece los detalles finos. Para una fuente puntual, la intensidad del haz sigue la ley del inverso del cuadrado: disminuye con el cuadrado de la distancia. Usa este modelo simplificado para comparar montajes y sigue el protocolo del examen para técnica y dosis.",
+        "keyPoints": [
+          "Aleja el objeto del detector y su imagen se agranda.",
+          "Aleja la fuente del detector y la magnificación disminuye.",
+          "Para una fuente puntual, la intensidad sigue la ley del inverso del cuadrado."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la unidad anterior seguiste la imagen del detector al archivo. ¿En qué etapa se define la geometría de fuente, objeto y detector?",
+          "options": [
+            {
+              "label": "En la adquisición, antes del procesamiento",
+              "correct": true,
+              "feedback": "Las posiciones se fijan antes de la exposición. Las etapas siguientes trabajan sobre una proyección ya formada."
+            },
+            {
+              "label": "En el procesamiento, al ajustar el contraste",
+              "correct": false,
+              "feedback": "El procesamiento ajusta tonos de imagen; la fuente, el objeto y el detector no cambian de sitio."
+            },
+            {
+              "label": "En la visualización, al elegir una ventana",
+              "correct": false,
+              "feedback": "La ventana cambia lo que se muestra en pantalla cuando la proyección ya existe."
+            },
+            {
+              "label": "En el archivo, al enviarla al sistema PACS",
+              "correct": false,
+              "feedback": "El archivo almacena y distribuye la imagen. Recuerda dónde se forma la proyección."
+            }
+          ],
+          "help": "¿En qué etapa siguen interviniendo el tubo y el detector dentro de la sala de imagen?",
+          "sourceIds": [
+            "statpearls-image-production-procedures",
+            "bomer-2013-electronic-collimation"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "multiple-choice",
+          "role": "prediction",
+          "prompt": "En el modelo, la fuente y el detector quedan fijos. Alejas el objeto del detector hacia la fuente. ¿Qué ocurre con la proyección?",
+          "options": [
+            {
+              "label": "La proyección se vuelve más pequeña",
+              "correct": false,
+              "feedback": "Acercar el objeto al detector la haría más pequeña. Comprueba hacia dónde se movió el objeto."
+            },
+            {
+              "label": "La proyección se vuelve más grande",
+              "correct": true,
+              "feedback": "El haz se abre más después del objeto antes de llegar al detector, lo que agranda la proyección en este modelo."
+            },
+            {
+              "label": "La proyección mantiene el mismo tamaño",
+              "correct": false,
+              "feedback": "Eso ocurriría con un haz paralelo. Aquí el haz diverge desde el punto focal."
+            },
+            {
+              "label": "La proyección solo se ve más oscura",
+              "correct": false,
+              "feedback": "Este modelo evalúa el tamaño proyectado. Fíjate en cómo diverge el haz después del objeto."
+            }
+          ],
+          "help": "Sigue los dos rayos que pasan por los bordes del objeto hasta llegar al detector.",
+          "sourceIds": [
+            "iaea-hhc-handbook-ch06",
+            "statpearls-image-production-procedures"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada cambio con su efecto en este modelo simplificado de fuente puntual.",
+          "pairs": [
+            {
+              "left": "Alejar el objeto del detector",
+              "right": "Mayor magnificación"
+            },
+            {
+              "left": "Alejar la fuente del detector",
+              "right": "Menor magnificación"
+            },
+            {
+              "left": "Usar un punto focal más pequeño",
+              "right": "Bordes más nítidos"
+            },
+            {
+              "left": "Duplicar la distancia desde la fuente",
+              "right": "La intensidad cae a un cuarto"
+            }
+          ],
+          "feedbackCorrect": "Las distancias cambian el tamaño, el punto focal influye en la nitidez y la intensidad sigue la ley del inverso del cuadrado.",
+          "feedbackIncorrect": "Revisa qué efectos cambian tamaño, nitidez o intensidad. Ambas distancias influyen en la magnificación.",
+          "help": "¿Cada cambio modifica el tamaño, la nitidez del borde o la radiación que llega?",
+          "sourceIds": [
+            "iaea-hhc-handbook-ch06",
+            "statpearls-image-production-procedures",
+            "openstax-university-physics-v1-16-4"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "En la estación del laboratorio, Caio aleja la fuente del detector para reducir la magnificación del bloque de prueba. El bloque y el detector quedan fijos y los factores de exposición no cambian.",
+          "prompt": "En este modelo, ¿qué ocurre con la radiación que llega al detector?",
+          "options": [
+            {
+              "label": "Aumenta porque el haz llega menos abierto",
+              "correct": false,
+              "feedback": "Un haz menos divergente no implica más radiación. Repasa la relación entre intensidad y distancia."
+            },
+            {
+              "label": "Se mantiene igual porque no cambiaron los factores",
+              "correct": false,
+              "feedback": "Los factores fijan lo que sale del tubo, pero lo que llega al detector también depende de la distancia."
+            },
+            {
+              "label": "Disminuye porque la fuente quedó más lejos",
+              "correct": true,
+              "feedback": "El haz se reparte en un área mayor y llega menos radiación a cada punto. En la práctica, sigue el protocolo del servicio para ajustar la técnica."
+            },
+            {
+              "label": "Se duplica porque disminuyó la magnificación",
+              "correct": false,
+              "feedback": "Magnificación e intensidad cambian de forma distinta. Repasa la ley del inverso del cuadrado."
+            }
+          ],
+          "help": "Del tubo sale la misma radiación. ¿Qué pasa con el área cubierta al alejar el detector?",
+          "sourceIds": [
+            "iaea-hhc-handbook-ch06"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Dos objetos idénticos están en el mismo haz: uno apoyado sobre el detector y otro unos centímetros por encima. ¿Cómo aparecen proyectados?",
+          "options": [
+            {
+              "label": "Iguales porque tienen el mismo tamaño real",
+              "correct": false,
+              "feedback": "Tienen el mismo tamaño, pero su posición dentro del haz cambia la proyección."
+            },
+            {
+              "label": "El objeto superior se ve más pequeño",
+              "correct": false,
+              "feedback": "Eso pasaría con un haz convergente. Este haz se abre desde el punto focal."
+            },
+            {
+              "label": "Solo aparece el objeto inferior",
+              "correct": false,
+              "feedback": "El haz atraviesa ambos objetos y proyecta los dos. Busca una diferencia de tamaño."
+            },
+            {
+              "label": "El objeto superior se ve más grande",
+              "correct": true,
+              "feedback": "El objeto más alejado del detector se proyecta mayor. Por eso la profundidad dificulta juzgar tamaños en una radiografía."
+            }
+          ],
+          "help": "Piensa en la distancia entre cada objeto y el detector.",
+          "sourceIds": [
+            "iaea-hhc-handbook-ch06"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Revisa la geometría antes de exponer",
+        "body": "Ya predices cómo mover la fuente, el objeto o el detector cambia el tamaño proyectado y la intensidad del haz, y por qué un punto focal menor mejora la nitidez de los bordes. Usa estas relaciones para comparar montajes y sigue el protocolo del servicio para elegir la técnica.",
+        "line": {
+          "speaker": "lia",
+          "text": "Empieza revisando el montaje antes de mirar la imagen. Ya te cuenta la mitad de la historia."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "La fuente se aleja del detector mientras el objeto sigue a la misma distancia del detector. ¿Qué ocurre con la magnificación?",
+          "options": [
+            {
+              "label": "Disminuye porque el haz diverge menos en el objeto",
+              "correct": true,
+              "feedback": "Con la fuente más lejos, los rayos que pasan por los bordes del objeto se separan menos hasta llegar al detector."
+            },
+            {
+              "label": "Aumenta porque el haz recorre más distancia",
+              "correct": false,
+              "feedback": "Lo que aumenta la magnificación es alejar el objeto del detector, y esa distancia no cambió."
+            },
+            {
+              "label": "Queda igual porque solo importa el objeto",
+              "correct": false,
+              "feedback": "Ambas distancias afectan la magnificación, y la distancia desde la fuente cambió."
+            },
+            {
+              "label": "Se duplica conforme se aleja la fuente",
+              "correct": false,
+              "feedback": "Alejar la fuente reduce la magnificación. Traza de nuevo los rayos en el modelo."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-image-production-procedures"
+          ]
+        },
+        {
+          "prompt": "En el modelo de proyección, ¿qué produce bordes más nítidos manteniendo fijas las distancias?",
+          "options": [
+            {
+              "label": "Aumentar el tiempo de exposición",
+              "correct": false,
+              "feedback": "Una exposición más larga no afina el borde y da más margen para borrosidad por movimiento."
+            },
+            {
+              "label": "Seleccionar un punto focal menor",
+              "correct": true,
+              "feedback": "Una fuente más cercana a un punto produce menos borrosidad geométrica en los bordes."
+            },
+            {
+              "label": "Abrir el campo de radiación",
+              "correct": false,
+              "feedback": "Abrir el campo cambia el área irradiada, pero no cambia la geometría que causa borrosidad."
+            },
+            {
+              "label": "Recortar la imagen tras adquirirla",
+              "correct": false,
+              "feedback": "Recortar cambia lo que se muestra; el borde ya se formó en la adquisición."
+            }
+          ],
+          "sourceIds": [
+            "iaea-hhc-handbook-ch06",
+            "statpearls-image-production-procedures"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la idea: cuanto más lejos está el objeto del detector, más ... se ve.",
+          "item": {
+            "prompt": "Acercas el bloque hasta que toca el detector. ¿Qué ocurre con su proyección?",
+            "options": [
+              {
+                "label": "Se agranda porque se acercó al detector",
+                "correct": false,
+                "feedback": "Cerca del detector, el haz apenas se abre tras pasar el objeto. Repasa la escena inicial."
+              },
+              {
+                "label": "Se duplica porque el bloque toca el detector",
+                "correct": false,
+                "feedback": "Tocar el detector no genera otra proyección; lo que cambia es el tamaño proyectado."
+              },
+              {
+                "label": "Se acerca al tamaño real del objeto",
+                "correct": true,
+                "feedback": "En este modelo, la magnificación es mínima cuando el objeto queda apoyado sobre el detector."
+              },
+              {
+                "label": "Desaparece porque el bloque sale del haz",
+                "correct": false,
+                "feedback": "El bloque sigue dentro del haz. Lo que cambia es su tamaño proyectado."
+              }
+            ],
+            "sourceIds": [
+              "statpearls-image-production-procedures",
+              "iaea-hhc-handbook-ch06"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Alejas una lámpara pequeña de la pared sin cambiar su potencia. ¿Qué ocurre con la iluminación en cada punto de la pared?",
+            "options": [
+              {
+                "label": "Aumenta porque crece el área iluminada",
+                "correct": false,
+                "feedback": "La misma cantidad de luz se reparte en un área mayor, así que cada punto recibe menos."
+              },
+              {
+                "label": "Queda igual porque la potencia no cambió",
+                "correct": false,
+                "feedback": "La lámpara emite la misma luz, pero ahora se distribuye sobre una superficie mayor."
+              },
+              {
+                "label": "Se apaga porque la luz ya no llega",
+                "correct": false,
+                "feedback": "La luz sigue llegando a la pared, solo que repartida en un área más grande."
+              },
+              {
+                "label": "Disminuye porque la misma luz cubre más área",
+                "correct": true,
+                "feedback": "El haz de rayos X se comporta igual: a mayor distancia cubre más área y cae la intensidad en cada punto."
+              }
+            ],
+            "sourceIds": [
+              "openstax-university-physics-v1-16-4",
+              "iaea-hhc-handbook-ch06"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m06-02",
+      "code": "M06.02",
+      "title": "Proyección y distorsión",
+      "objective": "Compara la alineación de haz, objeto y detector para predecir si una proyección se alarga o se acorta.",
+      "competency": "Comparar la alineación y la representación proyectada.",
+      "minutes": 5,
+      "diagramIdeas": [
+        "Tres montajes lado a lado (referencia, objeto inclinado con haz perpendicular al detector y tubo angulado) con la longitud proyectada de cada uno.",
+        "Haz divergente sobre esferas iguales en el centro y en la periferia del campo."
+      ],
+      "scene": {
+        "setting": "Sala de simulación, mesa de examen",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "El mismo hueso de práctica se ve largo en una proyección y corto en la otra. ¿Alguien lo cambió?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Es el mismo hueso. Cambiamos su inclinación y el ángulo del tubo respecto al detector."
+          },
+          {
+            "speaker": "lia",
+            "text": "Describe el montaje antes de mirar el resultado. ¿Qué partes estaban paralelas y cuáles perpendiculares?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Paralelo y perpendicular",
+        "body": "La distorsión altera el tamaño o la forma real de un objeto. La magnificación es la distorsión de tamaño de la lección anterior; la distorsión de forma nace de una desalineación. En el montaje de referencia, el objeto es paralelo al detector y el rayo central es perpendicular a ambos. Si inclinas el objeto manteniendo el haz perpendicular al detector, la proyección sufre acortamiento. Si angulas el tubo perpendicular al objeto inclinado con el detector fijo, tiende a sufrir elongación. La distorsión también crece en los bordes del haz, donde los rayos llegan más oblicuos. Usa estos modelos para comparar y sigue el protocolo.",
+        "keyPoints": [
+          "Montaje de referencia: objeto paralelo al detector y rayo central perpendicular a ambos.",
+          "Objeto inclinado y haz perpendicular al detector: acortamiento.",
+          "La distorsión de forma aumenta lejos del centro del haz."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la lección anterior, ¿qué pasó con la proyección al alejar el objeto del detector?",
+          "options": [
+            {
+              "label": "Se volvió más pequeña que el objeto real",
+              "correct": false,
+              "feedback": "Eso exigiría un haz convergente. Este haz se abre desde el punto focal."
+            },
+            {
+              "label": "Se volvió más grande que el objeto real",
+              "correct": true,
+              "feedback": "Aumentar la distancia objeto-detector aumenta la magnificación, que es distorsión de tamaño."
+            },
+            {
+              "label": "Mantuvo el tamaño del objeto real",
+              "correct": false,
+              "feedback": "El tamaño proyectado se acerca al real cuando el objeto se apoya contra el detector."
+            },
+            {
+              "label": "Cambió al lado opuesto del centro",
+              "correct": false,
+              "feedback": "Esa distancia no invierte el lado. Piensa en su efecto sobre el tamaño."
+            }
+          ],
+          "help": "Recuerda cómo el bloque de prueba de Duda proyectó una sombra mayor.",
+          "sourceIds": [
+            "iaea-hhc-handbook-ch06",
+            "statpearls-image-production-quality"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "multiple-choice",
+          "role": "prediction",
+          "prompt": "Una varilla está inclinada respecto al detector. El rayo central sigue perpendicular al detector. ¿Qué ocurre con la longitud proyectada?",
+          "options": [
+            {
+              "label": "Es mayor que la varilla por elongación",
+              "correct": false,
+              "feedback": "La elongación ocurre al angular el tubo para seguir el objeto. Aquí el haz sigue perpendicular al detector."
+            },
+            {
+              "label": "Tiene la misma longitud sin distorsión",
+              "correct": false,
+              "feedback": "Conservar la longitud exigiría que la varilla estuviera paralela al detector."
+            },
+            {
+              "label": "Es menor que la varilla por acortamiento",
+              "correct": true,
+              "feedback": "Con el rayo perpendicular al detector, la varilla inclinada proyecta una longitud menor en este modelo."
+            },
+            {
+              "label": "Aparece duplicada en la imagen",
+              "correct": false,
+              "feedback": "Una sola exposición proyecta la varilla una vez; lo que cambia es su longitud."
+            }
+          ],
+          "help": "Imagina mirar desde arriba una regla con un extremo levantado.",
+          "sourceIds": [
+            "ringin-2025-beam-geometry",
+            "iaea-hhc-handbook-ch06"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada montaje con la proyección esperada.",
+          "pairs": [
+            {
+              "left": "Objeto paralelo, rayo central perpendicular",
+              "right": "Forma más fiel al objeto"
+            },
+            {
+              "left": "Objeto inclinado, haz perpendicular al detector",
+              "right": "Acortamiento"
+            },
+            {
+              "left": "Rayo perpendicular al objeto inclinado",
+              "right": "Elongación"
+            },
+            {
+              "left": "Objeto cerca del borde del haz",
+              "right": "Mayor distorsión de forma que en el centro"
+            }
+          ],
+          "feedbackCorrect": "Asociaste cada montaje con su efecto. En el montaje de referencia, objeto y detector son paralelos.",
+          "feedbackIncorrect": "Revisa los ángulos: un haz sin angular acorta un objeto inclinado; angular el tubo hacia el objeto tiende a alargarlo.",
+          "help": "Piensa en la sombra de una regla: ¿qué cambia al inclinar la regla y al inclinar la linterna?",
+          "sourceIds": [
+            "ringin-2025-beam-geometry",
+            "statpearls-image-production-procedures",
+            "statpearls-image-production-quality"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "En la simulación, la guía de posicionamiento pide el antebrazo del maniquí de posicionamiento paralelo al detector. El codo está fijo en flexión y el antebrazo queda inclinado. Duda sugiere angular el tubo hasta dejar el haz perpendicular al antebrazo y realizar la exposición.",
+          "prompt": "¿Qué haces antes de cualquier exposición?",
+          "options": [
+            {
+              "label": "Exponer con el tubo sin angular y avisar después",
+              "correct": false,
+              "feedback": "Exponer primero omite la verificación de posicionamiento. Un haz sin angular tiende a acortar el antebrazo inclinado."
+            },
+            {
+              "label": "Seguir la sugerencia y estimar el ángulo del tubo",
+              "correct": false,
+              "feedback": "Angular el tubo por tu cuenta cambia la geometría indicada y tiende a elongar la proyección."
+            },
+            {
+              "label": "Forzar el codo hasta que el antebrazo quede plano",
+              "correct": false,
+              "feedback": "Forzar una articulación es inseguro. Haz una pausa y pide apoyo ante cualquier limitación de posicionamiento."
+            },
+            {
+              "label": "Pausar, describir la limitación y llamar a Lia",
+              "correct": true,
+              "feedback": "El montaje difiere de la guía. Describe qué impide la alineación y pide apoyo antes de continuar la simulación."
+            }
+          ],
+          "help": "¿Coincide el montaje con la guía? ¿Quién decide cómo proceder cuando hay una diferencia?",
+          "sourceIds": [
+            "ringin-2025-beam-geometry",
+            "statpearls-image-acquisition"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Se proyectan dos esferas idénticas: una en el centro del haz y otra cerca del borde del campo. ¿Qué pasa con la esfera del borde?",
+          "options": [
+            {
+              "label": "Su forma proyectada tiende a distorsionarse",
+              "correct": true,
+              "feedback": "Los rayos cerca del borde llegan más oblicuos y distorsionan la forma más que los rayos del centro."
+            },
+            {
+              "label": "Nada cambia porque las esferas son idénticas",
+              "correct": false,
+              "feedback": "Objetos idénticos se proyectan distinto según dónde estén dentro del haz."
+            },
+            {
+              "label": "Aparece como imagen reflejada en espejo",
+              "correct": false,
+              "feedback": "La divergencia del haz altera la forma proyectada sin invertir izquierda y derecha."
+            },
+            {
+              "label": "Indica cuánta dosis recibió",
+              "correct": false,
+              "feedback": "La forma proyectada no mide dosis. Compara el ángulo con que llegan los rayos."
+            }
+          ],
+          "help": "Compara la dirección de un rayo en el centro con uno cercano al borde.",
+          "sourceIds": [
+            "statpearls-image-production-procedures"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Describe primero el montaje",
+        "body": "Compara alineaciones para predecir si una proyección sufrirá acortamiento, elongación u otra distorsión. Si el montaje difiere de la guía de posicionamiento, describe la diferencia y pide apoyo antes de cambiar el ángulo.",
+        "line": {
+          "speaker": "caio",
+          "text": "Cuando dudo, lo digo en voz alta: ¿paralelo a qué y perpendicular a qué?"
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Una estructura se ve más corta en la proyección que en la realidad. ¿Qué montaje explica eso en el modelo?",
+          "options": [
+            {
+              "label": "Estructura paralela al detector, haz perpendicular",
+              "correct": false,
+              "feedback": "Ese es el montaje de referencia y produce la menor distorsión de forma."
+            },
+            {
+              "label": "Estructura inclinada, haz perpendicular al detector",
+              "correct": true,
+              "feedback": "El haz perpendicular al detector proyecta una longitud menor de la estructura inclinada."
+            },
+            {
+              "label": "Estructura lejos del detector, sin inclinación",
+              "correct": false,
+              "feedback": "Alejarla del detector magnifica toda la imagen, no acorta la estructura."
+            },
+            {
+              "label": "Estructura apoyada y paralela al detector",
+              "correct": false,
+              "feedback": "Una estructura paralela y apoyada sobre el detector se proyecta cerca de su tamaño real."
+            }
+          ],
+          "sourceIds": [
+            "ringin-2025-beam-geometry",
+            "iaea-hhc-handbook-ch06"
+          ]
+        },
+        {
+          "prompt": "¿En qué se diferencian la distorsión de tamaño y la distorsión de forma?",
+          "options": [
+            {
+              "label": "El ruido causa la de tamaño y el brillo la de forma",
+              "correct": false,
+              "feedback": "Ruido y brillo son otras dimensiones de la calidad. La distorsión proviene de la geometría."
+            },
+            {
+              "label": "La de tamaño ocurre solo en película y la de forma solo en digital",
+              "correct": false,
+              "feedback": "Ambas derivan de la geometría de proyección y ocurren en cualquier receptor de imagen."
+            },
+            {
+              "label": "La distancia cambia el tamaño y la alineación cambia la forma",
+              "correct": true,
+              "feedback": "Las distancias modifican la magnificación; inclinar el objeto, el tubo o el detector cambia la forma proyectada."
+            },
+            {
+              "label": "El recorte corrige el tamaño y la ventana corrige la forma",
+              "correct": false,
+              "feedback": "Recorte y ventana modifican la visualización. La geometría quedó definida en la adquisición."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-image-production-quality"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la idea: en el montaje de referencia, el objeto es ... al detector y el rayo central es ... a ambos.",
+          "item": {
+            "prompt": "El objeto está paralelo al detector y el rayo central es perpendicular a ambos. ¿Cómo se verá la forma proyectada?",
+            "options": [
+              {
+                "label": "El objeto se verá mucho más largo",
+                "correct": false,
+                "feedback": "La elongación ocurre al angular el tubo en este modelo. Aquí el haz sigue perpendicular al detector."
+              },
+              {
+                "label": "El objeto se verá mucho más corto",
+                "correct": false,
+                "feedback": "El acortamiento ocurre con un objeto inclinado. Aquí el objeto está paralelo al detector."
+              },
+              {
+                "label": "El objeto se verá invertido de izquierda a derecha",
+                "correct": false,
+                "feedback": "Esta alineación no refleja la imagen. Vuelve a la frase sobre el montaje de referencia."
+              },
+              {
+                "label": "El objeto se verá cercano a su forma real",
+                "correct": true,
+                "feedback": "Objeto paralelo y haz perpendicular es el montaje que mejor conserva la forma en este modelo."
+              }
+            ],
+            "sourceIds": [
+              "ringin-2025-beam-geometry"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Al atardecer el sol está bajo y tu sombra es mucho más larga que tu estatura. ¿Qué lo explica?",
+            "options": [
+              {
+                "label": "La luz llega al suelo con un ángulo inclinado",
+                "correct": true,
+                "feedback": "La luz que llega inclinada al suelo alarga la sombra. Angular el tubo produce un efecto parecido en el modelo."
+              },
+              {
+                "label": "El sol se acerca a la Tierra por la tarde",
+                "correct": false,
+                "feedback": "La distancia apenas cambia durante el día; lo que cambia es el ángulo."
+              },
+              {
+                "label": "El suelo magnifica todo lo que lo toca",
+                "correct": false,
+                "feedback": "Los objetos junto a la superficie casi no sufren magnificación. Aquí el ángulo explica la sombra larga."
+              },
+              {
+                "label": "La sombra crece porque la luz es más débil",
+                "correct": false,
+                "feedback": "Una luz más débil cambia la claridad, no la longitud de la sombra."
+              }
+            ],
+            "sourceIds": [
+              "iaea-hhc-handbook-ch06",
+              "ringin-2025-beam-geometry"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m06-03",
+      "code": "M06.03",
+      "title": "Factores de exposición",
+      "objective": "Predice cómo kVp y mAs influyen en la imagen y reconoce los límites del simulador.",
+      "competency": "Prever efectos cualitativos reconociendo las limitaciones del simulador.",
+      "minutes": 5,
+      "diagramIdeas": [
+        "Tres miniaturas esquemáticas de la misma escena con mAs bajo, adecuado y alto: el ruido baja de la primera a la segunda y las dos últimas parecen iguales.",
+        "Barra del indicador de exposición con el rango del protocolo destacado."
+      ],
+      "scene": {
+        "setting": "Laboratorio didáctico, panel de control del simulador",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Subí los mAs en el simulador y la imagen se ve excelente. ¿Siempre es mejor poner más?"
+          },
+          {
+            "speaker": "caio",
+            "text": "El procesamiento digital puede hacer que la imagen se vea bien incluso cuando la exposición fue mayor que la necesaria."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Si la imagen no te lo avisa, ¿dónde puedes comprobarlo?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Qué modifican los controles",
+        "body": "El kilovoltaje pico (kVp) controla la energía del haz: más kVp aumenta la penetración y suele reducir el contraste. El producto corriente-tiempo (mAs) controla cuánta radiación se produce: con pocos mAs, el ruido da aspecto granulado. Como el procesamiento ajusta el brillo, una imagen digital puede verse excelente aun con exceso de exposición. Revisa el índice de exposición del equipo y sigue la tabla de técnicas del servicio. Bajar el kVp suele exigir más mAs para mantener la señal en el detector. El simulador muestra tendencias; sigue el protocolo para técnica y dosis.",
+        "keyPoints": [
+          "El kVp afecta la energía del haz, la penetración y el contraste.",
+          "Los mAs afectan la cantidad de radiación y el ruido de la imagen.",
+          "Una imagen digital de buena apariencia puede ocultar exceso de exposición."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la unidad anterior distinguiste contraste, ruido y resolución. ¿Cuál describe el moteado de una imagen granulada?",
+          "options": [
+            {
+              "label": "Contraste, la diferencia entre tonos vecinos",
+              "correct": false,
+              "feedback": "El contraste describe diferencias entre tonos. El moteado viene de variaciones aleatorias."
+            },
+            {
+              "label": "Resolución, que separa detalles finos",
+              "correct": false,
+              "feedback": "La resolución describe detalles pequeños y bordes. El aspecto granulado viene de variaciones en la señal."
+            },
+            {
+              "label": "Ruido, la variación aleatoria de la señal",
+              "correct": true,
+              "feedback": "El aspecto granulado es ruido. Esta lección lo vincula con la cantidad de radiación."
+            },
+            {
+              "label": "Geometría, la alineación de la proyección",
+              "correct": false,
+              "feedback": "La geometría cambia tamaño y forma. El aspecto granulado procede de la señal."
+            }
+          ],
+          "help": "¿Cuál de estas dimensiones describe puntos claros y oscuros sin patrón?",
+          "sourceIds": [
+            "statpearls-image-production-quality",
+            "statpearls-image-production-procedures"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "multiple-choice",
+          "role": "prediction",
+          "prompt": "En el simulador mantienes fijo el kVp y reduces mucho los mAs. ¿Qué esperas ver?",
+          "options": [
+            {
+              "label": "Una imagen mucho más clara, como con película",
+              "correct": false,
+              "feedback": "La película se veía más clara con poca exposición. El procesamiento digital ajusta el brillo; busca otra pista."
+            },
+            {
+              "label": "Estructuras más grandes por magnificación",
+              "correct": false,
+              "feedback": "La magnificación depende de las distancias; cambiar los mAs no altera esas distancias."
+            },
+            {
+              "label": "Bordes más largos por distorsión de forma",
+              "correct": false,
+              "feedback": "La distorsión de forma depende de la alineación. Piensa qué controlan los mAs."
+            },
+            {
+              "label": "Una imagen más granulada con más ruido",
+              "correct": true,
+              "feedback": "Llegan menos fotones al detector y destacan más las variaciones aleatorias. El simulador ilustra esta tendencia."
+            }
+          ],
+          "help": "Los mAs controlan la cantidad de radiación. ¿Cómo se ve una imagen cuando llega poca señal al detector?",
+          "sourceIds": [
+            "statpearls-image-production-procedures",
+            "suny-upstate-exposure-issues"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada cambio en el simulador con su efecto esperado.",
+          "pairs": [
+            {
+              "left": "Aumentar el kVp",
+              "right": "Mayor penetración y, en general, menor contraste"
+            },
+            {
+              "left": "Aumentar los mAs",
+              "right": "Llega más radiación al detector y baja el ruido"
+            },
+            {
+              "left": "Reducir mucho los mAs",
+              "right": "Imagen más granulada"
+            },
+            {
+              "left": "El procesamiento ajusta el brillo",
+              "right": "El exceso de exposición puede pasar inadvertido"
+            }
+          ],
+          "feedbackCorrect": "Separaste la energía del haz de la cantidad de radiación y recordaste que el procesamiento digital puede ocultar el exceso.",
+          "feedbackIncorrect": "Revisa qué cambios afectan la energía y cuáles la cantidad: el kVp regula la penetración y los mAs cuántos fotones llegan.",
+          "help": "Para cada cambio, pregúntate si modifica la energía del haz o la cantidad de radiación.",
+          "sourceIds": [
+            "statpearls-image-production-procedures",
+            "iaea-rpop-unnecessary-exposure",
+            "suny-upstate-exposure-issues"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "La imagen simulada de un maniquí se ve excelente. El índice de exposición en la consola está muy por encima del rango indicado en la tabla de técnicas del protocolo. Duda dice que no hace falta mencionarlo porque la imagen se ve bien.",
+          "prompt": "¿Qué haces con esa información?",
+          "options": [
+            {
+              "label": "Describir lo encontrado y avisar a tu supervisora",
+              "correct": true,
+              "feedback": "Una imagen digital puede ocultar exceso de exposición. Describe el índice fuera de rango e infórmalo al equipo."
+            },
+            {
+              "label": "Ignorarlo porque la imagen se ve excelente",
+              "correct": false,
+              "feedback": "Una buena apariencia digital no garantiza que la exposición haya sido adecuada."
+            },
+            {
+              "label": "Repetir la exposición con mAs mucho menores",
+              "correct": false,
+              "feedback": "Repetir por tu cuenta suma una exposición. La imagen ya existe y el equipo debe conocer ese índice."
+            },
+            {
+              "label": "Borrar la imagen para que desaparezca el índice",
+              "correct": false,
+              "feedback": "Borrar la imagen oculta información que el equipo necesita para revisar la técnica."
+            }
+          ],
+          "help": "¿Qué dato revela el exceso de exposición cuando la apariencia no avisa? ¿Quién debe saberlo?",
+          "sourceIds": [
+            "iaea-rpop-unnecessary-exposure",
+            "iaea-rpop-digital-radiography"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Un compañero propone bajar mucho el kVp en todos los protocolos del simulador para reducir la exposición. ¿Qué ajuste suele requerirse para mantener la misma señal en el detector?",
+          "options": [
+            {
+              "label": "Menos mAs porque el haz se vuelve más intenso",
+              "correct": false,
+              "feedback": "Un kVp más bajo reduce la intensidad y penetración del haz, por lo que llega menos señal al detector."
+            },
+            {
+              "label": "Más mAs porque el haz penetra menos",
+              "correct": true,
+              "feedback": "Con menos penetración se necesitan más fotones para mantener la señal, lo que suele subir la exposición. Sigue la tabla de técnicas para elegir kVp."
+            },
+            {
+              "label": "Ningún ajuste porque el sistema digital compensa",
+              "correct": false,
+              "feedback": "El procesamiento ajusta el brillo, pero no puede crear señal que no llegó al detector."
+            },
+            {
+              "label": "Más distancia porque el haz diverge menos",
+              "correct": false,
+              "feedback": "El kVp no cambia la divergencia del haz. Piensa en su efecto sobre la penetración."
+            }
+          ],
+          "help": "¿Un haz de menor energía atraviesa el objeto con mayor o menor facilidad?",
+          "sourceIds": [
+            "iaea-rpop-unnecessary-exposure",
+            "iaea-rpop-optimization"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Tendencias, no una receta",
+        "body": "Ya predices cómo kVp y mAs influyen en penetración, contraste y ruido, y sabes que una buena imagen digital puede ocultar exceso de exposición. Usa el simulador para ver tendencias y la tabla de técnicas del servicio para elegir factores.",
+        "line": {
+          "speaker": "pixel",
+          "text": "La imagen es solo el comienzo. Consulta el índice de exposición para ver el resto de la historia."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Por qué el exceso de exposición puede pasar inadvertido en radiografía digital?",
+          "options": [
+            {
+              "label": "El detector se apaga al llegar al límite",
+              "correct": false,
+              "feedback": "El detector sigue registrando; a exposiciones muy altas la señal puede saturarse."
+            },
+            {
+              "label": "El exceso siempre oscurece la imagen",
+              "correct": false,
+              "feedback": "El oscurecimiento era una pista con película. El procesamiento digital ajusta el brillo."
+            },
+            {
+              "label": "El procesamiento ajusta el brillo mostrado",
+              "correct": true,
+              "feedback": "El reescalado hace que las imágenes se vean bien en un rango amplio de exposiciones."
+            },
+            {
+              "label": "El ruido sube al aumentar la exposición",
+              "correct": false,
+              "feedback": "Aumentar la exposición tiende a reducir el ruido, lo que hace que la imagen se vea mejor."
+            }
+          ],
+          "sourceIds": [
+            "iaea-rpop-unnecessary-exposure",
+            "suny-upstate-exposure-issues"
+          ]
+        },
+        {
+          "prompt": "¿Qué ajuste cambia principalmente la penetración del haz en el simulador?",
+          "options": [
+            {
+              "label": "El tiempo de exposición en segundos",
+              "correct": false,
+              "feedback": "El tiempo de exposición junto con la corriente del tubo determina la cantidad de radiación."
+            },
+            {
+              "label": "La corriente del tubo en mA",
+              "correct": false,
+              "feedback": "La corriente determina cuántos fotones produce el tubo; la energía del haz depende de otro factor."
+            },
+            {
+              "label": "El recorte de la imagen mostrada",
+              "correct": false,
+              "feedback": "El recorte ocurre después de la adquisición, cuando el haz ya se emitió."
+            },
+            {
+              "label": "La tensión del tubo en kVp",
+              "correct": true,
+              "feedback": "La tensión del tubo determina la energía de los fotones y, con ella, la penetración."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-image-production-procedures"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la idea: el kVp regula la ... del haz y los mAs regulan la ... de radiación.",
+          "item": {
+            "prompt": "La imagen simulada se ve granulada y el kVp está dentro de la tabla de técnicas. ¿Qué control se relaciona directamente con ese aspecto?",
+            "options": [
+              {
+                "label": "Los mAs, que regulan la cantidad de radiación",
+                "correct": true,
+                "feedback": "Cuando llega poca radiación al detector, aparece ruido en la imagen."
+              },
+              {
+                "label": "El punto focal, que regula la nitidez del borde",
+                "correct": false,
+                "feedback": "El punto focal afecta la nitidez de bordes. Aquí el aspecto granulado se debe al ruido."
+              },
+              {
+                "label": "El ángulo del tubo, que regula la distorsión",
+                "correct": false,
+                "feedback": "La angulación cambia la forma proyectada. Repasa qué controla cada factor de exposición."
+              },
+              {
+                "label": "La ventana, que regula el brillo mostrado",
+                "correct": false,
+                "feedback": "La ventana cambia la visualización. El ruido ya está presente en la imagen adquirida."
+              }
+            ],
+            "sourceIds": [
+              "statpearls-image-production-procedures"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Una foto tomada de noche con el teléfono sin flash se ve moteada. ¿Qué tiene en común con una radiografía digital hecha con poca radiación?",
+            "options": [
+              {
+                "label": "Ambas muestran magnificación por distancia",
+                "correct": false,
+                "feedback": "El moteado viene de una señal débil; la geometría es otro tema."
+              },
+              {
+                "label": "Ambas tienen señal baja y ruido alto",
+                "correct": true,
+                "feedback": "Con poca luz o pocos fotones de rayos X en el detector, destacan las variaciones aleatorias."
+              },
+              {
+                "label": "Ambas se distorsionan por el ángulo",
+                "correct": false,
+                "feedback": "El ángulo cambia la forma. El moteado aleatorio es ruido."
+              },
+              {
+                "label": "Ambas muestran exceso de exposición",
+                "correct": false,
+                "feedback": "Más exposición suele reducir el ruido. El aspecto granulado señala falta de señal."
+              }
+            ],
+            "sourceIds": [
+              "suny-upstate-exposure-issues",
+              "statpearls-image-production-procedures"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m06-04",
+      "code": "M06.04",
+      "title": "Tamaño de campo, colimación y dispersión",
+      "objective": "Usa un modelo para ajustar el campo e incluir todo el objetivo con el menor margen extra posible.",
+      "competency": "Evaluar la región útil y los límites del campo en un esquema.",
+      "minutes": 5,
+      "diagramIdeas": [
+        "Rectángulo del detector con objetivo central y campo ajustable en tres estados: demasiado ancho, ajustado y cortando el objetivo.",
+        "Par adquisición y visualización: el campo real expuesto y el marco del recorte encima."
+      ],
+      "scene": {
+        "setting": "Estación didáctica, detector de 27 × 33 cm",
+        "lines": [
+          {
+            "speaker": "pixel",
+            "text": "Este detector de práctica mide 27 × 33 cm. El rectángulo central es nuestro objetivo y la altura del campo queda fija."
+          },
+          {
+            "speaker": "duda",
+            "text": "¿Podría abrir el campo al máximo y recortar la imagen después? ¿No sería lo mismo?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Antes de ajustarlo, predice qué pasará con el área. Luego comparamos."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Reduce el campo sin cortar el objetivo",
+        "body": "La colimación limita el área expuesta al haz. Menos tejido en el haz primario genera menos radiación dispersa, lo que puede mejorar el contraste. Un campo demasiado ancho irradia tejido innecesario; uno demasiado estrecho corta parte del objetivo. El recorte electrónico tras la adquisición solo cambia la visualización: no deshace la exposición y puede ocultar el tamaño real del campo. Este modelo muestra solo área relativa; no calcula dosis ni dispersión ni define técnica para un paciente.",
+        "keyPoints": [
+          "Incluye todo el objetivo con el menor margen extra posible.",
+          "La colimación reduce el área irradiada y la radiación dispersa.",
+          "Recortar después no deshace una exposición."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la lección anterior, ¿qué aprendiste sobre la apariencia de una imagen digital hecha con más exposición de la necesaria?",
+          "options": [
+            {
+              "label": "Se oscurece y delata el exceso de exposición",
+              "correct": false,
+              "feedback": "La película se oscurecía con exceso de exposición. El procesamiento digital ajusta el brillo."
+            },
+            {
+              "label": "Se ve granulada y exige repetirse",
+              "correct": false,
+              "feedback": "El aspecto granulado señala poca señal, justo lo contrario del exceso."
+            },
+            {
+              "label": "Se alarga y cambia de forma",
+              "correct": false,
+              "feedback": "La alineación cambia la forma; la cantidad de exposición es otro factor."
+            },
+            {
+              "label": "Puede verse muy bien sin aviso visible",
+              "correct": true,
+              "feedback": "Las imágenes digitales pueden ocultar el exceso de exposición y también cuánta área cubrió el haz."
+            }
+          ],
+          "help": "Recuerda lo que dijo Caio sobre las imágenes digitales con buena apariencia.",
+          "sourceIds": [
+            "iaea-rpop-unnecessary-exposure"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "multiple-choice",
+          "role": "prediction",
+          "prompt": "La altura queda fija. El objetivo cabe entero dentro del campo con margen a ambos lados. Estrechas el campo sin cortar el objetivo. ¿Qué pasa con el área del campo?",
+          "options": [
+            {
+              "label": "Disminuye",
+              "correct": true,
+              "feedback": "Con altura fija, estrechar el campo disminuye su área. Este resultado aplica a este modelo."
+            },
+            {
+              "label": "Aumenta",
+              "correct": false,
+              "feedback": "El área aumentaría si abrieras más el campo."
+            },
+            {
+              "label": "Queda igual",
+              "correct": false,
+              "feedback": "Aunque la altura quede fija, el ancho sigue modificando el área."
+            },
+            {
+              "label": "Indica la dosis",
+              "correct": false,
+              "feedback": "Este modelo muestra área relativa y no calcula dosis."
+            }
+          ],
+          "help": "El área de un rectángulo depende de dos dimensiones. ¿Cuál cambiaste?",
+          "sourceIds": [
+            "iaea-rpop-good-practices"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena los pasos para ajustar el campo en este modelo.",
+          "items": [
+            "Localizar el objetivo y sus bordes",
+            "Predecir qué pasará con el área",
+            "Reducir el ancho un paso a la vez",
+            "Comprobar que todo el objetivo siga en el campo",
+            "Confirmar el ajuste y leer el área relativa"
+          ],
+          "feedbackCorrect": "Predijiste el efecto antes de ajustar y verificaste la cobertura en cada paso. Ese es el hábito que entrena este ejercicio.",
+          "feedbackIncorrect": "Recuerda predecir el efecto y revisar el objetivo: localizar, predecir, reducir, comprobar y confirmar.",
+          "help": "¿Qué debes saber antes de cambiar la abertura? ¿Qué verificas después de cada paso?",
+          "sourceIds": [
+            "iaea-rpop-good-practices",
+            "bomer-2013-electronic-collimation"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "En la estación del laboratorio estrechaste el campo hasta dejar fuera el borde derecho del objetivo. El modelo muestra la menor área relativa de la sesión. Duda sugiere usar la herramienta de recorte para recuperar la parte faltante.",
+          "prompt": "¿Qué ajuste tiene sentido en este modelo?",
+          "options": [
+            {
+              "label": "Estrechar más el campo para bajar aún más el área",
+              "correct": false,
+              "feedback": "Estrecharlo más dejaría todavía más parte del objetivo fuera del campo."
+            },
+            {
+              "label": "Abrir el campo hasta que quepa todo el objetivo",
+              "correct": true,
+              "feedback": "Incluye todo el objetivo sin abrir el campo más allá de lo necesario."
+            },
+            {
+              "label": "Dejarlo así porque el área es la menor",
+              "correct": false,
+              "feedback": "Un área más pequeña no sirve si falta parte del objetivo."
+            },
+            {
+              "label": "Usar luego el recorte para recuperar lo faltante",
+              "correct": false,
+              "feedback": "El recorte no recupera ninguna parte del objetivo que el haz no incluyó."
+            }
+          ],
+          "help": "Cambia el ancho paso a paso y comprueba si el objetivo entero cabe dentro del campo.",
+          "sourceIds": [
+            "bomer-2013-electronic-collimation",
+            "iaea-rpop-good-practices"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "Otra imagen se adquiere con un campo mucho más ancho que el objetivo y luego se recortan los bordes. ¿Qué no puede saber alguien mirando solo la imagen recortada?",
+          "options": [
+            {
+              "label": "El ajuste de brillo usado al visualizarla",
+              "correct": false,
+              "feedback": "El brillo sigue visible y ajustable en la pantalla."
+            },
+            {
+              "label": "El nombre del protocolo utilizado",
+              "correct": false,
+              "feedback": "El protocolo queda en los datos del examen; los bordes no guardan esa información."
+            },
+            {
+              "label": "El tamaño real del campo expuesto",
+              "correct": true,
+              "feedback": "El recorte oculta los límites del campo. El haz cubrió un área mayor que la mostrada."
+            },
+            {
+              "label": "La posición del objetivo en el detector",
+              "correct": false,
+              "feedback": "El objetivo sigue visible. El recorte oculta los bordes del campo expuesto."
+            }
+          ],
+          "help": "¿Qué revelan sobre la adquisición los bordes originales de la imagen?",
+          "sourceIds": [
+            "bomer-2013-electronic-collimation"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Menor área con cobertura completa",
+        "body": "Ajustaste el campo para cubrir todo el objetivo con menos margen y distinguiste colimación de recorte. Este modelo muestra solo área relativa: no calcula dosis ni dispersión ni define técnica para un paciente.",
+        "line": {
+          "speaker": "lia",
+          "text": "Controlas el haz con la colimación antes de exponer. Después solo puedes cambiar la visualización."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Una imagen se adquiere con un campo demasiado ancho y luego se recortan los bordes. ¿Qué modifica el recorte?",
+          "options": [
+            {
+              "label": "El área alcanzada por el haz en la adquisición",
+              "correct": false,
+              "feedback": "La adquisición ya sucedió; el recorte ocurre después."
+            },
+            {
+              "label": "La exposición, que también disminuye",
+              "correct": false,
+              "feedback": "El recorte deja intacta la exposición que ya se produjo."
+            },
+            {
+              "label": "Lo que muestra la imagen en pantalla",
+              "correct": true,
+              "feedback": "El recorte cambia solo lo visible en pantalla; el área expuesta no cambia."
+            },
+            {
+              "label": "Nada, porque equivale a colimar",
+              "correct": false,
+              "feedback": "El tamaño de campo se fija colimando antes de exponer; recortar después no lo sustituye."
+            }
+          ],
+          "sourceIds": [
+            "bomer-2013-electronic-collimation"
+          ]
+        },
+        {
+          "prompt": "¿Por qué un campo más pequeño que aún cubre el objetivo puede mejorar el contraste?",
+          "options": [
+            {
+              "label": "Aumenta la energía del haz",
+              "correct": false,
+              "feedback": "El kVp determina la energía del haz; la colimación no la cambia."
+            },
+            {
+              "label": "Magnifica el objetivo en el detector",
+              "correct": false,
+              "feedback": "La magnificación depende de las distancias, no de la abertura del campo."
+            },
+            {
+              "label": "Evita tener que revisar la cobertura",
+              "correct": false,
+              "feedback": "Siempre hay que comprobar que todo el objetivo siga dentro tras cada ajuste."
+            },
+            {
+              "label": "Produce menos radiación dispersa",
+              "correct": true,
+              "feedback": "Irradiar menos área genera menos radiación dispersa que pueda llegar al detector."
+            }
+          ],
+          "sourceIds": [
+            "bomer-2013-electronic-collimation",
+            "statpearls-image-acquisition"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Antes de responder, completa la idea: el objetivo debe quedar ... y el margen extra debe quedar ...",
+          "item": {
+            "prompt": "Con la altura fija, el campo es demasiado estrecho y corta el borde izquierdo del objetivo. ¿Cuál es tu primer ajuste en este modelo?",
+            "options": [
+              {
+                "label": "Abrir el campo hasta que quepa el objetivo",
+                "correct": true,
+                "feedback": "Empieza incluyendo todo el objetivo y luego reduce cualquier margen sobrante."
+              },
+              {
+                "label": "Estrechar el campo un paso más",
+                "correct": false,
+                "feedback": "Estrecharlo más corta todavía más parte del objetivo."
+              },
+              {
+                "label": "Mover el límite de recorte en pantalla",
+                "correct": false,
+                "feedback": "Recortar no cambia qué área alcanzó el haz."
+              },
+              {
+                "label": "Mantenerlo porque el área es pequeña",
+                "correct": false,
+                "feedback": "El ejercicio exige el objetivo completo. Un área pequeña con el objetivo cortado no cumple esa meta."
+              }
+            ],
+            "sourceIds": [
+              "bomer-2013-electronic-collimation"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En otro modelo, el objetivo es pequeño y el campo empieza mucho más ancho. ¿Qué ocurre si abres el campo aún más por si acaso?",
+            "options": [
+              {
+                "label": "Disminuye el área relativa del campo",
+                "correct": false,
+                "feedback": "Abrir el campo aumenta su área."
+              },
+              {
+                "label": "Aumenta el área sin mejorar la cobertura",
+                "correct": true,
+                "feedback": "El campo más ancho añade área innecesaria para este objetivo."
+              },
+              {
+                "label": "El modelo mide la dosis de cada órgano",
+                "correct": false,
+                "feedback": "Este modelo muestra solo área relativa y no calcula dosis."
+              },
+              {
+                "label": "Ya no hace falta revisar el objetivo",
+                "correct": false,
+                "feedback": "Sigues debiendo verificar la cobertura del objetivo."
+              }
+            ],
+            "sourceIds": [
+              "iaea-rpop-good-practices",
+              "bomer-2013-electronic-collimation"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m06-05",
+      "code": "M06.05",
+      "title": "Movimiento, nitidez y repeticiones",
+      "objective": "Reconoce la borrosidad por movimiento, identifica su causa probable y coordina con el equipo antes de repetir.",
+      "competency": "Elegir la corrección técnica y evitar la repetición automática.",
+      "minutes": 5,
+      "diagramIdeas": [
+        "Par esquemático del mismo borde nítido y borroso, con una flecha que indica la dirección del movimiento.",
+        "Línea de tiempo con exposición corta y exposición larga sobre el mismo desplazamiento del objeto."
+      ],
+      "scene": {
+        "setting": "Sala de simulación, final del turno",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "name": "Sr. Jorge",
+            "text": "Tosí justo cuando hicieron el disparo. ¿Se arruinó la radiografía?"
+          },
+          {
+            "speaker": "duda",
+            "text": "Los bordes salieron borrosos. Voy a tomar otra enseguida."
+          },
+          {
+            "speaker": "caio",
+            "text": "Hagamos una pausa. Repetir implica otra exposición. Identifica primero por qué salió borrosa o volverá a pasar."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Encuentra la causa antes de repetir",
+        "body": "El movimiento del paciente durante la exposición vuelve borrosos los bordes. Ayudan las instrucciones claras, un apoyo cómodo y un tiempo de exposición corto según el protocolo. Si el paciente tose, espera a que pase la tos. Como borrar y repetir imágenes digitales es fácil, una repetición sin registro puede pasar inadvertida, pero cada una añade exposición. El servicio realiza el análisis de imágenes rechazadas para hallar causas y mejorar técnica y formación. En esta simulación, describe la borrosidad, señala la causa probable y avisa a tu supervisora para que decida el equipo.",
+        "keyPoints": [
+          "El movimiento durante la exposición vuelve borrosos los bordes.",
+          "Prevén el movimiento con instrucciones claras, apoyo y tiempo corto según protocolo.",
+          "Repetir añade exposición: halla la causa y consulta al equipo."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la primera lección, ¿qué elemento del montaje ayudaba a obtener bordes más nítidos?",
+          "options": [
+            {
+              "label": "Un punto focal más pequeño",
+              "correct": true,
+              "feedback": "Una fuente más cercana a un punto genera menos borrosidad geométrica. Hoy verás otra borrosidad, causada por el movimiento."
+            },
+            {
+              "label": "Un campo más ancho",
+              "correct": false,
+              "feedback": "Abrir el campo aumenta el área irradiada y la radiación dispersa, pero no afina los bordes."
+            },
+            {
+              "label": "Alejar el objeto del detector",
+              "correct": false,
+              "feedback": "Alejar el objeto del detector magnifica la proyección, no la vuelve más nítida."
+            },
+            {
+              "label": "Un recorte más ajustado",
+              "correct": false,
+              "feedback": "El recorte cambia la visualización; el borde ya estaba formado."
+            }
+          ],
+          "help": "¿Qué le ocurre al borde cuando la fuente se acerca más a un punto?",
+          "sourceIds": [
+            "iaea-hhc-handbook-ch06",
+            "statpearls-image-production-procedures"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "En la simulación, ordena los pasos ante una imagen con bordes borrosos.",
+          "items": [
+            "Hacer una pausa antes de otra exposición",
+            "Describir dónde y cómo se ve la borrosidad",
+            "Identificar la causa probable de la borrosidad",
+            "Informar lo observado y la causa probable a la supervisora",
+            "Seguir la decisión del equipo sobre si repetir"
+          ],
+          "feedbackCorrect": "Analizaste la causa antes de decidir. Repetir sin resolver la causa puede reproducir el mismo defecto.",
+          "feedbackIncorrect": "La decisión de repetir viene después de identificar la causa: pausar, describir, hallar la causa y avisar al equipo.",
+          "help": "¿Qué necesita saber el equipo antes de decidir otra exposición?",
+          "sourceIds": [
+            "iaea-rpop-good-practices",
+            "iaea-rpop-digital-radiography"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada situación simulada con la medida preventiva vista en esta lección.",
+          "pairs": [
+            {
+              "left": "El paciente no entendió cuándo quedarse quieto",
+              "right": "Repetir la indicación con una frase corta y clara"
+            },
+            {
+              "left": "La postura es inestable y difícil de mantener",
+              "right": "Revisar apoyo y comodidad según el protocolo"
+            },
+            {
+              "left": "El protocolo usa un tiempo de exposición largo",
+              "right": "Pedir a la supervisora revisar la técnica"
+            },
+            {
+              "left": "El paciente empieza a toser justo antes de exponer",
+              "right": "Esperar a que pase la tos y acordar el momento"
+            }
+          ],
+          "feedbackCorrect": "Cada causa tiene su propia medida preventiva. Haz una pausa y resuelve la causa antes de pensar en repetir.",
+          "feedbackIncorrect": "Revisa qué acción corresponde a cada causa. ¿Qué dificultó que el paciente se mantuviera inmóvil?",
+          "help": "¿Qué ayudaría al paciente a permanecer quieto durante la exposición en cada caso?",
+          "sourceIds": [
+            "jones-2015-paediatric-extremities",
+            "statpearls-image-acquisition"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "En la simulación, el Sr. Jorge tosió y su radiografía de tórax salió borrosa. Duda ya tiene la mano en el disparador para repetirla y dice que luego borrará la primera para que nadie se entere. El Sr. Jorge sigue tosiendo.",
+          "prompt": "¿Qué haces antes de que alguien repita la exposición?",
+          "options": [
+            {
+              "label": "Dejar que repita porque puede borrar la primera imagen",
+              "correct": false,
+              "feedback": "Borrar la imagen no deshace la exposición y oculta la repetición del análisis del servicio."
+            },
+            {
+              "label": "Pedirle que haga una pausa y llamar a Caio",
+              "correct": true,
+              "feedback": "Mientras el Sr. Jorge siga tosiendo puede repetirse la borrosidad. Mantén la primera imagen registrada y deja la decisión al equipo."
+            },
+            {
+              "label": "Repetirla yo mientras el Sr. Jorge sigue tosiendo",
+              "correct": false,
+              "feedback": "La tos puede volver borrosa la nueva imagen, sumando exposición sin mejorar el resultado."
+            },
+            {
+              "label": "Sujetar su tórax para que no se mueva",
+              "correct": false,
+              "feedback": "Sujetar al paciente con tus manos te expone al haz y está fuera del protocolo. Haz una pausa y pide apoyo."
+            }
+          ],
+          "help": "¿Se resolvió la causa? ¿Quién decide si se hace otra exposición?",
+          "sourceIds": [
+            "iaea-rpop-digital-radiography",
+            "iaea-rpop-good-practices"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "Tu grupo recibe el informe mensual ficticio de análisis de imágenes rechazadas. El posicionamiento causa la mayoría de los rechazos y el movimiento una parte menor. Un compañero sugiere que todos repitan más rápido.",
+          "prompt": "¿Cómo debe usar ese informe el equipo?",
+          "options": [
+            {
+              "label": "Ocultar los rechazos para que baje la tasa",
+              "correct": false,
+              "feedback": "Ocultar imágenes rechazadas quita al equipo información clave para mejorar."
+            },
+            {
+              "label": "Sancionar a quien tuvo más imágenes rechazadas",
+              "correct": false,
+              "feedback": "El análisis ayuda a corregir causas y fortalecer habilidades; culpar no resuelve ninguna de las dos."
+            },
+            {
+              "label": "Usar las causas para guiar formación y ajustes",
+              "correct": true,
+              "feedback": "La meta es reducir repeticiones corrigiendo problemas técnicos y reforzando las habilidades del equipo."
+            },
+            {
+              "label": "Hacer las repeticiones más rápido sin que se note",
+              "correct": false,
+              "feedback": "Una repetición más rápida sigue siendo una repetición; solo se vuelve menos visible para el equipo."
+            }
+          ],
+          "help": "¿Para qué registra y analiza un servicio las imágenes rechazadas?",
+          "sourceIds": [
+            "iaea-rpop-good-practices"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Primero la causa",
+        "body": "Ya reconoces la borrosidad por movimiento, vinculas su causa con una medida preventiva y llevas esa información al equipo antes de cualquier repetición. Registrar las imágenes rechazadas ayuda al equipo a aprender de ellas.",
+        "line": {
+          "speaker": "caio",
+          "text": "Repetir sin saber por qué salió borrosa es lanzar la misma moneda otra vez."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "¿Por qué es un problema borrar una imagen borrosa y repetir la exposición sin registrarla?",
+          "options": [
+            {
+              "label": "La imagen borrada regresa al sistema PACS",
+              "correct": false,
+              "feedback": "Una imagen borrada antes de archivarse no vuelve. Piensa qué información se pierde."
+            },
+            {
+              "label": "El detector necesita enfriarse primero",
+              "correct": false,
+              "feedback": "Esperar entre exposiciones no resuelve esto. Piensa qué necesita captar el análisis de imágenes rechazadas."
+            },
+            {
+              "label": "La segunda imagen siempre sale peor",
+              "correct": false,
+              "feedback": "La segunda imagen puede salir bien, pero la exposición adicional quedó sin registro."
+            },
+            {
+              "label": "La repetición queda fuera del análisis",
+              "correct": true,
+              "feedback": "Una exposición sin registro queda oculta y el equipo pierde la oportunidad de corregir la causa o capacitarse."
+            }
+          ],
+          "sourceIds": [
+            "iaea-rpop-digital-radiography",
+            "iaea-rpop-good-practices"
+          ]
+        },
+        {
+          "prompt": "¿Qué medida reduce directamente la borrosidad por movimiento del paciente?",
+          "options": [
+            {
+              "label": "Dar instrucciones claras y usar exposición corta",
+              "correct": true,
+              "feedback": "Instrucciones claras ayudan al paciente a permanecer quieto y una exposición más corta deja menos tiempo al movimiento."
+            },
+            {
+              "label": "Abrir el campo para dejar más margen",
+              "correct": false,
+              "feedback": "Un campo más ancho expone mayor área, pero no frena el movimiento."
+            },
+            {
+              "label": "Subir el brillo en la estación de visualización",
+              "correct": false,
+              "feedback": "El brillo cambia solo la visualización; el borde ya salió borroso en la adquisición."
+            },
+            {
+              "label": "Alejar al paciente del detector",
+              "correct": false,
+              "feedback": "Alejarlo del detector magnifica la imagen y no impide que el paciente se mueva."
+            }
+          ],
+          "sourceIds": [
+            "jones-2015-paediatric-extremities",
+            "statpearls-image-acquisition"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la idea: antes de pensar en repetir, necesito saber ... salió borrosa la imagen.",
+          "item": {
+            "prompt": "En la simulación, la imagen salió borrosa y el paciente dice que no supo cuándo contener la respiración. ¿Qué causa probable informas?",
+            "options": [
+              {
+                "label": "El punto focal del tubo era demasiado grande",
+                "correct": false,
+                "feedback": "Lo que dijo el paciente apunta a otra causa. Repasa su explicación."
+              },
+              {
+                "label": "Las instrucciones no quedaron claras",
+                "correct": true,
+                "feedback": "El paciente se movió por no entender la indicación. Eso es lo que debes informar al equipo."
+              },
+              {
+                "label": "El campo se colimó demasiado estrecho",
+                "correct": false,
+                "feedback": "Un campo demasiado estrecho corta anatomía, no vuelve borrosos los bordes."
+              },
+              {
+                "label": "Hubo exceso de exposición en el detector",
+                "correct": false,
+                "feedback": "Más exposición suele reducir el ruido. El relato del paciente señala borrosidad por movimiento."
+              }
+            ],
+            "sourceIds": [
+              "statpearls-image-acquisition"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Fotografías a un niño corriendo en una habitación con poca luz y sale borroso. ¿Qué ayudaría a obtener una imagen más nítida?",
+            "options": [
+              {
+                "label": "Acercar el teléfono a la cara del niño",
+                "correct": false,
+                "feedback": "Acercarte cambia el encuadre. El niño se movió durante la captura."
+              },
+              {
+                "label": "Recortar la fotografía después",
+                "correct": false,
+                "feedback": "Recortar no devuelve nitidez a una foto borrosa."
+              },
+              {
+                "label": "Usar un tiempo de disparo más corto",
+                "correct": true,
+                "feedback": "Un tiempo de captura más corto deja menos margen al movimiento. El mismo principio aplica en radiografía."
+              },
+              {
+                "label": "Subir el brillo de la pantalla al verla",
+                "correct": false,
+                "feedback": "Eso cambia solo la visualización; la borrosidad ya está en la imagen capturada."
+              }
+            ],
+            "sourceIds": [
+              "jones-2015-paediatric-extremities"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "m06-06",
+      "code": "M06.06",
+      "title": "Adecuación técnica de la imagen",
+      "objective": "Usa criterios técnicos explícitos para evaluar una imagen y explicar si puede avanzar o requiere revisión.",
+      "competency": "Justificar la aceptación o la derivación mediante criterios explícitos.",
+      "minutes": 6,
+      "diagramIdeas": [
+        "Tarjeta de verificación con los criterios en secuencia y casilla para marcar si cumple o no cumple.",
+        "Flujo simple: todos los criterios se cumplen, la imagen sigue; alguno falla, nombrar, describir y consultar."
+      ],
+      "scene": {
+        "setting": "Estación de trabajo de la sala de simulación",
+        "lines": [
+          {
+            "speaker": "lia",
+            "text": "Hay tres imágenes de práctica en pantalla. ¿Cuáles pueden avanzar? ¿Cuáles me traerías y por qué?"
+          },
+          {
+            "speaker": "duda",
+            "text": "Esta me parece fea. ¿Eso cuenta como motivo?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "Sé específica. ¿Qué revisaste exactamente en la imagen?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Revisa los criterios uno a uno",
+        "body": "La revisión técnica usa criterios explícitos; la interpretación clínica es otra tarea. En esta lección, empieza por la identificación y el marcador de lado. Comprueba si el campo colimado cubre toda la anatomía solicitada. Luego revisa alineación y distorsión, seguidas de nitidez, ruido y artefactos. Por último, compara el índice de exposición con el rango del protocolo. El procesamiento no recupera información de una zona saturada. Si un criterio falla, nómbralo y descríbelo a tu supervisora. El equipo decide si aceptar con reservas o repetir, sin que alteres el registro por tu cuenta.",
+        "keyPoints": [
+          "Nombra el criterio y describe lo que ves.",
+          "Evalúa la calidad técnica; deja el diagnóstico a quien emite el informe.",
+          "Informa cualquier criterio incumplido a tu supervisora sin alterar el registro por tu cuenta."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la lección anterior, ¿qué iba antes de cualquier decisión de repetir una imagen borrosa?",
+          "options": [
+            {
+              "label": "Borrar la primera imagen de la estación",
+              "correct": false,
+              "feedback": "Borrarla oculta la repetición del análisis del servicio."
+            },
+            {
+              "label": "Aumentar los mAs por seguridad",
+              "correct": false,
+              "feedback": "Más mAs aumenta la exposición y no resuelve el movimiento."
+            },
+            {
+              "label": "Hacer otra exposición lo más rápido posible",
+              "correct": false,
+              "feedback": "Si repites sin hallar la causa, el mismo defecto puede volver a ocurrir."
+            },
+            {
+              "label": "Describir lo observado y la causa probable",
+              "correct": true,
+              "feedback": "Primero la causa y luego la decisión con el equipo. Hoy aplicarás eso a todos los criterios."
+            }
+          ],
+          "help": "Recuerda lo que dijo Caio sobre identificar la causa de la borrosidad.",
+          "sourceIds": [
+            "iaea-rpop-good-practices"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena las verificaciones de la imagen de práctica según esta lección, empezando por la identificación.",
+          "items": [
+            "Identificación del paciente y marcador de lado",
+            "Toda la anatomía solicitada dentro del campo",
+            "Alineación sin distorsión evidente",
+            "Nitidez, ruido y artefactos",
+            "Índice de exposición dentro del rango del protocolo"
+          ],
+          "feedbackCorrect": "Primero comprobaste el paciente y el lado, y luego evaluaste el resto.",
+          "feedbackIncorrect": "Empieza comprobando a quién pertenece la imagen y qué lado muestra; evalúa después la calidad.",
+          "help": "¿De qué sirve una imagen nítida si no sabes de quién es ni qué lado muestra?",
+          "sourceIds": [
+            "statpearls-image-production-quality",
+            "statpearls-image-acquisition"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada hallazgo con el criterio técnico que incumple.",
+          "pairs": [
+            {
+              "left": "Bordes poco definidos en toda la imagen",
+              "right": "Sin borrosidad visible"
+            },
+            {
+              "left": "Aspecto granulado en toda la imagen",
+              "right": "Ruido aceptable"
+            },
+            {
+              "left": "Parte de la anatomía solicitada fuera de la imagen",
+              "right": "Cobertura completa de la anatomía solicitada"
+            },
+            {
+              "left": "Estructura visiblemente elongada",
+              "right": "Alineación sin distorsión"
+            }
+          ],
+          "feedbackCorrect": "Identificaste el criterio de cada hallazgo. Nómbralo al describirlo al equipo.",
+          "feedbackIncorrect": "Revisa cada pareja. Recuerda el defecto específico que aprendiste a reconocer en cada lección.",
+          "help": "Piensa en geometría, exposición, tamaño de campo y movimiento. ¿Cuál explica cada hallazgo?",
+          "sourceIds": [
+            "statpearls-image-production-quality",
+            "statpearls-image-production-procedures"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "En la estación de trabajo, una imagen simulada de muñeca está nítida y bien expuesta, pero no tiene marcador de lado visible. La solicitud de práctica indica muñeca derecha. Duda sugiere escribir una \"D\" en la imagen antes de enviarla para ahorrar tiempo.",
+          "prompt": "¿Qué haces antes de enviar la imagen?",
+          "options": [
+            {
+              "label": "Hacer una pausa y avisar a la Profa. Lia que falta el marcador",
+              "correct": true,
+              "feedback": "El marcador de lado forma parte de la identificación. Si no se registró al adquirir, tu supervisora verifica y decide."
+            },
+            {
+              "label": "Escribir una \"D\" y enviarla porque la solicitud confirma el lado",
+              "correct": false,
+              "feedback": "Añadir un lado por tu cuenta modifica un registro no verificado. La solicitud también puede tener un error."
+            },
+            {
+              "label": "Enviarla sin marcador porque la imagen se ve bien",
+              "correct": false,
+              "feedback": "Una imagen nítida sin lateralidad verificada incumple un criterio básico de identificación."
+            },
+            {
+              "label": "Repetir la exposición para incluir el marcador",
+              "correct": false,
+              "feedback": "Repetir añade una exposición y el equipo decide si hace falta. Empieza describiendo lo que falta."
+            }
+          ],
+          "help": "¿Qué verificación falló la imagen? ¿Quién puede decidir cómo resolverlo?",
+          "sourceIds": [
+            "statpearls-image-production-quality",
+            "statpearls-image-acquisition"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "Una imagen simulada de tórax tiene identificación, marcador, buena nitidez e índice de exposición en rango. En la base, el campo termina justo arriba del límite exigido por el protocolo de práctica. Duda cree que casi toda el área basta.",
+          "prompt": "¿Cómo explicas tu siguiente paso?",
+          "options": [
+            {
+              "label": "Aceptarla porque cumple la mayoría de los criterios",
+              "correct": false,
+              "feedback": "Cumplir otros criterios no compensa este. Identifica el criterio que la imagen incumplió."
+            },
+            {
+              "label": "Informarlo porque falta parte de la anatomía solicitada",
+              "correct": true,
+              "feedback": "Nombraste el criterio y describiste el hallazgo. El equipo decide si aceptar con reservas o repetirla."
+            },
+            {
+              "label": "Repetir porque cualquier fallo exige otra exposición",
+              "correct": false,
+              "feedback": "Algunos fallos pueden gestionarse sin repetir, y el equipo toma esa decisión en esta simulación."
+            },
+            {
+              "label": "Recortarla para que ya no se vea la base",
+              "correct": false,
+              "feedback": "Recortar ocultaría el problema y no puede recuperar anatomía fuera del campo."
+            }
+          ],
+          "help": "Recorre los criterios uno a uno. ¿Cuál incumplió esta imagen?",
+          "sourceIds": [
+            "statpearls-image-acquisition",
+            "bomer-2013-electronic-collimation"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Explica por qué avanza o requiere revisión",
+        "body": "Usa los criterios para revisar una imagen y describir cualquiera que falle. Explica por qué puede avanzar o requiere revisión de tu supervisora. Tu papel aquí es la revisión técnica; el equipo decide sobre una repetición.",
+        "line": {
+          "speaker": "lia",
+          "text": "Cuenta al equipo qué verificaste y qué viste. Esa es la parte más difícil de la conversación."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Una zona importante de una imagen de práctica está totalmente saturada. ¿Qué implica esto en la revisión técnica?",
+          "options": [
+            {
+              "label": "Se corrige oscureciendo la ventana en la estación",
+              "correct": false,
+              "feedback": "Ajustar la ventana no recupera detalles que el detector no registró."
+            },
+            {
+              "label": "El ruido es demasiado alto en esa zona",
+              "correct": false,
+              "feedback": "Saturación significa que la señal alcanzó su máximo; el ruido es variación aleatoria."
+            },
+            {
+              "label": "La información de esa zona no se puede recuperar",
+              "correct": true,
+              "feedback": "La saturación pierde información. Describe el hallazgo y llévalo al equipo."
+            },
+            {
+              "label": "El marcador de lado quedó invertido",
+              "correct": false,
+              "feedback": "Un marcador de lado no causa saturación. Piensa qué pasa cuando la señal llega al límite."
+            }
+          ],
+          "sourceIds": [
+            "iaea-rpop-digital-radiography",
+            "suny-upstate-exposure-issues"
+          ]
+        },
+        {
+          "prompt": "¿Qué motivo para pedir revisión a tu supervisora nombra un criterio específico?",
+          "options": [
+            {
+              "label": "\"No me gusta cómo quedó\"",
+              "correct": false,
+              "feedback": "Una impresión personal no indica al equipo qué revisar ni corregir."
+            },
+            {
+              "label": "\"La imagen se ve fea y extraña\"",
+              "correct": false,
+              "feedback": "Describe qué verificaste. La decisión del equipo requiere un criterio específico."
+            },
+            {
+              "label": "\"Creo que conviene repetir por si acaso\"",
+              "correct": false,
+              "feedback": "Eso no nombra qué criterio falló ni explica qué ocurrió."
+            },
+            {
+              "label": "\"Parte de la anatomía solicitada quedó cortada\"",
+              "correct": true,
+              "feedback": "Esa frase nombra el requisito de cobertura y describe lo que falta para que el equipo decida."
+            }
+          ],
+          "sourceIds": [
+            "statpearls-image-acquisition"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Completa la idea: el criterio que incumplió esta imagen fue ... y lo que veo es ...",
+          "item": {
+            "prompt": "Una imagen de práctica pasa los demás controles, pero los bordes óseos salen borrosos. ¿Qué frase describe lo que ves usando un criterio?",
+            "options": [
+              {
+                "label": "\"No estoy seguro con esta imagen\"",
+                "correct": false,
+                "feedback": "Nombra qué revisaste. Recuerda la escena inicial."
+              },
+              {
+                "label": "\"Este examen debe repetirse de inmediato\"",
+                "correct": false,
+                "feedback": "El equipo toma esa decisión. Antes de decidir, explica qué criterio falló."
+              },
+              {
+                "label": "\"Los bordes borrosos reducen la nitidez\"",
+                "correct": true,
+                "feedback": "Nombraste el criterio y describiste el hallazgo. Ahora el equipo tiene datos concretos."
+              },
+              {
+                "label": "\"El paciente simulado está inquieto\"",
+                "correct": false,
+                "feedback": "Eso supone una causa. Empieza describiendo lo que muestra la imagen."
+              }
+            ],
+            "sourceIds": [
+              "statpearls-image-production-quality"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En un laboratorio de fotografía documental, una copia corta una esquina de la página y el resto es legible. ¿Cómo describiría el fallo un revisor con un criterio claro?",
+            "options": [
+              {
+                "label": "\"La copia se ve descuidada\"",
+                "correct": false,
+                "feedback": "Una impresión general no identifica el requisito que falló."
+              },
+              {
+                "label": "\"El papel no era el mejor\"",
+                "correct": false,
+                "feedback": "El papel no explica qué falta. Fíjate en la esquina cortada."
+              },
+              {
+                "label": "\"Casi todo está bien, así que puede avanzar\"",
+                "correct": false,
+                "feedback": "Cumplir casi todos los criterios no compensa el requisito incumplido."
+              },
+              {
+                "label": "\"La página completa no aparece en la imagen\"",
+                "correct": true,
+                "feedback": "Aplica el mismo razonamiento que en radiografía: nombra el requisito y describe lo faltante."
+              }
+            ],
+            "sourceIds": [
+              "statpearls-image-acquisition"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

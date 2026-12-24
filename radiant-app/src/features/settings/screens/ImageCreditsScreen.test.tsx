@@ -1,7 +1,7 @@
 import React from 'react';
 import { Linking } from 'react-native';
 import { fireEvent, render, screen } from '@testing-library/react-native';
-import { creditsMetadataEnUS, localizeCreditAuthorEnUS } from '../../../localization/creditsMetadata';
+import { creditsMetadataEnUS, creditsMetadataEs, localizeCreditAuthorEnUS } from '../../../localization/creditsMetadata';
 import { AppLocaleContext } from '../../../localization/localization';
 import ImageCreditsScreen from './ImageCreditsScreen';
 import { RTG_FIGURE_CREDITS, RTG_IMAGES } from '../../student-checkpoints/batches/rtgImages';
@@ -81,4 +81,15 @@ describe('ImageCreditsScreen', () => {
         });
         open.mockRestore();
     });
+});
+
+test('em espanhol, cada crédito traz a descrição e a modificação traduzidas', () => {
+    render(<AppLocaleContext.Provider value="es"><ImageCreditsScreen /></AppLocaleContext.Provider>);
+    expect(screen.getByRole('header', { name: 'Créditos de imágenes' })).toBeTruthy();
+    expect(screen.getAllByText('Licencia: Dominio público').length).toBeGreaterThan(0);
+    for (const { id } of [...RTG_IMAGES, ...RTG_FIGURE_CREDITS]) {
+        expect(screen.getAllByText(creditsMetadataEs[id].alt).length).toBeGreaterThan(0);
+        expect(screen.getAllByText(`Modificación: ${creditsMetadataEs[id].modification}`).length).toBeGreaterThan(0);
+    }
+    expect(screen.getByText('Autoría: Georg C. Feuerriegel y Reto Sutter, Skeletal Radiology')).toBeTruthy();
 });

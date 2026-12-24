@@ -1,5 +1,6 @@
 import { AUTHORED_EVIDENCE_KINDS, type LearningActivityV2, type LearningInteractionV2 } from '../../types/learningActivity';
 import { DIAGRAMS, parseDiagramRef } from '../../ui/diagrams/diagramRegistry';
+import { explainerIssues } from '../../ui/diagrams/explainerSteps';
 import { encodeBenchValue, isCorrectInteractionValue } from '../lesson-flow/renderers/InteractionAnswerValue';
 import { LAB_MODEL_IDS, isOnLabGrid } from '../parameter-lab/labModels';
 import type { CheckpointItemCandidateV1, ClaimProvenanceV1, EditorialWideCandidateV1 } from './EditorialCurriculumCandidate';
@@ -54,7 +55,7 @@ export type EditorialWideContractV1 = Readonly<{
 }>;
 
 export const WIDE_ACTIVITY_FAMILIES = ['multiple-choice', 'case-decision', 'ordering', 'matching', 'comparison',
-    'cloze', 'true-false', 'categorize', 'multi-select', 'hotspot', 'label', 'risk-hunt', 'conversation', 'blitz', 'bench', 'parameter-lab'] as const;
+    'cloze', 'true-false', 'categorize', 'multi-select', 'hotspot', 'label', 'risk-hunt', 'conversation', 'blitz', 'bench', 'parameter-lab', 'explainer'] as const;
 export const WIDE_MIN_INTERACTIONS = 3;
 export const WIDE_MAX_INTERACTIONS = 8;
 const SOURCE_KEYS = ['id', 'title', 'publisher', 'url', 'accessedAt', 'use', 'licenseNote'];
@@ -75,6 +76,7 @@ const PAYLOAD_KEYS: Record<string, readonly string[]> = {
     blitz: ['prompt', 'statements', 'passCount'],
     bench: ['prompt', 'simulator', 'mode', 'controls', 'goal', 'phantomLabel', 'hints'],
     'parameter-lab': ['prompt', 'model', 'start', 'goal', 'hints'],
+    explainer: ['prompt', 'videoId', 'steps', 'question', 'options', 'correctOptionId'],
 };
 // Política de figuras do projeto: CC0, domínio público declarado ou CC BY.
 const ALLOWED_IMAGE_LICENSE = /^(CC0 1\.0|Domínio público|CC BY \d\.\d)$/;
@@ -203,6 +205,9 @@ function newFamilyIssues(interaction: LearningInteractionV2): string[] {
             || points.some(point => !filled(point.where)) || answers.some(id => !known.has(id)) || new Set(answers).size !== answers.length) codes.push('invalid-wide-shape');
         // As fichas certas, na ordem em que aparecem, não podem repetir a ordem dos pontos.
         if (labels.filter(entry => answers.includes(entry.id)).map(entry => entry.id).join() === answers.join()) codes.push('wide-answer-position-bias');
+    } else if (interaction.type === 'explainer') {
+        // Texto dos passos: a mesma régua do verificador (`explainerSteps.ts`). O vídeo e as pausas ele confere no cadastro.
+        codes.push(...new Set(explainerIssues(interaction.payload.steps).map(issue => `wide-explainer-${issue.code}`)));
     } else {
         return codes;
     }
@@ -232,6 +237,7 @@ export function wideResponseIds(interaction: LearningInteractionV2): string[] {
         case 'risk-hunt': return interaction.payload.regions.map(region => region.id);
         case 'label': return [...interaction.payload.points.map(point => point.id), ...interaction.payload.labels.map(entry => entry.id)];
         case 'blitz': return interaction.payload.statements.map(statement => statement.id);
+        case 'explainer': return [...interaction.payload.steps.map(step => step.id), ...interaction.payload.options.map(option => option.id)];
         case 'conversation': return interaction.payload.turns.flatMap(turn => [turn.id, ...turn.options.map(option => option.id)]);
         default: return [];
     }
@@ -265,6 +271,10 @@ export function wideInteractionClaims(interaction: LearningInteractionV2, source
             add(turn.id, 'prompt');
             turn.options.forEach(option => add(option.id, option.id === turn.correctOptionId ? 'correct-answer' : 'distractor', option.id !== turn.correctOptionId));
         });
+    } else if (interaction.type === 'explainer') {
+        // Cada passo e a pergunta afirmam a física da fonte; alternativa errada é distrator autoral.
+        interaction.payload.steps.forEach(step => add(step.id, 'prompt'));
+        interaction.payload.options.forEach(option => add(option.id, option.id === interaction.payload.correctOptionId ? 'correct-answer' : 'distractor', option.id !== interaction.payload.correctOptionId));
     } else if (interaction.type === 'risk-hunt') {
         // A região de risco é afirmação da fonte; a situação correta, que sobra na cena, é distrator autoral.
         const risks = new Set(interaction.payload.riskRegionIds);
@@ -360,6 +370,7 @@ export function validateEditorialWideContract(candidate: EditorialWideCandidateV
                             : interaction.type === 'label' ? interaction.payload.labels.map(entry => entry.label)
                             : interaction.type === 'risk-hunt' ? interaction.payload.regions.map(region => region.label)
                             : interaction.type === 'conversation' ? interaction.payload.turns.flatMap(turn => [turn.line, ...turn.options.flatMap(option => [option.label, option.reply])])
+                            : interaction.type === 'explainer' ? [interaction.payload.question, ...interaction.payload.steps.flatMap(step => [step.caption, step.description]), ...interaction.payload.options.map(option => option.label)]
                             : interaction.type === 'bench' ? [...interaction.payload.controls.map(control => control.label), interaction.payload.phantomLabel]
                             : interaction.type === 'true-false' || interaction.type === 'blitz' ? interaction.payload.statements.map(statement => statement.text)
                                 : interaction.type === 'categorize' ? [...interaction.payload.categories.map(category => category.label), ...interaction.payload.items.map(item => item.label)] : [];

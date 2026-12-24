@@ -1,0 +1,374 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m33",
+    "code": "M33",
+    "title": "Estadística de la imagen",
+    "summary": "Del recuento de píxeles a la comparación de distribuciones en regiones de prueba."
+  },
+  "sources": [
+    {
+      "id": "hist",
+      "title": "Introductory Statistics 2e, 2.2 Histograms, Frequency Polygons, and Time Series Graphs",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-2-histograms-frequency-polygons-and-time-series-graphs",
+      "accessedAt": "2026-12-23",
+      "use": "factual-reference",
+      "licenseNote": "Consulta factual, ejemplos propios."
+    },
+    {
+      "id": "center",
+      "title": "Introductory Statistics 2e, 2.5 Measures of the Center of the Data",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-5-measures-of-the-center-of-the-data",
+      "accessedAt": "2026-12-23",
+      "use": "factual-reference",
+      "licenseNote": "Consulta factual, ejemplos propios."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m33-01",
+      "code": "M33.01",
+      "title": "¿Dónde está la mediana?",
+      "objective": "Encuentra la mediana de los valores de píxel aunque el pico esté en otro valor.",
+      "competency": "Distinguir la frecuencia máxima de la posición central en una región de prueba.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Estación de análisis",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "El pico está en 2. ¿Por qué la mediana aparece en 5?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Vamos a desglosar cada barra y seguir los cinco píxeles."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Altura y posición",
+        "visual": "histograma-e-lut",
+        "body": "Observa las barras del histograma. La altura indica cuántos píxeles hay en cada intervalo. Ahora imagina una barra por valor exacto. En 2, 2, 5, 7, 9, la barra más alta marca la moda, 2. La mediana depende del orden. Con cinco píxeles, cuenta hasta el tercero sin omitir repeticiones. Vale 5. Si hay dos posiciones centrales, calcula el promedio de ambos valores.",
+        "keyPoints": [
+          "Ordena sin quitar repeticiones.",
+          "Lee el valor de la posición central."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "help": "Conserva los dos valores iguales.",
+          "sourceIds": [
+            "hist",
+            "center"
+          ],
+          "prompt": "En 3, 3, 6, 8, 9, ¿cuántos píxeles tienen el valor 3?",
+          "options": [
+            {
+              "label": "1",
+              "correct": false,
+              "feedback": "Una aparición deja fuera el segundo 3."
+            },
+            {
+              "label": "2",
+              "correct": true,
+              "feedback": "Los dos primeros píxeles tienen el valor 3."
+            },
+            {
+              "label": "3",
+              "correct": false,
+              "feedback": "Tres es el valor del píxel. Aparece dos veces."
+            },
+            {
+              "label": "4",
+              "correct": false,
+              "feedback": "Cuatro es el número de valores distintos de la fila."
+            }
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "explainer",
+          "role": "practice",
+          "help": "Cuenta los puntos de cada barra.",
+          "sourceIds": [
+            "hist",
+            "center"
+          ],
+          "prompt": "Sigue el paso de las barras a la fila.",
+          "steps": [
+            {
+              "caption": "Cuenta cada píxel una vez.",
+              "description": "Aparecen cuatro columnas de puntos con alturas 2, 1, 1 y 1."
+            },
+            {
+              "caption": "Despliega las columnas en orden creciente de valor.",
+              "description": "Los puntos forman una fila con valores 2, 2, 5, 7 y 9."
+            },
+            {
+              "caption": "Encuentra el punto con dos a cada lado.",
+              "description": "Un aro rodea el tercer punto, de valor 5."
+            }
+          ],
+          "check": {
+            "prompt": "En la fila final. 2, 2, 5, 7, 9. ¿Cuál es la mediana?",
+            "options": [
+              {
+                "label": "2",
+                "correct": false,
+                "feedback": "En la fila ordenada, 2 aparece en 1, 2. En [2, 2, 5, 7, 9], el centro vale 5."
+              },
+              {
+                "label": "3",
+                "correct": false,
+                "feedback": "Revisa cómo obtuviste 3. En [2, 2, 5, 7, 9], el centro vale 5."
+              },
+              {
+                "label": "5",
+                "correct": true,
+                "feedback": "Encontraste la mediana. En [2, 2, 5, 7, 9], el centro vale 5."
+              },
+              {
+                "label": "7",
+                "correct": false,
+                "feedback": "En la fila ordenada, 7 aparece en 4. En [2, 2, 5, 7, 9], el centro vale 5."
+              }
+            ],
+            "sourceIds": [
+              "center"
+            ]
+          }
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "help": "Empieza por el valor más bajo.",
+          "sourceIds": [
+            "hist",
+            "center"
+          ],
+          "prompt": "Ordena los valores de menor a mayor.",
+          "feedbackCorrect": "Ahora 4 y 8 ocupan las dos posiciones centrales.",
+          "feedbackIncorrect": "Compara cada valor con el siguiente para que la fila sea creciente.",
+          "items": [
+            "1",
+            "4",
+            "8",
+            "11"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "conversation",
+          "role": "practice",
+          "help": "Distingue frecuencia y posición.",
+          "sourceIds": [
+            "hist",
+            "center"
+          ],
+          "prompt": "Ayuda a Duda a interpretar la fila de cinco píxeles.",
+          "feedbackCorrect": "Conservaste el recuento y encontraste el centro de la fila.",
+          "feedbackIncorrect": "El pico indica frecuencia. Cada píxel ocupa un lugar.",
+          "speaker": "duda",
+          "turns": [
+            {
+              "line": "En 2, 2, 5, 7, 9, ¿borro uno de los dos 2?",
+              "options": [
+                {
+                  "label": "Conserva ambos píxeles.",
+                  "reply": "Entonces aún tengo cinco lugares.",
+                  "correct": true
+                },
+                {
+                  "label": "Borra el segundo para simplificar la fila.",
+                  "reply": "Ahora solo veo cuatro lugares.",
+                  "correct": false
+                }
+              ]
+            },
+            {
+              "line": "Con los cinco, ¿sigo la barra más alta?",
+              "options": [
+                {
+                  "label": "Sí, usa el valor que aparece más veces en la fila.",
+                  "reply": "Volví al 2, el pico.",
+                  "correct": false
+                },
+                {
+                  "label": "Para la mediana, lee el tercero.",
+                  "reply": "Llegué al 5, con dos a cada lado.",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "matching",
+          "role": "transfer",
+          "help": "Calcula el promedio si hay dos centrales.",
+          "sourceIds": [
+            "hist",
+            "center"
+          ],
+          "prompt": "Relaciona cada fila con su mediana.",
+          "feedbackCorrect": "Usaste el centro de cada fila, incluso con un recuento par.",
+          "feedbackIncorrect": "Con cuatro valores, suma el segundo y el tercero y divide entre dos.",
+          "pairs": [
+            {
+              "left": "1, 3, 9",
+              "right": "3"
+            },
+            {
+              "left": "1, 2, 6, 9",
+              "right": "4"
+            },
+            {
+              "left": "5, 5, 8",
+              "right": "5"
+            },
+            {
+              "left": "2, 6, 8, 9",
+              "right": "7"
+            }
+          ]
+        }
+      ],
+      "closing": {
+        "title": "El pico y el centro",
+        "body": "Al presentar una mediana, muestra la fila ordenada e indica qué posiciones usaste.",
+        "line": {
+          "speaker": "duda",
+          "text": "Ya sé explicar por qué 2 y 5 cuentan historias distintas."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Segunda lectura. 7, 1, 4, 1, 9. ¿Cuál es la mediana?",
+          "options": [
+            {
+              "label": "4",
+              "correct": true,
+              "feedback": "Encontraste la mediana. En [1, 1, 4, 7, 9], el centro vale 4."
+            },
+            {
+              "label": "1",
+              "correct": false,
+              "feedback": "En la fila ordenada, 1 aparece en 1, 2. En [1, 1, 4, 7, 9], el centro vale 4."
+            },
+            {
+              "label": "7",
+              "correct": false,
+              "feedback": "En la fila ordenada, 7 aparece en 4. En [1, 1, 4, 7, 9], el centro vale 4."
+            },
+            {
+              "label": "9",
+              "correct": false,
+              "feedback": "En la fila ordenada, 9 aparece en 5. En [1, 1, 4, 7, 9], el centro vale 4."
+            }
+          ],
+          "sourceIds": [
+            "center"
+          ]
+        },
+        {
+          "prompt": "Cuatro píxeles. 2, 4, 8, 12. ¿Cuál es la mediana?",
+          "options": [
+            {
+              "label": "2",
+              "correct": false,
+              "feedback": "En la fila ordenada, 2 aparece en 1. Los centrales son 4 y 8. Su promedio es 6."
+            },
+            {
+              "label": "4",
+              "correct": false,
+              "feedback": "En la fila ordenada, 4 aparece en 2. Los centrales son 4 y 8. Su promedio es 6."
+            },
+            {
+              "label": "8",
+              "correct": false,
+              "feedback": "En la fila ordenada, 8 aparece en 3. Los centrales son 4 y 8. Su promedio es 6."
+            },
+            {
+              "label": "6",
+              "correct": true,
+              "feedback": "Encontraste la mediana. Los centrales son 4 y 8. Su promedio es 6."
+            }
+          ],
+          "sourceIds": [
+            "center"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Ordena tres valores y lee el segundo.",
+          "item": {
+            "prompt": "Fila corta. 8, 2, 5. ¿Cuál es la mediana?",
+            "options": [
+              {
+                "label": "2",
+                "correct": false,
+                "feedback": "En la fila ordenada, 2 aparece en 1. En [2, 5, 8], el centro vale 5."
+              },
+              {
+                "label": "8",
+                "correct": false,
+                "feedback": "En la fila ordenada, 8 aparece en 3. En [2, 5, 8], el centro vale 5."
+              },
+              {
+                "label": "5",
+                "correct": true,
+                "feedback": "Encontraste la mediana. En [2, 5, 8], el centro vale 5."
+              },
+              {
+                "label": "3",
+                "correct": false,
+                "feedback": "Revisa cómo obtuviste 3. En [2, 5, 8], el centro vale 5."
+              }
+            ],
+            "sourceIds": [
+              "center"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Otra región. 9, 3, 5, 1. ¿Cuál es la mediana?",
+            "options": [
+              {
+                "label": "5",
+                "correct": false,
+                "feedback": "En la fila ordenada, 5 aparece en 3. Los centrales son 3 y 5. Su promedio es 4."
+              },
+              {
+                "label": "4",
+                "correct": true,
+                "feedback": "Encontraste la mediana. Los centrales son 3 y 5. Su promedio es 4."
+              },
+              {
+                "label": "3",
+                "correct": false,
+                "feedback": "En la fila ordenada, 3 aparece en 2. Los centrales son 3 y 5. Su promedio es 4."
+              },
+              {
+                "label": "9",
+                "correct": false,
+                "feedback": "En la fila ordenada, 9 aparece en 4. Los centrales son 3 y 5. Su promedio es 4."
+              }
+            ],
+            "sourceIds": [
+              "center"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,2094 @@
+{
+  "schemaVersion": 1,
+  "unit": {
+    "id": "m04",
+    "code": "M04",
+    "title": "Radiación, interacción y protección",
+    "summary": "De la producción de rayos X al detector: interacciones con la materia, efectos biológicos, principios de protección radiológica y cuándo detenerse y llamar al equipo."
+  },
+  "sources": [
+    {
+      "id": "iaea-gsr-part3-2014",
+      "title": "Radiation Protection and Safety of Radiation Sources: International Basic Safety Standards (IAEA Safety Standards Series No. GSR Part 3)",
+      "publisher": "Organismo Internacional de Energía Atómica (OIEA)",
+      "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1578_web-57265295.pdf",
+      "accessedAt": "2026-11-18",
+      "use": "factual-reference",
+      "licenseNote": "Requisitos de protección (justificación, optimización, límites, exposición médica, mujeres embarazadas, zona controlada y vigilancia); consulta factual, sin reproducción de texto."
+    },
+    {
+      "id": "iaea-ssg46-2018",
+      "title": "Radiation Protection and Safety in Medical Uses of Ionizing Radiation (IAEA Safety Standards Series No. SSG-46)",
+      "publisher": "Organismo Internacional de Energía Atómica (OIEA)",
+      "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/PUB1775_web.pdf",
+      "accessedAt": "2026-11-18",
+      "use": "factual-reference",
+      "licenseNote": "Guía de seguridad para radiología, medicina nuclear y radioterapia: funciones, acompañantes, equipo de protección, vigilancia, señalización, calidad y desechos; consulta factual, sin reproducción de texto."
+    },
+    {
+      "id": "icrpaedia-dose-limits",
+      "title": "Dose limits (ICRPaedia)",
+      "publisher": "Comisión Internacional de Protección Radiológica (ICRP)",
+      "url": "https://icrpaedia.org/Dose_limits",
+      "accessedAt": "2026-11-18",
+      "use": "factual-reference",
+      "licenseNote": "Valores de los límites de dosis y exclusión de la exposición médica; consulta factual, sin reproducción de texto."
+    },
+    {
+      "id": "icrpaedia-principios",
+      "title": "Fundamental Principles of Radiological Protection",
+      "publisher": "ICRP (ICRPaedia)",
+      "url": "https://icrpaedia.org/Fundamental_Principles_of_Radiological_Protection",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional de la ICRP; consultada para hechos, con redacción propia."
+    },
+    {
+      "id": "icrpaedia-efeitos",
+      "title": "Effects of Exposure",
+      "publisher": "ICRP (ICRPaedia)",
+      "url": "https://icrpaedia.org/Effects_of_Exposure",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional de la ICRP; consultada para hechos, con redacción propia."
+    },
+    {
+      "id": "icrpaedia-categorias",
+      "title": "Exposure Categories and Situations",
+      "publisher": "ICRP (ICRPaedia)",
+      "url": "https://icrpaedia.org/Exposure_Categories_and_Situations",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional de la ICRP; consultada para hechos, con redacción propia."
+    },
+    {
+      "id": "nibib-raios-x",
+      "title": "Medical X-rays",
+      "publisher": "NIBIB/NIH",
+      "url": "https://www.nibib.nih.gov/science-education/science-topics/medical-x-rays",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional del NIH; consultada para hechos, con redacción propia."
+    },
+    {
+      "id": "openstax-raios-x",
+      "title": "College Physics 2e, seção 30.4: X Rays, Atomic Origins and Applications",
+      "publisher": "OpenStax (Rice University)",
+      "url": "https://openstax.org/books/college-physics-2e/pages/30-4-x-rays-atomic-origins-and-applications",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Libro abierto; consultado solo para verificar hechos, con redacción propia y sin reproducción de fragmentos ni figuras."
+    },
+    {
+      "id": "radiopaedia-producao",
+      "title": "X-ray production",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/x-ray-production-2",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Artículo de acceso libre con licencia restringida; consultado para hechos, con redacción propia."
+    },
+    {
+      "id": "radiopaedia-fotoeletrico",
+      "title": "Photoelectric effect",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/photoelectric-effect",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Artículo de acceso libre con licencia restringida; consultado para hechos, con redacción propia."
+    },
+    {
+      "id": "radiopaedia-compton",
+      "title": "Compton effect",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/compton-effect",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Artículo de acceso libre con licencia restringida; consultado para hechos, con redacción propia."
+    },
+    {
+      "id": "radiopaedia-contraste",
+      "title": "Radiographic contrast",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/radiographic-contrast",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Artículo de acceso libre con licencia restringida; consultado para hechos, con redacción propia."
+    },
+    {
+      "id": "radiopaedia-detector",
+      "title": "Flat panel detector",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/flat-panel-detector",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Artículo de acceso libre con licencia restringida; consultado para hechos, con redacción propia."
+    },
+    {
+      "id": "radiopaedia-inverso-quadrado",
+      "title": "Inverse square law",
+      "publisher": "Radiopaedia.org",
+      "url": "https://radiopaedia.org/articles/inverse-square-law",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Artículo de acceso libre con licencia restringida; consultado para hechos, con redacción propia."
+    },
+    {
+      "id": "cdc-alara",
+      "title": "ALARA: As Low As Reasonably Achievable",
+      "publisher": "CDC",
+      "url": "https://www.cdc.gov/radiation-health/safety/alara.html",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional del gobierno de Estados Unidos; consultada para hechos, con redacción propia."
+    },
+    {
+      "id": "iaea-rpop-equipe",
+      "title": "Radiation protection of medical staff in interventional procedures",
+      "publisher": "OIEA (RPOP)",
+      "url": "https://www.iaea.org/resources/rpop/health-professionals/interventional-procedures/radiation-protection-of-medical-staff-in-interventional-fluoroscopy",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Página institucional del OIEA; consultada para hechos, con redacción propia."
+    },
+    {
+      "id": "kjp-seguranca-radiacao",
+      "title": "Radiation safety for pain physicians: principles and recommendations",
+      "publisher": "The Korean Journal of Pain, 2022;35(2):129-139 (acceso abierto)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8977205",
+      "accessedAt": "2026-11-05",
+      "use": "factual-reference",
+      "licenseNote": "Artículo de revisión en acceso abierto; consultado para hechos, sin reproducción de texto."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m04-01",
+      "code": "M04.01",
+      "title": "Producción y detección de rayos X",
+      "objective": "Ordena las etapas desde el filamento del tubo de rayos X hasta el detector.",
+      "competency": "Ordenar la cadena física de la producción a la detección en un esquema validado.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Laboratorio didáctico con el panel de control apagado",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Presiono el botón y aparece una imagen. ¿Qué ocurre en el medio?"
+          },
+          {
+            "speaker": "caio",
+            "text": "Muchas cosas en una fracción de segundo. Empieza en un filamento caliente y termina en el detector."
+          },
+          {
+            "speaker": "pixel",
+            "text": "Sigamos los pasos en orden. ¿En qué etapa crees que ganan energía los electrones?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Del filamento al detector",
+        "body": "En un tubo de rayos X, un filamento calentado en el cátodo libera electrones. La alta tensión los acelera hacia el ánodo, donde chocan contra un blanco, por lo general de tungsteno. Al frenarse producen rayos X, aunque la mayor parte de su energía se convierte en calor. El haz atraviesa el cuerpo y el detector registra lo que llega al otro lado. En un detector de panel plano indirecto, los rayos X se convierten en luz, luego la luz pasa a carga eléctrica y el detector lee esa carga píxel por píxel. Este esquema muestra la secuencia general de la radiografía.",
+        "keyPoints": [
+          "El filamento libera electrones, la alta tensión los acelera y los rayos X se generan en el blanco.",
+          "Menos del 1 % de la energía de los electrones se vuelve rayos X; el resto se convierte en calor.",
+          "El detector registra la radiación que logra atravesar el cuerpo."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Al estudiar ondas y espectro comparaste la luz visible y los rayos X. ¿En qué se diferencian los rayos X de la luz visible?",
+          "options": [
+            {
+              "label": "Son partículas con masa, como los electrones",
+              "correct": false,
+              "feedback": "Los rayos X son radiación electromagnética, igual que la luz. Piensa en qué lugar del espectro ocupa cada uno."
+            },
+            {
+              "label": "Transportan más energía que la luz visible",
+              "correct": true,
+              "feedback": "Exacto: los rayos X son radiación electromagnética de mayor energía, por eso atraviesan la mayoría de los objetos, incluido el cuerpo."
+            },
+            {
+              "label": "Necesitan un medio material para propagarse",
+              "correct": false,
+              "feedback": "Las ondas electromagnéticas pueden viajar en el vacío. Piensa en qué cambia de un extremo al otro del espectro."
+            },
+            {
+              "label": "Tienen menos energía que las ondas de radio",
+              "correct": false,
+              "feedback": "Las ondas de radio se encuentran en el extremo de menor energía del espectro."
+            }
+          ],
+          "help": "¿Qué extremo del espectro tiene energía suficiente para atravesar el cuerpo?",
+          "sourceIds": [
+            "nibib-raios-x"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena las etapas de producción de rayos X dentro del tubo.",
+          "items": [
+            "Se calienta el filamento del cátodo",
+            "El filamento libera electrones",
+            "La alta tensión acelera los electrones hacia el ánodo",
+            "Los electrones se frenan en el blanco",
+            "La interacción produce rayos X y mucho calor"
+          ],
+          "feedbackCorrect": "Seguiste la secuencia completa: cada etapa depende de la anterior.",
+          "feedbackIncorrect": "Empieza por el filamento: el calor libera electrones y la alta tensión les da la energía que pierden al frenarse en el blanco.",
+          "help": "Empieza por lo que debe calentarse y termina por lo que sale del tubo.",
+          "sourceIds": [
+            "radiopaedia-producao",
+            "openstax-raios-x"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada componente del esquema con su función.",
+          "pairs": [
+            {
+              "left": "Filamento (cátodo)",
+              "right": "Libera electrones al calentarse"
+            },
+            {
+              "left": "Alta tensión",
+              "right": "Acelera los electrones hacia el blanco"
+            },
+            {
+              "left": "Blanco (ánodo)",
+              "right": "Frena los electrones y produce rayos X"
+            },
+            {
+              "left": "Detector",
+              "right": "Registra la radiación que atraviesa el cuerpo"
+            }
+          ],
+          "feedbackCorrect": "Asociaste cada función con su componente del sistema, desde liberar electrones hasta registrar el haz.",
+          "feedbackIncorrect": "Sigue el haz desde donde nace hasta donde llega: cada componente cumple una función distinta.",
+          "help": "¿Qué componente libera electrones, cuál los acelera, cuál convierte su energía y cuál registra el haz?",
+          "sourceIds": [
+            "radiopaedia-producao",
+            "nibib-raios-x"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "En el laboratorio, la Profa. Lia muestra un detector de panel plano indirecto con centelleador, matriz de fotodiodos y matriz de lectura. Le pregunta a Duda qué ocurre primero cuando llegan los rayos X.",
+          "prompt": "¿Cuál es la primera conversión en este detector indirecto?",
+          "options": [
+            {
+              "label": "La carga eléctrica se lee píxel por píxel",
+              "correct": false,
+              "feedback": "La lectura es el paso final; antes ocurren dos conversiones."
+            },
+            {
+              "label": "Los fotodiodos convierten luz en carga",
+              "correct": false,
+              "feedback": "Esa es la segunda conversión. ¿De dónde proviene la luz que llega a los fotodiodos?"
+            },
+            {
+              "label": "Los rayos X pasan directo a carga",
+              "correct": false,
+              "feedback": "Así funciona un detector directo. Un detector indirecto empieza con un paso que produce luz."
+            },
+            {
+              "label": "El centelleador convierte rayos X en luz",
+              "correct": true,
+              "feedback": "Exacto: el centelleador convierte rayos X en luz, los fotodiodos transforman la luz en carga y la matriz de lectura lee cada píxel."
+            }
+          ],
+          "help": "La palabra \"indirecto\" indica que hay un paso intermedio al comienzo.",
+          "sourceIds": [
+            "radiopaedia-detector"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "En un modelo simplificado, la tensión del tubo aumenta de 60 kVp a 100 kVp. ¿Qué ocurre con la energía máxima de los fotones del haz?",
+          "options": [
+            {
+              "label": "Aumenta junto con la tensión aplicada",
+              "correct": true,
+              "feedback": "Exacto: un electrón acelerado por 100 kV puede transferir hasta 100 keV a un fotón. Este modelo ilustra la física del tubo."
+            },
+            {
+              "label": "Disminuye porque los electrones rápidos frenan menos",
+              "correct": false,
+              "feedback": "Los electrones con más energía pueden generar fotones más energéticos. Recuerda qué hace la tensión sobre los electrones."
+            },
+            {
+              "label": "No cambia porque solo la corriente modifica la energía",
+              "correct": false,
+              "feedback": "La energía máxima depende de cuánta energía gana cada electrón, y es la tensión lo que los acelera."
+            },
+            {
+              "label": "No cambia porque solo importa el filamento",
+              "correct": false,
+              "feedback": "El filamento libera los electrones, pero la tensión determina cuánta energía tienen al chocar con el blanco."
+            }
+          ],
+          "help": "Piensa en cuánta energía gana cada electrón al ser acelerado.",
+          "sourceIds": [
+            "openstax-raios-x"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "La secuencia completa",
+        "body": "Un filamento caliente libera electrones que se aceleran y se frenan en el blanco. El haz de rayos X atraviesa el cuerpo y llega al detector. Ahora también puedes indicar en qué etapa la mayor parte de la energía se vuelve calor.",
+        "line": {
+          "speaker": "lia",
+          "text": "Si algo falla en una imagen, pregunta primero en qué etapa de la secuencia estás."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Duda dice que casi toda la energía de los electrones se convierte en rayos X en el blanco. ¿Qué muestra el esquema de la lección?",
+          "options": [
+            {
+              "label": "La mitad se vuelve rayos X y la mitad luz visible",
+              "correct": false,
+              "feedback": "Revisa qué proporción de la energía se convierte en calor y qué proporción en rayos X."
+            },
+            {
+              "label": "La alta tensión convierte toda la energía en rayos X",
+              "correct": false,
+              "feedback": "Incluso con alta tensión, la mayor parte de la energía sigue convirtiéndose en calor."
+            },
+            {
+              "label": "Más del 99 % se vuelve calor y menos del 1 % rayos X",
+              "correct": true,
+              "feedback": "Exacto: la producción de rayos X es poco eficiente y el blanco debe soportar una gran cantidad de calor."
+            },
+            {
+              "label": "El filamento almacena esa energía",
+              "correct": false,
+              "feedback": "El filamento libera electrones; estos ceden su energía cuando se frenan en el blanco."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-producao"
+          ]
+        },
+        {
+          "prompt": "En un esquema, el haz ya salió del tubo y atravesó el cuerpo. ¿Qué ocurre a continuación?",
+          "options": [
+            {
+              "label": "El filamento se calienta y libera electrones",
+              "correct": false,
+              "feedback": "Ese es el primer paso, antes de que exista el haz."
+            },
+            {
+              "label": "El detector registra la radiación que llega",
+              "correct": true,
+              "feedback": "Exacto: el detector registra lo que queda del haz después de atravesar el cuerpo."
+            },
+            {
+              "label": "La alta tensión acelera los electrones hacia el blanco",
+              "correct": false,
+              "feedback": "La aceleración ocurre dentro del tubo, antes de que se produzcan los rayos X."
+            },
+            {
+              "label": "Los electrones se frenan en el blanco de tungsteno",
+              "correct": false,
+              "feedback": "El haz se forma cuando los electrones se frenan en el blanco y luego sale del tubo."
+            }
+          ],
+          "sourceIds": [
+            "nibib-raios-x"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "¿Qué les aporta energía a los electrones en su recorrido hacia el blanco?",
+          "item": {
+            "prompt": "¿Qué acelera a los electrones del cátodo al ánodo?",
+            "options": [
+              {
+                "label": "La alta tensión entre el cátodo y el ánodo",
+                "correct": true,
+                "feedback": "Exacto: la diferencia de tensión acelera los electrones desde el filamento hacia el blanco."
+              },
+              {
+                "label": "El calor acumulado en el blanco de tungsteno",
+                "correct": false,
+                "feedback": "El calor se genera cuando los electrones se frenan; la tensión es lo que los acelera."
+              },
+              {
+                "label": "La luz emitida por el centelleador del detector",
+                "correct": false,
+                "feedback": "El centelleador está en el detector, después de que el haz ha atravesado el cuerpo."
+              },
+              {
+                "label": "El cuerpo del paciente en el paso del haz",
+                "correct": false,
+                "feedback": "El cuerpo recibe el haz cuando el tubo ya lo ha producido."
+              }
+            ],
+            "sourceIds": [
+              "radiopaedia-producao"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Un detector de panel plano directo no tiene centelleador. ¿Cómo cambia eso la secuencia de conversión?",
+            "options": [
+              {
+                "label": "Los rayos X se convierten en luz dos veces seguidas",
+                "correct": false,
+                "feedback": "Sin centelleador no hay paso intermedio de luz. ¿Qué etapas permanecen?"
+              },
+              {
+                "label": "Desaparece la lectura píxel por píxel",
+                "correct": false,
+                "feedback": "Ambos tipos de detector mantienen una matriz de lectura."
+              },
+              {
+                "label": "El detector comienza a producir rayos X",
+                "correct": false,
+                "feedback": "El tubo produce los rayos X; el detector solo los registra."
+              },
+              {
+                "label": "Los rayos X pasan a carga sin etapa de luz",
+                "correct": true,
+                "feedback": "Exacto: una capa fotoconductora convierte los rayos X directamente en carga eléctrica, que luego se lee."
+              }
+            ],
+            "sourceIds": [
+              "radiopaedia-detector"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Esquema del tubo con cátodo, ánodo y flechas numeradas para cada etapa de la cadena.",
+        "Corte de las capas del detector indirecto: centelleador, fotodiodos y matriz de lectura."
+      ]
+    },
+    {
+      "id": "m04-02",
+      "code": "M04.02",
+      "title": "Interacciones con la materia",
+      "objective": "Compara el efecto fotoeléctrico y el efecto Compton según cómo afectan la imagen.",
+      "competency": "Comparar efectos relevantes para la formación de la imagen.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Laboratorio didáctico",
+        "lines": [
+          {
+            "speaker": "duda",
+            "text": "Si el haz atraviesa el cuerpo, ¿por qué el hueso se ve tan distinto del músculo?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Algunos fotones se absorben y otros cambian de dirección. ¿Cómo afecta cada caso a la imagen?"
+          },
+          {
+            "speaker": "pixel",
+            "text": "Dos interacciones explican casi todo a energías diagnósticas. Comparémoslas."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Absorción o dispersión",
+        "body": "Dos interacciones predominan en energías diagnósticas. En el efecto fotoeléctrico, un electrón de capa interna absorbe el fotón por completo. Esto es mucho más probable en materiales con número atómico alto y menos probable al subir la energía del fotón, lo que ayuda a diferenciar hueso y tejido blando. En el efecto Compton, el fotón interactúa con un electrón débilmente ligado, pierde parte de su energía y cambia de dirección. Depende poco del número atómico y es la fuente principal de radiación dispersa. En tejido blando predomina la absorción fotoeléctrica hasta unos 30 keV, y arriba de eso, la dispersión Compton.",
+        "keyPoints": [
+          "La absorción fotoeléctrica elimina el fotón y depende fuertemente del número atómico.",
+          "La dispersión Compton cambia la dirección del fotón y produce radiación dispersa.",
+          "A mayor energía, la dispersión Compton prevalece sobre la absorción fotoeléctrica."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la lección anterior seguiste el haz del tubo al detector. ¿Qué registra el detector?",
+          "options": [
+            {
+              "label": "La energía que se volvió calor en el blanco",
+              "correct": false,
+              "feedback": "El calor se queda en el tubo. Piensa en qué llega al otro lado del cuerpo."
+            },
+            {
+              "label": "Los electrones acelerados por la alta tensión",
+              "correct": false,
+              "feedback": "Los electrones se detienen en el blanco; lo que sale del tubo son rayos X."
+            },
+            {
+              "label": "La radiación que atravesó el cuerpo",
+              "correct": true,
+              "feedback": "Exacto: la imagen se forma a partir de lo que queda del haz tras atravesar el cuerpo."
+            },
+            {
+              "label": "La luz visible reflejada por la piel",
+              "correct": false,
+              "feedback": "Eso describe una fotografía. Una radiografía registra la parte del haz de rayos X que logra atravesar."
+            }
+          ],
+          "help": "¿De qué lado del paciente se encuentra el detector?",
+          "sourceIds": [
+            "nibib-raios-x"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada interacción con lo que ocurre con el fotón y con el tipo de electrón involucrado.",
+          "pairs": [
+            {
+              "left": "Efecto fotoeléctrico: fotón",
+              "right": "Se absorbe por completo"
+            },
+            {
+              "left": "Efecto Compton: fotón",
+              "right": "Pierde parte de su energía y cambia de dirección"
+            },
+            {
+              "left": "Efecto fotoeléctrico: electrón",
+              "right": "Está fuertemente ligado en una capa interna"
+            },
+            {
+              "left": "Efecto Compton: electrón",
+              "right": "Está libre o débilmente ligado al átomo"
+            }
+          ],
+          "feedbackCorrect": "Comparaste ambas interacciones: una absorbe el fotón y la otra lo desvía, cada una con un tipo distinto de electrón.",
+          "feedbackIncorrect": "Pregúntate si el fotón desaparece o sigue en otra dirección, y luego con qué tipo de electrón interactúa.",
+          "help": "La absorción completa involucra un electrón fuertemente ligado al átomo.",
+          "sourceIds": [
+            "radiopaedia-fotoeletrico",
+            "radiopaedia-compton"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena las etapas de una interacción fotoeléctrica.",
+          "items": [
+            "El fotón alcanza un electrón de capa interna",
+            "El fotón se absorbe y el electrón sale expulsado",
+            "Un electrón de una capa externa ocupa la vacante",
+            "El átomo libera la energía de esa transición"
+          ],
+          "feedbackCorrect": "Seguiste la secuencia desde la llegada del fotón hasta la absorción, la expulsión y la liberación de energía.",
+          "feedbackIncorrect": "La vacante se abre cuando el electrón interno sale expulsado; solo entonces otro electrón puede ocuparla.",
+          "help": "Un electrón debe salir antes de que otro pueda ocupar su lugar.",
+          "sourceIds": [
+            "radiopaedia-fotoeletrico"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "En un modelo didáctico, un mismo haz de baja energía incide sobre dos bloques del mismo grosor: uno tiene número atómico alto y el otro bajo. Caio pregunta cuál absorbe más fotones por efecto fotoeléctrico.",
+          "prompt": "¿Qué le respondes a Caio sobre los bloques?",
+          "options": [
+            {
+              "label": "El de mayor número atómico: allí es más probable el efecto",
+              "correct": true,
+              "feedback": "Exacto: un número atómico más alto aumenta mucho la probabilidad de absorción fotoeléctrica."
+            },
+            {
+              "label": "El de menor número atómico: sus electrones están más sueltos",
+              "correct": false,
+              "feedback": "Los electrones débilmente ligados intervienen en el efecto Compton. La absorción fotoeléctrica ocurre con electrones internos."
+            },
+            {
+              "label": "Ambos por igual, porque tienen exactamente el mismo grosor",
+              "correct": false,
+              "feedback": "Los bloques tienen el mismo grosor pero son de materiales distintos. ¿Qué propiedad pesa más en la absorción fotoeléctrica?"
+            },
+            {
+              "label": "Ninguno de los dos, porque el haz es de baja energía",
+              "correct": false,
+              "feedback": "Las bajas energías de fotones favorecen la absorción fotoeléctrica."
+            }
+          ],
+          "help": "¿Qué propiedad del material vuelve más probable la absorción completa?",
+          "sourceIds": [
+            "radiopaedia-fotoeletrico"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "multiple-choice",
+          "role": "transfer",
+          "prompt": "En un esquema con medio de contraste de bario en el tubo digestivo, la estructura llena de bario destaca frente al tejido vecino. ¿Qué lo explica?",
+          "options": [
+            {
+              "label": "El bario dispersa fotones sin absorber ninguno",
+              "correct": false,
+              "feedback": "La dispersión por sí sola no explicaría por qué destaca la estructura. Piensa en el número atómico."
+            },
+            {
+              "label": "El bario emite sus propios rayos X durante el examen",
+              "correct": false,
+              "feedback": "El bario cambia cuánto haz se absorbe; el tubo sigue siendo la fuente de rayos X."
+            },
+            {
+              "label": "El bario es menos denso que el tejido blando",
+              "correct": false,
+              "feedback": "En este ejemplo, un material menos denso absorbería menos. ¿Qué hace que el bario absorba más?"
+            },
+            {
+              "label": "El bario tiene número atómico alto y absorbe más",
+              "correct": true,
+              "feedback": "Exacto: los medios de contraste con número atómico alto absorben más fotones y hacen destacar las estructuras que llenan."
+            }
+          ],
+          "help": "¿Qué cambia cuando el haz atraviesa el bario en comparación con el tejido vecino?",
+          "sourceIds": [
+            "openstax-raios-x",
+            "radiopaedia-fotoeletrico"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Dos interacciones, dos resultados",
+        "body": "La absorción fotoeléctrica elimina fotones del haz y ayuda a diferenciar materiales. La dispersión Compton desvía los fotones y genera radiación dispersa. Además puedes explicar cómo la energía del haz desplaza ese equilibrio.",
+        "line": {
+          "speaker": "pixel",
+          "text": "¿Absorbido o dispersado? Lleva esa pregunta a la próxima lección."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Un fotón interactúa con el tejido, pierde parte de su energía y sigue en otra dirección. ¿Qué interacción es?",
+          "options": [
+            {
+              "label": "Efecto fotoeléctrico, con absorción completa",
+              "correct": false,
+              "feedback": "La absorción fotoeléctrica elimina el fotón por completo."
+            },
+            {
+              "label": "Efecto Compton, con un fotón dispersado",
+              "correct": true,
+              "feedback": "Exacto: en el efecto Compton el fotón pierde parte de su energía y cambia de dirección."
+            },
+            {
+              "label": "Radiación de frenado (bremsstrahlung) en el blanco",
+              "correct": false,
+              "feedback": "La radiación de frenado (bremsstrahlung) ocurre cuando los electrones se frenan dentro del tubo; aquí se trata de fotones en tejido."
+            },
+            {
+              "label": "Emisión de luz en el centelleador del detector",
+              "correct": false,
+              "feedback": "Eso ocurre en un detector indirecto, después de que el haz ha salido del cuerpo."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-compton"
+          ]
+        },
+        {
+          "prompt": "En un modelo de tejido blando, la energía de los fotones sube bastante. ¿Qué sucede con la probabilidad de absorción fotoeléctrica?",
+          "options": [
+            {
+              "label": "Sube porque los fotones más energéticos se absorben más",
+              "correct": false,
+              "feedback": "La relación es inversa. Revisa cómo influye la energía sobre la absorción completa."
+            },
+            {
+              "label": "No cambia porque solo importa el número atómico",
+              "correct": false,
+              "feedback": "El número atómico pesa mucho, pero la energía del fotón también modifica la probabilidad."
+            },
+            {
+              "label": "Disminuye a medida que aumenta la energía del fotón",
+              "correct": true,
+              "feedback": "Exacto: al subir la energía, la absorción fotoeléctrica se vuelve menos probable y pasa a predominar la dispersión Compton."
+            },
+            {
+              "label": "Cae a cero por encima de 30 keV",
+              "correct": false,
+              "feedback": "En tejido blando la dispersión Compton predomina por encima de unos 30 keV, pero el efecto fotoeléctrico sigue ocurriendo."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-fotoeletrico"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "¿Cómo se llama la interacción en la que un electrón de capa interna absorbe el fotón por completo?",
+          "item": {
+            "prompt": "¿En qué interacción un átomo absorbe el fotón por completo?",
+            "options": [
+              {
+                "label": "Efecto Compton",
+                "correct": false,
+                "feedback": "Tras una dispersión Compton el fotón sigue existiendo, con menos energía y en otra dirección."
+              },
+              {
+                "label": "Dispersión en la rejilla",
+                "correct": false,
+                "feedback": "La rejilla es un accesorio del equipo. ¿Qué interacción ocurre entre un fotón y un átomo?"
+              },
+              {
+                "label": "Frenado de electrones en el ánodo",
+                "correct": false,
+                "feedback": "El frenado de electrones dentro del tubo produce rayos X. Aquí sigues el destino de un fotón en tejido."
+              },
+              {
+                "label": "Efecto fotoeléctrico",
+                "correct": true,
+                "feedback": "Exacto: un electrón de capa interna absorbe el fotón por completo."
+              }
+            ],
+            "sourceIds": [
+              "radiopaedia-fotoeletrico"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "Una compañera observa más radiación dispersa en un modelo con mayor tensión del tubo. ¿Qué interacción produce principalmente esa dispersión?",
+            "options": [
+              {
+                "label": "Efecto Compton, fuente principal de dispersión",
+                "correct": true,
+                "feedback": "Exacto: la dispersión Compton desvía los fotones y es la fuente principal de radiación dispersa en un material."
+              },
+              {
+                "label": "Efecto fotoeléctrico, que absorbe todo el fotón",
+                "correct": false,
+                "feedback": "Un fotón absorbido no puede dispersarse. ¿Qué interacción cambia la dirección del fotón?"
+              },
+              {
+                "label": "Calentamiento del blanco, que consume la energía",
+                "correct": false,
+                "feedback": "El calor permanece en el blanco dentro del tubo; la dispersión se origina en el objeto irradiado."
+              },
+              {
+                "label": "Lectura del detector, que suma las señales",
+                "correct": false,
+                "feedback": "El detector puede registrar la radiación dispersa que le llega, pero no la genera."
+              }
+            ],
+            "sourceIds": [
+              "radiopaedia-compton",
+              "radiopaedia-contraste"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Dos paneles lado a lado: fotón absorbido por electrón interno y fotón desviado por electrón externo.",
+        "Gráfico cualitativo de predominio de ambos efectos a medida que aumenta la energía."
+      ]
+    },
+    {
+      "id": "m04-03",
+      "code": "M04.03",
+      "title": "Atenuación y radiación dispersa",
+      "objective": "Usa un modelo para predecir cómo el grosor del objeto, el tamaño del campo y una rejilla afectan la atenuación y la dispersión.",
+      "competency": "Prever cambios cualitativos en un modelo con límites claros.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Sala de imagen simulada con un maniquí",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "Hoy nuestro paciente es un maniquí. Abriré el campo más de lo necesario. ¿Qué esperas que pase?"
+          },
+          {
+            "speaker": "duda",
+            "text": "Se expone un área más grande. ¿Eso significa más radiación dispersa?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Antes de comprobarlo, ¿hacia dónde crees que va esa radiación dispersa?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Dónde pierde intensidad el haz",
+        "body": "La atenuación es la pérdida de intensidad del haz al atravesar la materia, por absorción y dispersión. Un material más grueso o denso atenúa más y crea diferencias en la imagen. La radiación dispersa viaja en todas direcciones y reduce el contraste; aumenta con el volumen irradiado, el tamaño del campo y la tensión del tubo. Cerrar la colimación reduce la dispersión. Una rejilla bloquea parte de la dispersión antes del detector, pero absorbe parte del haz primario y eleva la dosis al paciente. En fluoroscopia, la dispersión del paciente es la principal fuente de dosis del personal. Son tendencias generales, no ajustes técnicos.",
+        "keyPoints": [
+          "Un material más grueso o denso aumenta la atenuación.",
+          "Un campo más grande genera más radiación dispersa y reduce el contraste.",
+          "La radiación dispersa viaja en todas direcciones, incluso hacia el personal."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la lección anterior, ¿qué interacción identificaste como la fuente principal de radiación dispersa?",
+          "options": [
+            {
+              "label": "El efecto fotoeléctrico, porque absorbe el fotón",
+              "correct": false,
+              "feedback": "Un fotón absorbido no puede dispersarse. ¿Qué interacción cambia la dirección del fotón?"
+            },
+            {
+              "label": "El frenado de electrones en el blanco del tubo",
+              "correct": false,
+              "feedback": "El frenado de electrones produce el haz dentro del tubo. La dispersión ocurre en el objeto irradiado."
+            },
+            {
+              "label": "La conversión de luz en carga en el detector",
+              "correct": false,
+              "feedback": "Esa conversión forma parte de la lectura del detector. Piensa en lo que ocurre mientras el haz atraviesa el cuerpo."
+            },
+            {
+              "label": "El efecto Compton, porque desvía el fotón",
+              "correct": true,
+              "feedback": "Exacto: el efecto Compton desvía fotones y origina la radiación dispersa."
+            }
+          ],
+          "help": "Pregúntate si el fotón se absorbe o cambia de dirección.",
+          "sourceIds": [
+            "radiopaedia-compton"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "prediction",
+          "prompt": "Antes de ver los resultados, relaciona cada cambio en el modelo con el efecto esperado.",
+          "pairs": [
+            {
+              "left": "Abrir más el campo",
+              "right": "Más dispersión y menor contraste"
+            },
+            {
+              "left": "Cerrar la colimación",
+              "right": "Menos radiación dispersa en la imagen"
+            },
+            {
+              "left": "Aumentar el grosor del objeto",
+              "right": "Mayor atenuación del haz"
+            },
+            {
+              "left": "Usar una rejilla",
+              "right": "Menos dispersión, con mayor dosis al paciente"
+            }
+          ],
+          "feedbackCorrect": "Campos y volúmenes mayores generan más dispersión. La colimación y la rejilla la reducen en el detector, aunque la rejilla aumenta la dosis al paciente.",
+          "feedbackIncorrect": "Analiza un cambio a la vez: ¿modifica el volumen irradiado, filtra la dispersión o añade más material en el camino del haz?",
+          "help": "En cada cambio pregúntate si queda más o menos tejido dentro del haz.",
+          "sourceIds": [
+            "radiopaedia-contraste",
+            "openstax-raios-x"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena las etapas del recorrido de la radiación dispersa usando el modelo con maniquí.",
+          "items": [
+            "El haz primario entra en el maniquí",
+            "Algunos fotones cambian de dirección en su interior",
+            "La radiación dispersa sale en todas direcciones",
+            "Parte llega al detector y reduce el contraste"
+          ],
+          "feedbackCorrect": "Seguiste el haz al entrar en el maniquí y la radiación dispersa al salir en todas direcciones, incluso hacia el detector.",
+          "feedbackIncorrect": "La dispersión se produce cuando el haz encuentra el objeto; solo después puede llegar al detector.",
+          "help": "Sigue a un fotón desde que entra en el maniquí hasta donde puede terminar.",
+          "sourceIds": [
+            "radiopaedia-contraste",
+            "radiopaedia-compton"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "Durante una exposición simulada con maniquí, Caio está por disparar desde la cabina de control. Duda sigue junto a la mesa sin prendas de protección. Caio mira el panel y todavía no la ha visto.",
+          "prompt": "Estás en la cabina con Caio. ¿Qué haces?",
+          "options": [
+            {
+              "label": "Esperar la exposición y avisar después a la Profa. Lia",
+              "correct": false,
+              "feedback": "Avisar después no evita la exposición: la radiación dispersa alcanzaría a Duda mientras el haz esté activo."
+            },
+            {
+              "label": "Pedir a Caio que detenga la exposición y llamar a Duda",
+              "correct": true,
+              "feedback": "Exacto: avisa antes de exponer. Solo deben quedarse en la sala las personas indispensables y con protección frente a la dispersión."
+            },
+            {
+              "label": "Entrar en la sala y quedarte junto a Duda al exponer",
+              "correct": false,
+              "feedback": "Eso expondría sin necesidad a dos personas. Recuerda quién necesita estar en la sala."
+            },
+            {
+              "label": "Pedirle a Duda que solo dé un paso hacia atrás",
+              "correct": false,
+              "feedback": "La radiación dispersa viaja en todas direcciones. Un paso atrás no sustituye salir de la sala ni usar la protección exigida."
+            }
+          ],
+          "help": "¿Quién necesita estar dentro de la sala al momento de la exposición?",
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "En una unidad de hospitalización simulada, el profesional de imagen prepara una radiografía portátil en la cama. La cama ocupada contigua no puede moverse y hay un visitante cerca de la puerta. El profesional pregunta qué observaste.",
+          "prompt": "¿Qué debes informar al equipo antes de la exposición?",
+          "options": [
+            {
+              "label": "La cama contigua no tiene barrera y hay un visitante cerca",
+              "correct": true,
+              "feedback": "Exacto: informa ambas cosas. El equipo decide cómo aplicar barrera o distancia para otros pacientes y cuánto debe alejarse el visitante."
+            },
+            {
+              "label": "Nada: el haz apunta solo al paciente del examen",
+              "correct": false,
+              "feedback": "El haz primario apunta al paciente del estudio, pero la radiación dispersa viaja en todas direcciones."
+            },
+            {
+              "label": "Que el visitante puede sujetar el detector en su lugar",
+              "correct": false,
+              "feedback": "Eso colocaría al visitante junto al haz. En este ejercicio, nadie debe sujetar el receptor de imagen con las manos al exponer."
+            },
+            {
+              "label": "Que el paciente de la cama vecina puede darse vuelta",
+              "correct": false,
+              "feedback": "Darse vuelta no brinda blindaje. Piensa en qué protege a quienes no pueden salir de la habitación."
+            }
+          ],
+          "help": "¿Quién más está en la habitación aparte del paciente al que se le hará el estudio?",
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Predecir el efecto antes de exponer",
+        "body": "Ahora puedes usar un modelo para predecir cómo el grosor, el tamaño del campo y una rejilla modifican la atenuación y la dispersión. La radiación dispersa alcanza tanto al detector como a las personas cercanas.",
+        "line": {
+          "speaker": "caio",
+          "text": "Ajusta el campo a la zona que necesitas: ayuda a la imagen y a quienes están en la sala."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "En el modelo, el campo se reduce para cubrir solo la región de interés. ¿Qué esperas ver en la imagen?",
+          "options": [
+            {
+              "label": "Más dispersión porque el haz queda concentrado",
+              "correct": false,
+              "feedback": "Un campo menor irradia menos tejido. ¿Qué origina la radiación dispersa?"
+            },
+            {
+              "label": "Ningún cambio porque el campo no afecta la dispersión",
+              "correct": false,
+              "feedback": "El tamaño del campo influye directamente en cuánta radiación dispersa llega al detector."
+            },
+            {
+              "label": "Menos radiación dispersa y mejor contraste",
+              "correct": true,
+              "feedback": "Exacto: irradiar un volumen menor genera menos radiación dispersa que pueda llegar al detector."
+            },
+            {
+              "label": "Menos atenuación porque el objeto se adelgaza",
+              "correct": false,
+              "feedback": "La colimación cambia el área cubierta por el haz, pero el grosor del objeto sigue igual."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-contraste"
+          ]
+        },
+        {
+          "prompt": "En el modelo se coloca una rejilla entre el maniquí y el detector. ¿Qué contrapartida introduce?",
+          "options": [
+            {
+              "label": "Absorbe parte del haz primario y eleva la dosis",
+              "correct": true,
+              "feedback": "Exacto: la rejilla elimina parte de la dispersión, pero también atenúa el haz primario y aumenta la dosis al paciente."
+            },
+            {
+              "label": "Llega más radiación dispersa al detector",
+              "correct": false,
+              "feedback": "La rejilla reduce la radiación dispersa que llega al detector."
+            },
+            {
+              "label": "El hueso atenúa menos respecto al músculo",
+              "correct": false,
+              "feedback": "La rejilla actúa después de que el haz sale del objeto y no cambia cómo atenúan los tejidos."
+            },
+            {
+              "label": "Bloquea por completo el haz primario hacia el detector",
+              "correct": false,
+              "feedback": "Se absorbe una parte del haz primario, pero el resto sigue llegando al detector."
+            }
+          ],
+          "sourceIds": [
+            "radiopaedia-contraste"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "A medida que entra más tejido dentro del haz, ¿qué tipo de radiación aumenta?",
+          "item": {
+            "prompt": "¿Qué aumenta cuando el campo cubre más tejido del necesario?",
+            "options": [
+              {
+                "label": "La energía máxima de los fotones del haz",
+                "correct": false,
+                "feedback": "La energía máxima depende de la tensión del tubo; el tamaño del campo controla cuánto tejido se expone."
+              },
+              {
+                "label": "La radiación dispersa en el modelo",
+                "correct": true,
+                "feedback": "Exacto: exponer un volumen mayor aumenta las probabilidades de que los fotones se dispersen."
+              },
+              {
+                "label": "La resolución del detector de panel plano",
+                "correct": false,
+                "feedback": "Cambiar el tamaño del campo altera lo que llega al detector, pero su resolución no cambia."
+              },
+              {
+                "label": "La temperatura del filamento del cátodo",
+                "correct": false,
+                "feedback": "El filamento está dentro del tubo y su temperatura no depende del área expuesta."
+              }
+            ],
+            "sourceIds": [
+              "radiopaedia-contraste"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En un modelo de fluoroscopia, un miembro del equipo permanece junto al paciente durante la exposición. ¿Qué explica la mayor parte de su dosis?",
+            "options": [
+              {
+                "label": "El haz primario directo desde el tubo",
+                "correct": false,
+                "feedback": "El haz primario apunta al paciente. ¿Qué sale del paciente en todas direcciones?"
+              },
+              {
+                "label": "El detector que devuelve el haz a la sala",
+                "correct": false,
+                "feedback": "El detector registra el haz que recibe; no lo devuelve hacia la sala."
+              },
+              {
+                "label": "La radiación dispersa del paciente",
+                "correct": true,
+                "feedback": "Exacto: en fluoroscopia, la radiación dispersa procedente del paciente es la principal fuente de dosis del personal."
+              },
+              {
+                "label": "El calor acumulado en el ánodo del tubo",
+                "correct": false,
+                "feedback": "El calor en el ánodo no es radiación ionizante ni explica la dosis que recibe el personal."
+              }
+            ],
+            "sourceIds": [
+              "iaea-rpop-equipe",
+              "kjp-seguranca-radiacao"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Maniquí con campo abierto y campo colimado, con flechas de dispersión en distintas cantidades.",
+        "Vista superior de la sala con la radiación dispersa saliendo del paciente en todas direcciones."
+      ]
+    },
+    {
+      "id": "m04-04",
+      "code": "M04.04",
+      "title": "Efectos biológicos",
+      "objective": "Distingue las reacciones tisulares de los efectos estocásticos y explica qué significa el riesgo para una población.",
+      "competency": "Distinguir conceptos de efecto y riesgo sin pronóstico individual.",
+      "minutes": 5,
+      "scene": {
+        "setting": "Sala de espera simulada",
+        "lines": [
+          {
+            "speaker": "paciente",
+            "name": "Sra. Marta",
+            "text": "¿Esta radiografía me va a enfermar?"
+          },
+          {
+            "speaker": "duda",
+            "text": "Yo... no estoy segura de qué puedo decirle."
+          },
+          {
+            "speaker": "lia",
+            "text": "No puedes predecir qué le ocurrirá a ella, pero sí explicar qué es el riesgo y llamar al profesional de imagen. ¿En qué difiere un efecto probable de uno seguro?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Umbrales de dosis y probabilidad",
+        "body": "La radiación ionizante puede causar dos tipos de efectos. Las reacciones tisulares, o efectos deterministas, aparecen por encima de un umbral de dosis y su gravedad aumenta con la dosis, como las quemaduras en la piel y el daño al cristalino. Los efectos estocásticos, como el cáncer y los efectos hereditarios, se describen como probabilidad: para protección radiológica se asume que no hay umbral, que la probabilidad sube con la dosis y que la gravedad no depende de ella. Incluso dosis bajas conllevan un pequeño aumento del riesgo en poblaciones, nunca un pronóstico individual. Explica el concepto general y deriva las dudas personales al equipo.",
+        "keyPoints": [
+          "Una reacción tisular tiene umbral y su gravedad aumenta con la dosis.",
+          "En los efectos estocásticos, el modelo asume que la probabilidad sube con la dosis, sin umbral.",
+          "El riesgo describe probabilidad en una población, no un pronóstico individual."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "Al inicio de la ruta separaste tareas técnicas de decisiones clínicas. ¿Qué acción es una decisión clínica fuera de tu papel en la simulación?",
+          "options": [
+            {
+              "label": "Decidir si el paciente necesita el examen",
+              "correct": true,
+              "feedback": "Exacto: decidir si un examen corresponde es una decisión clínica. Llama al equipo si alguien te lo pregunta."
+            },
+            {
+              "label": "Informar al equipo lo que observaste",
+              "correct": false,
+              "feedback": "Describir lo que viste forma parte de tu papel como estudiante."
+            },
+            {
+              "label": "Avisar antes de una exposición insegura",
+              "correct": false,
+              "feedback": "Avisar protege a las personas y entra en tu papel. ¿Qué decisión corresponde al equipo clínico?"
+            },
+            {
+              "label": "Explicar un concepto en términos generales",
+              "correct": false,
+              "feedback": "Puedes explicar un concepto general y derivar al equipo las preguntas sobre un caso particular."
+            }
+          ],
+          "help": "Busca la acción que toma una decisión sobre la atención clínica de una persona.",
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "iaea-gsr-part3-2014"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada término con su descripción o ejemplo.",
+          "pairs": [
+            {
+              "left": "Reacción tisular",
+              "right": "Tiene umbral y su gravedad sube con la dosis"
+            },
+            {
+              "left": "Efecto estocástico",
+              "right": "La probabilidad sube con la dosis, sin umbral en el modelo"
+            },
+            {
+              "left": "Quemadura en la piel",
+              "right": "Ejemplo de reacción tisular"
+            },
+            {
+              "left": "Cáncer",
+              "right": "Ejemplo de efecto estocástico"
+            }
+          ],
+          "feedbackCorrect": "Separaste umbral y gravedad de probabilidad en un modelo sin umbral.",
+          "feedbackIncorrect": "Pregúntate si existe una dosis por debajo de la cual el efecto no ocurre.",
+          "help": "Un tipo trata sobre cuán grave puede ser el efecto; el otro, sobre cuán probable es.",
+          "sourceIds": [
+            "icrpaedia-efeitos"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "multiple-choice",
+          "role": "practice",
+          "prompt": "Una guía de estudio dice: \"El efecto no ocurre por debajo de cierta dosis. Por encima de esa dosis, la gravedad aumenta conforme sube la dosis\". ¿Qué tipo de efecto describe?",
+          "options": [
+            {
+              "label": "Efecto estocástico, porque trata de probabilidad",
+              "correct": false,
+              "feedback": "La guía describe un umbral y gravedad creciente. Fíjate en esas dos pistas."
+            },
+            {
+              "label": "Efecto hereditario, porque pasa a la descendencia",
+              "correct": false,
+              "feedback": "Los efectos hereditarios se tratan como estocásticos y el modelo de protección asume que no tienen umbral."
+            },
+            {
+              "label": "Reacción tisular, por su umbral y gravedad",
+              "correct": true,
+              "feedback": "Exacto: un umbral de dosis y una gravedad creciente son rasgos propios de una reacción tisular."
+            },
+            {
+              "label": "Efecto Compton, porque implica dispersión",
+              "correct": false,
+              "feedback": "El efecto Compton es una interacción física entre un fotón y la materia."
+            }
+          ],
+          "help": "Busca las palabras que indican que el efecto tiene umbral y puede agravarse.",
+          "sourceIds": [
+            "icrpaedia-efeitos"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "La Sra. Marta espera una radiografía de tórax en una simulación. Una vecina le dijo que los rayos X causan cáncer y te pregunta si el examen de hoy la enfermará. El profesional de imagen está en la sala contigua.",
+          "prompt": "¿Qué respuesta respeta tu papel como estudiante?",
+          "options": [
+            {
+              "label": "Garantizar que el examen de hoy tiene riesgo cero",
+              "correct": false,
+              "feedback": "No puedes garantizar riesgo cero, y esa respuesta cierra la posibilidad de que hable con el equipo."
+            },
+            {
+              "label": "Escucharla y llamar al profesional de imagen",
+              "correct": true,
+              "feedback": "Exacto: escuchaste su inquietud y la llevaste a la persona responsable del examen."
+            },
+            {
+              "label": "Calcular su riesgo según cuántos exámenes se ha hecho",
+              "correct": false,
+              "feedback": "Estimar el riesgo individual queda fuera del papel de estudiante. Recuerda lo que dice la lección sobre poblaciones."
+            },
+            {
+              "label": "Decirle que la vecina tiene razón y sugerir cancelar",
+              "correct": false,
+              "feedback": "Eso podría asustarla e interferir en una decisión que corresponde al equipo clínico."
+            }
+          ],
+          "help": "¿Estás explicando una idea general o prediciendo qué le pasará a la Sra. Marta?",
+          "sourceIds": [
+            "icrpaedia-efeitos",
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "Un estudio de caso describe un procedimiento intervencionista largo con fluoroscopia sobre la misma zona de la piel. Días después, el paciente ficticio presentó enrojecimiento allí. Un compañero dice que es solo \"mala suerte\".",
+          "prompt": "¿Qué concepto de la lección encaja con el efecto descrito?",
+          "options": [
+            {
+              "label": "Efecto estocástico, porque depende del azar",
+              "correct": false,
+              "feedback": "El caso vincula el efecto con una dosis alta concentrada en una zona de la piel. Piensa en el papel del umbral de dosis."
+            },
+            {
+              "label": "Efecto hereditario, porque apareció días después",
+              "correct": false,
+              "feedback": "Hereditario significa que puede afectar a la descendencia; no se refiere al tiempo que tarda en aparecer."
+            },
+            {
+              "label": "Ningún efecto de la radiación, porque no hubo dolor",
+              "correct": false,
+              "feedback": "El dolor no es el criterio. Recuerda el ejemplo de reacción tisular visto en la lección."
+            },
+            {
+              "label": "Reacción tisular, por la dosis alta en esa zona",
+              "correct": true,
+              "feedback": "Exacto: la lesión cutánea por dosis alta es una reacción tisular. Es infrecuente, pero puede ocurrir en procedimientos complejos."
+            }
+          ],
+          "help": "¿El caso se centra en una probabilidad o en dosis acumulada en un mismo lugar?",
+          "sourceIds": [
+            "icrpaedia-efeitos"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Cómo explicar efectos y riesgo",
+        "body": "Ahora puedes distinguir reacciones tisulares de efectos estocásticos y explicar el riesgo como probabilidad en poblaciones. Si alguien pregunta por un caso particular, escuchas su inquietud y llamas al equipo.",
+        "line": {
+          "speaker": "lia",
+          "text": "Explicar el concepto es tu papel. Predecir el futuro de una persona no es el papel de nadie aquí."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Estás revisando los apuntes de un compañero. ¿Qué afirmación sobre los efectos estocásticos es correcta?",
+          "options": [
+            {
+              "label": "Solo ocurren por encima de un umbral de dosis",
+              "correct": false,
+              "feedback": "La existencia de un umbral es característica de las reacciones tisulares."
+            },
+            {
+              "label": "Su gravedad aumenta a medida que sube la dosis",
+              "correct": false,
+              "feedback": "En los efectos estocásticos, la dosis cambia la probabilidad; la gravedad es independiente de la dosis."
+            },
+            {
+              "label": "Siempre aparecen pocas horas después de la exposición",
+              "correct": false,
+              "feedback": "La definición no fija un plazo, y la palabra \"siempre\" contradice la idea de probabilidad."
+            },
+            {
+              "label": "La probabilidad sube con la dosis sin umbral",
+              "correct": true,
+              "feedback": "Exacto: en el modelo, la probabilidad aumenta con la dosis y la gravedad no depende de ella."
+            }
+          ],
+          "sourceIds": [
+            "icrpaedia-efeitos"
+          ]
+        },
+        {
+          "prompt": "Un folleto dice: \"Para protección radiológica, se asume que incluso dosis bajas conllevan un pequeño aumento del riesgo\". ¿Qué significa esto?",
+          "options": [
+            {
+              "label": "Que cada examen provoca un caso de cáncer",
+              "correct": false,
+              "feedback": "El folleto describe un pequeño aumento de probabilidad, sin predecir ningún resultado individual."
+            },
+            {
+              "label": "Que por debajo de cierta dosis el riesgo es cero",
+              "correct": false,
+              "feedback": "El modelo de protección radiológica asume que no hay umbral para este tipo de efectos."
+            },
+            {
+              "label": "Es una precaución que orienta la protección",
+              "correct": true,
+              "feedback": "Exacto: es una base prudente para la protección radiológica y no predice qué le ocurrirá a una persona."
+            },
+            {
+              "label": "Que una dosis baja es más grave que una alta",
+              "correct": false,
+              "feedback": "El folleto habla de probabilidad y no hace ninguna comparación sobre gravedad."
+            }
+          ],
+          "sourceIds": [
+            "icrpaedia-efeitos"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "¿Qué tipo de reacción ocurre solo por encima de cierta dosis y se agrava conforme aumenta la dosis?",
+          "item": {
+            "prompt": "¿Qué tipo de efecto tiene umbral de dosis y gravedad creciente?",
+            "options": [
+              {
+                "label": "Efecto estocástico",
+                "correct": false,
+                "feedback": "El modelo asume que los efectos estocásticos no tienen umbral y su gravedad no depende de la dosis."
+              },
+              {
+                "label": "Efecto fotoeléctrico",
+                "correct": false,
+                "feedback": "El efecto fotoeléctrico es una interacción física del fotón que estudiaste hace dos lecciones."
+              },
+              {
+                "label": "Reacción tisular",
+                "correct": true,
+                "feedback": "Exacto: una reacción tisular también se denomina efecto determinista."
+              },
+              {
+                "label": "Efecto hereditario",
+                "correct": false,
+                "feedback": "Los efectos hereditarios pertenecen al grupo de los efectos estocásticos."
+              }
+            ],
+            "sourceIds": [
+              "icrpaedia-efeitos"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En una recepción simulada, un familiar pregunta cuántos exámenes \"puede hacerse su madre al año sin enfermar\". ¿Qué haces?",
+            "options": [
+              {
+                "label": "Indicarle cuántos exámenes por año son seguros",
+                "correct": false,
+                "feedback": "Dar un número fijo implicaría predecir lo que le sucederá a su madre."
+              },
+              {
+                "label": "Explicar que excede tu papel y llamar al equipo",
+                "correct": true,
+                "feedback": "Exacto: es una inquietud razonable y debes llevarla a quienes responden por su atención."
+              },
+              {
+                "label": "Decirle que los estudios de imagen nunca tienen riesgo",
+                "correct": false,
+                "feedback": "La protección radiológica asume un pequeño aumento de riesgo incluso con dosis bajas."
+              },
+              {
+                "label": "Recomendar cambiar a otra modalidad de imagen",
+                "correct": false,
+                "feedback": "Elegir el examen es una decisión clínica fuera de tu papel."
+              }
+            ],
+            "sourceIds": [
+              "icrpaedia-efeitos",
+              "iaea-ssg46-2018"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Dos gráficos cualitativos lado a lado: gravedad con umbral y probabilidad sin umbral.",
+        "Cuadro de frases \"puedo decir\" y \"llevo al equipo\" para preguntas de pacientes."
+      ]
+    },
+    {
+      "id": "m04-05",
+      "code": "M04.05",
+      "title": "Justificación, optimización y vigilancia",
+      "objective": "Explica quién es responsable de la protección radiológica y qué principios aplican a cada tipo de exposición.",
+      "competency": "Separar responsabilidades y contextos de exposición.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Sala de reuniones del servicio simulado",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "Aquí tienes tu dosímetro. Es personal para este centro. Vuelve a dejarlo en el tablero cuando te retires."
+          },
+          {
+            "speaker": "duda",
+            "text": "Entonces hay un límite de dosis para mí. ¿Y cuál es el límite para el paciente?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Antes de responder, pregúntate por qué están en la sala tú y el paciente."
+          }
+        ]
+      },
+      "concept": {
+        "title": "Tres principios de protección radiológica",
+        "body": "La protección radiológica se basa en tres principios. Justificación: toda exposición debe producir más beneficio que daño. Optimización: mantener las dosis tan bajas como sea razonablemente alcanzable logrando la información diagnóstica necesaria. La limitación de dosis aplica a exposiciones ocupacionales y del público, no a la exposición médica de pacientes. La prevención de accidentes respalda los tres principios. La dirección del servicio aporta los recursos y designa un responsable de protección radiológica. El personal sigue los procedimientos, usa su dosímetro y notifica cualquier hecho que aumente el riesgo. Según el centro, los dosímetros se recambian cada uno a tres meses.",
+        "keyPoints": [
+          "Los límites de dosis no aplican a los pacientes; sí aplican la justificación y la optimización.",
+          "Los límites de dosis efectiva (ICRP 103 y GSR Part 3 del OIEA) son 20 mSv al año en promedio de cinco años para trabajadores, con un máximo de 50 mSv en un solo año; para el público, 1 mSv al año.",
+          "La dirección del servicio responde por la protección radiológica; cada miembro del equipo notifica los riesgos."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la lección anterior, ¿cómo trató el modelo de protección radiológica a las dosis pequeñas?",
+          "options": [
+            {
+              "label": "Como inofensivas debajo de un umbral fijo",
+              "correct": false,
+              "feedback": "Los umbrales corresponden a reacciones tisulares. Para efectos estocásticos, el modelo asume que no hay umbral."
+            },
+            {
+              "label": "Como un pequeño aumento del riesgo",
+              "correct": true,
+              "feedback": "Exacto: esa precaución es una de las razones para justificar y optimizar cada exposición."
+            },
+            {
+              "label": "Como causa segura de una reacción tisular",
+              "correct": false,
+              "feedback": "Una reacción tisular exige superar un umbral de dosis; una dosis pequeña no garantiza ningún efecto."
+            },
+            {
+              "label": "Como un beneficio para el tejido expuesto",
+              "correct": false,
+              "feedback": "Repasa qué asume el modelo de protección radiológica respecto a las dosis bajas."
+            }
+          ],
+          "help": "Piensa en la precaución que usa el modelo para dosis bajas.",
+          "sourceIds": [
+            "icrpaedia-efeitos"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada principio o medida de protección radiológica con la pregunta que responde.",
+          "pairs": [
+            {
+              "left": "Justificación",
+              "right": "¿Esta exposición aporta más beneficio que daño?"
+            },
+            {
+              "left": "Optimización",
+              "right": "¿Es la dosis tan baja como sea razonable para el fin?"
+            },
+            {
+              "left": "Limitación de dosis",
+              "right": "¿Está dentro del límite la dosis del trabajador o del público?"
+            },
+            {
+              "left": "Prevención de accidentes",
+              "right": "¿Qué podría salir mal y cómo podemos evitarlo?"
+            }
+          ],
+          "feedbackCorrect": "Asociaste cada idea con su finalidad: evaluar el beneficio, minimizar la dosis, respetar los límites y prever fallos.",
+          "feedbackIncorrect": "¿Qué pregunta habla de beneficio, cuál de reducir la dosis y cuál de un tope máximo para trabajadores o público?",
+          "help": "Solo uno de los principios establece un límite numérico de dosis.",
+          "sourceIds": [
+            "icrpaedia-principios",
+            "iaea-gsr-part3-2014"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena los pasos para usar tu dosímetro personal durante un turno simulado.",
+          "items": [
+            "Retirar tu dosímetro del tablero en la zona de libre acceso",
+            "Colocarlo donde indique el servicio de dosimetría",
+            "Llevarlo puesto durante el turno y en zonas controladas",
+            "Devolverlo al tablero junto al dosímetro de control"
+          ],
+          "feedbackCorrect": "Seguiste la rutina desde retirarlo y colocarlo hasta llevarlo en el turno y devolverlo al tablero.",
+          "feedbackIncorrect": "Retira el dosímetro antes del turno y, al terminar, devuélvelo al tablero junto al dosímetro de control.",
+          "help": "Piensa dónde queda guardado el dosímetro cuando no lo llevas puesto.",
+          "sourceIds": [
+            "iaea-gsr-part3-2014",
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "practice",
+          "context": "En el servicio simulado faltan prendas de protección en algunas salas, no se ha designado un responsable de protección radiológica y un profesional de imagen detecta un fallo que puede elevar la dosis. La Profa. Lia pregunta a quién corresponde cada tema.",
+          "prompt": "¿Quién responde por cada tema según las buenas prácticas de protección?",
+          "options": [
+            {
+              "label": "Recursos y designación: dirección. Aviso del fallo: el profesional.",
+              "correct": true,
+              "feedback": "Exacto: la dirección aporta recursos y designa al responsable de protección radiológica; quien detecta un mayor riesgo lo notifica enseguida."
+            },
+            {
+              "label": "Recursos y designación: el profesional. Aviso del fallo: el paciente.",
+              "correct": false,
+              "feedback": "La dirección responde por los recursos y por designar al responsable. Quien detecta el fallo es quien lo notifica."
+            },
+            {
+              "label": "El paciente aporta recursos y un estudiante designa al responsable.",
+              "correct": false,
+              "feedback": "La dirección del servicio responde por recursos y designaciones. ¿Quién detectó el fallo?"
+            },
+            {
+              "label": "El responsable se ocupa de todo y el resto espera instrucciones.",
+              "correct": false,
+              "feedback": "La dirección designa al responsable, y cada miembro del equipo debe notificar cualquier incidente que detecte."
+            }
+          ],
+          "help": "¿Quién tiene autoridad para asignar recursos y quién está lo bastante cerca para notar el fallo?",
+          "sourceIds": [
+            "iaea-gsr-part3-2014"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "Durante la radiografía simulada del Sr. Jorge, su hija adulta usa prenda de protección y lo ayuda a mantener la posición. Caio opera el equipo desde la cabina. Otra persona aguarda en la sala de espera.",
+          "prompt": "¿Qué tipo de exposición corresponde a cada una de las cuatro personas?",
+          "options": [
+            {
+              "label": "Sr. Jorge: médica. Hija y Caio: ocupacional. Sala de espera: público.",
+              "correct": false,
+              "feedback": "La hija colabora de forma voluntaria para apoyar al paciente. Piensa en qué categoría le corresponde."
+            },
+            {
+              "label": "Las cuatro: médica, porque es un procedimiento de salud.",
+              "correct": false,
+              "feedback": "La categoría depende del motivo por el cual cada persona queda expuesta."
+            },
+            {
+              "label": "Sr. Jorge e hija: médica. Caio: ocupacional. Sala de espera: público.",
+              "correct": true,
+              "feedback": "Exacto: el paciente y quien ayuda voluntariamente entran en exposición médica; Caio trabaja (ocupacional) y quien espera es público."
+            },
+            {
+              "label": "Sr. Jorge: médica. Hija y sala de espera: público. Caio: ocupacional.",
+              "correct": false,
+              "feedback": "Casi: la hija aceptó voluntariamente ayudar al paciente, lo que ubica su exposición en la categoría médica."
+            }
+          ],
+          "help": "¿Por qué motivo está cada persona cerca de la radiación?",
+          "sourceIds": [
+            "icrpaedia-categorias",
+            "iaea-gsr-part3-2014"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "¿Quién es responsable?",
+        "body": "Ahora puedes explicar los tres principios, indicar a quién aplican los límites de dosis y señalar quién responde por recursos, designación del responsable y avisos, además de clasificar exposiciones en médicas, ocupacionales o del público.",
+        "line": {
+          "speaker": "caio",
+          "text": "Devuelve el dosímetro al tablero. Si algo parece fuera de lugar, coméntalo con el equipo."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "Duda pregunta qué límite anual de dosis aplica al paciente. ¿Qué establecen los principios de protección radiológica?",
+          "options": [
+            {
+              "label": "El mismo límite de 20 mSv que aplica a un trabajador",
+              "correct": false,
+              "feedback": "El valor de 20 mSv es el límite ocupacional promedio en cinco años, no un límite para pacientes."
+            },
+            {
+              "label": "El mismo límite de 1 mSv que aplica al público",
+              "correct": false,
+              "feedback": "Ese valor aplica a los miembros del público; el paciente pertenece a otra categoría de exposición."
+            },
+            {
+              "label": "Un límite que fija el profesional de imagen en cada estudio",
+              "correct": false,
+              "feedback": "El profesional de imagen no fija límites de dosis. ¿Qué principios aplican a los exámenes de pacientes?"
+            },
+            {
+              "label": "No hay límite de dosis: aplican justificación y optimización",
+              "correct": true,
+              "feedback": "Exacto: los límites de dosis no aplican a la exposición médica de pacientes; los exámenes deben justificarse y optimizarse."
+            }
+          ],
+          "sourceIds": [
+            "iaea-gsr-part3-2014",
+            "icrpaedia-dose-limits"
+          ]
+        },
+        {
+          "prompt": "Una profesional de imagen del servicio simulado se entera de que está embarazada. ¿Qué paso permite al centro revisar sus condiciones laborales?",
+          "options": [
+            {
+              "label": "Notificar a la dirección del servicio",
+              "correct": true,
+              "feedback": "Exacto: notificar a la dirección no implica apartarla del trabajo, sino revisar y adaptar las condiciones para proteger al embrión o feto."
+            },
+            {
+              "label": "Dejar de usar su dosímetro hasta el parto",
+              "correct": false,
+              "feedback": "La vigilancia individual sigue aplicándose a su trabajo con radiación."
+            },
+            {
+              "label": "Seguir trabajando igual sin avisar a nadie",
+              "correct": false,
+              "feedback": "El servicio necesita conocer el embarazo para poder revisar y adaptar sus condiciones laborales."
+            },
+            {
+              "label": "Pedirle a una compañera que lleve su dosímetro",
+              "correct": false,
+              "feedback": "Cada dosímetro está asignado a una sola persona. ¿Qué información necesita primero el centro?"
+            }
+          ],
+          "sourceIds": [
+            "iaea-gsr-part3-2014"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "¿Cuál es el principio que pregunta si la exposición produce más beneficio que daño?",
+          "item": {
+            "prompt": "¿Qué principio sopesa el beneficio de una exposición frente al daño?",
+            "options": [
+              {
+                "label": "Optimización",
+                "correct": false,
+                "feedback": "La optimización viene después y busca mantener la dosis tan baja como sea razonablemente alcanzable."
+              },
+              {
+                "label": "Limitación de dosis",
+                "correct": false,
+                "feedback": "Los límites de dosis fijan un máximo para trabajadores y miembros del público."
+              },
+              {
+                "label": "Vigilancia individual",
+                "correct": false,
+                "feedback": "La vigilancia registra la exposición como parte de la protección radiológica."
+              },
+              {
+                "label": "Justificación",
+                "correct": true,
+                "feedback": "Exacto: el beneficio esperado debe superar el daño para que una exposición esté justificada."
+              }
+            ],
+            "sourceIds": [
+              "icrpaedia-principios"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En el servicio simulado notas que el dosímetro de un compañero pasó el fin de semana en el bolsillo de una bata dentro de la sala de imagen. ¿Qué haces?",
+            "options": [
+              {
+                "label": "Devolverlo al tablero sin decir nada para evitar conflictos",
+                "correct": false,
+                "feedback": "Eso omite un dato que puede afectar cómo se interpreta la lectura. Recuerda el deber de notificar."
+              },
+              {
+                "label": "Usar el dosímetro de tu compañero en lugar del tuyo esa semana",
+                "correct": false,
+                "feedback": "Cada dosímetro corresponde a una sola persona; nunca se intercambian."
+              },
+              {
+                "label": "Avisar al responsable y dejar el registro tal como está",
+                "correct": true,
+                "feedback": "Exacto: informa lo que viste a quien supervisa los dosímetros para que el equipo evalúe el registro."
+              },
+              {
+                "label": "Anotar dosis cero en el registro por tu cuenta",
+                "correct": false,
+                "feedback": "Deja el registro intacto y permite que el equipo responsable evalúe lo ocurrido."
+              }
+            ],
+            "sourceIds": [
+              "iaea-gsr-part3-2014",
+              "iaea-ssg46-2018"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Mapa de tres columnas (médica, ocupacional y público) con los personajes de una sala de imagen.",
+        "Línea de responsabilidades: dirección del servicio, responsable de protección radiológica y equipo."
+      ]
+    },
+    {
+      "id": "m04-06",
+      "code": "M04.06",
+      "title": "Una decisión de protección radiológica",
+      "objective": "Detecta una acción insegura antes de la exposición y ofrece al equipo una descripción clara de lo que viste.",
+      "competency": "Reconocer una acción insegura y pedir apoyo en un caso nuevo.",
+      "minutes": 6,
+      "scene": {
+        "setting": "Sala de imagen simulada en el turno nocturno",
+        "lines": [
+          {
+            "speaker": "caio",
+            "text": "Un niño inquieto, una madre preocupada y una fila larga. Ahí es cuando alguien sugiere un atajo."
+          },
+          {
+            "speaker": "duda",
+            "text": "¿Y si el atajo parece inofensivo?"
+          },
+          {
+            "speaker": "lia",
+            "text": "Cuéntanos lo que ves antes de que alguien haga la exposición. ¿Qué revisas primero?"
+          }
+        ]
+      },
+      "concept": {
+        "title": "Hacer una pausa, describir y llamar al equipo",
+        "body": "Detecta acciones inseguras antes de exponer. Aplica tiempo, distancia y blindaje: duplicar la distancia a una fuente puntual reduce la dosis a la cuarta parte. Un acompañante solo se queda si es indispensable; debe ser un adulto voluntario, informado del riesgo, con prendas de protección y sin embarazo. Evita pedir ayuda a menores si hay otra persona y sigue las normas del servicio. Existen inmovilizadores mecánicos y, fuera de la radiografía dental intraoral, nadie sujeta el receptor con las manos. Antes de exponer, confirma quién se queda, verifica su protección y mira por la ventana. Si dudas, detente, describe lo visto y llama al equipo.",
+        "keyPoints": [
+          "Aplica tiempo, distancia y blindaje.",
+          "Un acompañante solo se queda si es indispensable: adulto voluntario, informado, protegido y sin embarazo.",
+          "Ante la duda, haz una pausa, describe lo que ves y llama al equipo."
+        ]
+      },
+      "interactions": [
+        {
+          "id": "i1",
+          "type": "multiple-choice",
+          "role": "prerequisite",
+          "prompt": "En la lección anterior, ¿quién era responsable de notificar algo que pudiera aumentar el riesgo?",
+          "options": [
+            {
+              "label": "Solo la dirección del servicio",
+              "correct": false,
+              "feedback": "La dirección tiene la responsabilidad general, pero el personal también notifica los problemas que observa."
+            },
+            {
+              "label": "Solo el paciente que detecta el problema",
+              "correct": false,
+              "feedback": "Un paciente puede avisar, pero la responsabilidad de notificar sigue siendo del equipo."
+            },
+            {
+              "label": "Cualquier miembro del equipo que lo note",
+              "correct": true,
+              "feedback": "Exacto: quien detecta un problema lo notifica enseguida. Eso es lo que practicarás hoy."
+            },
+            {
+              "label": "Solo un inspector externo durante una visita",
+              "correct": false,
+              "feedback": "Una inspección no reemplaza la notificación inmediata dentro del servicio."
+            }
+          ],
+          "help": "¿Quién está lo bastante cerca para detectar el problema primero?",
+          "sourceIds": [
+            "iaea-gsr-part3-2014"
+          ]
+        },
+        {
+          "id": "i2",
+          "type": "ordering",
+          "role": "practice",
+          "prompt": "Ordena las verificaciones previas a la exposición según la secuencia enseñada en esta lección.",
+          "items": [
+            "Confirmar quién necesita quedarse en la sala",
+            "Verificar las prendas de protección de quien se queda",
+            "Pasar a la cabina de control",
+            "Observar al paciente y la sala por la ventana de control"
+          ],
+          "feedbackCorrect": "Comprobaste quién se queda y su protección, pasaste a la cabina y echaste un último vistazo. La protección es obligatoria; el orden es una guía de estudio.",
+          "feedbackIncorrect": "Confirma quién necesita quedarse antes de verificar su protección, y luego pasa a la cabina para la mirada final.",
+          "help": "Empieza comprobando quién está en la sala y termina con una última mirada antes de exponer.",
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i3",
+          "type": "matching",
+          "role": "practice",
+          "prompt": "Relaciona cada situación con la medida de protección que la atiende.",
+          "pairs": [
+            {
+              "left": "Alejarse más de la fuente",
+              "right": "Distancia: la dosis cae con el inverso del cuadrado"
+            },
+            {
+              "left": "Pasar menos tiempo cerca de la fuente",
+              "right": "Tiempo: se acumula menos exposición"
+            },
+            {
+              "left": "Usar una barrera o delantal plomado",
+              "right": "Blindaje: material entre tú y la fuente"
+            },
+            {
+              "left": "Paciente que no mantiene la posición",
+              "right": "Dispositivos de inmovilización mecánica del servicio"
+            }
+          ],
+          "feedbackCorrect": "Asociaste cada situación con distancia, tiempo, blindaje o inmovilización mecánica.",
+          "feedbackIncorrect": "¿La medida te aleja, acorta la exposición, interpone material en el camino del haz o ayuda al paciente a quedarse quieto?",
+          "help": "Tres medidas protegen a quienes están cerca; una evita que otra persona tenga que sujetar al paciente.",
+          "sourceIds": [
+            "cdc-alara",
+            "radiopaedia-inverso-quadrado",
+            "iaea-ssg46-2018"
+          ]
+        },
+        {
+          "id": "i4",
+          "type": "case-decision",
+          "role": "safety",
+          "criticalSafety": true,
+          "context": "Durante un turno simulado, un niño de cuatro años no logra quedarse quieto para una radiografía. Su madre, visiblemente embarazada, se ofrece a sostenerlo. Un compañero dice: \"Déjala, será rápido\". El profesional de imagen está buscando el detector en la sala contigua.",
+          "prompt": "Como estudiante, ¿qué haces ahora?",
+          "options": [
+            {
+              "label": "Dejar que la madre sostenga al niño porque será rápido",
+              "correct": false,
+              "feedback": "Una exposición breve no cambia la regla: quien ayuda a sujetar no debe estar embarazada y el equipo aún debe decidir."
+            },
+            {
+              "label": "Sostener al niño tú mismo sin avisar a nadie",
+              "correct": false,
+              "feedback": "Te expondrías antes de que el equipo evalúe la situación. ¿Qué debes hacer ante una duda?"
+            },
+            {
+              "label": "Pedirle a la madre que sujete solo el detector",
+              "correct": false,
+              "feedback": "El centro prohíbe sujetar el receptor de imagen con las manos durante esta exposición, y la madre igual quedaría expuesta."
+            },
+            {
+              "label": "Hacer una pausa, avisar al profesional y describir lo visto",
+              "correct": true,
+              "feedback": "Exacto: detuviste el atajo y explicaste que el niño no se queda quieto y su madre embarazada se ofreció a sostenerlo. El equipo decide."
+            }
+          ],
+          "help": "¿Quién en esta escena debe mantenerse fuera de la sala durante la exposición?",
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "iaea-gsr-part3-2014"
+          ]
+        },
+        {
+          "id": "i5",
+          "type": "case-decision",
+          "role": "transfer",
+          "context": "En un quirófano simulado ayudas al profesional de imagen a preparar un equipo portátil de rayos X. Un integrante del equipo quirúrgico sin prendas de protección apoya la mano cerca del paciente en el campo y dice que se quedará allí. El profesional aún no lo notó.",
+          "prompt": "¿Qué debes hacer antes de que alguien haga una exposición?",
+          "options": [
+            {
+              "label": "Esperar y comentarlo después para no causar retrasos",
+              "correct": false,
+              "feedback": "Hablar después de la exposición llega tarde para proteger a quien tenía la mano en el haz."
+            },
+            {
+              "label": "Informar enseguida al profesional de imagen lo que viste",
+              "correct": true,
+              "feedback": "Exacto: explicas que alguien sin protección tiene la mano cerca del haz para que el profesional y el equipo decidan cómo proceder."
+            },
+            {
+              "label": "Pedirle a esa persona que firme una renuncia de riesgo",
+              "correct": false,
+              "feedback": "Un documento no brinda ninguna protección y gestionarlo queda fuera de tu papel."
+            },
+            {
+              "label": "Hacer tú la exposición para ahorrar tiempo",
+              "correct": false,
+              "feedback": "Como estudiante no realizas la exposición por tu cuenta, y menos cuando hay alguien sin protección cerca del campo."
+            }
+          ],
+          "help": "Compara lo que observas con las precauciones para quienes están cerca del haz.",
+          "sourceIds": [
+            "iaea-ssg46-2018"
+          ]
+        }
+      ],
+      "closing": {
+        "title": "Saber cuándo hacer una pausa",
+        "body": "Ahora puedes detectar una acción insegura antes de la exposición, usar tiempo, distancia y blindaje para comprender el riesgo e informar al equipo con claridad lo que viste para que decida cómo proceder.",
+        "line": {
+          "speaker": "lia",
+          "text": "Hablar antes de la exposición protege al paciente, al equipo y a ti."
+        }
+      },
+      "checkpoint": [
+        {
+          "prompt": "En la sala simulada, ¿qué situación debe hacerte detenerte y llamar al equipo antes de la exposición?",
+          "options": [
+            {
+              "label": "Un joven de 16 años sostiene quieto a su hermano menor",
+              "correct": true,
+              "feedback": "Exacto: un acompañante debe ser un adulto informado y protegido; evita pedirlo a un menor si hay adultos. Haz una pausa y avisa al equipo."
+            },
+            {
+              "label": "El profesional de imagen observa al paciente por la ventana",
+              "correct": false,
+              "feedback": "El operador debe estar en la cabina con el paciente a la vista."
+            },
+            {
+              "label": "El paciente está solo en la sala con la puerta cerrada",
+              "correct": false,
+              "feedback": "El acceso restringido con solo el paciente dentro es la condición esperada aquí."
+            },
+            {
+              "label": "Un inmovilizador mecánico ayuda al niño a quedarse quieto",
+              "correct": false,
+              "feedback": "El servicio cuenta con inmovilizadores mecánicos para que nadie deba sostener al paciente."
+            }
+          ],
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "iaea-gsr-part3-2014"
+          ]
+        },
+        {
+          "prompt": "Un padre adulto necesita quedarse en la sala para acompañar a su hijo durante una radiografía simulada. ¿Qué debe hacer durante la exposición?",
+          "options": [
+            {
+              "label": "Llevar un dosímetro personal del centro",
+              "correct": false,
+              "feedback": "El dosímetro es obligatorio para el personal que trabaja con radiación, no para el acompañante."
+            },
+            {
+              "label": "Usar prendas de protección adecuadas",
+              "correct": true,
+              "feedback": "Exacto: toda persona que deba permanecer con el paciente usa el equipo de protección adecuado al procedimiento."
+            },
+            {
+              "label": "Sujetar el receptor de imagen con las manos",
+              "correct": false,
+              "feedback": "Sujetar el receptor de imagen con las manos está prohibido. Su papel es acompañar al niño, no sostener el receptor."
+            },
+            {
+              "label": "Firmar el registro del examen por el profesional",
+              "correct": false,
+              "feedback": "El registro del examen corresponde al equipo de salud."
+            }
+          ],
+          "sourceIds": [
+            "iaea-ssg46-2018",
+            "iaea-gsr-part3-2014"
+          ]
+        }
+      ],
+      "recovery": {
+        "guided": {
+          "hook": "Cuando ves una acción insegura, haces una pausa y explicas lo que viste. ¿Qué sigue después?",
+          "item": {
+            "prompt": "Una vez que hiciste una pausa y describiste lo que viste, ¿cuál es el paso siguiente?",
+            "options": [
+              {
+                "label": "Modificar el registro por tu cuenta",
+                "correct": false,
+                "feedback": "Deja el registro tal como está para que lo evalúe el equipo responsable."
+              },
+              {
+                "label": "Hacer la exposición para evitar un retraso",
+                "correct": false,
+                "feedback": "Una vez hecha la exposición es tarde para proteger a alguien. Repasa la secuencia que practicaste."
+              },
+              {
+                "label": "Llamar al equipo",
+                "correct": true,
+                "feedback": "Exacto: haz una pausa, di lo que viste y llama al equipo para que decida cómo proceder."
+              },
+              {
+                "label": "Abrir la sala al público",
+                "correct": false,
+                "feedback": "Solo las personas necesarias para el procedimiento pueden estar dentro de la sala."
+              }
+            ],
+            "sourceIds": [
+              "iaea-ssg46-2018"
+            ]
+          }
+        },
+        "transfer": {
+          "item": {
+            "prompt": "En una sala de rayos X simulada, un familiar se ofrece a sujetar con las manos el receptor de imagen detrás del paciente. ¿Qué haces?",
+            "options": [
+              {
+                "label": "Hacer una pausa y avisar al profesional de imagen",
+                "correct": true,
+                "feedback": "Exacto: según las normas del servicio simulado, nadie sujeta el receptor con las manos fuera de la radiografía dental intraoral."
+              },
+              {
+                "label": "Dejarlo sujetar si usa guantes comunes",
+                "correct": false,
+                "feedback": "Los guantes comunes no brindan blindaje y la restricción del servicio sigue vigente."
+              },
+              {
+                "label": "Dejarlo sujetar si la exposición es muy breve",
+                "correct": false,
+                "feedback": "El tiempo de exposición no cambia la restricción del servicio."
+              },
+              {
+                "label": "Sujetarlo tú mismo para evitarle el riesgo al familiar",
+                "correct": false,
+                "feedback": "La restricción rige para todas las personas presentes en la sala, incluido tú."
+              }
+            ],
+            "sourceIds": [
+              "iaea-ssg46-2018"
+            ]
+          }
+        }
+      },
+      "diagramIdeas": [
+        "Plano sencillo de la sala con posiciones seguras e inseguras marcadas antes de la exposición.",
+        "Franja de tres pasos: hacer una pausa, describir y llamar al equipo."
+      ]
+    }
+  ]
+}

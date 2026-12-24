@@ -1,5 +1,5 @@
 import { RTG_IMAGES, resolveRtgImage } from './rtgImages';
-import { RTG_IMAGE_ALT_EN_US, localizeImageResolver } from './rtgImageAlt';
+import { RTG_IMAGE_ALT_EN_US, RTG_IMAGE_ALT_ES, localizeImageResolver } from './rtgImageAlt';
 import { RTG_2026_EN_US_OVERLAYS } from './locales/en-US';
 
 const ptAlts = new Set(RTG_IMAGES.map(image => image.alt));
@@ -25,6 +25,7 @@ test('toda imagem do cadastro tem texto alternativo próprio em inglês', () => 
 test('o resolvedor devolve o texto alternativo do idioma e mantém o português como está', () => {
     const { id, alt } = RTG_IMAGES[0];
     expect(localizeImageResolver(resolveRtgImage, 'en-US')(id)).toEqual({ ...resolveRtgImage(id), alt: RTG_IMAGE_ALT_EN_US[id] });
+    expect(localizeImageResolver(resolveRtgImage, 'es')(id)).toEqual({ ...resolveRtgImage(id), alt: RTG_IMAGE_ALT_ES[id] });
     expect(localizeImageResolver(resolveRtgImage, 'pt-BR')(id)?.alt).toBe(alt);
     expect(localizeImageResolver(resolveRtgImage, 'en-US')('image:rtg-2026:inexistente')).toBeNull();
 });

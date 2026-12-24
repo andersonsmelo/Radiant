@@ -13,7 +13,9 @@ import {
     cancelAnimation,
     interpolate,
     interpolateColor,
+    runOnJS,
     useAnimatedProps,
+    useAnimatedReaction,
     useAnimatedStyle,
     useDerivedValue,
     useSharedValue,
@@ -25,6 +27,7 @@ import {
     type DerivedValue,
     type SharedValue,
 } from 'react-native-reanimated';
+import { useVideo } from '@shopify/react-native-skia';
 import { G, Path } from 'react-native-svg';
 import { useReducedMotionPreference, useReducedMotionPreferenceState } from './accessibility/useReducedMotionPreference';
 import { useScreenFocused } from './useScreenFocused';
@@ -1064,11 +1067,57 @@ export function useLoopProgress(periodMs: number | undefined, playing: boolean):
     return clock;
 }
 
+/** O trecho do vídeo que a etapa percorre, em ms. `play` muda a cada pedido de tocar; `null` deixa o vídeo parado em `toMs`. */
+export type VideoStep = { fromMs: number; toMs: number; play: number | null };
+
+/**
+ * Toca um trecho do vídeo mudo da animação explicativa e para. `ready` é falso
+ * enquanto o vídeo não abriu (e para sempre, se não abrir). `moving` cai quando o
+ * trecho acaba: quem chama mostra então o quadro parado da pausa.
+ * O relógio é o do `useVideo`, que anda à parte do tocador nativo; por isso `toMs`
+ * fica dentro da pausa, onde nada se move, e não no primeiro quadro dela.
+ */
+export function useStepVideo(source: string | null, { fromMs, toMs, play }: VideoStep) {
+    const paused = useSharedValue(true);
+    const seek = useSharedValue<number | null>(null);
+    const stopAt = useSharedValue(0);
+    const playing = useSharedValue<number | null>(null);
+    const [stopped, setStopped] = useState<number | null>(null);
+    const { currentFrame, currentTime, duration: videoMs } = useVideo(source, { paused, seek, looping: false, volume: 0 });
+    const ready = videoMs > 0;
+
+    useEffect(() => {
+        if (!ready) return undefined;
+        // Sem tocar, o tocador espera na pausa mostrada: o próximo trecho não começa por um quadro de outra etapa.
+        seek.value = play === null ? toMs : fromMs;
+        if (play === null) return undefined;
+        currentFrame.value = null;
+        currentTime.value = fromMs;
+        stopAt.value = toMs;
+        playing.value = play;
+        paused.value = false;
+        return () => { paused.value = true; };
+    }, [ready, fromMs, toMs, play, currentFrame, currentTime, paused, playing, seek, stopAt]);
+
+    useAnimatedReaction(
+        () => !paused.value && currentTime.value >= stopAt.value,
+        (reached) => {
+            if (!reached) return;
+            paused.value = true;
+            runOnJS(setStopped)(playing.value);
+        },
+    );
+
+    return { frame: currentFrame, moving: ready && play !== null && stopped !== play };
+}
+
 /**
  * Uma camada de diagrama com movimento (um `SvgXml` por camada, desenhado com
  * `layerFrameSvg`) movida pelo relógio. A view tem folga de uma largura e uma
  * altura de cada lado, para o giro não perder o que sai do quadro; a moldura
  * corta o excesso. Origem e translação saem em porcentagem dessa view ampliada.
+ * A origem vai em lista: na forma de texto o React Native só lê porcentagem inteira,
+ * e "36.04%" jogava o giro e a escala para fora do quadro (visto em 2026-12-23).
  */
 export function DiagramLayerMotion({
     motion,
@@ -1101,7 +1150,7 @@ export function DiagramLayerMotion({
         {
             pointerEvents: 'none',
             style: [
-                { position: 'absolute', left: '-100%', top: '-100%', width: '300%', height: '300%', transformOrigin: `${origin.x}% ${origin.y}%` },
+                { position: 'absolute', left: '-100%', top: '-100%', width: '300%', height: '300%', transformOrigin: [`${origin.x}%`, `${origin.y}%`, 0] },
                 style,
             ],
         },

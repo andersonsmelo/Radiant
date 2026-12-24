@@ -1,3 +1,4 @@
+import type { AppLocale } from '../../../localization/catalog';
 import type { LearningActivityV2, LearningInteractionV2, LearningStepV2 } from '../../../types/learningActivity';
 import type { CheckpointItemCandidateV1 } from '../EditorialCurriculumCandidate';
 import type { ProductionBatchV1 } from '../ProductionBatch';
@@ -9,6 +10,15 @@ export type RtgPresentationOverlay = Readonly<{
     unitTitle: string;
     reward: Readonly<{ title: string; description: string }>;
 }>;
+
+/** O marco de fim de unidade. É texto do app, não da aula: segue o idioma do app mesmo na unidade ainda sem tradução. */
+export function rtgRewardCopy(locale: AppLocale, unitTitle: string): RtgPresentationOverlay['reward'] {
+    return {
+        'pt-BR': { title: 'Unidade concluída', description: `Você concluiu a unidade ${unitTitle}.` },
+        'en-US': { title: 'Unit complete', description: `You completed the unit ${unitTitle}.` },
+        es: { title: 'Unidad completada', description: `Completaste la unidad ${unitTitle}.` },
+    }[locale];
+}
 
 export type RtgChoiceOverlay = Readonly<{
     prompt: string;
@@ -46,6 +56,8 @@ export type RtgInteractionStepOverlay = Readonly<{
     labels?: Readonly<Record<string, string>>;
     name?: string;
     turns?: Readonly<Record<string, Readonly<{ line: string; options: Readonly<Record<string, Readonly<{ label: string; reply: string }>>> }>>>;
+    question?: string;
+    steps?: Readonly<Record<string, Readonly<{ caption: string; description: string }>>>;
     phantomLabel?: string;
     controls?: Readonly<Record<string, Readonly<{ label: string; unit: string }>>>;
     hints?: Readonly<{ tooLow: string; tooHigh: string }>;
@@ -57,7 +69,7 @@ export type RtgUnitLocaleOverlay = Readonly<{
     batchId: string;
     unitId: string;
     contentVersion: string;
-    locale: 'en-US';
+    locale: Exclude<AppLocale, 'pt-BR'>;
     materialSha256: string;
     presentation: RtgPresentationOverlay;
     activities: Readonly<Record<string, Readonly<Record<string, RtgStepOverlay>>>>;
@@ -179,6 +191,16 @@ function extractInteractionOverlay(interaction: LearningInteractionV2): RtgInter
                     },
                 ])),
             };
+        case 'explainer':
+            return {
+                ...base,
+                question: interaction.payload.question,
+                steps: Object.fromEntries(interaction.payload.steps.map(step => [step.id, { caption: step.caption, description: step.description }])),
+                options: Object.fromEntries(interaction.payload.options.map(option => [
+                    option.id,
+                    { label: option.label, ...(option.explanation !== undefined ? { explanation: option.explanation } : {}) },
+                ])),
+            };
         case 'bench':
             return {
                 ...base,
@@ -196,7 +218,7 @@ function extractInteractionOverlay(interaction: LearningInteractionV2): RtgInter
 
 export function extractRtgUnitOverlay(
     entry: ProductionCatalogEntry,
-    locale: 'en-US' = 'en-US',
+    locale: RtgUnitLocaleOverlay['locale'] = 'en-US',
 ): RtgUnitLocaleOverlay {
     const { batch, presentation } = entry;
     const activities: Record<string, Record<string, RtgStepOverlay>> = {};
@@ -476,6 +498,18 @@ function applyInteractionOverlay(interaction: LearningInteractionV2, overlay?: R
                             }),
                         };
                     }),
+                },
+            };
+        case 'explainer':
+            return {
+                ...interaction,
+                ...common,
+                payload: {
+                    ...interaction.payload,
+                    prompt: overlay.prompt,
+                    question: overlay.question ?? interaction.payload.question,
+                    steps: interaction.payload.steps.map(step => ({ ...step, ...overlay.steps?.[step.id] })),
+                    options: interaction.payload.options.map(option => ({ ...option, ...overlay.options?.[option.id] })),
                 },
             };
         case 'bench':
