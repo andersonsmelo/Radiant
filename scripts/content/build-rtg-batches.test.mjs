@@ -333,4 +333,5 @@ test('o gerador recusa a aula com número de passos diferente do de pausas', asy
   assert.doesNotThrow(() => renderRtgBatches([{ file: 'm01.json', doc }]));
   doc.lessons[5].interactions.find(item => item.type === 'explainer').steps.pop();
   assert.throws(() => renderRtgBatches([{ file: 'm01.json', doc }]), /3 passos para 4 pausas/);
+  assert.throws(() => renderRtgBatches([{ file: 'm01.json', doc }], [], [], null, []), /vídeo fora do cadastro: inverso-do-quadrado/, 'vale o cadastro recebido');
 });

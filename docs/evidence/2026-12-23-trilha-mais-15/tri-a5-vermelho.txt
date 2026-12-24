@@ -1,0 +1,94 @@
+TRI-A5: execuções vermelhas, 2026-12-23, Node 20.20.2.
+Cada item troca uma linha do código pelo defeito nomeado, roda os testes e restaura o arquivo.
+VERMELHO = o teste reprovou com o defeito; as linhas "x" são os testes que caíram.
+
+01. número de passos diferente do de pausas deixa de reprovar
+    arquivo: scripts/content/rtg-lesson-lint.mjs
+    VERMELHO scripts/content/rtg-lesson-lint.test.mjs
+      x explainer: um passo por pausa do vídeo, nem a menos nem a mais
+    VERMELHO scripts/content/build-rtg-batches.test.mjs
+      x o gerador recusa a aula com número de passos diferente do de pausas
+02. videoId fora do cadastro deixa de reprovar
+    arquivo: scripts/content/rtg-lesson-lint.mjs
+    VERMELHO scripts/content/rtg-lesson-lint.test.mjs
+      x explainer: vídeo do cadastro
+    VERMELHO scripts/content/build-rtg-batches.test.mjs
+      x o gerador recusa a aula com número de passos diferente do de pausas
+03. o gerador ignora o cadastro que recebeu
+    arquivo: scripts/content/build-rtg-batches.mjs
+    VERMELHO scripts/content/build-rtg-batches.test.mjs
+      x o gerador recusa a aula com número de passos diferente do de pausas
+04. arquivo de vídeo ausente deixa de reprovar
+    arquivo: scripts/content/build-rtg-batches.mjs
+    VERMELHO scripts/content/build-rtg-batches.test.mjs
+      x cadastro de vídeos: recusa pausa, arquivo, hash, peso, quadro parado e id fora da regra
+05. hash do vídeo deixa de ser conferido
+    arquivo: scripts/content/build-rtg-batches.mjs
+    VERMELHO scripts/content/build-rtg-batches.test.mjs
+      x cadastro de vídeos: recusa pausa, arquivo, hash, peso, quadro parado e id fora da regra
+06. teto de peso do vídeo sobe
+    arquivo: scripts/content/build-rtg-batches.mjs
+    VERMELHO scripts/content/build-rtg-batches.test.mjs
+      x cadastro de vídeos: recusa pausa, arquivo, hash, peso, quadro parado e id fora da regra
+07. quadro parado ausente deixa de reprovar
+    arquivo: scripts/content/build-rtg-batches.mjs
+    VERMELHO scripts/content/build-rtg-batches.test.mjs
+      x cadastro de vídeos: recusa pausa, arquivo, hash, peso, quadro parado e id fora da regra
+08. teto de peso do quadro parado some
+    arquivo: scripts/content/build-rtg-batches.mjs
+    VERMELHO scripts/content/build-rtg-batches.test.mjs
+      x cadastro de vídeos: recusa pausa, arquivo, hash, peso, quadro parado e id fora da regra
+09. pausas fora de ordem ou sem duração passam
+    arquivo: scripts/content/build-rtg-batches.mjs
+    VERMELHO scripts/content/build-rtg-batches.test.mjs
+      x cadastro de vídeos: recusa pausa, arquivo, hash, peso, quadro parado e id fora da regra
+10. pausa além do fim do vídeo passa
+    arquivo: scripts/content/build-rtg-batches.mjs
+    VERMELHO scripts/content/build-rtg-batches.test.mjs
+      x cadastro de vídeos: recusa pausa, arquivo, hash, peso, quadro parado e id fora da regra
+11. tempo que não é número inteiro passa
+    arquivo: scripts/content/build-rtg-batches.mjs
+    VERMELHO scripts/content/build-rtg-batches.test.mjs
+      x cadastro de vídeos: recusa pausa, arquivo, hash, peso, quadro parado e id fora da regra
+12. id repetido no cadastro passa
+    arquivo: scripts/content/build-rtg-batches.mjs
+    VERMELHO scripts/content/build-rtg-batches.test.mjs
+      x cadastro de vídeos: recusa pausa, arquivo, hash, peso, quadro parado e id fora da regra
+13. paridade da aula-fonte não vê o vídeo trocado
+    arquivo: scripts/content/rtg-parity.mjs
+    VERMELHO scripts/content/rtg-parity.test.mjs
+      x paridade do explainer: traduz textos, reprova passo a menos e vídeo trocado
+14. assinatura do lote não vê o vídeo trocado
+    arquivo: scripts/content/rtg-parity.mjs
+    VERMELHO scripts/content/rtg-parity.test.mjs
+      x paridade do explainer: traduz textos, reprova passo a menos e vídeo trocado
+15. a tela mostra sempre o quadro da primeira pausa
+    arquivo: radiant-app/src/features/lesson-flow/renderers/ExplainerVideo.tsx
+    VERMELHO ExplainerStepRenderer
+      x ExplainerStepRenderer › cada passo mostra só o quadro parado da pausa dele, indo e voltando
+      x ExplainerStepRenderer › quem volta com a resposta conferida vê a pergunta, o veredito e não troca a resposta
+16. os quadros das outras pausas ficam visíveis
+    arquivo: radiant-app/src/features/lesson-flow/renderers/ExplainerVideo.tsx
+    VERMELHO ExplainerStepRenderer
+      x ExplainerStepRenderer › cada passo mostra só o quadro parado da pausa dele, indo e voltando
+      x ExplainerStepRenderer › quem volta com a resposta conferida vê a pergunta, o veredito e não troca a resposta
+17. o contrato do lote deixa de aplicar a régua do texto
+    arquivo: radiant-app/src/features/student-checkpoints/EditorialWideContract.ts
+    VERMELHO EditorialWideContract.test
+      x contrato amplo (wide) › explainer (trilha 15% maior) › aplica a régua do texto dos passos
+18. o contrato da aula aceita vídeo vazio
+    arquivo: radiant-app/src/types/learningActivity.ts
+    VERMELHO EditorialWideContract.test
+      x contrato amplo (wide) › explainer (trilha 15% maior) › recusa chave a mais, vídeo ausente e legenda vazia
+    VERMELHO ExplainerStepRenderer (na primeira execução ficou verde; ganhou a asserção do vídeo vazio e foi repetido)
+      x ExplainerStepRenderer › o contrato recusa passo sem descrição, menos de 3 ou mais de 6 passos, id repetido, pergunta vazia e gabarito fora das alternativas
+19. camada invisível volta ao quadro parado do diagrama
+    arquivo: radiant-app/src/ui/diagrams/diagramMotion.ts
+    VERMELHO ui/diagrams/DiagramView
+      x DiagramView › camada invisível não entra no quadro parado, e entra quando aparece
+20. origem do giro volta a ser texto
+    arquivo: radiant-app/src/ui/motion.ts
+    VERMELHO ui/diagrams/DiagramView
+      x DiagramView › colimador-abrindo: giro e escala partem do ponto que o diagrama declara
+      x DiagramView › foco-e-penumbra: giro e escala partem do ponto que o diagrama declara
+      x DiagramView › precessao-rm: giro e escala partem do ponto que o diagrama declara

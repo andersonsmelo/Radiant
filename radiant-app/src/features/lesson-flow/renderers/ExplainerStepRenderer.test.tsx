@@ -128,6 +128,7 @@ describe('ExplainerStepRenderer', () => {
         expect(codes({ steps: [...pt.steps, extra('s5'), extra('s6'), extra('s7')] })).toEqual(['invalid-explainer']);
         expect(codes({ steps: [...pt.steps.slice(0, 3), pt.steps[0]] })).toEqual(['invalid-explainer']);
         expect(codes({ question: '' })).toEqual(['invalid-explainer']);
+        expect(codes({ videoId: '' })).toEqual(['invalid-explainer']);
         expect(codes({ correctOptionId: 'z' })).toEqual(['invalid-correct-option']);
     });
 });
