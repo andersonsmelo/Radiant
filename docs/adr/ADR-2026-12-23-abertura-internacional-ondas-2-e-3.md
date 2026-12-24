@@ -41,6 +41,23 @@ declarado como **não comerciante** no Regulamento dos Serviços Digitais.
 - Portugal vira task própria: textos da ficha em `pt-PT`, seção do RGPD e uma versão
   nova do app para levar a ficha à revisão.
 
+## Revisão do mesmo dia e execução
+
+Decisões do dono em 2026-12-23, depois do texto acima:
+
+- **A I6 mudou para Angola e Moçambique.** O app mostra `RadTech Daily` em todo
+  português fora do Brasil; `Radiant — Radiologia` fica só no Brasil. O iOS escolhe a
+  pasta `pt-PT` para qualquer português que não seja o do Brasil, então separar
+  Portugal de Angola e Moçambique pediria código a mais para um nome que a marca
+  europeia já desaconselha. A consequência "Angola e Moçambique com o nome
+  `Radiant — Radiologia`", acima, deixa de valer.
+- **Portugal, Angola e Moçambique esperam a 1.9.1**, que leva esse nome e a ficha
+  `pt-PT`. Os três não abrem com a versão anterior.
+
+Executado em 2026-12-24, com ordem do dono: 1.9.1 liberada e os sete países abertos de
+uma vez (África do Sul, Índia, Nigéria, Irlanda, Portugal, Angola e Moçambique).
+[Evidência](../evidence/2026-12-19-abertura-internacional/k-envio-1-9-1-e-ondas-2-3.md).
+
 ## O que segue aberto
 
 - A resposta "Competições" na classificação etária, com a Liga da semana no app.
