@@ -1,0 +1,132 @@
+jest --runInBand JourneyTrail.test.tsx -t "abre no ponto do aluno", Node 20.20.2, 2026-12-24
+
+VERMELHO: os testes novos com o JourneyTrail.tsx da main (ed494977)
+    ✓ centraliza o nó recomendado quando o conteúdo é medido (29 ms)
+    ✓ não volta a centralizar enquanto a recomendação é a mesma (15 ms)
+    ✓ não volta a centralizar quando a largura medida desloca as medalhas (29 ms)
+    ✓ centraliza o novo PRÓXIMO quando a recomendação muda (44 ms)
+    ✓ centraliza o novo PRÓXIMO mesmo quando o conteúdo não muda de tamanho (23 ms)
+    ✕ volta ao PRÓXIMO quando o tamanho do texto muda com a trilha aberta (27 ms)
+    ✕ com as medidas paradas, volta a centralizar só se o PRÓXIMO saiu da tela (26 ms)
+    ✓ não centraliza antes de a lista ser medida (13 ms)
+    ✓ sem nó recomendado, não rola (13 ms)
+    ✓ recomendação que não está na trilha não vira índice inválido (12 ms)
+    ✕ centraliza de novo quando a altura real do PRÓXIMO chega (14 ms)
+    ✓ não puxa de volta o aluno que rolou antes de essa altura chegar (14 ms)
+    ✓ abre com o PRÓXIMO à vista: começo (u0-node-0) (152 ms)
+    ✓ abre com o PRÓXIMO à vista: começo (u1-node-0) (126 ms)
+    ✕ abre com o PRÓXIMO à vista: meio (u16-node-3) (149 ms)
+    ✕ abre com o PRÓXIMO à vista: fim (u35-node-0) (143 ms)
+    ✕ abre com o PRÓXIMO à vista: última (u45-node-7) (127 ms)
+    ✕ abre com o PRÓXIMO à vista: fim, com as linhas altas do texto grande (u35-node-0) (146 ms)
+    ✕ na volta de uma aula, vai à nova recomendação: para a frente (299 ms)
+    ✕ na volta de uma aula, vai à nova recomendação: para trás (285 ms)
+    ✕ na volta de uma aula, vai à nova recomendação: ao lado (278 ms)
+    ✕ o atalho leva à unidade distante: para a frente (333 ms)
+    ✕ o atalho leva à unidade distante: para trás (264 ms)
+  ● JourneyTrail — abre no ponto do aluno › volta ao PRÓXIMO quando o tamanho do texto muda com a trilha aberta
+    expect(jest.fn()).toHaveBeenCalledTimes(expected)
+    Expected number of calls: 2
+    Received number of calls: 1
+    > 1380 |     expect(scrollToIndex).toHaveBeenCalledTimes(2);
+  ● JourneyTrail — abre no ponto do aluno › com as medidas paradas, volta a centralizar só se o PRÓXIMO saiu da tela
+    expect(jest.fn()).toHaveBeenCalledTimes(expected)
+    Expected number of calls: 2
+    Received number of calls: 1
+    > 1392 |       expect(scrollToIndex).toHaveBeenCalledTimes(2);
+      1395 |       expect(scrollToIndex).toHaveBeenCalledTimes(3);
+  ● JourneyTrail — abre no ponto do aluno › centraliza de novo quando a altura real do PRÓXIMO chega
+    expect(jest.fn()).toHaveBeenCalledTimes(expected)
+    Expected number of calls: 2
+    Received number of calls: 1
+    > 1440 |     expect(scrollToIndex).toHaveBeenCalledTimes(calls);
+      1441 |     expect(scrollToIndex).toHaveBeenLastCalledWith({ index: 5, viewPosition: 0.5, animated: false });
+  ● JourneyTrail — abre no ponto do aluno numa trilha longa › abre com o PRÓXIMO à vista: meio (u16-node-3)
+    expect(received).toBeGreaterThan(expected)
+    Matcher error: received value must be a number or bigint
+    Received has value: undefined
+    > 1554 |     expect(nativo.centro(`node:${nodeId}`)).toBeGreaterThan(0);
+      1555 |     expect(nativo.centro(`node:${nodeId}`)).toBeLessThan(VIEWPORT);
+  ● JourneyTrail — abre no ponto do aluno numa trilha longa › abre com o PRÓXIMO à vista: fim (u35-node-0)
+    expect(received).toBeGreaterThan(expected)
+    Matcher error: received value must be a number or bigint
+    Received has value: undefined
+    > 1554 |     expect(nativo.centro(`node:${nodeId}`)).toBeGreaterThan(0);
+      1555 |     expect(nativo.centro(`node:${nodeId}`)).toBeLessThan(VIEWPORT);
+  ● JourneyTrail — abre no ponto do aluno numa trilha longa › abre com o PRÓXIMO à vista: última (u45-node-7)
+    expect(received).toBeGreaterThan(expected)
+    Matcher error: received value must be a number or bigint
+    Received has value: undefined
+    > 1554 |     expect(nativo.centro(`node:${nodeId}`)).toBeGreaterThan(0);
+      1555 |     expect(nativo.centro(`node:${nodeId}`)).toBeLessThan(VIEWPORT);
+  ● JourneyTrail — abre no ponto do aluno numa trilha longa › abre com o PRÓXIMO à vista: fim, com as linhas altas do texto grande (u35-node-0)
+    expect(received).toBeGreaterThan(expected)
+    Matcher error: received value must be a number or bigint
+    Received has value: undefined
+    > 1554 |     expect(nativo.centro(`node:${nodeId}`)).toBeGreaterThan(0);
+      1555 |     expect(nativo.centro(`node:${nodeId}`)).toBeLessThan(VIEWPORT);
+  ● JourneyTrail — abre no ponto do aluno numa trilha longa › na volta de uma aula, vai à nova recomendação: para a frente
+    expect(received).toBeGreaterThan(expected)
+    Matcher error: received value must be a number or bigint
+    Received has value: undefined
+    > 1569 |     expect(nativo.centro(`node:${to}`)).toBeGreaterThan(VIEWPORT / 2 - 100);
+      1570 |     expect(nativo.centro(`node:${to}`)).toBeLessThan(VIEWPORT / 2 + 100);
+  ● JourneyTrail — abre no ponto do aluno numa trilha longa › na volta de uma aula, vai à nova recomendação: para trás
+    expect(received).toBeGreaterThan(expected)
+    Matcher error: received value must be a number or bigint
+    Received has value: undefined
+    > 1569 |     expect(nativo.centro(`node:${to}`)).toBeGreaterThan(VIEWPORT / 2 - 100);
+      1570 |     expect(nativo.centro(`node:${to}`)).toBeLessThan(VIEWPORT / 2 + 100);
+  ● JourneyTrail — abre no ponto do aluno numa trilha longa › na volta de uma aula, vai à nova recomendação: ao lado
+    expect(received).toBeGreaterThan(expected)
+    Matcher error: received value must be a number or bigint
+    Received has value: undefined
+    > 1569 |     expect(nativo.centro(`node:${to}`)).toBeGreaterThan(VIEWPORT / 2 - 100);
+      1570 |     expect(nativo.centro(`node:${to}`)).toBeLessThan(VIEWPORT / 2 + 100);
+  ● JourneyTrail — abre no ponto do aluno numa trilha longa › o atalho leva à unidade distante: para a frente
+    expect(received).toBeCloseTo(expected, precision)
+    Matcher error: received value must be a number
+    Received has value: undefined
+    > 1582 |     expect(nativo.centro(key)).toBeCloseTo(55, 0);
+  ● JourneyTrail — abre no ponto do aluno numa trilha longa › o atalho leva à unidade distante: para trás
+    expect(received).toBeCloseTo(expected, precision)
+    Expected: 55
+    Received: 2229
+    Expected precision:    0
+    Expected difference: < 0.5
+    Received difference:   2174
+    > 1582 |     expect(nativo.centro(key)).toBeCloseTo(55, 0);
+
+VERDE: os mesmos testes com o conserto
+    ✓ centraliza o nó recomendado quando o conteúdo é medido (28 ms)
+    ✓ não volta a centralizar enquanto a recomendação é a mesma (14 ms)
+    ✓ não volta a centralizar quando a largura medida desloca as medalhas (28 ms)
+    ✓ centraliza o novo PRÓXIMO quando a recomendação muda (38 ms)
+    ✓ centraliza o novo PRÓXIMO mesmo quando o conteúdo não muda de tamanho (22 ms)
+    ✓ volta ao PRÓXIMO quando o tamanho do texto muda com a trilha aberta (26 ms)
+    ✓ com as medidas paradas, volta a centralizar só se o PRÓXIMO saiu da tela (70 ms)
+    ✓ não centraliza antes de a lista ser medida (20 ms)
+    ✓ sem nó recomendado, não rola (12 ms)
+    ✓ recomendação que não está na trilha não vira índice inválido (13 ms)
+    ✓ centraliza de novo quando a altura real do PRÓXIMO chega (14 ms)
+    ✓ não puxa de volta o aluno que rolou antes de essa altura chegar (13 ms)
+    ✓ abre com o PRÓXIMO à vista: começo (u0-node-0) (128 ms)
+    ✓ abre com o PRÓXIMO à vista: começo (u1-node-0) (142 ms)
+    ✓ abre com o PRÓXIMO à vista: meio (u16-node-3) (255 ms)
+    ✓ abre com o PRÓXIMO à vista: fim (u35-node-0) (196 ms)
+    ✓ abre com o PRÓXIMO à vista: última (u45-node-7) (213 ms)
+    ✓ abre com o PRÓXIMO à vista: fim, com as linhas altas do texto grande (u35-node-0) (159 ms)
+    ✓ na volta de uma aula, vai à nova recomendação: para a frente (317 ms)
+    ✓ na volta de uma aula, vai à nova recomendação: para trás (431 ms)
+    ✓ na volta de uma aula, vai à nova recomendação: ao lado (393 ms)
+    ✓ o atalho leva à unidade distante: para a frente (305 ms)
+    ✓ o atalho leva à unidade distante: para trás (404 ms)
+
+MEDIDA DA CAUSA: a trilha simulada (46 unidades, alvo na linha 316) com o código da main e um log na falha da lista
+3 tentativas, como estava:
+  alvo=316 maior_medida=11 pedido_y=54247 tentativa=0
+  alvo=316 maior_medida=11 pedido_y=54247 tentativa=1
+  alvo=316 maior_medida=24 pedido_y=55338 tentativa=2
+  alvo=316 maior_medida=24 pedido_y=55338 tentativa=3 (desiste)
+200 tentativas, só para medir:
+  alvo=316 maior_medida=255 pedido_y=55480 tentativa=60 (3 s depois, ainda não chegou)
