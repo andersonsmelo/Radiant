@@ -21,7 +21,8 @@ As outras são iguais: `cena_mediana.py`, `cena_aliasing.py`, `cena_circuito.py`
 
 Desde 2026-12-25 há mais doze, do mesmo jeito: `anodo`, `atenuacao`, `coincidencia`, `colimador`, `detector`,
 `histograma`, `penumbra`, `pulsada`, `relaxacao`, `teste`, `tomografo` e `tubo`. As peças novas de cada uma estão
-dentro do próprio `cena_<nome>.py`, não no kit. `amostra_medalha.py` é uma amostra parada (Cycles, PNG com
+dentro do próprio `cena_<nome>.py`, não no kit. No mesmo dia entraram mais sete: `ciclo`, `compressao`, `dap`,
+`filtros`, `lut`, `retificacao` e `trte`. `amostra_medalha.py` é uma amostra parada (Cycles, PNG com
 transparência) da medalha da trilha, à espera do aceite do dono; não entra no app.
 
 **Uma cena por vez:** o render ocupa a máquina e derruba o prazo dos validadores do Loop.

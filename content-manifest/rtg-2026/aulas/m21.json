@@ -1177,7 +1177,7 @@
           "É indicador do equipamento, e não dose do paciente.",
           "Dúvida sobre o valor: leve ao responsável pelo caso."
         ],
-        "visual": "produto-dose-area"
+        "video": "produto-dose-area"
       },
       "interactions": [
         {

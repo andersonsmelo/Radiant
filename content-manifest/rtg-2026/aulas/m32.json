@@ -104,7 +104,7 @@
           "Constância: repete a medida e compara com a referência.",
           "Depois da manutenção: confirma se o problema foi resolvido."
         ],
-        "visual": "ciclo-de-testes"
+        "video": "ciclo-de-testes"
       },
       "interactions": [
         {

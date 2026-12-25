@@ -460,7 +460,7 @@
           "TE: from the pulse to the center of the echo. It is the short bracket.",
           "TR: from one pulse to the next pulse. It is the long bracket."
         ],
-        "visual": "linha-do-tempo-tr-te"
+        "video": "linha-do-tempo-tr-te"
       },
       "interactions": [
         {

@@ -7,7 +7,7 @@ export const RTG_2026_M32_ES: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m32",
   "contentVersion": "rtg-2026-m32-v1",
   "locale": "es",
-  "materialSha256": "7fd80f2d062e8f53f1cc43210587123958d0291d6c66eec536eaeabc3e8300f5",
+  "materialSha256": "9188e933661015da302643fc212ff1148abca9b337025a565795e542c8421b71",
   "presentation": {
     "title": "Control de calidad de equipos y NRD",
     "description": "Conoce qué se evalúa en un equipo de rayos X (haz, alineación, detector y monitor), qué hacer si una prueba falla y para qué sirven y para qué no sirven los niveles de referencia para diagnóstico.",

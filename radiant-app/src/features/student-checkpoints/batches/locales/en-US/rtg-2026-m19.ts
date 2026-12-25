@@ -7,7 +7,7 @@ export const RTG_2026_M19_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m19",
   "contentVersion": "rtg-2026-m19-v1",
   "locale": "en-US",
-  "materialSha256": "80960f1b7be34685d384d62d6e121204a3c1a625123862a081ca720fb254d868",
+  "materialSha256": "3a0afeccd79ea3144f68cceb4c8a107b5e4cdee5643bd2220f4942d7ef1e97c8",
   "presentation": {
     "title": "Electricity, X-Ray Tube, and Generator",
     "description": "Look inside the unit: where high voltage comes from, what the filament and anode do inside the x-ray tube, what the spectrum shows, and how to care for the tube.",

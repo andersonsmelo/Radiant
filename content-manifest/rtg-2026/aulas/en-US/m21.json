@@ -1177,7 +1177,7 @@
           "It is an equipment indicator, not patient dose.",
           "Questions about the value go to the person in charge."
         ],
-        "visual": "produto-dose-area"
+        "video": "produto-dose-area"
       },
       "interactions": [
         {

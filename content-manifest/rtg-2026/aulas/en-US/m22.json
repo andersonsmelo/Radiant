@@ -131,7 +131,7 @@
           "Value direction depends on the system: where values drop with exposure, the ends flip.",
           "Odd-looking image: describe the field and appearance, then alert the team."
         ],
-        "visual": "histograma-e-lut"
+        "video": "histograma-e-lut"
       },
       "interactions": [
         {
@@ -490,7 +490,7 @@
           "Smoothing: smoother background, fine details blend together.",
           "Filter strength follows facility protocol."
         ],
-        "visual": "realce-e-suavizacao"
+        "video": "realce-e-suavizacao"
       },
       "interactions": [
         {
@@ -1601,7 +1601,7 @@
           "The facility sets when and how much lossy compression is allowed.",
           "Check both the DICOM header and the image itself."
         ],
-        "visual": "compressao-de-imagem"
+        "video": "compressao-de-imagem"
       },
       "interactions": [
         {

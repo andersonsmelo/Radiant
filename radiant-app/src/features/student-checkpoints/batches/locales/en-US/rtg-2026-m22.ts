@@ -7,7 +7,7 @@ export const RTG_2026_M22_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m22",
   "contentVersion": "rtg-2026-m22-v1",
   "locale": "en-US",
-  "materialSha256": "5008275e52acd7b9f03734fd21882ee93fc760f3937e5fdf94e6254d5c65a1d0",
+  "materialSha256": "88fd32a5b3af5c92721af3998a57e117bac17953de0217c5064091bf2d8e5ff8",
   "presentation": {
     "title": "Image Processing, Display, and Informatics",
     "description": "What the system does before showing an image, how the monitor displays it, and how exams travel—including copies and downtime—within student limits: look, report, and follow procedure.",

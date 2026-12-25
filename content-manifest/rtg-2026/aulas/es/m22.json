@@ -131,7 +131,7 @@
           "El sentido del valor depende del sistema: si baja con la exposición, los extremos se invierten.",
           "Imagen extraña: describe el campo y el aspecto, y avisa al equipo."
         ],
-        "visual": "histograma-e-lut"
+        "video": "histograma-e-lut"
       },
       "interactions": [
         {
@@ -490,7 +490,7 @@
           "Suavizado: fondo más liso, detalles finos se funden entre sí.",
           "La intensidad del filtro sigue el protocolo del servicio."
         ],
-        "visual": "realce-e-suavizacao"
+        "video": "realce-e-suavizacao"
       },
       "interactions": [
         {
@@ -1601,7 +1601,7 @@
           "El servicio define cuándo y cuánta compresión con pérdida se permite.",
           "Revisa tanto el encabezado DICOM como la propia imagen."
         ],
-        "visual": "compressao-de-imagem"
+        "video": "compressao-de-imagem"
       },
       "interactions": [
         {

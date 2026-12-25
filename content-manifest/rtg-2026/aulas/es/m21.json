@@ -1177,7 +1177,7 @@
           "Es un indicador del equipo, no la dosis del paciente.",
           "Las dudas sobre el valor se llevan a la persona responsable."
         ],
-        "visual": "produto-dose-area"
+        "video": "produto-dose-area"
       },
       "interactions": [
         {

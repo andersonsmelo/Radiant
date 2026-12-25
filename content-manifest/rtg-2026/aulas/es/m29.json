@@ -460,7 +460,7 @@
           "TE: del pulso al centro del eco. Es la llave corta.",
           "TR: de un pulso al siguiente pulso. Es la llave larga."
         ],
-        "visual": "linha-do-tempo-tr-te"
+        "video": "linha-do-tempo-tr-te"
       },
       "interactions": [
         {

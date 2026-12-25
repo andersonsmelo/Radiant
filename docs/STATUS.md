@@ -38,7 +38,7 @@ for p in health ready v1/content/catalog; do curl -s -o /dev/null -w "$p %{http_
 
 O estado do Play só se mede abrindo o Play Console; não há comando.
 
-## Revisão das animações no padrão Blender — numa PR em rascunho, não vista pelo dono, medido em 2026-12-25
+## Revisão das animações no padrão Blender — numa PR em rascunho, primeira leva aprovada pelo dono, medido em 2026-12-25
 
 O dono pediu em 2026-12-24 a revisão de todas as animações e 3Ds do app no padrão das cenas
 do Blender. Feito na noite de 24 para 25, na branch `blender/revisao-animacoes-3d`:
@@ -52,7 +52,13 @@ do Blender. Feito na noite de 24 para 25, na branch `blender/revisao-animacoes-3
   entrou na m21-05. As duas cenas antigas com emenda no piso foram renderizadas de novo.
 - **Três cenas prontas e fora das aulas** (m26-03, m32-02, m32-03), porque pedem mudar texto
   de aula. **Amostra** de medalha 3D fora do app.
-- **Não visto:** nenhuma cena nova pelo dono; nada em simulador, aparelho ou Android.
+- **Aceite do dono em 2026-12-25:** as nove cenas em aula e o `inverso-do-quadrado`, vistos no
+  simulador de iOS (uma captura por cena, com o vídeo tocando). Ele mandou seguir.
+- **Segunda leva, mesmo dia, sete cenas em conceitos, não vistas pelo dono:** m19-02
+  (`retificacao-de-onda`), m21-04 (`produto-dose-area`), m22-01 (`histograma-e-lut`), m22-02
+  (`realce-e-suavizacao`), m22-05 (`compressao-de-imagem`), m29-02 (`linha-do-tempo-tr-te`) e
+  m32-01 (`ciclo-de-testes`).
+- **Não visto:** a segunda leva em simulador; nada em aparelho, Android ou VoiceOver.
 
 ## Trilha 15% maior, formatos novos e espanhol — na `main`, espanhol ligado para a próxima build, falta a build, medido em 2026-12-24
 

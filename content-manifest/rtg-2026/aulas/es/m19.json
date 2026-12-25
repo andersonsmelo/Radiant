@@ -435,7 +435,7 @@
           "El rizado mide cuánto oscila la tensión.",
           "Generador de alta frecuencia: rizado muy bajo."
         ],
-        "visual": "retificacao-de-onda"
+        "video": "retificacao-de-onda"
       },
       "interactions": [
         {

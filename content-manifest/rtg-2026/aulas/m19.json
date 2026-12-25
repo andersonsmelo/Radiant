@@ -435,7 +435,7 @@
           "A ondulação é o quanto a tensão oscila.",
           "Gerador de alta frequência: ondulação pequena."
         ],
-        "visual": "retificacao-de-onda"
+        "video": "retificacao-de-onda"
       },
       "interactions": [
         {

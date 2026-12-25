@@ -6,7 +6,7 @@ export const RTG_2026_M32: ProductionBatchV1 = {
   "schemaVersion": 1,
   "state": "promoted",
   "batchId": "batch:rtg-2026:m32",
-  "materialSha256": "9c26d9d30972ea042740aa2af411c899d6cc39dc925b74bef9373a5989d8853d",
+  "materialSha256": "83d48fd55e8759533fe2ad407b23dd4a2a4eca85fc75ec369c77bec55f429f43",
   "trackId": "track:rtg-2026:m32",
   "unitId": "unit:rtg-2026:m32",
   "contentVersion": "rtg-2026-m32-v1",
@@ -135,7 +135,7 @@ export const RTG_2026_M32: ProductionBatchV1 = {
               "Constância: repete a medida e compara com a referência.",
               "Depois da manutenção: confirma se o problema foi resolvido."
             ],
-            "visual": "ciclo-de-testes"
+            "video": "ciclo-de-testes"
           }
         },
         {
@@ -6780,7 +6780,7 @@ export const RTG_2026_M32: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "9c26d9d30972ea042740aa2af411c899d6cc39dc925b74bef9373a5989d8853d"
+      "materialSha256": "83d48fd55e8759533fe2ad407b23dd4a2a4eca85fc75ec369c77bec55f429f43"
     },
     {
       "schemaVersion": 1,
@@ -6789,7 +6789,7 @@ export const RTG_2026_M32: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "9c26d9d30972ea042740aa2af411c899d6cc39dc925b74bef9373a5989d8853d"
+      "materialSha256": "83d48fd55e8759533fe2ad407b23dd4a2a4eca85fc75ec369c77bec55f429f43"
     },
     {
       "schemaVersion": 1,
@@ -6798,7 +6798,7 @@ export const RTG_2026_M32: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "9c26d9d30972ea042740aa2af411c899d6cc39dc925b74bef9373a5989d8853d"
+      "materialSha256": "83d48fd55e8759533fe2ad407b23dd4a2a4eca85fc75ec369c77bec55f429f43"
     },
     {
       "schemaVersion": 1,
@@ -6807,7 +6807,7 @@ export const RTG_2026_M32: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "9c26d9d30972ea042740aa2af411c899d6cc39dc925b74bef9373a5989d8853d"
+      "materialSha256": "83d48fd55e8759533fe2ad407b23dd4a2a4eca85fc75ec369c77bec55f429f43"
     },
     {
       "schemaVersion": 1,
@@ -6816,7 +6816,7 @@ export const RTG_2026_M32: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "9c26d9d30972ea042740aa2af411c899d6cc39dc925b74bef9373a5989d8853d"
+      "materialSha256": "83d48fd55e8759533fe2ad407b23dd4a2a4eca85fc75ec369c77bec55f429f43"
     },
     {
       "schemaVersion": 1,
@@ -6825,7 +6825,7 @@ export const RTG_2026_M32: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "9c26d9d30972ea042740aa2af411c899d6cc39dc925b74bef9373a5989d8853d"
+      "materialSha256": "83d48fd55e8759533fe2ad407b23dd4a2a4eca85fc75ec369c77bec55f429f43"
     }
   ],
   "promotedAt": "2026-11-06T00:00:00.000Z",

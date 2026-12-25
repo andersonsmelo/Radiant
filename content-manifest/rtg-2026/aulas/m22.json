@@ -131,7 +131,7 @@
           "O sentido do valor depende do sistema: onde ele cai com a exposição, as pontas se invertem.",
           "Imagem estranha: descreva o campo e o aspecto, e chame a equipe."
         ],
-        "visual": "histograma-e-lut"
+        "video": "histograma-e-lut"
       },
       "interactions": [
         {
@@ -490,7 +490,7 @@
           "Suavização: fundo mais liso, detalhe fino mais fundido.",
           "O grau de cada filtro segue o protocolo do serviço."
         ],
-        "visual": "realce-e-suavizacao"
+        "video": "realce-e-suavizacao"
       },
       "interactions": [
         {
@@ -1601,7 +1601,7 @@
           "Quanto e quando comprimir com perda: o serviço define.",
           "Confira o cabeçalho e a própria imagem."
         ],
-        "visual": "compressao-de-imagem"
+        "video": "compressao-de-imagem"
       },
       "interactions": [
         {

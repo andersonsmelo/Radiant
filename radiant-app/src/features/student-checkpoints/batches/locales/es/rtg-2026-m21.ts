@@ -7,7 +7,7 @@ export const RTG_2026_M21_ES: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m21",
   "contentVersion": "rtg-2026-m21-v1",
   "locale": "es",
-  "materialSha256": "7ce3c450a9e2b79deb316b5e50a507fb4cf3c9e4a2b1aa5493f8a67eb2f5ca74",
+  "materialSha256": "662d3bb8ec2f39928474acbe599d11638cf994bc96b01d06a678862e82227931",
   "presentation": {
     "title": "Radiobiología y dosimetría",
     "description": "Del fotón al ADN, de las tres magnitudes de dosis al dosímetro personal y al indicador del equipo, y de la distancia y el blindaje en números a detectar un registro de dosis inusual.",

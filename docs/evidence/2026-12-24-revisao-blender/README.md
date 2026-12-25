@@ -50,6 +50,38 @@ pelo código do app ou por captura; nenhum viu o app rodando.
 - **Amostra, fora do app:** medalha da trilha em 3D, quatro estados e dois temas
   (`scripts/content/animacoes/amostra_medalha.py`). Não entra no app sem o aceite do dono.
 
+## Aceite e segunda leva (2026-12-25)
+
+O dono viu no simulador de iOS (`Radiant TRI-A12`, cliente de desenvolvimento 1.9.1 com o
+Metro desta branch) as nove cenas em aula e o `inverso-do-quadrado`, uma captura por cena com
+o vídeo tocando, e aprovou: "Aprovo pode prosseguir". Na mesma verificação apareceu que o
+vídeo do conceito chega abaixo da dobra (é preciso rolar) e que, na m19-04, a legenda em
+destaque não acompanhava o quadro; nenhum dos dois foi investigado.
+
+Segunda leva, sete conceitos sem pessoas nem anatomia, um autor Opus por cena, prova vista
+pelo controlador antes do render inteiro. Todas com quatro pausas imóveis no `render.log`:
+
+| Cena | Aula | Duração | MP4 leve |
+| --- | --- | --- | --- |
+| `retificacao-de-onda` | m19-02 | 11,0 s | 619 KiB |
+| `produto-dose-area` | m21-04 | 10,7 s | 312 KiB |
+| `histograma-e-lut` | m22-01 | 10,8 s | 490 KiB |
+| `realce-e-suavizacao` | m22-02 | 11,0 s | 683 KiB |
+| `compressao-de-imagem` | m22-05 | 11,0 s | 655 KiB |
+| `linha-do-tempo-tr-te` | m29-02 | 11,0 s | 361 KiB |
+| `ciclo-de-testes` | m32-01 | 11,0 s | 345 KiB |
+
+A compressão saiu com 814 KiB no primeiro `finalizar` e foi recomprimida com `-crf 28`, sem
+novo render. Não vistas pelo dono nem em simulador. Pontos para ele:
+
+- `realce-e-suavizacao` é a mais densa: três perfis empilhados, fileiras de pixels pequenas.
+- `histograma-e-lut`: valor alto vira tom claro, como a aula diz ("neste esquema, o valor do
+  pixel cresce com a exposição") e como o diagrama antigo; é o inverso da radiografia exibida.
+- Elementos que as aulas não citam: o painel de quatro lâmpadas da saída (dose-área), a
+  leitura fora da linha no terceiro teste de constância e o feixe fraco como causa (ciclo),
+  os três aparelhos em fila, que podem sugerir ligação em série (retificação).
+- Proporções ilustrativas, sem número na aula: campo 4 vezes maior, arquivos a 49% e 11%.
+
 ## Decisões que ficaram para o dono
 
 1. As doze cenas novas não foram vistas por ele. O padrão de 2026-12-24 foi "amostra antes

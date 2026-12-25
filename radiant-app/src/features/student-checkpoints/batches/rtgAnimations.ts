@@ -156,4 +156,74 @@ export const RTG_ANIMATIONS: Readonly<Record<string, RtgAnimation>> = {
       { startMs: 9700, endMs: 10400, still: require('../../../../assets/content/rtg-2026/animacoes/foco-e-penumbra-4.jpg') },
     ],
   },
+  "produto-dose-area": {
+    width: 1080, height: 810, durationMs: 10733,
+    video: require('../../../../assets/content/rtg-2026/animacoes/produto-dose-area.mp4'),
+    pauses: [
+      { startMs: 1500, endMs: 2133, still: require('../../../../assets/content/rtg-2026/animacoes/produto-dose-area-1.jpg') },
+      { startMs: 4833, endMs: 5467, still: require('../../../../assets/content/rtg-2026/animacoes/produto-dose-area-2.jpg') },
+      { startMs: 8633, endMs: 9267, still: require('../../../../assets/content/rtg-2026/animacoes/produto-dose-area-3.jpg') },
+      { startMs: 10100, endMs: 10733, still: require('../../../../assets/content/rtg-2026/animacoes/produto-dose-area-4.jpg') },
+    ],
+  },
+  "retificacao-de-onda": {
+    width: 1080, height: 810, durationMs: 11000,
+    video: require('../../../../assets/content/rtg-2026/animacoes/retificacao-de-onda.mp4'),
+    pauses: [
+      { startMs: 3300, endMs: 3933, still: require('../../../../assets/content/rtg-2026/animacoes/retificacao-de-onda-1.jpg') },
+      { startMs: 6433, endMs: 7067, still: require('../../../../assets/content/rtg-2026/animacoes/retificacao-de-onda-2.jpg') },
+      { startMs: 8100, endMs: 8733, still: require('../../../../assets/content/rtg-2026/animacoes/retificacao-de-onda-3.jpg') },
+      { startMs: 10367, endMs: 11000, still: require('../../../../assets/content/rtg-2026/animacoes/retificacao-de-onda-4.jpg') },
+    ],
+  },
+  "linha-do-tempo-tr-te": {
+    width: 1080, height: 810, durationMs: 11000,
+    video: require('../../../../assets/content/rtg-2026/animacoes/linha-do-tempo-tr-te.mp4'),
+    pauses: [
+      { startMs: 1167, endMs: 1800, still: require('../../../../assets/content/rtg-2026/animacoes/linha-do-tempo-tr-te-1.jpg') },
+      { startMs: 2767, endMs: 3400, still: require('../../../../assets/content/rtg-2026/animacoes/linha-do-tempo-tr-te-2.jpg') },
+      { startMs: 5300, endMs: 5933, still: require('../../../../assets/content/rtg-2026/animacoes/linha-do-tempo-tr-te-3.jpg') },
+      { startMs: 10367, endMs: 11000, still: require('../../../../assets/content/rtg-2026/animacoes/linha-do-tempo-tr-te-4.jpg') },
+    ],
+  },
+  "histograma-e-lut": {
+    width: 1080, height: 810, durationMs: 10800,
+    video: require('../../../../assets/content/rtg-2026/animacoes/histograma-e-lut.mp4'),
+    pauses: [
+      { startMs: 2900, endMs: 3533, still: require('../../../../assets/content/rtg-2026/animacoes/histograma-e-lut-1.jpg') },
+      { startMs: 5167, endMs: 5800, still: require('../../../../assets/content/rtg-2026/animacoes/histograma-e-lut-2.jpg') },
+      { startMs: 7367, endMs: 8000, still: require('../../../../assets/content/rtg-2026/animacoes/histograma-e-lut-3.jpg') },
+      { startMs: 10167, endMs: 10800, still: require('../../../../assets/content/rtg-2026/animacoes/histograma-e-lut-4.jpg') },
+    ],
+  },
+  "ciclo-de-testes": {
+    width: 1080, height: 810, durationMs: 11000,
+    video: require('../../../../assets/content/rtg-2026/animacoes/ciclo-de-testes.mp4'),
+    pauses: [
+      { startMs: 2300, endMs: 2933, still: require('../../../../assets/content/rtg-2026/animacoes/ciclo-de-testes-1.jpg') },
+      { startMs: 5033, endMs: 5667, still: require('../../../../assets/content/rtg-2026/animacoes/ciclo-de-testes-2.jpg') },
+      { startMs: 6833, endMs: 7467, still: require('../../../../assets/content/rtg-2026/animacoes/ciclo-de-testes-3.jpg') },
+      { startMs: 10367, endMs: 11000, still: require('../../../../assets/content/rtg-2026/animacoes/ciclo-de-testes-4.jpg') },
+    ],
+  },
+  "compressao-de-imagem": {
+    width: 1080, height: 810, durationMs: 11000,
+    video: require('../../../../assets/content/rtg-2026/animacoes/compressao-de-imagem.mp4'),
+    pauses: [
+      { startMs: 1767, endMs: 2400, still: require('../../../../assets/content/rtg-2026/animacoes/compressao-de-imagem-1.jpg') },
+      { startMs: 4367, endMs: 5000, still: require('../../../../assets/content/rtg-2026/animacoes/compressao-de-imagem-2.jpg') },
+      { startMs: 6633, endMs: 7267, still: require('../../../../assets/content/rtg-2026/animacoes/compressao-de-imagem-3.jpg') },
+      { startMs: 10367, endMs: 11000, still: require('../../../../assets/content/rtg-2026/animacoes/compressao-de-imagem-4.jpg') },
+    ],
+  },
+  "realce-e-suavizacao": {
+    width: 1080, height: 810, durationMs: 11000,
+    video: require('../../../../assets/content/rtg-2026/animacoes/realce-e-suavizacao.mp4'),
+    pauses: [
+      { startMs: 2033, endMs: 2667, still: require('../../../../assets/content/rtg-2026/animacoes/realce-e-suavizacao-1.jpg') },
+      { startMs: 5300, endMs: 5933, still: require('../../../../assets/content/rtg-2026/animacoes/realce-e-suavizacao-2.jpg') },
+      { startMs: 8567, endMs: 9200, still: require('../../../../assets/content/rtg-2026/animacoes/realce-e-suavizacao-3.jpg') },
+      { startMs: 10367, endMs: 11000, still: require('../../../../assets/content/rtg-2026/animacoes/realce-e-suavizacao-4.jpg') },
+    ],
+  },
 };

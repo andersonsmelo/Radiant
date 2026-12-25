@@ -7,7 +7,7 @@ export const RTG_2026_M29_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m29",
   "contentVersion": "rtg-2026-m29-v1",
   "locale": "en-US",
-  "materialSha256": "d44c3c4e2e6c23bec041a13d83adeae1c7aa0d0e3fc40e8b941769a50aaae836",
+  "materialSha256": "e771e72b51951c17b7bf3f2a75b5ea31962b23f5758315aba62e9a1c53311ae4",
   "presentation": {
     "title": "MRI Sequences, Contrast, and Basic Artifacts",
     "description": "Deepen what changes on an MRI image: T1 and T2 curves, TR and TE intervals, brightness of each weighting, fat suppression, and three common artifacts with the team.",

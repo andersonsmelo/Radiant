@@ -433,5 +433,215 @@
         "still": "radiant-app/assets/content/rtg-2026/animacoes/foco-e-penumbra-4.jpg"
       }
     ]
+  },
+  {
+    "id": "produto-dose-area",
+    "file": "radiant-app/assets/content/rtg-2026/animacoes/produto-dose-area.mp4",
+    "sha256Asset": "7e0baf2c52db996bf514833ca07dc7b3f96c171c61194ad7c36a72ed6177e6a4",
+    "width": 1080,
+    "height": 810,
+    "durationMs": 10733,
+    "pauses": [
+      {
+        "startMs": 1500,
+        "endMs": 2133,
+        "still": "radiant-app/assets/content/rtg-2026/animacoes/produto-dose-area-1.jpg"
+      },
+      {
+        "startMs": 4833,
+        "endMs": 5467,
+        "still": "radiant-app/assets/content/rtg-2026/animacoes/produto-dose-area-2.jpg"
+      },
+      {
+        "startMs": 8633,
+        "endMs": 9267,
+        "still": "radiant-app/assets/content/rtg-2026/animacoes/produto-dose-area-3.jpg"
+      },
+      {
+        "startMs": 10100,
+        "endMs": 10733,
+        "still": "radiant-app/assets/content/rtg-2026/animacoes/produto-dose-area-4.jpg"
+      }
+    ]
+  },
+  {
+    "id": "retificacao-de-onda",
+    "file": "radiant-app/assets/content/rtg-2026/animacoes/retificacao-de-onda.mp4",
+    "sha256Asset": "770a8c0a8be7ba63def86681671d4b4df9a4ff46384c6619aad5b9108cbe183c",
+    "width": 1080,
+    "height": 810,
+    "durationMs": 11000,
+    "pauses": [
+      {
+        "startMs": 3300,
+        "endMs": 3933,
+        "still": "radiant-app/assets/content/rtg-2026/animacoes/retificacao-de-onda-1.jpg"
+      },
+      {
+        "startMs": 6433,
+        "endMs": 7067,
+        "still": "radiant-app/assets/content/rtg-2026/animacoes/retificacao-de-onda-2.jpg"
+      },
+      {
+        "startMs": 8100,
+        "endMs": 8733,
+        "still": "radiant-app/assets/content/rtg-2026/animacoes/retificacao-de-onda-3.jpg"
+      },
+      {
+        "startMs": 10367,
+        "endMs": 11000,
+        "still": "radiant-app/assets/content/rtg-2026/animacoes/retificacao-de-onda-4.jpg"
+      }
+    ]
+  },
+  {
+    "id": "linha-do-tempo-tr-te",
+    "file": "radiant-app/assets/content/rtg-2026/animacoes/linha-do-tempo-tr-te.mp4",
+    "sha256Asset": "00fd2698dfb8f085a48dabcdde375f24e78067c80b92259c2d5a570465211600",
+    "width": 1080,
+    "height": 810,
+    "durationMs": 11000,
+    "pauses": [
+      {
+        "startMs": 1167,
+        "endMs": 1800,
+        "still": "radiant-app/assets/content/rtg-2026/animacoes/linha-do-tempo-tr-te-1.jpg"
+      },
+      {
+        "startMs": 2767,
+        "endMs": 3400,
+        "still": "radiant-app/assets/content/rtg-2026/animacoes/linha-do-tempo-tr-te-2.jpg"
+      },
+      {
+        "startMs": 5300,
+        "endMs": 5933,
+        "still": "radiant-app/assets/content/rtg-2026/animacoes/linha-do-tempo-tr-te-3.jpg"
+      },
+      {
+        "startMs": 10367,
+        "endMs": 11000,
+        "still": "radiant-app/assets/content/rtg-2026/animacoes/linha-do-tempo-tr-te-4.jpg"
+      }
+    ]
+  },
+  {
+    "id": "histograma-e-lut",
+    "file": "radiant-app/assets/content/rtg-2026/animacoes/histograma-e-lut.mp4",
+    "sha256Asset": "258ecac8737821553962588db068069d101627df4c0f4627e6c05bbf59fb3df3",
+    "width": 1080,
+    "height": 810,
+    "durationMs": 10800,
+    "pauses": [
+      {
+        "startMs": 2900,
+        "endMs": 3533,
+        "still": "radiant-app/assets/content/rtg-2026/animacoes/histograma-e-lut-1.jpg"
+      },
+      {
+        "startMs": 5167,
+        "endMs": 5800,
+        "still": "radiant-app/assets/content/rtg-2026/animacoes/histograma-e-lut-2.jpg"
+      },
+      {
+        "startMs": 7367,
+        "endMs": 8000,
+        "still": "radiant-app/assets/content/rtg-2026/animacoes/histograma-e-lut-3.jpg"
+      },
+      {
+        "startMs": 10167,
+        "endMs": 10800,
+        "still": "radiant-app/assets/content/rtg-2026/animacoes/histograma-e-lut-4.jpg"
+      }
+    ]
+  },
+  {
+    "id": "ciclo-de-testes",
+    "file": "radiant-app/assets/content/rtg-2026/animacoes/ciclo-de-testes.mp4",
+    "sha256Asset": "81dd3b052310ba57b601ff01e911fdce7be00b438c049276016baa500dd65f26",
+    "width": 1080,
+    "height": 810,
+    "durationMs": 11000,
+    "pauses": [
+      {
+        "startMs": 2300,
+        "endMs": 2933,
+        "still": "radiant-app/assets/content/rtg-2026/animacoes/ciclo-de-testes-1.jpg"
+      },
+      {
+        "startMs": 5033,
+        "endMs": 5667,
+        "still": "radiant-app/assets/content/rtg-2026/animacoes/ciclo-de-testes-2.jpg"
+      },
+      {
+        "startMs": 6833,
+        "endMs": 7467,
+        "still": "radiant-app/assets/content/rtg-2026/animacoes/ciclo-de-testes-3.jpg"
+      },
+      {
+        "startMs": 10367,
+        "endMs": 11000,
+        "still": "radiant-app/assets/content/rtg-2026/animacoes/ciclo-de-testes-4.jpg"
+      }
+    ]
+  },
+  {
+    "id": "compressao-de-imagem",
+    "file": "radiant-app/assets/content/rtg-2026/animacoes/compressao-de-imagem.mp4",
+    "sha256Asset": "277173057cb9491795f3b8472846e71b5b3e3a4472331396131cd2a5cbf0a493",
+    "width": 1080,
+    "height": 810,
+    "durationMs": 11000,
+    "pauses": [
+      {
+        "startMs": 1767,
+        "endMs": 2400,
+        "still": "radiant-app/assets/content/rtg-2026/animacoes/compressao-de-imagem-1.jpg"
+      },
+      {
+        "startMs": 4367,
+        "endMs": 5000,
+        "still": "radiant-app/assets/content/rtg-2026/animacoes/compressao-de-imagem-2.jpg"
+      },
+      {
+        "startMs": 6633,
+        "endMs": 7267,
+        "still": "radiant-app/assets/content/rtg-2026/animacoes/compressao-de-imagem-3.jpg"
+      },
+      {
+        "startMs": 10367,
+        "endMs": 11000,
+        "still": "radiant-app/assets/content/rtg-2026/animacoes/compressao-de-imagem-4.jpg"
+      }
+    ]
+  },
+  {
+    "id": "realce-e-suavizacao",
+    "file": "radiant-app/assets/content/rtg-2026/animacoes/realce-e-suavizacao.mp4",
+    "sha256Asset": "2ca0ec613cf806a19090ee905d212c8afdc19ebaaba3baf873d797e66b90ccd3",
+    "width": 1080,
+    "height": 810,
+    "durationMs": 11000,
+    "pauses": [
+      {
+        "startMs": 2033,
+        "endMs": 2667,
+        "still": "radiant-app/assets/content/rtg-2026/animacoes/realce-e-suavizacao-1.jpg"
+      },
+      {
+        "startMs": 5300,
+        "endMs": 5933,
+        "still": "radiant-app/assets/content/rtg-2026/animacoes/realce-e-suavizacao-2.jpg"
+      },
+      {
+        "startMs": 8567,
+        "endMs": 9200,
+        "still": "radiant-app/assets/content/rtg-2026/animacoes/realce-e-suavizacao-3.jpg"
+      },
+      {
+        "startMs": 10367,
+        "endMs": 11000,
+        "still": "radiant-app/assets/content/rtg-2026/animacoes/realce-e-suavizacao-4.jpg"
+      }
+    ]
   }
 ]

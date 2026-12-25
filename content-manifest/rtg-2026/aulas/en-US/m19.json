@@ -435,7 +435,7 @@
           "Ripple is how much the voltage fluctuates.",
           "High-frequency generator: very low ripple."
         ],
-        "visual": "retificacao-de-onda"
+        "video": "retificacao-de-onda"
       },
       "interactions": [
         {
