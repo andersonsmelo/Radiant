@@ -189,10 +189,10 @@ export const LESSON_LOOK_IDS: readonly CastLookId[] = ['lia', 'caio', 'duda', 'p
  * O paciente muda a cada cena, e as aulas o chamam de "Dona" ou "Seu" (Dona
  * Marta, Seu Jorge); em inglês, "Ms." ou "Mr."; em espanhol, "Sra." ou "Sr.".
  * Dona Marta pergunta pelo atraso da menstruação (M01): o
- * senhor grisalho de antes a contradizia. O tratamento escolhe o retrato; sem
- * nome, fica o de sempre.
+ * senhor grisalho de antes a contradizia. O tratamento escolhe o retrato; Paula
+ * (M27) e Carla (M16) não o trazem e entram pelo nome. Sem nome, fica o de sempre.
  */
 export function castLookFor(speaker: Exclude<CastLookId, 'paciente-dona' | 'dentista' | 'ultrassom'>, name?: string): CastLook {
-    if (speaker === 'paciente' && /^(?:dona|ms\.?|sra\.?)\s/iu.test(name?.trim() ?? '')) return CAST_LOOKS['paciente-dona'];
+    if (speaker === 'paciente' && /^(?:(?:dona|ms\.?|sra\.?)\s|(?:paula|carla)$)/iu.test(name?.trim() ?? '')) return CAST_LOOKS['paciente-dona'];
     return CAST_LOOKS[speaker];
 }

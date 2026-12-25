@@ -234,12 +234,17 @@ describe('retrato do paciente: o tratamento escolhe, em cada idioma das aulas', 
         expect(castLookFor('paciente', name).id).toBe('paciente-dona');
     });
 
-    it.each(['Seu Jorge', 'Mr. Jorge', 'Mr Jorge', 'Sr. Jorge', 'Sr Jorge', undefined, ''])('%s fica com o retrato do senhor', (name) => {
+    it.each(['Paula', 'Carla', ' paula '])('%s, sem tratamento no nome, usa o retrato da paciente', (name) => {
+        expect(castLookFor('paciente', name).id).toBe('paciente-dona');
+    });
+
+    it.each(['Seu Jorge', 'Mr. Jorge', 'Mr Jorge', 'Sr. Jorge', 'Sr Jorge', 'Paulo', 'Carlos', undefined, ''])('%s fica com o retrato do senhor', (name) => {
         expect(castLookFor('paciente', name).id).toBe('paciente');
     });
 
     it('o tratamento só vale para o paciente', () => {
         expect(castLookFor('lia', 'Ms. Marta').id).toBe('lia');
+        expect(castLookFor('lia', 'Paula').id).toBe('lia');
     });
 });
 

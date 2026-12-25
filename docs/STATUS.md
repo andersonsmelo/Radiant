@@ -73,8 +73,8 @@ publicado:** são PRs em rascunho, empilhadas (da #165 à #189), e o merge é do
 - **Fora da frente, em rascunho, sobre a `main`:** a tela da aula escrevia "certo" e
   "errado" em português no app em inglês (PR #170); a paciente "Ms. Marta" aparecia com
   o retrato do senhor idoso (PR #181). Sem merge nem publicação, os dois defeitos seguem
-  no ar. As pacientes Paula e Carla, sem tratamento no nome, continuam com o retrato
-  errado, sem decisão.
+  no ar. Paula (M27) e Carla (M16), sem tratamento no nome, passam ao retrato da
+  paciente pelo nome, por decisão do dono de 2026-12-24 (TRI-A12), em PR própria, sem merge.
 - **Depois desta trilha:** o dono quer rever as animações e os 3Ds do app inteiro no
   padrão do Blender (dito em 2026-12-24). Ainda sem inventário nem plano.
 
