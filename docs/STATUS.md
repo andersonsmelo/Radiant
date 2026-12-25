@@ -82,7 +82,7 @@ passou depois.
   e em português seguiram respondendo 200. O app em espanhol aponta para elas; os termos
   são o contrato padrão da Apple. Sem revisão jurídica nem de falante nativo. **As
   páginas em inglês e em português, no ar, ainda dizem 40 unidades e 253 aulas.**
-- **Falta:** build do iOS, com o login da Apple do dono; ver o app em espanhol numa
+- **Falta:** build do iOS, com o login da Apple do dono (a versão no repositório passou a 1.10.0 em 2026-12-24; a 1.9.1 é a que está no ar); ver o app em espanhol numa
   build de produção e no aparelho; Android. A figura de conceito repetida em seis das
   sete aulas da M33 segue sem troca: pede imagem real com licença.
 - **Depois desta trilha:** o dono quer rever as animações e os 3Ds do app inteiro no
