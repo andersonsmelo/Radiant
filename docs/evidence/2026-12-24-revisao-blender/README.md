@@ -55,8 +55,9 @@ pelo código do app ou por captura; nenhum viu o app rodando.
 O dono viu no simulador de iOS (`Radiant TRI-A12`, cliente de desenvolvimento 1.9.1 com o
 Metro desta branch) as nove cenas em aula e o `inverso-do-quadrado`, uma captura por cena com
 o vídeo tocando, e aprovou: "Aprovo pode prosseguir". Na mesma verificação apareceu que o
-vídeo do conceito chega abaixo da dobra (é preciso rolar) e que, na m19-04, a legenda em
-destaque não acompanhava o quadro; nenhum dos dois foi investigado.
+vídeo do conceito chega abaixo da dobra (é preciso rolar); isso não foi investigado. O
+negrito num ponto-chave não é destaque do passo: o app põe em negrito o início de todo
+ponto-chave que tem dois-pontos.
 
 Segunda leva, sete conceitos sem pessoas nem anatomia, um autor Opus por cena, prova vista
 pelo controlador antes do render inteiro. Todas com quatro pausas imóveis no `render.log`:
@@ -72,7 +73,14 @@ pelo controlador antes do render inteiro. Todas com quatro pausas imóveis no `r
 | `ciclo-de-testes` | m32-01 | 11,0 s | 345 KiB |
 
 A compressão saiu com 814 KiB no primeiro `finalizar` e foi recomprimida com `-crf 28`, sem
-novo render. Não vistas pelo dono nem em simulador. Pontos para ele:
+novo render.
+
+O dono viu as sete no mesmo simulador, uma captura por cena com o vídeo tocando (todas do
+início do vídeo), e aprovou em 2026-12-25: "aprovo". Pontos que ele recebeu junto:
+
+- Na m19-02 a fala de abertura diz "a tela mostra três traçados empilhados", e o vídeo mostra
+  uma onda só, que se transforma. O texto da aula não foi alterado.
+- `linha-do-tempo-tr-te` abre com a metade direita do quadro vazia, até o tempo correr.
 
 - `realce-e-suavizacao` é a mais densa: três perfis empilhados, fileiras de pixels pequenas.
 - `histograma-e-lut`: valor alto vira tom claro, como a aula diz ("neste esquema, o valor do
