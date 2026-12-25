@@ -90,6 +90,7 @@
         "EXPO_PUBLIC_ENABLE_CONVERSION_PROMPTS": "true",
         "EXPO_PUBLIC_ENABLE_LEAGUE": "true",
         "EXPO_PUBLIC_ENABLE_WIDGETS": "true",
+        "EXPO_PUBLIC_ENABLE_SPANISH": "true",
         "SENTRY_DISABLE_AUTO_UPLOAD": "true"
       },
       "ios": {

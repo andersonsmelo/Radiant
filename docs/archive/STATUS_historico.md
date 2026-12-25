@@ -5164,3 +5164,53 @@ publicado:** são PRs em rascunho, empilhadas (da #165 à #189), e o merge é do
   paciente pelo nome, por decisão do dono de 2026-12-24 (TRI-A12), em PR própria, sem merge.
 - **Depois desta trilha:** o dono quer rever as animações e os 3Ds do app inteiro no
   padrão do Blender (dito em 2026-12-24). Ainda sem inventário nem plano.
+
+## Trilha 15% maior — foto de 2026-12-24, antes de publicar as páginas em espanhol e ligar a flag
+
+Saiu do `STATUS.md` em 2026-12-24.
+
+O dono pediu em 2026-12-23 a trilha `rtg-2026` 15% maior: 6 unidades novas (de 40 para
+46), em português, inglês e espanhol neutro, sem regionalização, e aprovou os seis temas
+(M33 a M38). As animações são vídeo mudo renderizado no Blender, por decisão dele.
+[Plano e quadro das tasks](plans/2026-12-23-trilha-mais-15.md),
+[ADR](adr/ADR-2026-12-23-trilha-mais-15.md). **Está tudo na `main` desde a noite de
+2026-12-24, por ordem do dono ("pode resolver isso"); nada disto está no app publicado.**
+Entraram as PRs #165 a #189 (a pilha da trilha), #170, #181 e #190 a #192. O CI da
+`main` passou em `d5cdea4b` e `ed494977`; o de `5ec3203f`, com as três últimas, ainda
+rodava quando este texto foi escrito.
+
+- **Unidades novas:** M33 a M38 no app nos três idiomas: 46 unidades e 291 aulas por
+  idioma. Poucas aulas foram vistas na tela; as demais têm só o verificador e os testes.
+- **Vídeo no `explainer`:** tocador com o Skia 2.2.20 e sete cenas no registro, **todas
+  aceitas pelo dono** em 2026-12-24. **Não visto:** aparelho, build de produção e
+  Android. Levar isso às lojas pede build nova.
+- **Espanhol:** as 46 unidades, atrás da flag `ENABLE_SPANISH`, **ainda desligada**. O
+  app foi percorrido em espanhol no simulador (73 capturas, 17 achados) e dez achados
+  foram corrigidos; a correção muda também o português e o inglês (o preço mensal
+  equivalente do plano anual segue o formato do preço da loja). Seguem sem correção: as
+  abas em inglês no leitor de tela, os códigos "M04" nas dicas e a página de privacidade
+  em inglês. Sem leitura de falante nativo; 87 termos do glossário "não verificado".
+- **Decisões do dono em 2026-12-24:** o nome em espanhol é "RadTech Daily"; Paula e
+  Carla recebem o retrato da paciente pelo nome, no código; as páginas legais em
+  espanhol são traduzidas em rascunho e **o espanhol só liga depois de ele ler o
+  texto**; a build vem depois das correções.
+- **Correções da TRI-A12, na `main`:**
+  - a Home reabria longe do ponto do aluno. A lista só deixava rolar até a última linha
+    já medida e desistia após três lotes. Medido no simulador com M02, M17, M16 e M36, e
+    com o maior texto. **Android não foi visto**, e `maintainVisibleContentPosition` tem
+    outra implementação lá. [Evidência](evidence/2026-12-24-home-ancora/README.md);
+  - Paula (M27) e Carla (M16), as duas únicas pacientes sem tratamento no nome, passam
+    ao retrato da paciente. É uma lista de dois nomes: outra paciente sem tratamento
+    precisa entrar nela;
+  - o retorno do erro em inglês não sai mais com "certo" e "errado" em português (PR
+    #170), e a "Ms. Marta" não aparece mais com o retrato do senhor (PR #181).
+- **Páginas legais em espanhol:** rascunho em `docs/legal/es/` (privacidade, ajuda e
+  termos), **não publicado**, sem revisão jurídica nem de falante nativo. O app segue
+  apontando para as páginas em inglês. As páginas em inglês e em português ainda dizem
+  40 unidades e 253 aulas; a trilha tem 46 e 291.
+- **Falta, nesta ordem:** o dono ler as páginas em espanhol; publicar as páginas e
+  apontar o app para elas (`radiant-app/src/config/legal.ts`); ligar `ENABLE_SPANISH`;
+  build do iOS, com o login da Apple do dono. A figura de conceito repetida em seis das
+  sete aulas da M33 segue sem troca: pede imagem real com licença.
+- **Depois desta trilha:** o dono quer rever as animações e os 3Ds do app inteiro no
+  padrão do Blender (dito em 2026-12-24). Ainda sem inventário nem plano.

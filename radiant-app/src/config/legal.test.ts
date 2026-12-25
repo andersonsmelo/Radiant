@@ -23,10 +23,11 @@ test('en-US abre as páginas em inglês e o mesmo contrato padrão da Apple', ()
   expect(links.support.label).toBe('Support Center');
 });
 
-test('es abre as páginas em inglês enquanto não há página em espanhol, com rótulo em espanhol', () => {
+test('es abre as páginas em espanhol e o mesmo contrato padrão da Apple', () => {
   const links = legalLinksFor('es');
-  expect(links.privacy.href).toBe(legalLinksFor('en-US').privacy.href);
-  expect(links.support.href).toBe(legalLinksFor('en-US').support.href);
+  expect(links.privacy.href).toBe('https://saudediagnostica.com/radtech-daily/es/privacy/');
+  expect(links.support.href).toBe('https://saudediagnostica.com/radtech-daily/es/support/');
+  expect(links.terms.href).toBe(LEGAL_LINKS.terms.href);
   expect(links.support.label).toBe('Centro de ayuda');
 });
 
