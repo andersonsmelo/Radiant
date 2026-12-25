@@ -38,12 +38,13 @@ for p in health ready v1/content/catalog; do curl -s -o /dev/null -w "$p %{http_
 
 O estado do Play só se mede abrindo o Play Console; não há comando.
 
-## Revisão das animações no padrão Blender — numa PR em rascunho, duas levas aprovadas pelo dono, medido em 2026-12-25
+## Revisão das animações no padrão Blender — na `main` desde 2026-12-25, duas levas aprovadas pelo dono
 
 O dono pediu em 2026-12-24 a revisão de todas as animações e 3Ds do app no padrão das cenas
-do Blender. Feito na noite de 24 para 25, na branch `blender/revisao-animacoes-3d`:
-[evidência e avaliações](evidence/2026-12-24-revisao-blender/README.md). **Nada disto está na
-`main` nem no app publicado.**
+do Blender. Feito de 24 para 25 e levado à `main` em 2026-12-25 pela PR #197 (merge
+`2e529add`, por ordem do dono, com o CI verde):
+[evidência e avaliações](evidence/2026-12-24-revisao-blender/README.md). **Ainda não está no
+app publicado: falta uma build.**
 
 - **Avaliação:** 192 itens em quatro lotes; 4 no padrão (todos entre as sete cenas já
   aprovadas), 112 abaixo, 41 de anatomia ou exame, que ficam fora por regra do dono.
@@ -59,7 +60,7 @@ do Blender. Feito na noite de 24 para 25, na branch `blender/revisao-animacoes-3
   (`realce-e-suavizacao`), m22-05 (`compressao-de-imagem`), m29-02 (`linha-do-tempo-tr-te`) e
   m32-01 (`ciclo-de-testes`).
 - **Não visto:** nenhuma cena do início ao fim (uma captura por cena); nada em aparelho,
-  Android ou VoiceOver. O merge da PR 197 espera a ordem do dono.
+  Android ou VoiceOver.
 
 ## Trilha 15% maior, formatos novos e espanhol — na `main`, espanhol ligado para a próxima build, falta a build, medido em 2026-12-24
 
