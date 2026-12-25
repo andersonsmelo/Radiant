@@ -148,6 +148,16 @@ conduzida: [ADR da delegação e do merge](adr/ADR-2026-11-13-delegacao-da-atual
 | Textos colados na ficha | [textos da loja](store/textos-loja-pt-BR.md) |
 | Capturas da loja e como foram feitas | [assets de loja](store/ASSETS_DE_LOJA.md) |
 
+### Revisão das animações no padrão Blender (2026-12-24 e 25)
+
+Estado no [`STATUS.md`](STATUS.md). Na `main` desde 2026-12-25, pela PR #197.
+
+| O quê | Onde |
+| --- | --- |
+| Avaliação de 192 itens, o que foi refeito e as decisões que ficaram com o dono | [`evidence/2026-12-24-revisao-blender/`](evidence/2026-12-24-revisao-blender/README.md) |
+| Como se faz uma cena e uma leva de cenas | [`scripts/content/animacoes/README.md`](../scripts/content/animacoes/README.md) |
+| O que continua aberto | [`FILA.md`](FILA.md), item 9 |
+
 A política de privacidade ganhou a seção do Game Center e foi publicada em
 2026-11-16: [`legal/politica-de-privacidade.md`](legal/politica-de-privacidade.md)
 e [`legal/PROMPT_PUBLICACAO_PAGINAS.md`](legal/PROMPT_PUBLICACAO_PAGINAS.md).

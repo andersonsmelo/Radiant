@@ -1360,6 +1360,27 @@ cd radiant-app && npx eas build:list --limit 2 --non-interactive
 O estado do Play só se mede abrindo o console: **Teste → Teste fechado → Alpha** e
 **Visão geral da publicação**.
 
+### 9. Revisão das animações no padrão Blender — o que sobrou
+
+**Estado em 2026-12-25:** duas levas na `main` pela PR #197, aprovadas pelo dono no simulador: 16 cenas novas em
+conceitos de aula, o `inverso-do-quadrado` na m21-05 e o vídeo no conceito. Avaliação e lista completa:
+[evidência](evidence/2026-12-24-revisao-blender/README.md). Ainda não está no app publicado: falta uma build.
+**Bloqueio:** humano. **Dono:** dono, salvo onde diz AGENTE.
+
+- **Pessoas em cena:** robôs nos papéis ou malha humana licenciada. Destrava cerca de dez diagramas em uso (sala com
+  riscos, transferência maca-mesa, fluoroscopia, contenção pediátrica).
+- **Texto de aula:** a fala da m19-02 cita "três traçados empilhados" e o vídeo mostra uma onda só. Três cenas prontas
+  não entram sem mudar texto: m26-03 (uma frase), m32-02 e m32-03 (conceito acima de 80 palavras).
+- **Medalha e Pixel em 3D:** mexem em marca; há amostra da medalha fora do app. Toda medalha de aula mostra hoje o
+  mesmo átomo.
+- **Vídeo do conceito abaixo da dobra:** ao entrar no passo é preciso rolar para ver a cena inteira.
+- **Exames e fantoma desenhados por código** que seguem em uso: `artefatos-do-detector`, `artefatos-de-rm` e o joelho
+  da bancada (m23-04 e m23-05). Pela regra do dono, só imagem real licenciada.
+- **AGENTE:** trazer `render.sh`, `registrar.mjs` e `roteiros.mjs` para `scripts/content/animacoes/`, sem caminho
+  fixo de máquina. Hoje só existem na pasta de saída do Mac do dono.
+- **AGENTE, precisa de aparelho:** no Android o `explainer` não anima e o vídeo do conceito mostra o quadro parado;
+  nada desta frente foi visto em aparelho nem com VoiceOver.
+
 ## Precisa de aparelho ou janela de host
 
 **B5 Android**, **C4** (flows em device físico), **C5** (TalkBack no Android),

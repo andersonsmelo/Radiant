@@ -736,6 +736,29 @@ defeito que se queria pegar.
   vigor, abrir a assinatura mensal, a anual e por último o app. As páginas públicas
   apareceram em menos de uma hora.
 
+### Seis lições de 2026-12-24 e 25 (revisão Blender: duas levas, 19 cenas e um reinício)
+
+- **A cena segue o texto da aula, e o texto cita a figura.** Os conceitos nomeiam partes do diagrama antigo ("a barra
+  amarela", "a chave curta", "a curva em S", "no de cima"). O brief de cada autor traz essas frases, e a cena as obedece.
+  Leia também as falas de abertura: na m19-02 a fala diz "três traçados empilhados" e o vídeo mostra uma onda só. Trocar
+  texto de aula é do dono; relate, não edite.
+- **Prova antes do render inteiro, e o render inteiro sozinho.** O autor entrega uma folha de prova a 50%; quem coordena
+  abre a folha e só então põe o render na fila. Duas cenas da primeira leva voltaram nesse ponto. Com autores
+  renderizando provas ao mesmo tempo, um render inteiro levou 14 min; sozinho, de 5 a 9.
+- **O que precisa sobreviver não fica no scratchpad da sessão.** O Mac reiniciou em 2026-12-25 (pânico do kernel): a
+  fila de render morreu, a trava `.trava` ficou órfã e o brief dos autores sumiu com a pasta temporária. Brief, lista
+  do run e scripts de apoio vão para a pasta de saída do projeto ou para o repositório.
+- **Subagente que cria arquivo antes do run: `git stash -u`, `abrir.mjs`, `git stash pop`.** A lista do run sai do
+  `git status --porcelain` tirado antes do stash, e depois do pop a comparação com ela tem de dar vazio. Funcionou
+  quatro vezes nesses dois dias, com listas de 1 a 158 caminhos.
+- **MP4 acima de 800 KiB se resolve no `finalizar`, não no render.** A compressão saiu com 814 KiB; subir o `-crf` de
+  26 para 28 no `finalizar_<nome>.sh` e rodá-lo de novo levou segundos.
+- **Para ver uma aula no simulador, o link direto basta:**
+  `radiantapp://learn?blockId=activity%3Artg-2026%3Am19%3Aaula-03&nodeId=node%3Aactivity%3Artg-2026%3Am19%3Aaula-03`,
+  com o cliente de desenvolvimento apontado para o Metro da worktree (`EXPO_NO_TYPESCRIPT_SETUP=1`). O vídeo do
+  conceito fica abaixo da dobra: role antes de capturar. O negrito num ponto-chave não é destaque do passo: o app põe
+  em negrito o início de todo ponto-chave que tem dois-pontos. Desligue simulador e Metro antes de validar.
+
 ### O que nunca fazer
 
 - Editar o vault do Obsidian diretamente (o cérebro só recebe conteúdo por
