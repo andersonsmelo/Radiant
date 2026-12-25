@@ -38,7 +38,7 @@ for p in health ready v1/content/catalog; do curl -s -o /dev/null -w "$p %{http_
 
 O estado do Play só se mede abrindo o Play Console; não há comando.
 
-## Trilha 15% maior, formatos novos e espanhol — na `main`, falta ligar o espanhol e a build, medido em 2026-12-24
+## Trilha 15% maior, formatos novos e espanhol — na `main`, espanhol ligado para a próxima build, falta a build, medido em 2026-12-24
 
 O dono pediu em 2026-12-23 a trilha `rtg-2026` 15% maior: 6 unidades novas (de 40 para
 46), em português, inglês e espanhol neutro, sem regionalização, e aprovou os seis temas
@@ -48,14 +48,14 @@ O dono pediu em 2026-12-23 a trilha `rtg-2026` 15% maior: 6 unidades novas (de 4
 2026-12-24, por ordem do dono ("pode resolver isso"); nada disto está no app publicado.**
 Entraram as PRs #165 a #189 (a pilha da trilha), #170, #181 e #190 a #192. O CI da
 `main` passou em `d5cdea4b` e `ed494977`; o de `5ec3203f`, com as três últimas, ainda
-rodava quando este texto foi escrito.
+passou depois.
 
 - **Unidades novas:** M33 a M38 no app nos três idiomas: 46 unidades e 291 aulas por
   idioma. Poucas aulas foram vistas na tela; as demais têm só o verificador e os testes.
 - **Vídeo no `explainer`:** tocador com o Skia 2.2.20 e sete cenas no registro, **todas
   aceitas pelo dono** em 2026-12-24. **Não visto:** aparelho, build de produção e
   Android. Levar isso às lojas pede build nova.
-- **Espanhol:** as 46 unidades, atrás da flag `ENABLE_SPANISH`, **ainda desligada**. O
+- **Espanhol:** as 46 unidades, atrás da flag `ENABLE_SPANISH`. **Ligada no perfil de produção do `eas.json` em 2026-12-24**, depois de o dono aprovar o texto das páginas legais; o padrão do código segue desligado, então o espanhol só aparece numa build de produção nova. O
   app foi percorrido em espanhol no simulador (73 capturas, 17 achados) e dez achados
   foram corrigidos; a correção muda também o português e o inglês (o preço mensal
   equivalente do plano anual segue o formato do preço da loja). Seguem sem correção: as
@@ -75,13 +75,15 @@ rodava quando este texto foi escrito.
     precisa entrar nela;
   - o retorno do erro em inglês não sai mais com "certo" e "errado" em português (PR
     #170), e a "Ms. Marta" não aparece mais com o retrato do senhor (PR #181).
-- **Páginas legais em espanhol:** rascunho em `docs/legal/es/` (privacidade, ajuda e
-  termos), **não publicado**, sem revisão jurídica nem de falante nativo. O app segue
-  apontando para as páginas em inglês. As páginas em inglês e em português ainda dizem
-  40 unidades e 253 aulas; a trilha tem 46 e 291.
-- **Falta, nesta ordem:** o dono ler as páginas em espanhol; publicar as páginas e
-  apontar o app para elas (`radiant-app/src/config/legal.ts`); ligar `ENABLE_SPANISH`;
-  build do iOS, com o login da Apple do dono. A figura de conceito repetida em seis das
+- **Páginas legais em espanhol: publicadas em 2026-12-24 por SSH, com ordem do dono na
+  conversa.** Privacidade e ajuda em `saudediagnostica.com/radtech-daily/es/privacy/` e
+  `/es/support/`; HTTP 200 sem redirecionar, e o SHA-256 lido pela URL pública é o dos
+  arquivos de `docs/legal/es/` (`a793b6f2…` e `d6aacf9c…`). As quatro páginas em inglês
+  e em português seguiram respondendo 200. O app em espanhol aponta para elas; os termos
+  são o contrato padrão da Apple. Sem revisão jurídica nem de falante nativo. **As
+  páginas em inglês e em português, no ar, ainda dizem 40 unidades e 253 aulas.**
+- **Falta:** build do iOS, com o login da Apple do dono; ver o app em espanhol numa
+  build de produção e no aparelho; Android. A figura de conceito repetida em seis das
   sete aulas da M33 segue sem troca: pede imagem real com licença.
 - **Depois desta trilha:** o dono quer rever as animações e os 3Ds do app inteiro no
   padrão do Blender (dito em 2026-12-24). Ainda sem inventário nem plano.
