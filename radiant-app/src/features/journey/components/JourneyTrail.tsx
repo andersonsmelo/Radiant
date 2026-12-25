@@ -39,9 +39,17 @@ const TRAIL_GAP = space.s3;
 const TRAIL_COLUMN_TAIL = 24;
 /** O nó PRÓXIMO fica no meio da tela, com o que veio antes e o que vem depois. */
 const ANCHOR_VIEW_POSITION = 0.5;
-/** Fora da janela virtualizada, cada tentativa aproxima pela altura média. */
-const ANCHOR_MAX_RETRIES = 3;
-const ANCHOR_RETRY_DELAY_MS = 50;
+/** As linhas que a lista monta ao nascer e mantém montadas. */
+const INITIAL_ROWS = 12;
+/** Sem medida nova por este tempo, a trilha assentou no alvo. */
+const ANCHOR_SETTLE_MS = 500;
+const ANCHOR_MAX_RETRIES = 5;
+const HOLD_VISIBLE_ROW = { minIndexForVisible: 0 };
+/**
+ * A altura suposta de uma linha que a lista ainda não montou. Só precisa ficar
+ * perto: o alvo é centrado de novo a cada altura real que chega.
+ */
+const ESTIMATED_HEIGHT = { node: 180, band: 90, unit: 110 } as const;
 /** O Pixel anda montado no pontilhado: a base da cabeça desce isto abaixo da linha. */
 const MOMENT_RIDE_OVERLAP = 4;
 /** No salto final para o lado da medalha, o Pixel sobe isto acima do ponto mais alto. */
@@ -177,6 +185,25 @@ function useVisibleMedals(items: TrailItem[], recommendedNodeId?: string) {
   const framesRef = useRef(new Map<string, { y: number; height: number }>());
   const viewportRef = useRef({ top: 0, height: 0 });
   const candidatesRef = useRef(new Set<string>());
+  // Sem `getItemLayout`, a lista só deixa rolar até a última linha que mediu, um
+  // lote por vez, e a trilha longa abria dezenas de unidades antes do aluno. A
+  // linha montada responde com a posição real; as outras, com a última altura
+  // medida ou a suposta, empilhadas a partir da montada mais próxima acima.
+  const heightsRef = useRef(new Map<string, number>());
+  const layoutsRef = useRef<{ items: TrailItem[]; layouts: { length: number; offset: number; index: number }[] } | null>(null);
+  const getItemLayout = useCallback((_: unknown, index: number) => {
+    if (layoutsRef.current?.items !== nodesRef.current) {
+      let next = 0;
+      layoutsRef.current = { items: nodesRef.current, layouts: nodesRef.current.map((item, itemIndex) => {
+        const length = heightsRef.current.get(item.key) ?? ESTIMATED_HEIGHT[item.kind];
+        const offset = framesRef.current.get(item.key)?.y ?? next;
+        next = offset + length;
+        return { length, offset, index: itemIndex };
+      }) };
+    }
+    return layoutsRef.current.layouts[index];
+  }, []);
+  const onMeasuredRef = useRef<(() => void) | undefined>(undefined);
   const [visibleNodeIds, setVisibleNodeIds] = useState<ReadonlySet<string>>(() => new Set());
   const update = useCallback(() => {
     const { top, height } = viewportRef.current;
@@ -193,10 +220,15 @@ function useVisibleMedals(items: TrailItem[], recommendedNodeId?: string) {
   }, []);
   const onCellLayout = useCallback((key: string, layout: { y: number; height: number }) => {
     framesRef.current.set(key, layout);
+    heightsRef.current.set(key, layout.height);
+    layoutsRef.current = null;
     update();
+    onMeasuredRef.current?.();
   }, [update]);
   // Identidade estável: rolar não remonta nenhuma célula nem reinicia o Lottie.
   const CellRenderer = useMemo(() => function TrailCell({ item, children, style, onLayout, onFocusCapture }: CellProps) {
+    // Fora da janela, a posição da linha deixa de ser conhecida: resta a altura.
+    useEffect(() => () => { framesRef.current.delete(item.key); layoutsRef.current = null; }, [item.key]);
     // A lista fornece este evento interno, ausente do ViewProps público.
     return <View style={style} {...{ onFocusCapture }} testID={`journey-trail-cell-${item.key}`}
       onLayout={event => {
@@ -217,7 +249,12 @@ function useVisibleMedals(items: TrailItem[], recommendedNodeId?: string) {
     update();
   }, [update]);
   useEffect(update, [items, recommendedNodeId, update]);
-  return { visibleNodeIds, CellRenderer, onViewableItemsChanged, onScroll, onLayout };
+  const isInView = useCallback((key: string) => {
+    const frame = framesRef.current.get(key);
+    const { top, height } = viewportRef.current;
+    return frame !== undefined && frame.y + frame.height > top && frame.y < top + height;
+  }, []);
+  return { visibleNodeIds, CellRenderer, onViewableItemsChanged, onScroll, onLayout, getItemLayout, isInView, onMeasuredRef };
 }
 
 type Point = { x: number; y: number };
@@ -462,34 +499,65 @@ export function JourneyTrail({
   // arrancaria o aluno do lugar para onde ele rolou. Quando a recomendação
   // muda (ele concluiu um nó), o novo PRÓXIMO ganha a sua vez.
   const listRef = useRef<FlatList<TrailItem>>(null);
-  const anchoredNodeIdRef = useRef<string | undefined>(undefined);
+  const anchoredRef = useRef<string | undefined>(undefined);
   const measuredRef = useRef(false);
-  const requestedPositionRef = useRef(ANCHOR_VIEW_POSITION);
+  // O salto usa a altura suposta das linhas que não estão montadas, e a lista as
+  // mede depois, em lotes. Enquanto as medidas chegam, cada uma recentraliza o
+  // alvo. Isso acaba quando elas param ou quando o aluno assume a rolagem.
+  const targetRef = useRef<{ key: string; viewPosition: number } | undefined>(undefined);
   const retriesRef = useRef(0);
-  const retryTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const settleTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  // Daí em diante, subir mede linhas novas acima da tela, e a lista segura a linha
+  // visível. Não durante o salto: a linha segurada podia ser desmontada, e o iOS
+  // levava a trilha ao topo. E não para quem abre no começo:
+  // o cabeçalho que cresce empurraria o próprio topo para fora da tela. Uma vez
+  // ligado, fica: religar no RN 0.81 compara com uma linha antiga e pula.
+  const [holdsRow, setHoldsRow] = useState(false);
+  const { isInView, onMeasuredRef } = visibility;
 
-  useEffect(() => () => {
-    if (retryTimerRef.current) clearTimeout(retryTimerRef.current);
-  }, []);
-
-  const centerOn = useCallback((index: number, viewPosition = requestedPositionRef.current) => {
-    requestedPositionRef.current = viewPosition;
-    listRef.current?.scrollToIndex({ index, viewPosition, animated: false });
-  }, []);
-
-  const navigateToUnit = useCallback((index: number) => {
+  const settle = useCallback(() => {
+    if (settleTimerRef.current) clearTimeout(settleTimerRef.current);
+    const target = targetRef.current;
+    if (!target) return;
+    targetRef.current = undefined;
     retriesRef.current = 0;
-    if (retryTimerRef.current) clearTimeout(retryTimerRef.current);
-    centerOn(index, 0);
-  }, [centerOn]);
+    if (items.findIndex(item => item.key === target.key) >= INITIAL_ROWS) setHoldsRow(true);
+  }, [items]);
+  useEffect(() => () => {
+    if (settleTimerRef.current) clearTimeout(settleTimerRef.current);
+  }, []);
+
+  const onSettledRef = useRef<() => void>(settle);
+  const centerOn = useCallback((index: number, viewPosition: number) => {
+    targetRef.current = { key: items[index].key, viewPosition };
+    if (settleTimerRef.current) clearTimeout(settleTimerRef.current);
+    settleTimerRef.current = setTimeout(() => onSettledRef.current(), ANCHOR_SETTLE_MS);
+    listRef.current?.scrollToIndex({ index, viewPosition, animated: false });
+  }, [items]);
+
+  const recenter = () => {
+    const target = targetRef.current;
+    const index = target ? items.findIndex(item => item.key === target.key) : -1;
+    if (target && index >= 0) centerOn(index, target.viewPosition);
+  };
+  onMeasuredRef.current = recenter;
+  // As medidas pararam com o alvo fora da tela: a lista se moveu depois do último pedido.
+  onSettledRef.current = () => {
+    if (targetRef.current && !isInView(targetRef.current.key) && retriesRef.current < ANCHOR_MAX_RETRIES) {
+      retriesRef.current += 1;
+      recenter();
+    } else settle();
+  };
+
+  const navigateToUnit = useCallback((index: number) => centerOn(index, 0), [centerOn]);
 
   const anchorToRecommended = useCallback(() => {
-    if (recommendedIndex < 0 || anchoredNodeIdRef.current === recommendedNodeId) return;
-    anchoredNodeIdRef.current = recommendedNodeId;
-    retriesRef.current = 0;
-    if (retryTimerRef.current) clearTimeout(retryTimerRef.current);
+    // Trocar o tamanho do texto muda todas as alturas: o ponto do aluno se perde.
+    const anchor = `${recommendedNodeId}@${fontScale}`;
+    if (recommendedIndex < 0 || anchoredRef.current === anchor) return;
+    anchoredRef.current = anchor;
     centerOn(recommendedIndex, ANCHOR_VIEW_POSITION);
-  }, [centerOn, recommendedIndex, recommendedNodeId]);
+  }, [centerOn, fontScale, recommendedIndex, recommendedNodeId]);
 
   // Concluir um nó troca rótulos, não alturas: a lista já medida pode não
   // receber nova medição, então a recomendação nova é ancorada aqui. Antes
@@ -503,33 +571,24 @@ export function JourneyTrail({
     anchorToRecommended();
   }, [anchorToRecommended]);
 
-  const handleScrollToIndexFailed = useCallback(
-    ({ index, averageItemLength }: { index: number; averageItemLength: number }) => {
-      listRef.current?.scrollToOffset({ offset: averageItemLength * index, animated: false });
-      if (retriesRef.current >= ANCHOR_MAX_RETRIES) return;
-      retriesRef.current += 1;
-      if (retryTimerRef.current) clearTimeout(retryTimerRef.current);
-      retryTimerRef.current = setTimeout(() => centerOn(index), ANCHOR_RETRY_DELAY_MS);
-    },
-    [centerOn],
-  );
-
   return (
     <FlatList
       ref={listRef}
       testID="journey-trail"
       onLayout={handleLayout}
       onContentSizeChange={handleContentSizeChange}
-      onScrollToIndexFailed={handleScrollToIndexFailed}
+      getItemLayout={visibility.getItemLayout}
+      maintainVisibleContentPosition={holdsRow ? HOLD_VISIBLE_ROW : undefined}
       data={items}
       extraData={visibility.visibleNodeIds}
       onViewableItemsChanged={visibility.onViewableItemsChanged}
       CellRendererComponent={visibility.CellRenderer}
       onScroll={visibility.onScroll}
+      onScrollBeginDrag={settle}
       scrollEventThrottle={16}
       viewabilityConfig={viewabilityConfig}
       keyExtractor={item => item.key}
-      initialNumToRender={12}
+      initialNumToRender={INITIAL_ROWS}
       windowSize={7}
       showsVerticalScrollIndicator={false}
       contentContainerStyle={styles.trail}

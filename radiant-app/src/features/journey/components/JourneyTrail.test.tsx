@@ -1,10 +1,11 @@
 import React from 'react';
-import { FlatList, Pressable, StyleSheet, Text, View } from 'react-native';
+import { FlatList, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { act, fireEvent, render } from '@testing-library/react-native';
 import { Path } from 'react-native-svg';
 import { depth, galaxyColors, medalColors } from '../../../ui/theme';
 import { JourneyTrail } from './JourneyTrail';
 import { JourneyMedal } from './JourneyMedal';
+import { JourneyUnitNavigation } from './JourneyUnitNavigation';
 import { JourneyPathSegment } from './JourneyPathSegment';
 import {
   MEDAL_RADIUS,
@@ -1291,16 +1292,13 @@ describe('JourneyTrail — abre no ponto do aluno', () => {
   ];
 
   let scrollToIndex: jest.SpyInstance;
-  let scrollToOffset: jest.SpyInstance;
 
   beforeEach(() => {
     scrollToIndex = jest.spyOn(FlatList.prototype, 'scrollToIndex').mockImplementation(() => {});
-    scrollToOffset = jest.spyOn(FlatList.prototype, 'scrollToOffset').mockImplementation(() => {});
   });
 
   afterEach(() => {
     scrollToIndex.mockRestore();
-    scrollToOffset.mockRestore();
   });
 
   function medirConteudo(screen: ReturnType<typeof render>) {
@@ -1372,6 +1370,39 @@ describe('JourneyTrail — abre no ponto do aluno', () => {
     expect(scrollToIndex).toHaveBeenLastCalledWith({ index: 5, viewPosition: 0.5, animated: false });
   });
 
+  it('volta ao PRÓXIMO quando o tamanho do texto muda com a trilha aberta', () => {
+    const screen = renderTrail(trilhaComDuasTrilhas(), 'u2-node-1');
+    medirConteudo(screen);
+    mockWindow.fontScale = 3.1;
+    screen.rerender(<JourneyTrail segments={trilhaComDuasTrilhas()} recommendedNodeId="u2-node-1"
+      onNodePress={onNodePress} isNodeDisabled={isNodeDisabled as never} />);
+
+    expect(scrollToIndex).toHaveBeenCalledTimes(2);
+  });
+
+  it('com as medidas paradas, volta a centralizar só se o PRÓXIMO saiu da tela', () => {
+    jest.useFakeTimers();
+    try {
+      const screen = renderTrail(trilhaComDuasTrilhas(), 'u2-node-1');
+      medirLargura(screen);
+      medirConteudo(screen);
+      fireEvent(screen.getByTestId('journey-trail-cell-node:u2-node-1'), 'layout', {
+        nativeEvent: { layout: { x: 0, y: 900, width: 400, height: 240 } },
+      });
+      expect(scrollToIndex).toHaveBeenCalledTimes(2);
+      // A lista está no topo, e o alvo, em 900: fora da tela de 800.
+      act(() => { jest.advanceTimersByTime(600); });
+      expect(scrollToIndex).toHaveBeenCalledTimes(3);
+      fireEvent(screen.getByTestId('journey-trail'), 'scroll', { nativeEvent: {
+        contentOffset: { x: 0, y: 620 }, layoutMeasurement: { width: 400, height: 800 }, contentSize: { width: 400, height: 3000 },
+      } });
+      act(() => { jest.advanceTimersByTime(5000); });
+      expect(scrollToIndex).toHaveBeenCalledTimes(3);
+    } finally {
+      jest.useRealTimers();
+    }
+  });
+
   it('não centraliza antes de a lista ser medida', () => {
     // Sem medida, `scrollToIndex` falha e gasta as tentativas à toa.
     renderTrail(trilhaComDuasTrilhas(), 'u2-node-1');
@@ -1395,26 +1426,160 @@ describe('JourneyTrail — abre no ponto do aluno', () => {
     expect(scrollToIndex).not.toHaveBeenCalled();
   });
 
-  it('quando o nó ainda não foi medido, aproxima pela altura média e tenta de novo', () => {
-    // Fora da primeira janela virtualizada, `scrollToIndex` falha sem medida.
-    jest.useFakeTimers();
-    try {
-      const screen = renderTrail(trilhaComDuasTrilhas(), 'u2-node-1');
-      screen.UNSAFE_getByType(FlatList).props.onScrollToIndexFailed({
-        index: 5,
-        highestMeasuredFrameIndex: 2,
-        averageItemLength: 200,
-      });
+  it.each([
+    ['centraliza de novo quando a altura real do PRÓXIMO chega', false, 2],
+    ['não puxa de volta o aluno que rolou antes de essa altura chegar', true, 1],
+  ])('%s', (_, dragged, calls) => {
+    const screen = renderTrail(trilhaComDuasTrilhas(), 'u2-node-1');
+    medirConteudo(screen);
+    if (dragged) fireEvent(screen.getByTestId('journey-trail'), 'scrollBeginDrag');
+    fireEvent(screen.getByTestId('journey-trail-cell-node:u2-node-1'), 'layout', {
+      nativeEvent: { layout: { x: 0, y: 900, width: 400, height: 240 } },
+    });
 
-      expect(scrollToOffset).toHaveBeenCalledWith({ offset: 1000, animated: false });
-      expect(scrollToIndex).not.toHaveBeenCalled();
-      act(() => {
-        jest.runOnlyPendingTimers();
+    expect(scrollToIndex).toHaveBeenCalledTimes(calls);
+    expect(scrollToIndex).toHaveBeenLastCalledWith({ index: 5, viewPosition: 0.5, animated: false });
+  });
+});
+
+
+// Defeito medido no simulador em 2026-12-24: com a M33 iniciada, a Home abria na
+// M17. A lista só deixa rolar até a última linha que já mediu, e cada tentativa
+// media mais um lote. Os testes acima trocam `scrollToIndex` por um dublê e não
+// veem isso; aqui a FlatList é a real, e o dublê é só o lado nativo.
+describe('JourneyTrail — abre no ponto do aluno numa trilha longa', () => {
+  const VIEWPORT = 700;
+  const UNITS = 46;
+  type Host = ReturnType<ReturnType<typeof render>['getByTestId']>;
+
+  let scrollTo: jest.SpyInstance;
+  beforeEach(() => { jest.useFakeTimers(); });
+  afterEach(() => { scrollTo.mockRestore(); jest.useRealTimers(); });
+
+  const trilhaLonga = () => [segment('t1', 'Área', Array.from({ length: UNITS }, (_, index) =>
+    unit(`u${index}`, `Unidade ${index}`, Array.from({ length: 8 }, () => 'available' as const))))];
+
+  const hostChildren = (host: Host): Host[] => host.children.flatMap((child: Host | string) => (
+    typeof child === 'string' ? [] : typeof child.type === 'string' ? [child] : hostChildren(child)));
+
+  /**
+   * O que o lado nativo faz: empilha o que a lista montou, avisa as medidas,
+   * prende a rolagem ao fim do conteúdo e, com `maintainVisibleContentPosition`,
+   * segura a primeira linha visível quando algo acima dela muda de altura.
+   */
+  function ladoNativo(screen: ReturnType<typeof render>, escala: number) {
+    let offset = 0;
+    let content = 0;
+    let frames = new Map<string, { y: number; height: number }>();
+    const trail = () => screen.getByTestId('journey-trail');
+    const emitScroll = () => fireEvent(trail(), 'scroll', { nativeEvent: {
+      contentOffset: { x: 0, y: offset },
+      layoutMeasurement: { width: 400, height: VIEWPORT },
+      contentSize: { width: 400, height: content },
+    } });
+    let moved = false;
+    scrollTo.mockImplementation(({ y }: { y: number }) => {
+      offset = Math.max(0, Math.min(y, content - VIEWPORT));
+      moved = true;
+    });
+
+    const layout = () => {
+      const next = new Map<string, { y: number; height: number }>();
+      const anchor = [...frames].find(([key, frame]) => key !== 'header' && frame.y + frame.height > offset);
+      let y = 0;
+      const events: (() => void)[] = [];
+      hostChildren(hostChildren(trail())[0]).forEach((child, index) => {
+        const testID: string | undefined = child.props.testID;
+        const styled = StyleSheet.flatten(child.props.style)?.height;
+        // Nós com título de uma e de duas linhas, e cabeçalhos mais baixos.
+        const height = testID?.includes('unit:') ? 110 * escala : testID ? (Number(testID.slice(-1)) % 2 ? 196 : 172) * escala
+          : typeof styled === 'number' ? styled : 320;
+        const key = testID ?? (index === 0 ? 'header' : undefined);
+        const frame = { y, height };
+        y += height;
+        const before = key ? frames.get(key) : undefined;
+        if (key) next.set(key, frame);
+        if (child.props.onLayout && (before?.y !== frame.y || before.height !== frame.height)) {
+          events.push(() => child.props.onLayout({ nativeEvent: { layout: { x: 0, width: 400, ...frame } } }));
+        }
       });
-      expect(scrollToIndex).toHaveBeenCalledWith({ index: 5, viewPosition: 0.5, animated: false });
-    } finally {
-      jest.useRealTimers();
-    }
+      const kept = anchor && next.get(anchor[0]);
+      if (kept && trail().props.maintainVisibleContentPosition && kept.y !== anchor[1].y) {
+        offset += kept.y - anchor[1].y;
+        moved = true;
+      }
+      frames = next;
+      // No iOS, o tamanho do conteúdo chega antes da medida das linhas.
+      if (y !== content) {
+        content = y;
+        fireEvent(trail(), 'contentSizeChange', 400, content);
+      }
+      act(() => events.forEach((event) => event()));
+      if (moved) {
+        moved = false;
+        emitScroll();
+      }
+    };
+
+    fireEvent(trail(), 'layout', { nativeEvent: { layout: { x: 0, y: 0, width: 400, height: VIEWPORT } } });
+    return {
+      assentar: () => {
+        for (let round = 0; round < 60; round += 1) {
+          layout();
+          act(() => { jest.advanceTimersByTime(50); });
+        }
+      },
+      /** O centro da linha, medido a partir do topo da tela. */
+      centro: (key: string) => {
+        const frame = frames.get(`journey-trail-cell-${key}`);
+        return frame ? frame.y + frame.height / 2 - offset : undefined;
+      },
+    };
+  }
+
+  function abrir(recommendedNodeId: string, escala = 1) {
+    scrollTo = jest.spyOn(ScrollView.prototype as unknown as { scrollTo: (to: { y: number }) => void }, 'scrollTo');
+    const screen = renderTrail(trilhaLonga(), recommendedNodeId, { header: <View /> });
+    const nativo = ladoNativo(screen, escala);
+    nativo.assentar();
+    return { screen, nativo };
+  }
+
+  it.each([
+    ['começo', 'u0-node-0', 1], ['começo', 'u1-node-0', 1], ['meio', 'u16-node-3', 1], ['fim', 'u35-node-0', 1],
+    ['última', 'u45-node-7', 1], ['fim, com as linhas altas do texto grande', 'u35-node-0', 3],
+  ])('abre com o PRÓXIMO à vista: %s (%s)', (onde, nodeId, escala) => {
+    const { screen, nativo } = abrir(nodeId, escala);
+
+    expect(nativo.centro(`node:${nodeId}`)).toBeGreaterThan(0);
+    expect(nativo.centro(`node:${nodeId}`)).toBeLessThan(VIEWPORT);
+    // No começo, segurar a linha empurraria o cabeçalho para fora quando ele cresce.
+    const { maintainVisibleContentPosition } = screen.getByTestId('journey-trail').props;
+    expect(maintainVisibleContentPosition === undefined).toBe(onde === 'começo');
+  });
+
+  it.each([
+    ['para a frente', 'u1-node-0', 'u35-node-0'], ['para trás', 'u35-node-0', 'u10-node-0'], ['ao lado', 'u35-node-0', 'u35-node-1'],
+  ])('na volta de uma aula, vai à nova recomendação: %s', (_, from, to) => {
+    const { screen, nativo } = abrir(from);
+    screen.rerender(<JourneyTrail segments={trilhaLonga()} recommendedNodeId={to} header={<View />}
+      onNodePress={onNodePress} isNodeDisabled={isNodeDisabled as never} />);
+    nativo.assentar();
+
+    expect(nativo.centro(`node:${to}`)).toBeGreaterThan(VIEWPORT / 2 - 100);
+    expect(nativo.centro(`node:${to}`)).toBeLessThan(VIEWPORT / 2 + 100);
+  });
+
+  it.each([['para a frente', 'u1-node-0', 40], ['para trás', 'u35-node-0', 5]])('o atalho leva à unidade distante: %s', (_, from, target) => {
+    const { screen, nativo } = abrir(from);
+    const list = screen.UNSAFE_getAllByType(FlatList).find(({ props }) => props.testID === 'journey-trail')!;
+    const key = `unit:t1:u${target}`;
+    const destinations = screen.UNSAFE_getByType(JourneyUnitNavigation);
+    act(() => destinations.props.onSelect(list.props.data.findIndex((item: { key: string }) => item.key === key)));
+    nativo.assentar();
+
+    // O cabeçalho da unidade encosta no topo: o centro fica a meia altura dele.
+    expect(nativo.centro(key)).toBeCloseTo(55, 0);
   });
 });
 
@@ -1442,29 +1607,6 @@ describe('JourneyTrail — navegação por unidades compostas', () => {
 
     expect(texts[0]).toBe('Primeira unidade');
   });
-
-  it('reinicia a recuperação de rolagem ao escolher outra unidade distante', async () => {
-    jest.useFakeTimers();
-    const scroll = jest.spyOn(FlatList.prototype, 'scrollToIndex').mockImplementation(() => {});
-    const offset = jest.spyOn(FlatList.prototype, 'scrollToOffset').mockImplementation(() => {});
-    try {
-      const screen = renderTrail([segment('t', 'Área', [unit('u1', 'Primeira', ['completed']), unit('u2', 'Segunda', ['available'])])], 'u2-node-0');
-      await act(async () => {});
-      const main = screen.UNSAFE_getAllByType(FlatList).find(list => list.props.testID === 'journey-trail')!;
-      fireEvent(screen.getByTestId('journey-trail'), 'contentSizeChange', 400, 3000);
-      for (let i = 0; i < 3; i += 1) {
-        main.props.onScrollToIndexFailed({ index: 3, averageItemLength: 100 });
-        act(() => { jest.runOnlyPendingTimers(); });
-      }
-      fireEvent.press(screen.getByRole('button', { name: 'Ver unidade 2 de 2: Segunda. Área' }));
-      const before = scroll.mock.calls.length;
-      main.props.onScrollToIndexFailed({ index: 2, averageItemLength: 100 });
-      act(() => { jest.runOnlyPendingTimers(); });
-      expect(scroll).toHaveBeenCalledTimes(before + 1);
-      expect(scroll).toHaveBeenLastCalledWith({ index: 2, viewPosition: 0, animated: false });
-    } finally { scroll.mockRestore(); offset.mockRestore(); jest.useRealTimers(); }
-  });
-
 });
 
 

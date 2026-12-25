@@ -64,10 +64,10 @@ publicado:** são PRs em rascunho, empilhadas (da #165 à #189), e o merge é do
   passa a seguir o formato do preço da loja. Seguem sem correção: as abas em inglês no
   leitor de tela e a página de privacidade em inglês. Sem leitura de falante nativo; 87 termos do glossário "não
   verificado".
-- **Achado na integração, sem decisão:** a Home reabre longe do ponto do aluno (com M33
-  iniciada parou na M17; com M14, na M02), visto de novo no percurso em espanhol. Medido
-  só no cliente de desenvolvimento; a causa foi lida, não testada. O defeito já existe
-  sem as unidades novas.
+- **A Home reabria longe do ponto do aluno: corrigido em 2026-12-24 (TRI-A12), em PR
+  própria, sem merge.** A lista só deixava rolar até a última linha já medida e desistia
+  após três lotes. Medido no simulador com M02, M17, M16 e M36, e com o maior texto;
+  Android não foi visto. [Evidência](evidence/2026-12-24-home-ancora/README.md).
 - **Falta, tudo do dono:** o merge da pilha; build com os textos nativos em espanhol;
   nome do app em espanhol e páginas legais, sem decisão. Não há task de executor aberta.
 - **Fora da frente, em rascunho, sobre a `main`:** a tela da aula escrevia "certo" e
