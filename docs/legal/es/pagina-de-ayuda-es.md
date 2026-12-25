@@ -1,9 +1,7 @@
 # Ayuda — RadTech Daily (`es`)
 
-> **BORRADOR, no publicado.** Traducción de `docs/legal/eua/publicacao/support-page-en-US.md` (versión del 21 de diciembre de 2026). El enlace a la política de privacidad apunta a la página en inglés hasta que exista la página en español.
-
 **App:** `RadTech Daily` — App educativa para el estudio de la radiología y las imágenes médicas (iOS)  
-**Última actualización:** `21 de diciembre de 2026`
+**Última actualización:** `24 de diciembre de 2026`
 
 ---
 
@@ -26,10 +24,10 @@ Al informar de un problema técnico, indique el **modelo de su iPhone**, la **ve
 No. `RadTech Daily` **funciona ante todo en su dispositivo**: no hay registro ni inicio de sesión. Abra la app y empiece a estudiar de inmediato.
 
 **¿Funciona sin conexión?**  
-Sí. Las 40 unidades (253 lecciones), los cuestionarios, las evaluaciones y los repasos espaciados funcionan **sin conexión**. Solo se necesita acceso a internet para buscar actualizaciones de software, usar la **Copia de seguridad en iCloud** opcional, gestionar suscripciones de la App Store o participar en la **Liga semanal** opcional de Game Center de Apple.
+Sí. Las 46 unidades (291 lecciones), los cuestionarios, las evaluaciones y los repasos espaciados funcionan **sin conexión**. Solo se necesita acceso a internet para buscar actualizaciones de software, usar la **Copia de seguridad en iCloud** opcional, gestionar suscripciones de la App Store o participar en la **Liga semanal** opcional de Game Center de Apple.
 
 **¿Dónde se guarda mi progreso de estudio?**  
-En **su iPhone**. Su progreso no se envía a nuestros servidores. En **Ajustes → Copia de seguridad en iCloud** usted puede activar la **Copia de seguridad en iCloud** opcional (viene desactivada): la app guarda entonces una copia de su progreso en la **base de datos privada de su propia cuenta de iCloud de Apple** (CloudKit de Apple), que no podemos leer y a la que no podemos acceder. Por separado, si usa la copia de seguridad en iCloud de todo el dispositivo que ofrece Apple, iOS puede incluir el almacenamiento local de la app conforme a los términos de Apple. Consulte los detalles en nuestra [Política de privacidad](https://saudediagnostica.com/radtech-daily/en/privacy/).
+En **su iPhone**. Su progreso no se envía a nuestros servidores. En **Ajustes → Copia de seguridad en iCloud** usted puede activar la **Copia de seguridad en iCloud** opcional (viene desactivada): la app guarda entonces una copia de su progreso en la **base de datos privada de su propia cuenta de iCloud de Apple** (CloudKit de Apple), que no podemos leer y a la que no podemos acceder. Por separado, si usa la copia de seguridad en iCloud de todo el dispositivo que ofrece Apple, iOS puede incluir el almacenamiento local de la app conforme a los términos de Apple. Consulte los detalles en nuestra [Política de privacidad](https://saudediagnostica.com/radtech-daily/es/privacy/).
 
 **¿Cómo paso mi progreso a un iPhone nuevo?**  
 Active la **Copia de seguridad en iCloud** en los **Ajustes** de la app en su iPhone anterior y luego abra `RadTech Daily` en el iPhone nuevo con la misma **cuenta de Apple**. También puede configurar el iPhone nuevo a partir de una copia de seguridad del dispositivo de Apple (en iCloud o en una computadora). Sin ninguna de las dos, la app empieza desde cero.
@@ -40,7 +38,7 @@ Elimine `RadTech Daily` de su iPhone y vuelva a instalarla para empezar desde ce
 ### Suscripciones y vidas
 
 **¿Qué incluye `RadTech Daily Ilimitado`?**  
-Todas las lecciones, los repasos y las evaluaciones de las 40 unidades (253 lecciones) están disponibles en la versión gratuita con **5 vidas que se recargan** (1 vida cada 30 minutos, y los errores durante el repaso nunca cuestan una vida). `RadTech Daily Ilimitado` es una suscripción opcional, mensual o anual, que desbloquea **vidas ilimitadas** y **3 decoraciones exclusivas para el perfil** (`Marco Dorado`, `Insignia Cometa` y `Tarjeta Dorada`).
+Todas las lecciones, los repasos y las evaluaciones de las 46 unidades (291 lecciones) están disponibles en la versión gratuita con **5 vidas que se recargan** (1 vida cada 30 minutos, y los errores durante el repaso nunca cuestan una vida). `RadTech Daily Ilimitado` es una suscripción opcional, mensual o anual, que desbloquea **vidas ilimitadas** y **3 decoraciones exclusivas para el perfil** (`Marco Dorado`, `Insignia Cometa` y `Tarjeta Dorada`).
 
 **¿La prueba de 30 minutos me cobra automáticamente?**  
 No. La **prueba de 30 minutos** de vidas ilimitadas, que se ofrece una sola vez, no pide datos de pago y nunca se convierte en una suscripción de pago.
@@ -74,7 +72,7 @@ La **Liga semanal** usa **Game Center de Apple** para mostrar la clasificación 
 
 ## 3. Enlaces legales y de privacidad
 
-- **Política de privacidad:** `https://saudediagnostica.com/radtech-daily/en/privacy/`
+- **Política de privacidad:** `https://saudediagnostica.com/radtech-daily/es/privacy/`
 - **Términos de uso:** `https://www.apple.com/legal/internet-services/itunes/dev/stdeula/` (contrato de licencia estándar de Apple)
 
 ---

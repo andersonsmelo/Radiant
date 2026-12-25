@@ -1,8 +1,6 @@
 # Política de privacidad — RadTech Daily (`es`)
 
-> **BORRADOR, no publicado.** Traducción de `docs/legal/eua/publicacao/privacy-policy-en-US.md` (versión del 21 de diciembre de 2026). Quitar este aviso y definir la fecha de vigencia al publicar.
-
-**Fecha de vigencia:** `21 de diciembre de 2026`  
+**Fecha de vigencia:** `24 de diciembre de 2026`  
 **Aplicación:** `RadTech Daily` — App educativa para el estudio de la radiología y las imágenes médicas (iOS)  
 **Responsable del tratamiento y de la privacidad:** `Anderson Melo` (desarrollador individual y persona responsable de la protección de la información personal, con sede en Brasil)  
 **Contacto para privacidad y reclamaciones:** `anderson.smelo94@gmail.com`
@@ -17,7 +15,7 @@
 
 ## 2. Alcance y quiénes somos
 
-Esta Política de privacidad describe cómo `Anderson Melo` ("nosotros" o "nuestro") trata la información en relación con la aplicación móvil para iOS `RadTech Daily` y sus páginas web asociadas de ayuda y de información legal en inglés (en conjunto, el "Servicio"). Esta Política se aplica a los usuarios del Servicio en cualquier país o región donde `RadTech Daily` esté disponible en la App Store de Apple.
+Esta Política de privacidad describe cómo `Anderson Melo` ("nosotros" o "nuestro") trata la información en relación con la aplicación móvil para iOS `RadTech Daily` y sus páginas web asociadas de ayuda y de información legal (en conjunto, el "Servicio"). Esta Política se aplica a los usuarios del Servicio en cualquier país o región donde `RadTech Daily` esté disponible en la App Store de Apple.
 
 **Responsable del tratamiento y persona responsable de la protección de la información personal:** `Anderson Melo`, desarrollador individual residente en Brasil, a quien puede escribir a `anderson.smelo94@gmail.com` para cualquier pregunta de privacidad, solicitud relativa a sus derechos o reclamación.
 
@@ -27,7 +25,7 @@ Esta Política de privacidad describe cómo `Anderson Melo` ("nosotros" o "nuest
 
 La siguiente información se almacena **solo de forma local**, dentro del espacio aislado (*sandbox*) privado de la app en iOS, y **no se transmite a ningún servidor operado por nosotros**:
 
-- **Progreso de estudio:** unidades, lecciones, cuestionarios, repasos espaciados y evaluaciones completados, e historial de intentos de aprendizaje en todo el plan de estudios de radiología (40 unidades que abarcan módulos básicos y especialidades de imagen).
+- **Progreso de estudio:** unidades, lecciones, cuestionarios, repasos espaciados y evaluaciones completados, e historial de intentos de aprendizaje en todo el plan de estudios de radiología (46 unidades que abarcan módulos básicos y especialidades de imagen).
 - **Mecánica de estudio y preferencias:** XP, rachas diarias de estudio, vidas, logros, decoraciones del perfil, meta diaria de estudio y preferencias de sonido y vibración.
 - **Diagnóstico local de la app y contadores de recorrido:** eventos de navegación en el dispositivo y contadores locales de invitaciones y avisos de suscripción (por ejemplo, cuando se muestra un aviso de suscripción o la prueba única de 30 minutos). No hay ningún SDK remoto de analítica de producto activo, y estos contadores nunca salen de su dispositivo.
 - **Recordatorios de estudio locales:** horario de los recordatorios y preferencias de notificaciones locales. Los recordatorios se programan y se activan únicamente en su iPhone; la app **no** registra identificadores (*tokens*) de notificaciones push ni envía notificaciones push desde un servidor.
