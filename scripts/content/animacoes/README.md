@@ -38,6 +38,26 @@ Tempo medido em 2026-12-23: 16 min o inverso do quadrado, 8 min a mediana. Em
   do quadrado e a mediana foram refeitos com isso em 2026-12-25.
 - MP4 leve de até 800 KiB e quadro parado de até 150 KiB.
 
+## Uma leva de cenas
+
+Como foram feitas as duas levas de 2026-12-25 (19 cenas):
+
+1. **Escolha.** Conceito de aula com diagrama fraco, sem pessoas, sem anatomia e sem imagem de exame. O corpo do
+   conceito precisa caber no teto do verificador de aulas (80 palavras nas unidades novas), ou o vídeo não entra.
+2. **Um autor por cena.** Ele lê o conceito, as falas e as interações da aula e cria só `cena_<nome>.py` e
+   `finalizar_<nome>.sh`. A cena obedece ao que o texto nomeia. Sem editar o kit.
+3. **Prova.** Quadros a 50%, um comando por vez, e uma folha montada com `contato.sh`. Quem coordena abre a folha.
+4. **Render inteiro**, uma cena por vez, e o `finalizar`. O log precisa trazer todas as pausas como `imóvel`.
+5. **Cadastro**, como abaixo, e o texto alternativo do vídeo nos três idiomas em
+   `radiant-app/src/localization/diagramCopy.ts` (`videoAlt`).
+
+Tempo de render medido em 2026-12-25: de 5 a 9 min por cena com a máquina livre, 12 a 14 min com provas de outros
+autores rodando junto.
+
+A fila de render, o cadastro em lote e a regeneração dos roteiros de captura foram feitos por três scripts que
+**não estão no repositório** (`render.sh`, `registrar.mjs` e `roteiros.mjs`, na pasta de saída da máquina do dono).
+Trazê-los para cá é o item 9 da [`FILA`](../../../docs/FILA.md).
+
 ## Pôr no app
 
 1. Copie o MP4 leve para `radiant-app/assets/content/rtg-2026/animacoes/<id>.mp4`.
@@ -51,6 +71,10 @@ Tempo medido em 2026-12-23: 16 min o inverso do quadrado, 8 min a mediana. Em
 3. Cadastre em `content-manifest/rtg-2026/animacoes.json`: tempos em ms, `sha256Asset` do MP4.
    `endMs` é o fim do último quadro parado.
 4. Rode `node scripts/content/build-rtg-batches.mjs`.
+5. Para o vídeo aparecer no conceito da aula, ponha `"video": "<id>"` no `concept` da aula, nos três idiomas, no
+   lugar de `"visual"`: os dois não convivem. No `explainer`, o campo é `videoId`.
+6. Rode `node scripts/qa/figuras-no-simulador.mjs --check`. Se a figura antiga deixou de ser usada, o índice e os
+   roteiros de `radiant-app/.maestro/figuras/` precisam ser regenerados.
 
 `medir.py` compara a luminância de pontos de um quadro; foi com ele que se conferiram
 as frações 1/4 e 1/9.
