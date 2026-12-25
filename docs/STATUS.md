@@ -69,7 +69,8 @@ publicado:** são PRs em rascunho, empilhadas (da #165 à #189), e o merge é do
   após três lotes. Medido no simulador com M02, M17, M16 e M36, e com o maior texto;
   Android não foi visto. [Evidência](evidence/2026-12-24-home-ancora/README.md).
 - **Falta, tudo do dono:** o merge da pilha; build com os textos nativos em espanhol;
-  nome do app em espanhol e páginas legais, sem decisão. Não há task de executor aberta.
+  a leitura das páginas legais em espanhol, em rascunho em `docs/legal/es/` desde 2026-12-24
+  (TRI-A12) e não publicadas. O nome em espanhol é "RadTech Daily" (decisão de 2026-12-24).
 - **Fora da frente, em rascunho, sobre a `main`:** a tela da aula escrevia "certo" e
   "errado" em português no app em inglês (PR #170); a paciente "Ms. Marta" aparecia com
   o retrato do senhor idoso (PR #181). Sem merge nem publicação, os dois defeitos seguem
