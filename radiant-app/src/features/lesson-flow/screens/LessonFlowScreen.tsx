@@ -33,6 +33,7 @@ import { COMBO_START, nextCombo, type ComboMilestone } from '../services/lessonC
 import { AnswerFeedbackSheet, revealOffset } from '../components/AnswerFeedbackSheet';
 import { ComboBadge } from '../components/ComboBadge';
 import { DialogueScene, dialogueLineLabel } from '../components/DialogueScene';
+import { ConceptVideo } from '../components/ConceptVideo';
 import { ConceptVisual } from '../components/ConceptVisual';
 import { KeyPointsList } from '../components/KeyPointsList';
 import { LessonHelpButton } from '../components/LessonHelpButton';
@@ -944,6 +945,7 @@ function LessonFlowAttempt({ blockId, nodeId, resumeCheckpointId, resumeCursorId
                                     body: currentStep.payload.body ?? '',
                                 }} />
                                 {currentStep.payload.visual ? <ConceptVisual id={currentStep.payload.visual} /> : null}
+                                {currentStep.payload.video ? <ConceptVideo id={currentStep.payload.video} /> : null}
                                 {currentStep.payload.keyPoints?.length ? <KeyPointsList points={currentStep.payload.keyPoints} /> : null}
                             </>
                         ) : null}

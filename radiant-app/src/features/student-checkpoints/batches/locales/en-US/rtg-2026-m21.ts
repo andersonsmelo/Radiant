@@ -7,7 +7,7 @@ export const RTG_2026_M21_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m21",
   "contentVersion": "rtg-2026-m21-v1",
   "locale": "en-US",
-  "materialSha256": "d3433ead9548fb7545f46e71669fa5d50b34dce7e273502615e9dd802b3ced21",
+  "materialSha256": "a20f78a5e49f27058256f765ea386026a9b9b3ae9852be0b58ae3ea9ceea138e",
   "presentation": {
     "title": "Radiobiology and Dosimetry",
     "description": "From photon to DNA, from three dose quantities to personal dosimeter and equipment indicator, and from distance and shielding numbers to spotting an unusual dose log.",

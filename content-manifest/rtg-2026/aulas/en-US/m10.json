@@ -803,7 +803,8 @@
           "The tube and detectors rotate together while the table moves the patient through the gantry.",
           "The scout shows where to start and end the scan.",
           "The computer reconstructs slices from the measured data."
-        ]
+        ],
+        "video": "corte-tomografico-girando"
       },
       "interactions": [
         {

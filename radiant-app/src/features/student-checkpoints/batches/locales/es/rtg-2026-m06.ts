@@ -7,7 +7,7 @@ export const RTG_2026_M06_ES: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m06",
   "contentVersion": "rtg-2026-m06-v1",
   "locale": "es",
-  "materialSha256": "45e1cffe1876ab2e88fb45f2ba65c459d24cba5b82ad1c873d5f3e1580eceb46",
+  "materialSha256": "7297d90471aa8f39c20c446d0f1ca14e2b9c1860564f7d69ac19cd96bcca1f50",
   "presentation": {
     "title": "Geometría, técnica y calidad de imagen",
     "description": "De la geometría de fuente, objeto y detector a la evaluación de la imagen: cómo la distancia, la alineación, la exposición, el campo y el movimiento cambian la calidad y cuándo llamar al equipo.",

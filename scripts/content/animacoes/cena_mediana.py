@@ -19,7 +19,7 @@ CONTA = {0: 200, 4: 200, 1: 211, 3: 211}
 COLUNA = {0: 0, 1: 0, 2: 1, 3: 2, 4: 3}   # casa de cada pixel no histograma
 ANEL = (222, 246)
 
-s = limpar(); configurar(s, 1080, 810, FIM, int(amostras)); palco(s, (2 * P, 0)); estudio((2 * P, 0, 1))
+s = limpar(); configurar(s, 1080, 810, FIM, int(amostras)); palco(s, (2 * P, 0), True); estudio((2 * P, 0, 1))
 s.render.resolution_percentage = int(escala)
 s.render.use_motion_blur, s.render.motion_blur_shutter = True, .4
 grafite = material('pedestal', cor('#20242f'), .35, 0, .5)

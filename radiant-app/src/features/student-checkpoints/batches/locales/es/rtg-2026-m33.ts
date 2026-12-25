@@ -7,7 +7,7 @@ export const RTG_2026_M33_ES: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m33",
   "contentVersion": "rtg-2026-m33-v1",
   "locale": "es",
-  "materialSha256": "896133d7ceb270e16d937fa6d411f15aebe73f2fafa785d2a9d0973b11b9e648",
+  "materialSha256": "7a31ab5e800f9a54d2e76f5e01b6d1141857667e683c1e53071a7d760151f079",
   "presentation": {
     "title": "Estadística de la imagen",
     "description": "Del recuento de píxeles a la comparación de distribuciones en regiones de prueba.",

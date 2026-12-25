@@ -1427,7 +1427,7 @@
           "Merge four bars into two adjacent pairs.",
           "The new bin hides the precise peak location."
         ],
-        "visual": "histograma-e-lut"
+        "video": "histograma-em-cubos"
       },
       "interactions": [
         {

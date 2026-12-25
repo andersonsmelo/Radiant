@@ -161,7 +161,8 @@
           "Move the object farther from the detector and its image grows.",
           "Move the source farther from the detector and magnification decreases.",
           "For a point source, intensity follows the inverse-square law."
-        ]
+        ],
+        "video": "foco-e-penumbra"
       },
       "interactions": [
         {
@@ -1169,7 +1170,8 @@
           "Include the whole target with as little extra margin as possible.",
           "Collimation reduces the irradiated area and scatter.",
           "Cropping can't undo an exposure."
-        ]
+        ],
+        "video": "colimador-abrindo"
       },
       "interactions": [
         {

@@ -6,7 +6,7 @@ export const RTG_2026_M06: ProductionBatchV1 = {
   "schemaVersion": 1,
   "state": "promoted",
   "batchId": "batch:rtg-2026:m06",
-  "materialSha256": "f1712798493b58eebac65815f3d61edb6a43be91b5360693ef93cdf9ac6489d8",
+  "materialSha256": "be256ed89bdb68a3f6eea75f93d28dfc9f43a3c71bb2c3edf3198822817985e7",
   "trackId": "track:rtg-2026:m06",
   "unitId": "unit:rtg-2026:m06",
   "contentVersion": "rtg-2026-m06-v1",
@@ -190,7 +190,8 @@ export const RTG_2026_M06: ProductionBatchV1 = {
               "Objeto mais longe do detector: imagem maior.",
               "Fonte mais longe do detector: menos ampliação.",
               "Fonte pontual: a intensidade cai com o quadrado da distância."
-            ]
+            ],
+            "video": "foco-e-penumbra"
           }
         },
         {
@@ -1122,7 +1123,8 @@ export const RTG_2026_M06: ProductionBatchV1 = {
               "Campo certo: alvo inteiro, margem mínima.",
               "Colimar reduz área irradiada e espalhamento.",
               "Recorte na tela não desfaz a exposição."
-            ]
+            ],
+            "video": "colimador-abrindo"
           }
         },
         {
@@ -6138,7 +6140,7 @@ export const RTG_2026_M06: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "f1712798493b58eebac65815f3d61edb6a43be91b5360693ef93cdf9ac6489d8"
+      "materialSha256": "be256ed89bdb68a3f6eea75f93d28dfc9f43a3c71bb2c3edf3198822817985e7"
     },
     {
       "schemaVersion": 1,
@@ -6147,7 +6149,7 @@ export const RTG_2026_M06: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "f1712798493b58eebac65815f3d61edb6a43be91b5360693ef93cdf9ac6489d8"
+      "materialSha256": "be256ed89bdb68a3f6eea75f93d28dfc9f43a3c71bb2c3edf3198822817985e7"
     },
     {
       "schemaVersion": 1,
@@ -6156,7 +6158,7 @@ export const RTG_2026_M06: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "f1712798493b58eebac65815f3d61edb6a43be91b5360693ef93cdf9ac6489d8"
+      "materialSha256": "be256ed89bdb68a3f6eea75f93d28dfc9f43a3c71bb2c3edf3198822817985e7"
     },
     {
       "schemaVersion": 1,
@@ -6165,7 +6167,7 @@ export const RTG_2026_M06: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "f1712798493b58eebac65815f3d61edb6a43be91b5360693ef93cdf9ac6489d8"
+      "materialSha256": "be256ed89bdb68a3f6eea75f93d28dfc9f43a3c71bb2c3edf3198822817985e7"
     },
     {
       "schemaVersion": 1,
@@ -6174,7 +6176,7 @@ export const RTG_2026_M06: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "f1712798493b58eebac65815f3d61edb6a43be91b5360693ef93cdf9ac6489d8"
+      "materialSha256": "be256ed89bdb68a3f6eea75f93d28dfc9f43a3c71bb2c3edf3198822817985e7"
     },
     {
       "schemaVersion": 1,
@@ -6183,7 +6185,7 @@ export const RTG_2026_M06: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "f1712798493b58eebac65815f3d61edb6a43be91b5360693ef93cdf9ac6489d8"
+      "materialSha256": "be256ed89bdb68a3f6eea75f93d28dfc9f43a3c71bb2c3edf3198822817985e7"
     }
   ],
   "promotedAt": "2026-11-06T00:00:00.000Z",

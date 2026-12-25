@@ -195,6 +195,31 @@ describe('validador de atividade: diálogo, pontos-chave e ajuda', () => {
         }
     });
 
+    it('o vídeo do conceito chega ao passo de conceito, e o lote com vídeo promove', () => {
+        const withVideo = fixture();
+        withVideo.lessons[0].concept.video = 'inverso-do-quadrado';
+        const built = buildRtgBatch(withVideo).batch;
+        const concept = built.activities[0].steps[1];
+        expect(concept.kind === 'presentation' && concept.payload.video).toBe('inverso-do-quadrado');
+        const [, plain] = batch.activities[0].steps;
+        expect(plain.kind === 'presentation' && 'video' in plain.payload).toBe(false);
+        expect(validatePromotedProductionBatch(built)).toEqual([]);
+    });
+
+    it('a validação recusa vídeo vazio, fora do conceito ou junto de um diagrama', () => {
+        const rulesWith = (index: number, payload: Record<string, unknown>) => {
+            const activity = copy();
+            const step = activity.steps[index];
+            if (step.kind !== 'presentation') throw new Error('abertura e conceito são apresentações');
+            Object.assign(step.payload, payload);
+            return rules(activity).map(rule => rule.replace(step.id, index === 1 ? 'conceito' : 'abertura'));
+        };
+        expect(rulesWith(1, { video: 'inverso-do-quadrado' })).toEqual([]);
+        expect(rulesWith(1, { video: ' ' })).toEqual(['conceito|invalid-video']);
+        expect(rulesWith(0, { video: 'inverso-do-quadrado' })).toEqual(['abertura|invalid-video']);
+        expect(rulesWith(1, { video: 'inverso-do-quadrado', visual: 'colimador-abrindo' })).toEqual(['conceito|invalid-video']);
+    });
+
     it('visual fora do passo de conceito é recusado', () => {
         for (const index of [0, copy().steps.length - 1]) {
             const activity = copy();

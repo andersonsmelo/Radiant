@@ -690,6 +690,16 @@ test('visual: chave do conceito fora de title, body, keyPoints e visual reprova'
   expectOnly(withVisual(concept => { concept.visuall = 'colimador-abrindo'; }), /concept: campo desconhecido: visuall/);
   expectOnly(defect(doc => { doc.lessons[0].concept.imagem = 'x'; }), /concept: campo desconhecido: imagem/);
 });
+test('video do conceito: id do cadastro passa; id inexistente, vazio ou junto de visual reprova', () => {
+  const withVideo = (video, extra = {}) => withVisual(concept => { delete concept.visual; Object.assign(concept, { video }, extra); });
+  assert.deepEqual(withVideo('inverso-do-quadrado'), []);
+  expectOnly(withVideo('video-que-nao-existe'), /concept\.video: vídeo fora do cadastro: video-que-nao-existe/);
+  expectOnly(withVideo(''), /concept\.video: vídeo fora do cadastro/);
+  expectOnly(withVideo('inverso-do-quadrado', { visual: 'colimador-abrindo' }), /concept: use visual ou video, não os dois/);
+});
+test('video do conceito: o limite de 80 palavras da unidade nova vale também com vídeo', () => {
+  expectOnly(withVisual(concept => { delete concept.visual; concept.video = 'inverso-do-quadrado'; concept.body = bodyOf(81); }, { unit: 'm17' }), /concept\.body: 81 palavras \(máx\. 80 com visual\)/);
+});
 test('visual: o limite de 80 palavras vale para unidade nova e só com visual', () => {
   assert.deepEqual(withVisual(concept => { concept.body = bodyOf(80); }, { unit: 'm17' }), []);
   expectOnly(withVisual(concept => { concept.body = bodyOf(81); }, { unit: 'm17' }), /concept\.body: 81 palavras \(máx\. 80 com visual\)/);

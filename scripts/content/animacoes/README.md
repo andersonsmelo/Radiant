@@ -19,6 +19,11 @@ scripts/content/animacoes/finalizar_inverso.sh                                 #
 As outras são iguais: `cena_mediana.py`, `cena_aliasing.py`, `cena_circuito.py`, `cena_barreira.py`, `cena_marca.py` e
 `cena_tempo.py`, cada uma com o seu `finalizar_<nome>.sh`.
 
+Desde 2026-12-25 há mais doze, do mesmo jeito: `anodo`, `atenuacao`, `coincidencia`, `colimador`, `detector`,
+`histograma`, `penumbra`, `pulsada`, `relaxacao`, `teste`, `tomografo` e `tubo`. As peças novas de cada uma estão
+dentro do próprio `cena_<nome>.py`, não no kit. `amostra_medalha.py` é uma amostra parada (Cycles, PNG com
+transparência) da medalha da trilha, à espera do aceite do dono; não entra no app.
+
 **Uma cena por vez:** o render ocupa a máquina e derruba o prazo dos validadores do Loop.
 Tempo medido em 2026-12-23: 16 min o inverso do quadrado, 8 min a mediana. Em
 2026-12-24: 6 min o circuito, 5 min o aliasing, a barreira e o tempo em comum, 4 min a marca na matriz.
@@ -29,7 +34,7 @@ Tempo medido em 2026-12-23: 16 min o inverso do quadrado, 8 min a mediana. Em
 - Uma pausa parada de cerca de 0,6 s no fim de cada passo. O script confere que nada se
   move nela (linhas `PAUSA`), e o `finalizar` põe um quadro-chave no início de cada uma.
 - `palco(..., some_na_borda=True)` leva o piso à cor de fundo do app antes da borda do quadro. O inverso
-  do quadrado e a mediana foram feitos sem isso e têm emenda embaixo.
+  do quadrado e a mediana foram refeitos com isso em 2026-12-25.
 - MP4 leve de até 800 KiB e quadro parado de até 150 KiB.
 
 ## Pôr no app

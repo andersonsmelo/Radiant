@@ -400,6 +400,8 @@ export type PresentationPayload = {
     keyPoints?: string[];
     /** Só no conceito: identificador de um diagrama em código (`DIAGRAM_IDS`), entre o corpo e os pontos-chave. */
     visual?: string;
+    /** Só no conceito, no lugar de `visual`: identificador de um vídeo mudo do cadastro (`RTG_ANIMATIONS`). */
+    video?: string;
 };
 
 export type LearningStepV2 =
@@ -868,6 +870,9 @@ export function validateLearningActivity(activity: LearningActivityV2): Validati
             }
             if (step.payload?.visual !== undefined && (step.role !== 'concept' || !isFilled(step.payload.visual))) {
                 push(issues, stepId, 'invalid-visual');
+            }
+            if (step.payload?.video !== undefined && (step.role !== 'concept' || !isFilled(step.payload.video) || step.payload.visual !== undefined)) {
+                push(issues, stepId, 'invalid-video');
             }
         } else {
             validateInteraction(issues, step.interaction);

@@ -20,7 +20,7 @@ def frente(f):
         if f >= a: x = x0 + (x1 - x0) * suave(prog(f, a, b))
     return x
 
-s = limpar(); configurar(s, 1080, 810, FIM, int(amostras)); palco(s); estudio()
+s = limpar(); configurar(s, 1080, 810, FIM, int(amostras)); palco(s, (4, 0), True); estudio()
 s.render.resolution_percentage = int(escala)
 raiz_cab, janela = cabecote(H)
 

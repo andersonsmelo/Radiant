@@ -1427,7 +1427,7 @@
           "Une cuatro barras en dos pares vecinos.",
           "El nuevo intervalo oculta la ubicación precisa del pico."
         ],
-        "visual": "histograma-e-lut"
+        "video": "histograma-em-cubos"
       },
       "interactions": [
         {

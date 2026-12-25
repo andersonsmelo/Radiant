@@ -229,7 +229,8 @@
           "Indirect conversion uses light before forming charge. Direct conversion forms charge directly from x-rays.",
           "The signal is digitized, corrected, and processed before it appears on the screen.",
           "Acquisition, processing, and display are separate steps."
-        ]
+        ],
+        "video": "detector-convertendo"
       },
       "interactions": [
         {

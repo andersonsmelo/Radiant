@@ -7,8 +7,8 @@ import { radius } from '../../../ui/styles';
 import { galaxyColors } from '../../../ui/theme';
 import { RTG_ANIMATIONS, type RtgAnimation } from '../../student-checkpoints/batches/rtgAnimations';
 
-/** `play` muda a cada pedido de tocar; `null` mostra a pausa parada. `from` é a etapa que estava na tela. */
-export type ExplainerView = { index: number; from: number; play: number | null };
+/** `play` muda a cada pedido de tocar; `null` mostra a pausa parada. `from` é a etapa que estava na tela. Com `whole`, toca desde o primeiro quadro, passando pelas pausas anteriores. */
+export type ExplainerView = { index: number; from: number; play: number | null; whole?: boolean };
 
 // shortcut: só o iOS toca; no Android fica o quadro parado, até alguém testar lá o vídeo do Skia.
 export const explainerPlays = () => Platform.OS === 'ios';
@@ -27,7 +27,7 @@ function Player({ animation: { width, height, video, pauses }, view }: { animati
     const plays = explainerPlays() && resolved && !reducedMotionEnabled;
     const { startMs, endMs } = pauses[view.index];
     const { frame, moving } = useStepVideo(plays ? Image.resolveAssetSource(video).uri : null, {
-        fromMs: view.index ? pauses[view.index - 1].endMs : 0,
+        fromMs: view.index && !view.whole ? pauses[view.index - 1].endMs : 0,
         toMs: (startMs + endMs) / 2,
         play: view.play,
     });

@@ -757,7 +757,7 @@
           "A alta tensão acelera os elétrons já liberados.",
           "Filamento mais quente, mais corrente no tubo."
         ],
-        "visual": "tubo-emitindo"
+        "video": "tubo-emitindo"
       },
       "interactions": [
         {
@@ -1104,7 +1104,7 @@
           "O disco gira para o calor se espalhar pelo anel.",
           "Ponto focal menor: calor mais concentrado."
         ],
-        "visual": "anodo-giratorio"
+        "video": "anodo-giratorio"
       },
       "interactions": [
         {

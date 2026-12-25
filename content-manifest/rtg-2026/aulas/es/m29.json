@@ -122,7 +122,7 @@
           "Tiempo corto: la curva llega rápido. Tiempo largo: tarda más.",
           "En el mismo intervalo, un T1 corto llega al siguiente pulso con más magnetización. Un T2 largo aún conserva señal al leer el eco."
         ],
-        "visual": "relaxacao-t1-t2"
+        "video": "relaxacao-t1-t2"
       },
       "interactions": [
         {

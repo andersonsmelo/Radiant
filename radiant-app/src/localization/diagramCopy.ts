@@ -192,6 +192,46 @@ export const diagramAltEs: Readonly<Record<string, string>> = {
     'vertebra-tipica': 'Vértebra lumbar vista desde arriba: cuerpo ancho arriba, arco con un orificio en el centro, apófisis finas a los lados y una apófisis más gruesa hacia abajo.',
 };
 
+/** Descrição dos vídeos mudos usados no conceito (`concept.video`), por idioma. diagramCopy.test.ts exige uma por vídeo usado, sem sobra. */
+export const videoAlt: Readonly<Record<AppLocale, Readonly<Record<string, string>>>> = {
+    'pt-BR': {
+        'anodo-giratorio': 'Elétrons saem do filamento e batem na borda de um disco. Com o disco parado, um ponto só esquenta até ficar branco; com o disco girando, como mostra a seta, o calor se espalha pela pista em anel.',
+        'colimador-abrindo': 'Com o colimador aberto demais, o feixe vai muito além do alvo, e muitas setas ilustram a radiação espalhada. Fechado demais, corta o alvo. Na abertura certa, cobre o alvo inteiro com pouca margem e menos setas que no campo aberto.',
+        'corte-tomografico-girando': 'Num tomógrafo, a radiografia de localização aparece na tela com duas linhas, de início e fim. Tubo e detectores giram juntos enquanto a mesa avança, e uma espiral se forma no objeto. No fim surgem cortes feitos de pequenos blocos, um deles em destaque.',
+        'detector-convertendo': 'Painel de conversão indireta, em camadas: os raios X chegam ao cintilador, que emite luz; abaixo, a luz vira carga, desenhada como bolinhas azuis, e a carga vira números. Eles passam para uma tela, onde cada quadrado ganha um tom de cinza.',
+        'feixe-atenuando': 'Sem nada no caminho, o feixe ilumina o detector por igual. Uma lâmina diante da metade de baixo escurece essa parte; duas lâminas, ou uma mais densa, escurecem mais. Parte do feixe para no material e parte sai desviada em várias direções.',
+        'foco-e-penumbra': 'Com o ponto focal pequeno, a peça projeta no receptor uma sombra escura de bordas nítidas, sobre a área exposta clara. Com o ponto focal grande, as bordas borram. De volta ao pequeno, com a peça mais longe do receptor, a sombra fica maior.',
+        'histograma-em-cubos': 'Quatro pilhas de cubos, com 5, 1, 4 e 4. As vizinhas se juntam em duas pilhas, de 6 e 8. A pilha de 5, que era a mais alta, fica dentro da menor, marcada por um tracejado.',
+        'inverso-do-quadrado': 'Um aparelho de raios X solta um feixe laranja que se abre até três painéis: a 1 m, um quadrado e o número 1; a 2 m, quatro quadrados mais escuros e 1/4; a 3 m, nove ainda mais escuros e 1/9.',
+        'relaxacao-t1-t2': 'Um pulso deita duas setas, uma amarela e uma azul. No gráfico da esquerda, as duas curvas sobem rumo à mesma linha tracejada, a amarela mais depressa; no da direita, as duas caem, de novo a amarela mais depressa.',
+        'tubo-emitindo': 'Tubo de raios X de vidro: o filamento aquece e solta elétrons. Quando o mostrador kV sobe, eles correm até o ânodo e sai um feixe laranja; com o filamento mais quente, há mais elétrons e o mostrador mA sobe.',
+    },
+    'en-US': {
+        'anodo-giratorio': 'Electrons leave the filament and strike the edge of a disk. With the disk still, a single spot heats up until it glows white; with the disk rotating, as the arrow shows, the heat spreads around the ring-shaped track.',
+        'colimador-abrindo': 'With the collimator open too wide, the beam goes far beyond the target, and many arrows illustrate scatter radiation. Closed too far, it cuts off the target. At the right opening, it covers the whole target with a small margin and fewer arrows than the wide field.',
+        'corte-tomografico-girando': 'In a CT scanner, the scout image appears on screen with two lines, for start and end. Tube and detectors rotate together while the table advances, and a spiral forms on the object. At the end, slices made of small blocks appear, one of them highlighted.',
+        'detector-convertendo': 'Indirect conversion panel, in layers: X-rays reach the scintillator, which emits light; below, the light becomes charge, drawn as small blue balls, and the charge becomes numbers. They move to a screen, where each square takes on a shade of gray.',
+        'feixe-atenuando': 'With nothing in the way, the beam lights the detector evenly. One slab in front of the lower half darkens that part; two slabs, or one denser slab, darken it more. Some of the beam stops in the material and some is deflected in several directions.',
+        'foco-e-penumbra': 'With a small focal spot, the object casts a dark shadow with sharp edges on the bright exposed area of the receptor. With a large focal spot, the edges blur. Back to the small one, with the object farther from the receptor, the shadow gets larger.',
+        'histograma-em-cubos': 'Four stacks of cubes, with 5, 1, 4, and 4. Neighbors join into two stacks, of 6 and 8. The stack of 5, once the tallest, ends up inside the smaller one, marked by a dashed outline.',
+        'inverso-do-quadrado': 'An X-ray machine sends out an orange beam that widens across three panels: at 1 m, one square and the number 1; at 2 m, four darker squares and 1/4; at 3 m, nine even darker squares and 1/9.',
+        'relaxacao-t1-t2': 'A pulse tips over two arrows, one yellow and one blue. On the left graph, both curves rise toward the same dashed line, the yellow one faster; on the right graph, both drop, again the yellow one faster.',
+        'tubo-emitindo': 'Glass X-ray tube: the filament heats up and releases electrons. When the kV gauge rises, they rush to the anode and an orange beam comes out; with a hotter filament there are more electrons and the mA gauge rises.',
+    },
+    es: {
+        'anodo-giratorio': 'Los electrones salen del filamento y chocan contra el borde de un disco. Con el disco quieto, un solo punto se calienta hasta verse blanco; con el disco girando, como indica la flecha, el calor se reparte por la pista en anillo.',
+        'colimador-abrindo': 'Con el colimador demasiado abierto, el haz va mucho más allá del objetivo y muchas flechas ilustran la radiación dispersa. Demasiado cerrado, corta el objetivo. Con la apertura correcta, lo cubre entero con poco margen y menos flechas que en el campo abierto.',
+        'corte-tomografico-girando': 'En un tomógrafo, la radiografía localizadora aparece en pantalla con dos líneas, de inicio y fin. El tubo y los detectores giran juntos mientras la mesa avanza, y se forma una espiral en el objeto. Al final surgen cortes hechos de pequeños bloques, uno de ellos destacado.',
+        'detector-convertendo': 'Panel de conversión indirecta, en capas: los rayos X llegan al centelleador, que emite luz; debajo, la luz se convierte en carga, dibujada como bolitas azules, y la carga en números. Estos pasan a una pantalla, donde cada cuadrado toma un tono de gris.',
+        'feixe-atenuando': 'Sin nada en el camino, el haz ilumina el detector por igual. Una lámina delante de la mitad inferior oscurece esa parte; dos láminas, o una más densa, la oscurecen más. Parte del haz se detiene en el material y parte sale desviada en varias direcciones.',
+        'foco-e-penumbra': 'Con el punto focal pequeño, la pieza proyecta en el receptor una sombra oscura de bordes nítidos sobre el área expuesta clara. Con el punto focal grande, los bordes se difuminan. De nuevo con el pequeño y la pieza más lejos del receptor, la sombra es mayor.',
+        'histograma-em-cubos': 'Cuatro pilas de cubos, con 5, 1, 4 y 4. Las vecinas se unen en dos pilas, de 6 y 8. La pila de 5, que era la más alta, queda dentro de la menor, marcada con una línea discontinua.',
+        'inverso-do-quadrado': 'Un equipo de rayos X emite un haz naranja que se abre hasta tres paneles: a 1 m, un cuadrado y el número 1; a 2 m, cuatro cuadrados más oscuros y 1/4; a 3 m, nueve aún más oscuros y 1/9.',
+        'relaxacao-t1-t2': 'Un pulso inclina dos flechas, una amarilla y una azul. En el gráfico de la izquierda, las dos curvas suben hacia la misma línea discontinua, la amarilla más rápido; en el de la derecha, las dos bajan, de nuevo la amarilla más rápido.',
+        'tubo-emitindo': 'Tubo de rayos X de vidrio: el filamento se calienta y libera electrones. Cuando sube el indicador kV, corren hacia el ánodo y sale un haz naranja; con el filamento más caliente hay más electrones y sube el indicador mA.',
+    },
+};
+
 /** A descrição de um diagrama no idioma. Em pt-BR, e na falta da tradução, é o `alt` da própria figura. */
 export function diagramAlt(spec: Readonly<{ id: string; alt: string }>, locale: AppLocale): string {
     const translated = { 'pt-BR': undefined, 'en-US': diagramAltEnUS, es: diagramAltEs }[locale];

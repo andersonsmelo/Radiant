@@ -7,7 +7,7 @@ export const RTG_2026_M06_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m06",
   "contentVersion": "rtg-2026-m06-v1",
   "locale": "en-US",
-  "materialSha256": "0c52bde39a01b0b87d0721c5ac2c6bad9919f8ab9717b90ccab3e0e9897235fa",
+  "materialSha256": "601550a194b95b071f999fe1d3b4685c68eabfdf220b5cfdeb3a3f75ee948298",
   "presentation": {
     "title": "Geometry, Technique, and Image Quality",
     "description": "From source, object, and detector geometry to image evaluation: how distance, alignment, exposure, field size, and motion change quality and when to call the team.",

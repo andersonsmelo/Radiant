@@ -7,7 +7,7 @@ export const RTG_2026_M21_ES: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m21",
   "contentVersion": "rtg-2026-m21-v1",
   "locale": "es",
-  "materialSha256": "b46fff0405e34c849a62d9bd3fd60b0c55b857e81dd7f8600db152800da4b381",
+  "materialSha256": "7ce3c450a9e2b79deb316b5e50a507fb4cf3c9e4a2b1aa5493f8a67eb2f5ca74",
   "presentation": {
     "title": "Radiobiología y dosimetría",
     "description": "Del fotón al ADN, de las tres magnitudes de dosis al dosímetro personal y al indicador del equipo, y de la distancia y el blindaje en números a detectar un registro de dosis inusual.",
@@ -748,7 +748,7 @@ export const RTG_2026_M21_ES: RtgUnitLocaleOverlay = {
       "step:rtg-2026:m21:aula-05:conceito": {
         "kind": "presentation",
         "title": "Distancia y capas, en fracciones",
-        "body": "En este modelo, una fuente puntual emite radiación y la lectura relativa cae con el cuadrado de la distancia (ley del inverso del cuadrado): a 2 m queda un cuarto de la lectura de 1 m, y a 3 m, un noveno. El blindaje se cuenta en capas hemirreductoras (CHR): cada capa deja pasar la mitad. Dos capas dejan un cuarto y tres dejan un octavo. Estas lecturas son fracciones del valor inicial, no dosis de nadie. Esto aplica solo a este modelo simplificado, no a un haz clínico real.",
+        "body": "En este modelo, una fuente puntual emite radiación y la lectura relativa cae con el cuadrado de la distancia: a 2 m queda un cuarto de la lectura de 1 m, y a 3 m, un noveno. El blindaje se cuenta en capas hemirreductoras (CHR): cada capa deja pasar la mitad. Dos capas dejan un cuarto y tres, un octavo. Estas lecturas son fracciones de la inicial, no dosis. Vale solo para este modelo simplificado, no para un haz real.",
         "keyPoints": [
           "Distancia: la lectura disminuye con el cuadrado de la distancia.",
           "Cada capa hemirreductora deja pasar la mitad.",

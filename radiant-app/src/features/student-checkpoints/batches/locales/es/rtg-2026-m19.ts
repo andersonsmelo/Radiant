@@ -7,7 +7,7 @@ export const RTG_2026_M19_ES: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m19",
   "contentVersion": "rtg-2026-m19-v1",
   "locale": "es",
-  "materialSha256": "fda762a404755f2203530df8ce4715388eceb36679f40321565abd735e2e98f8",
+  "materialSha256": "5a127ae729b9917d1fd2c064df41c1713caadacc76f6264fbe849b1f7f14dc90",
   "presentation": {
     "title": "Electricidad, tubo de rayos X y generador",
     "description": "Mira dentro del equipo: de dónde proviene la alta tensión, qué hacen el filamento y el ánodo dentro del tubo de rayos X, qué muestra el espectro y cómo cuidar el tubo.",

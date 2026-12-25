@@ -7,7 +7,7 @@ export const RTG_2026_M05_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m05",
   "contentVersion": "rtg-2026-m05-v1",
   "locale": "en-US",
-  "materialSha256": "b66187f1c73feb49890d68a77d26bb36233d6784a1af8817562b677cb7b189a0",
+  "materialSha256": "7a87303d34a2ec19fd21eb64125a699212c31a71aaa28c0f8705eb1ff82f5c68",
   "presentation": {
     "title": "Digital Image Formation",
     "description": "From detector signal to traceable archive: how digital images are acquired, sampled, processed, displayed, and stored without confusing display brightness with dose.",

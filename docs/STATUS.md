@@ -38,6 +38,22 @@ for p in health ready v1/content/catalog; do curl -s -o /dev/null -w "$p %{http_
 
 O estado do Play só se mede abrindo o Play Console; não há comando.
 
+## Revisão das animações no padrão Blender — numa PR em rascunho, não vista pelo dono, medido em 2026-12-25
+
+O dono pediu em 2026-12-24 a revisão de todas as animações e 3Ds do app no padrão das cenas
+do Blender. Feito na noite de 24 para 25, na branch `blender/revisao-animacoes-3d`:
+[evidência e avaliações](evidence/2026-12-24-revisao-blender/README.md). **Nada disto está na
+`main` nem no app publicado.**
+
+- **Avaliação:** 192 itens em quatro lotes; 4 no padrão (todos entre as sete cenas já
+  aprovadas), 112 abaixo, 41 de anatomia ou exame, que ficam fora por regra do dono.
+- **Vídeo no conceito da aula** (`concept.video`) e **nove cenas novas em aulas**: m04-03,
+  m05-01, m06-01, m06-04, m10-03, m19-03, m19-04, m29-01 e m33-05; o `inverso-do-quadrado`
+  entrou na m21-05. As duas cenas antigas com emenda no piso foram renderizadas de novo.
+- **Três cenas prontas e fora das aulas** (m26-03, m32-02, m32-03), porque pedem mudar texto
+  de aula. **Amostra** de medalha 3D fora do app.
+- **Não visto:** nenhuma cena nova pelo dono; nada em simulador, aparelho ou Android.
+
 ## Trilha 15% maior, formatos novos e espanhol — na `main`, espanhol ligado para a próxima build, falta a build, medido em 2026-12-24
 
 O dono pediu em 2026-12-23 a trilha `rtg-2026` 15% maior: 6 unidades novas (de 40 para

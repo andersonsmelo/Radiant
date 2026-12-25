@@ -6,7 +6,7 @@ export const RTG_2026_M21: ProductionBatchV1 = {
   "schemaVersion": 1,
   "state": "promoted",
   "batchId": "batch:rtg-2026:m21",
-  "materialSha256": "bd6e84842082230a65dae0788365485b6e95fba08246903c41844dbffd61efbb",
+  "materialSha256": "aba09f0a7c32d762ce44f211a906447d7d28902f4298b757cbe86c47a62fc357",
   "trackId": "track:rtg-2026:m21",
   "unitId": "unit:rtg-2026:m21",
   "contentVersion": "rtg-2026-m21-v1",
@@ -1601,7 +1601,8 @@ export const RTG_2026_M21: ProductionBatchV1 = {
               "Distância: a leitura cai com o quadrado dela.",
               "Cada camada semirredutora deixa passar metade.",
               "Leitura relativa, só neste esquema, e não dose."
-            ]
+            ],
+            "video": "inverso-do-quadrado"
           }
         },
         {
@@ -6742,7 +6743,7 @@ export const RTG_2026_M21: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "bd6e84842082230a65dae0788365485b6e95fba08246903c41844dbffd61efbb"
+      "materialSha256": "aba09f0a7c32d762ce44f211a906447d7d28902f4298b757cbe86c47a62fc357"
     },
     {
       "schemaVersion": 1,
@@ -6751,7 +6752,7 @@ export const RTG_2026_M21: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "bd6e84842082230a65dae0788365485b6e95fba08246903c41844dbffd61efbb"
+      "materialSha256": "aba09f0a7c32d762ce44f211a906447d7d28902f4298b757cbe86c47a62fc357"
     },
     {
       "schemaVersion": 1,
@@ -6760,7 +6761,7 @@ export const RTG_2026_M21: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "bd6e84842082230a65dae0788365485b6e95fba08246903c41844dbffd61efbb"
+      "materialSha256": "aba09f0a7c32d762ce44f211a906447d7d28902f4298b757cbe86c47a62fc357"
     },
     {
       "schemaVersion": 1,
@@ -6769,7 +6770,7 @@ export const RTG_2026_M21: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "bd6e84842082230a65dae0788365485b6e95fba08246903c41844dbffd61efbb"
+      "materialSha256": "aba09f0a7c32d762ce44f211a906447d7d28902f4298b757cbe86c47a62fc357"
     },
     {
       "schemaVersion": 1,
@@ -6778,7 +6779,7 @@ export const RTG_2026_M21: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "bd6e84842082230a65dae0788365485b6e95fba08246903c41844dbffd61efbb"
+      "materialSha256": "aba09f0a7c32d762ce44f211a906447d7d28902f4298b757cbe86c47a62fc357"
     },
     {
       "schemaVersion": 1,
@@ -6787,7 +6788,7 @@ export const RTG_2026_M21: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "bd6e84842082230a65dae0788365485b6e95fba08246903c41844dbffd61efbb"
+      "materialSha256": "aba09f0a7c32d762ce44f211a906447d7d28902f4298b757cbe86c47a62fc357"
     }
   ],
   "promotedAt": "2026-11-06T00:00:00.000Z",

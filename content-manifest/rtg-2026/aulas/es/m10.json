@@ -803,7 +803,8 @@
           "El tubo y los detectores giran juntos mientras la mesa mueve al paciente a través del gantry.",
           "La radiografía localizadora define dónde comienza y termina la exploración.",
           "El equipo reconstruye los cortes a partir de las mediciones obtenidas."
-        ]
+        ],
+        "video": "corte-tomografico-girando"
       },
       "interactions": [
         {

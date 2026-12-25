@@ -229,6 +229,9 @@ export function validateSourceParity(baseDoc, translatedDoc) {
     if (baseLesson.concept?.visual !== trLesson?.concept?.visual) {
       errors.push(`${where}: concept.visual diverge`);
     }
+    if (baseLesson.concept?.video !== trLesson?.concept?.video) {
+      errors.push(`${where}: concept.video diverge`);
+    }
     if ((baseLesson.concept?.keyPoints?.length ?? 0) !== (trLesson?.concept?.keyPoints?.length ?? 0)) {
       errors.push(`${where}: contagem de concept.keyPoints diverge`);
     }
@@ -294,6 +297,7 @@ export function structuralSignature(batch) {
             id: step.id,
             role: step.role,
             visual: step.payload.visual ?? null,
+            video: step.payload.video ?? null,
             speakers: step.payload.dialogue?.lines.map(l => l.speaker) ?? null,
           };
         }

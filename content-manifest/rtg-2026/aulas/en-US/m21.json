@@ -1516,7 +1516,8 @@
           "Distance: the reading drops with the square of the distance.",
           "Each half-value layer lets half pass through.",
           "Relative reading in this model only, not a dose."
-        ]
+        ],
+        "video": "inverso-do-quadrado"
       },
       "interactions": [
         {

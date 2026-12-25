@@ -7,7 +7,7 @@ export const RTG_2026_M05_ES: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m05",
   "contentVersion": "rtg-2026-m05-v1",
   "locale": "es",
-  "materialSha256": "785978d057b09ce021dbac8ea444f966e498d976f3a6ad089aecfe4e522e046a",
+  "materialSha256": "b458f7ef2e258d78678a1711303172bd7d9527f8545086fc59f3bbf1ed84beb0",
   "presentation": {
     "title": "Formación de la imagen digital",
     "description": "De la señal en el detector al archivo trazable: cómo se adquiere, muestrea, procesa, muestra y almacena la imagen digital sin confundir brillo en pantalla con dosis.",

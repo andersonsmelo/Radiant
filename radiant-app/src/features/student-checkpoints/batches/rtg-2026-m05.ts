@@ -6,7 +6,7 @@ export const RTG_2026_M05: ProductionBatchV1 = {
   "schemaVersion": 1,
   "state": "promoted",
   "batchId": "batch:rtg-2026:m05",
-  "materialSha256": "60f1ca3294102c2aa4aeb585ec9fe26113e6f7426606e2bfd18e534bec62ce18",
+  "materialSha256": "f773389324a518b86ce771639e6a6768dfbd850fd97119c3c90274d5d1220983",
   "trackId": "track:rtg-2026:m05",
   "unitId": "unit:rtg-2026:m05",
   "contentVersion": "rtg-2026-m05-v1",
@@ -262,7 +262,8 @@ export const RTG_2026_M05: ProductionBatchV1 = {
               "Indireta: raios X viram luz e depois carga. Direta: raios X viram carga.",
               "Depois de digitalizado, o sinal é corrigido e processado antes de aparecer na tela.",
               "Aquisição, processamento e exibição são etapas separadas."
-            ]
+            ],
+            "video": "detector-convertendo"
           }
         },
         {
@@ -6186,7 +6187,7 @@ export const RTG_2026_M05: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "60f1ca3294102c2aa4aeb585ec9fe26113e6f7426606e2bfd18e534bec62ce18"
+      "materialSha256": "f773389324a518b86ce771639e6a6768dfbd850fd97119c3c90274d5d1220983"
     },
     {
       "schemaVersion": 1,
@@ -6195,7 +6196,7 @@ export const RTG_2026_M05: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "60f1ca3294102c2aa4aeb585ec9fe26113e6f7426606e2bfd18e534bec62ce18"
+      "materialSha256": "f773389324a518b86ce771639e6a6768dfbd850fd97119c3c90274d5d1220983"
     },
     {
       "schemaVersion": 1,
@@ -6204,7 +6205,7 @@ export const RTG_2026_M05: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "60f1ca3294102c2aa4aeb585ec9fe26113e6f7426606e2bfd18e534bec62ce18"
+      "materialSha256": "f773389324a518b86ce771639e6a6768dfbd850fd97119c3c90274d5d1220983"
     },
     {
       "schemaVersion": 1,
@@ -6213,7 +6214,7 @@ export const RTG_2026_M05: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "60f1ca3294102c2aa4aeb585ec9fe26113e6f7426606e2bfd18e534bec62ce18"
+      "materialSha256": "f773389324a518b86ce771639e6a6768dfbd850fd97119c3c90274d5d1220983"
     },
     {
       "schemaVersion": 1,
@@ -6222,7 +6223,7 @@ export const RTG_2026_M05: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "60f1ca3294102c2aa4aeb585ec9fe26113e6f7426606e2bfd18e534bec62ce18"
+      "materialSha256": "f773389324a518b86ce771639e6a6768dfbd850fd97119c3c90274d5d1220983"
     },
     {
       "schemaVersion": 1,
@@ -6231,7 +6232,7 @@ export const RTG_2026_M05: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "60f1ca3294102c2aa4aeb585ec9fe26113e6f7426606e2bfd18e534bec62ce18"
+      "materialSha256": "f773389324a518b86ce771639e6a6768dfbd850fd97119c3c90274d5d1220983"
     }
   ],
   "promotedAt": "2026-11-06T00:00:00.000Z",

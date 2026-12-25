@@ -6,7 +6,7 @@ export const RTG_2026_M19: ProductionBatchV1 = {
   "schemaVersion": 1,
   "state": "promoted",
   "batchId": "batch:rtg-2026:m19",
-  "materialSha256": "ceeef3d1e6fb1086ab81ce671773c83ea2332a5903d9caa470c9ac1ca4a56ceb",
+  "materialSha256": "7245201d4f65e47d4471b5f1d8795e461baa7307c2bdc1870da2f34d172c47df",
   "trackId": "track:rtg-2026:m19",
   "unitId": "unit:rtg-2026:m19",
   "contentVersion": "rtg-2026-m19-v1",
@@ -815,7 +815,7 @@ export const RTG_2026_M19: ProductionBatchV1 = {
               "A alta tensão acelera os elétrons já liberados.",
               "Filamento mais quente, mais corrente no tubo."
             ],
-            "visual": "tubo-emitindo"
+            "video": "tubo-emitindo"
           }
         },
         {
@@ -1152,7 +1152,7 @@ export const RTG_2026_M19: ProductionBatchV1 = {
               "O disco gira para o calor se espalhar pelo anel.",
               "Ponto focal menor: calor mais concentrado."
             ],
-            "visual": "anodo-giratorio"
+            "video": "anodo-giratorio"
           }
         },
         {
@@ -6585,7 +6585,7 @@ export const RTG_2026_M19: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "ceeef3d1e6fb1086ab81ce671773c83ea2332a5903d9caa470c9ac1ca4a56ceb"
+      "materialSha256": "7245201d4f65e47d4471b5f1d8795e461baa7307c2bdc1870da2f34d172c47df"
     },
     {
       "schemaVersion": 1,
@@ -6594,7 +6594,7 @@ export const RTG_2026_M19: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "ceeef3d1e6fb1086ab81ce671773c83ea2332a5903d9caa470c9ac1ca4a56ceb"
+      "materialSha256": "7245201d4f65e47d4471b5f1d8795e461baa7307c2bdc1870da2f34d172c47df"
     },
     {
       "schemaVersion": 1,
@@ -6603,7 +6603,7 @@ export const RTG_2026_M19: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "ceeef3d1e6fb1086ab81ce671773c83ea2332a5903d9caa470c9ac1ca4a56ceb"
+      "materialSha256": "7245201d4f65e47d4471b5f1d8795e461baa7307c2bdc1870da2f34d172c47df"
     },
     {
       "schemaVersion": 1,
@@ -6612,7 +6612,7 @@ export const RTG_2026_M19: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "ceeef3d1e6fb1086ab81ce671773c83ea2332a5903d9caa470c9ac1ca4a56ceb"
+      "materialSha256": "7245201d4f65e47d4471b5f1d8795e461baa7307c2bdc1870da2f34d172c47df"
     },
     {
       "schemaVersion": 1,
@@ -6621,7 +6621,7 @@ export const RTG_2026_M19: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "ceeef3d1e6fb1086ab81ce671773c83ea2332a5903d9caa470c9ac1ca4a56ceb"
+      "materialSha256": "7245201d4f65e47d4471b5f1d8795e461baa7307c2bdc1870da2f34d172c47df"
     },
     {
       "schemaVersion": 1,
@@ -6630,7 +6630,7 @@ export const RTG_2026_M19: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "ceeef3d1e6fb1086ab81ce671773c83ea2332a5903d9caa470c9ac1ca4a56ceb"
+      "materialSha256": "7245201d4f65e47d4471b5f1d8795e461baa7307c2bdc1870da2f34d172c47df"
     }
   ],
   "promotedAt": "2026-11-06T00:00:00.000Z",
