@@ -1,0 +1,49 @@
+jest castStandard.test.tsx -t "retrato do paciente", Node 20.20.2, 2026-12-24
+
+VERMELHO: com a regra da main (ed494977)
+    ✓ Dona Marta usa o retrato da paciente
+    ✓ Ms. Marta usa o retrato da paciente
+    ✓ Ms Marta usa o retrato da paciente
+    ✓ Sra. Marta usa o retrato da paciente
+    ✓ Sra Marta usa o retrato da paciente (1 ms)
+    ✕ Paula, sem tratamento no nome, usa o retrato da paciente
+    ✕ Carla, sem tratamento no nome, usa o retrato da paciente
+    ✕  paula , sem tratamento no nome, usa o retrato da paciente
+    ✓ Seu Jorge fica com o retrato do senhor
+    ✓ Mr. Jorge fica com o retrato do senhor (1 ms)
+    ✓ Mr Jorge fica com o retrato do senhor
+    ✓ Sr. Jorge fica com o retrato do senhor
+    ✓ Sr Jorge fica com o retrato do senhor
+    ✓ Paulo fica com o retrato do senhor
+    ✓ Carlos fica com o retrato do senhor
+    ✓ undefined fica com o retrato do senhor
+    ✓  fica com o retrato do senhor
+    ✓ o tratamento só vale para o paciente (1 ms)
+    Expected: "paciente-dona"
+    Received: "paciente"
+    Expected: "paciente-dona"
+    Received: "paciente"
+    Expected: "paciente-dona"
+    Received: "paciente"
+Tests:       3 failed, 66 skipped, 15 passed, 84 total
+
+VERDE: com Paula e Carla reconhecidas pelo nome
+    ✓ Dona Marta usa o retrato da paciente (1 ms)
+    ✓ Ms. Marta usa o retrato da paciente (1 ms)
+    ✓ Ms Marta usa o retrato da paciente
+    ✓ Sra. Marta usa o retrato da paciente
+    ✓ Sra Marta usa o retrato da paciente
+    ✓ Paula, sem tratamento no nome, usa o retrato da paciente
+    ✓ Carla, sem tratamento no nome, usa o retrato da paciente
+    ✓  paula , sem tratamento no nome, usa o retrato da paciente
+    ✓ Seu Jorge fica com o retrato do senhor
+    ✓ Mr. Jorge fica com o retrato do senhor (1 ms)
+    ✓ Mr Jorge fica com o retrato do senhor
+    ✓ Sr. Jorge fica com o retrato do senhor
+    ✓ Sr Jorge fica com o retrato do senhor
+    ✓ Paulo fica com o retrato do senhor
+    ✓ Carlos fica com o retrato do senhor
+    ✓ undefined fica com o retrato do senhor
+    ✓  fica com o retrato do senhor (1 ms)
+    ✓ o tratamento só vale para o paciente
+Tests:       66 skipped, 18 passed, 84 total
