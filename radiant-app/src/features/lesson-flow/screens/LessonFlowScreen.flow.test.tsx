@@ -27,6 +27,7 @@ import { ChoiceOption } from '../../../components/ui/ChoiceOption';
 import { EXPOSICAO } from '../../../test/fixtures/syntheticLessons';
 import { AppConfig } from '../../../config';
 import { LessonSummary } from '../../quiz/components/LessonSummary';
+import { videoAlt } from '../../../localization/diagramCopy';
 import { LocalizationProvider } from '../../../localization/localization';
 import { resetActiveLocale } from '../../../localization/activeLocale';
 import { INTERACTION_FAMILY_FIXTURES } from '../../../test/fixtures/interactionFamilyFixtures';
@@ -2699,6 +2700,23 @@ describe('Frente C — aula ampla com diálogo, retorno, sequência e pista', ()
     const ordem = screen.toJSON() ? JSON.stringify(screen.toJSON()) : '';
     expect(ordem.indexOf('Ele diz o que examinar')).toBeLessThan(ordem.indexOf('diagram-frame'));
     expect(ordem.indexOf('diagram-frame')).toBeLessThan(ordem.indexOf('lesson-key-points'));
+  });
+
+  it('o conceito com vídeo mostra o vídeo entre o corpo e os pontos-chave, com a descrição dele', async () => {
+    const aula = aulaAmpla();
+    const concept = aula.steps[1];
+    if (concept.kind !== 'presentation') throw new Error('o segundo passo é o conceito');
+    concept.payload.video = 'inverso-do-quadrado';
+    mockedLessonFlowService.getActivityById.mockReturnValue(aula);
+    await abrir();
+    fireEvent.press(screen.getByText('Continuar'));
+    fireEvent.press(screen.getByText('Continuar'));
+    fireEvent.press(screen.getByText('Continuar'));
+    await screen.findByText('O pedido orienta o exame');
+    expect(screen.getByLabelText(videoAlt['pt-BR']['inverso-do-quadrado'])).toBeTruthy();
+    const ordem = JSON.stringify(screen.toJSON());
+    expect(ordem.indexOf('Ele diz o que examinar')).toBeLessThan(ordem.indexOf('explainer-video'));
+    expect(ordem.indexOf('explainer-video')).toBeLessThan(ordem.indexOf('lesson-key-points'));
   });
 
   it('(d) a cena de abertura revela uma fala por toque, na ordem, com o nome de quem fala, e o botão continua ao alcance', async () => {

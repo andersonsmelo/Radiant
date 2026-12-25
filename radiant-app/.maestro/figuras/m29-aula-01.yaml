@@ -39,4 +39,4 @@ tags:
 - tapOn: 'Conferir resposta'
 - tapOn: 'Continuar'
 - assertVisible: 'Passo 4 de 8'
-- takeScreenshot: 'figura-relaxacao-t1-t2-m29-aula-01-passo4'
+- takeScreenshot: 'figura-relaxacao-t1-t2-m29-aula-01'

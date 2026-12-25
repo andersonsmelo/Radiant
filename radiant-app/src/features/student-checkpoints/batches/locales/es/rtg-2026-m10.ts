@@ -7,7 +7,7 @@ export const RTG_2026_M10_ES: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m10",
   "contentVersion": "rtg-2026-m10-v1",
   "locale": "es",
-  "materialSha256": "7cf353fe4a59e5513af542ac4dca4524809ce8f052bc33d472433f40e41d268d",
+  "materialSha256": "9087c9ea145f7e6577af4567eba8b9ba8a1b135c909e95a6a0c58f414b646917",
   "presentation": {
     "title": "Anatomía seccional y fundamentos de TC",
     "description": "Lee el cuerpo en cortes y sigue la tomografía computarizada desde la radiografía localizadora hasta la serie reconstruida: orientación, ventanas, espesor de corte e indicadores de dosis como salida del equipo.",

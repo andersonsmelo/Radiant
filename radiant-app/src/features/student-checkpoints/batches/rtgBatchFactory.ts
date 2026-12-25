@@ -53,7 +53,7 @@ export type RtgInteractionSource = RtgInteractionBase & (
 export type RtgLessonSource = {
     id: string; code: string; title: string; objective: string; competency: string; minutes?: number;
     scene: { setting: string; lines: LessonDialogueLine[] };
-    concept: { title: string; body: string; keyPoints: string[]; visual?: string };
+    concept: { title: string; body: string; keyPoints: string[]; visual?: string; video?: string };
     interactions: RtgInteractionSource[];
     closing: { title: string; body: string; line?: LessonDialogueLine };
     checkpoint: RtgChoiceItem[];
@@ -332,6 +332,7 @@ export function buildRtgBatch(
             { kind: 'presentation', id: id('step', slug, 'conceito'), role: 'concept', payload: {
                 title: lesson.concept.title, body: lesson.concept.body, keyPoints: lesson.concept.keyPoints,
                 ...(lesson.concept.visual !== undefined ? { visual: lesson.concept.visual } : {}),
+                ...(lesson.concept.video !== undefined ? { video: lesson.concept.video } : {}),
             } },
             ...interactionSteps,
             { kind: 'presentation', id: id('step', slug, 'fecho'), role: 'closing', payload: {

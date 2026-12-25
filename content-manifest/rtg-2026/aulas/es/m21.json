@@ -1177,7 +1177,7 @@
           "Es un indicador del equipo, no la dosis del paciente.",
           "Las dudas sobre el valor se llevan a la persona responsable."
         ],
-        "visual": "produto-dose-area"
+        "video": "produto-dose-area"
       },
       "interactions": [
         {
@@ -1511,12 +1511,13 @@
       },
       "concept": {
         "title": "Distancia y capas, en fracciones",
-        "body": "En este modelo, una fuente puntual emite radiación y la lectura relativa cae con el cuadrado de la distancia (ley del inverso del cuadrado): a 2 m queda un cuarto de la lectura de 1 m, y a 3 m, un noveno. El blindaje se cuenta en capas hemirreductoras (CHR): cada capa deja pasar la mitad. Dos capas dejan un cuarto y tres dejan un octavo. Estas lecturas son fracciones del valor inicial, no dosis de nadie. Esto aplica solo a este modelo simplificado, no a un haz clínico real.",
+        "body": "En este modelo, una fuente puntual emite radiación y la lectura relativa cae con el cuadrado de la distancia: a 2 m queda un cuarto de la lectura de 1 m, y a 3 m, un noveno. El blindaje se cuenta en capas hemirreductoras (CHR): cada capa deja pasar la mitad. Dos capas dejan un cuarto y tres, un octavo. Estas lecturas son fracciones de la inicial, no dosis. Vale solo para este modelo simplificado, no para un haz real.",
         "keyPoints": [
           "Distancia: la lectura disminuye con el cuadrado de la distancia.",
           "Cada capa hemirreductora deja pasar la mitad.",
           "Lectura relativa solo en este modelo, no es una dosis."
-        ]
+        ],
+        "video": "inverso-do-quadrado"
       },
       "interactions": [
         {

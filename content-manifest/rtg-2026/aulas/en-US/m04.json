@@ -827,7 +827,8 @@
           "Thicker or denser material increases attenuation.",
           "A larger field produces more scatter and reduces contrast.",
           "Scatter travels in all directions, including toward the staff."
-        ]
+        ],
+        "video": "feixe-atenuando"
       },
       "interactions": [
         {

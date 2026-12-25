@@ -122,7 +122,7 @@
           "Short time: the curve gets there fast. Long time: it takes longer.",
           "In the same interval, short T1 reaches the next pulse with more magnetization. Long T2 still has signal when the echo is read."
         ],
-        "visual": "relaxacao-t1-t2"
+        "video": "relaxacao-t1-t2"
       },
       "interactions": [
         {
@@ -460,7 +460,7 @@
           "TE: from the pulse to the center of the echo. It is the short bracket.",
           "TR: from one pulse to the next pulse. It is the long bracket."
         ],
-        "visual": "linha-do-tempo-tr-te"
+        "video": "linha-do-tempo-tr-te"
       },
       "interactions": [
         {

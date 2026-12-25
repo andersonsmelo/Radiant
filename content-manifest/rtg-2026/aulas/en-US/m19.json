@@ -435,7 +435,7 @@
           "Ripple is how much the voltage fluctuates.",
           "High-frequency generator: very low ripple."
         ],
-        "visual": "retificacao-de-onda"
+        "video": "retificacao-de-onda"
       },
       "interactions": [
         {
@@ -757,7 +757,7 @@
           "High voltage accelerates the released electrons.",
           "Hotter filament means higher tube current."
         ],
-        "visual": "tubo-emitindo"
+        "video": "tubo-emitindo"
       },
       "interactions": [
         {
@@ -1104,7 +1104,7 @@
           "The disk rotates to spread heat around the ring.",
           "Smaller focal spot means more concentrated heat."
         ],
-        "visual": "anodo-giratorio"
+        "video": "anodo-giratorio"
       },
       "interactions": [
         {

@@ -34,6 +34,13 @@ test('documento mínimo com números contados à mão', () => {
   assert.equal(r.metas.meta4.abaixo.length, 0);
 });
 
+test('vídeo no conceito conta como visual', () => {
+  const comVideo = lesson(null, ['multiple-choice']);
+  comVideo.concept.video = 'inverso-do-quadrado';
+  const { trilha } = inventory([{ unit: { id: 'zz' }, lessons: [comVideo] }]);
+  assert.deepEqual([trilha.aulasVisual, trilha.passosTexto], [1, 2]);
+});
+
 test('aula sem passo visual e unidade com poucas famílias', () => {
   const r = inventory([{ unit: { id: 'yy' }, lessons: [lesson(null, ['multiple-choice', 'sort', 'sort', 'order', 'case-decision'])] }]);
   assert.equal(r.unidades[0].aulasVisual, 0);

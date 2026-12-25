@@ -229,7 +229,8 @@
           "Conversión indirecta: rayos X, luego luz y carga. Directa: carga a partir de rayos X.",
           "La señal se digitaliza, se corrige y se procesa antes de mostrarse en pantalla.",
           "Adquisición, procesamiento y visualización son etapas separadas."
-        ]
+        ],
+        "video": "detector-convertendo"
       },
       "interactions": [
         {

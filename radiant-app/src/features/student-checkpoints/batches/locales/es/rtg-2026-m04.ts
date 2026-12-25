@@ -7,7 +7,7 @@ export const RTG_2026_M04_ES: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m04",
   "contentVersion": "rtg-2026-m04-v1",
   "locale": "es",
-  "materialSha256": "dda43645e3092cb3787c86349ac691ad7a546a5f0a0904b19d50a6310ddfe835",
+  "materialSha256": "e10539684be11cd8ec1f6968a71d53f83e35db281ee7046a244fcc92303ed8d3",
   "presentation": {
     "title": "Radiación, interacción y protección",
     "description": "De la producción de rayos X al detector: interacciones con la materia, efectos biológicos, principios de protección radiológica y cuándo detenerse y llamar al equipo.",

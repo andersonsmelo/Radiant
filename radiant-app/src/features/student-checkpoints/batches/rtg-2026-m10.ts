@@ -6,7 +6,7 @@ export const RTG_2026_M10: ProductionBatchV1 = {
   "schemaVersion": 1,
   "state": "promoted",
   "batchId": "batch:rtg-2026:m10",
-  "materialSha256": "dabc3866d0dad15b150d063f72346881c6aadda67bedfaa1a7fae48a60d6059f",
+  "materialSha256": "172f5fab5c83fac4e6a9b0018afc020b83f145a37b83718af27bcf6b998dfe90",
   "trackId": "track:rtg-2026:m10",
   "unitId": "unit:rtg-2026:m10",
   "contentVersion": "rtg-2026-m10-v1",
@@ -804,7 +804,8 @@ export const RTG_2026_M10: ProductionBatchV1 = {
               "Tubo e detectores giram juntos; a mesa desloca o paciente.",
               "O localizador define onde a varredura começa e termina.",
               "O corte é reconstruído pelo computador a partir das medidas."
-            ]
+            ],
+            "video": "corte-tomografico-girando"
           }
         },
         {
@@ -6127,7 +6128,7 @@ export const RTG_2026_M10: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "dabc3866d0dad15b150d063f72346881c6aadda67bedfaa1a7fae48a60d6059f"
+      "materialSha256": "172f5fab5c83fac4e6a9b0018afc020b83f145a37b83718af27bcf6b998dfe90"
     },
     {
       "schemaVersion": 1,
@@ -6136,7 +6137,7 @@ export const RTG_2026_M10: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "dabc3866d0dad15b150d063f72346881c6aadda67bedfaa1a7fae48a60d6059f"
+      "materialSha256": "172f5fab5c83fac4e6a9b0018afc020b83f145a37b83718af27bcf6b998dfe90"
     },
     {
       "schemaVersion": 1,
@@ -6145,7 +6146,7 @@ export const RTG_2026_M10: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "dabc3866d0dad15b150d063f72346881c6aadda67bedfaa1a7fae48a60d6059f"
+      "materialSha256": "172f5fab5c83fac4e6a9b0018afc020b83f145a37b83718af27bcf6b998dfe90"
     },
     {
       "schemaVersion": 1,
@@ -6154,7 +6155,7 @@ export const RTG_2026_M10: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "dabc3866d0dad15b150d063f72346881c6aadda67bedfaa1a7fae48a60d6059f"
+      "materialSha256": "172f5fab5c83fac4e6a9b0018afc020b83f145a37b83718af27bcf6b998dfe90"
     },
     {
       "schemaVersion": 1,
@@ -6163,7 +6164,7 @@ export const RTG_2026_M10: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "dabc3866d0dad15b150d063f72346881c6aadda67bedfaa1a7fae48a60d6059f"
+      "materialSha256": "172f5fab5c83fac4e6a9b0018afc020b83f145a37b83718af27bcf6b998dfe90"
     },
     {
       "schemaVersion": 1,
@@ -6172,7 +6173,7 @@ export const RTG_2026_M10: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "dabc3866d0dad15b150d063f72346881c6aadda67bedfaa1a7fae48a60d6059f"
+      "materialSha256": "172f5fab5c83fac4e6a9b0018afc020b83f145a37b83718af27bcf6b998dfe90"
     }
   ],
   "promotedAt": "2026-11-06T00:00:00.000Z",

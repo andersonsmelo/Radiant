@@ -7,7 +7,7 @@ export const RTG_2026_M29_ES: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m29",
   "contentVersion": "rtg-2026-m29-v1",
   "locale": "es",
-  "materialSha256": "8ee4f5ee0ade3a11c924d550bd3a8a2caaded449cfb270dfde57f67eb60038e0",
+  "materialSha256": "659d64bef92d455dd5ba60ee7a4ed1269744fff0b3dd37fff1f68654e9f8b3f0",
   "presentation": {
     "title": "Secuencias de RM, contraste y artefactos básicos",
     "description": "Profundiza en qué cambia en una imagen de RM: curvas T1 y T2, intervalos TR y TE, brillo de cada ponderación, supresión grasa y tres artefactos comunes con el equipo.",

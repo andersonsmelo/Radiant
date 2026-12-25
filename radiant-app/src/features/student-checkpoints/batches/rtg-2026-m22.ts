@@ -6,7 +6,7 @@ export const RTG_2026_M22: ProductionBatchV1 = {
   "schemaVersion": 1,
   "state": "promoted",
   "batchId": "batch:rtg-2026:m22",
-  "materialSha256": "676168556e58a0e639c17e9e6f20ef347fe8af407264c0dfc0df616b8d8f5de3",
+  "materialSha256": "c1fad6ed60bd537f562cc4bde2f595dd8ef8879904833871b61d63f16b02d2bb",
   "trackId": "track:rtg-2026:m22",
   "unitId": "unit:rtg-2026:m22",
   "contentVersion": "rtg-2026-m22-v1",
@@ -164,7 +164,7 @@ export const RTG_2026_M22: ProductionBatchV1 = {
               "O sentido do valor depende do sistema: onde ele cai com a exposição, as pontas se invertem.",
               "Imagem estranha: descreva o campo e o aspecto, e chame a equipe."
             ],
-            "visual": "histograma-e-lut"
+            "video": "histograma-e-lut"
           }
         },
         {
@@ -527,7 +527,7 @@ export const RTG_2026_M22: ProductionBatchV1 = {
               "Suavização: fundo mais liso, detalhe fino mais fundido.",
               "O grau de cada filtro segue o protocolo do serviço."
             ],
-            "visual": "realce-e-suavizacao"
+            "video": "realce-e-suavizacao"
           }
         },
         {
@@ -1628,7 +1628,7 @@ export const RTG_2026_M22: ProductionBatchV1 = {
               "Quanto e quando comprimir com perda: o serviço define.",
               "Confira o cabeçalho e a própria imagem."
             ],
-            "visual": "compressao-de-imagem"
+            "video": "compressao-de-imagem"
           }
         },
         {
@@ -6834,7 +6834,7 @@ export const RTG_2026_M22: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "676168556e58a0e639c17e9e6f20ef347fe8af407264c0dfc0df616b8d8f5de3"
+      "materialSha256": "c1fad6ed60bd537f562cc4bde2f595dd8ef8879904833871b61d63f16b02d2bb"
     },
     {
       "schemaVersion": 1,
@@ -6843,7 +6843,7 @@ export const RTG_2026_M22: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "676168556e58a0e639c17e9e6f20ef347fe8af407264c0dfc0df616b8d8f5de3"
+      "materialSha256": "c1fad6ed60bd537f562cc4bde2f595dd8ef8879904833871b61d63f16b02d2bb"
     },
     {
       "schemaVersion": 1,
@@ -6852,7 +6852,7 @@ export const RTG_2026_M22: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "676168556e58a0e639c17e9e6f20ef347fe8af407264c0dfc0df616b8d8f5de3"
+      "materialSha256": "c1fad6ed60bd537f562cc4bde2f595dd8ef8879904833871b61d63f16b02d2bb"
     },
     {
       "schemaVersion": 1,
@@ -6861,7 +6861,7 @@ export const RTG_2026_M22: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "676168556e58a0e639c17e9e6f20ef347fe8af407264c0dfc0df616b8d8f5de3"
+      "materialSha256": "c1fad6ed60bd537f562cc4bde2f595dd8ef8879904833871b61d63f16b02d2bb"
     },
     {
       "schemaVersion": 1,
@@ -6870,7 +6870,7 @@ export const RTG_2026_M22: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "676168556e58a0e639c17e9e6f20ef347fe8af407264c0dfc0df616b8d8f5de3"
+      "materialSha256": "c1fad6ed60bd537f562cc4bde2f595dd8ef8879904833871b61d63f16b02d2bb"
     },
     {
       "schemaVersion": 1,
@@ -6879,7 +6879,7 @@ export const RTG_2026_M22: ProductionBatchV1 = {
       "reviewerRole": "ai-review-delegated",
       "reviewerRef": "claude-fable-5.1:ADR-2026-11-05",
       "decidedAt": "2026-11-06T00:00:00.000Z",
-      "materialSha256": "676168556e58a0e639c17e9e6f20ef347fe8af407264c0dfc0df616b8d8f5de3"
+      "materialSha256": "c1fad6ed60bd537f562cc4bde2f595dd8ef8879904833871b61d63f16b02d2bb"
     }
   ],
   "promotedAt": "2026-11-06T00:00:00.000Z",

@@ -226,7 +226,8 @@
       "concept": {
         "title": "O que o feixe perde e para onde vai",
         "body": "Atenuação é a redução do feixe ao atravessar a matéria, por absorção e por espalhamento. Material mais denso ou mais espesso atenua mais; é isso que cria as sombras da imagem. A radiação espalhada sai em todas as direções e reduz o contraste. Ela aumenta com o volume de tecido irradiado, com o tamanho do campo e com a tensão do tubo. Fechar a colimação reduz o espalhamento. A grade barra parte dele antes do detector, mas absorve feixe primário e aumenta a dose no paciente. Em fluoroscopia, o espalhamento vindo do paciente é a principal fonte de dose da equipe. São relações qualitativas, não valores de protocolo.",
-        "keyPoints": ["Mais espessura ou densidade, mais atenuação.", "Campo maior, mais espalhamento e menos contraste.", "O espalhamento sai em todas as direções, inclusive para a equipe."] },
+        "keyPoints": ["Mais espessura ou densidade, mais atenuação.", "Campo maior, mais espalhamento e menos contraste.", "O espalhamento sai em todas as direções, inclusive para a equipe."],
+        "video": "feixe-atenuando" },
       "interactions": [
         { "id": "i1", "type": "multiple-choice", "role": "prerequisite",
           "prompt": "Na aula anterior, qual efeito você ligou à origem da radiação espalhada?",

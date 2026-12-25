@@ -1177,7 +1177,7 @@
           "É indicador do equipamento, e não dose do paciente.",
           "Dúvida sobre o valor: leve ao responsável pelo caso."
         ],
-        "visual": "produto-dose-area"
+        "video": "produto-dose-area"
       },
       "interactions": [
         {
@@ -1516,7 +1516,8 @@
           "Distância: a leitura cai com o quadrado dela.",
           "Cada camada semirredutora deixa passar metade.",
           "Leitura relativa, só neste esquema, e não dose."
-        ]
+        ],
+        "video": "inverso-do-quadrado"
       },
       "interactions": [
         {

@@ -18,7 +18,7 @@ function unidade(doc) {
   let aulasVisual = 0, passosTexto = 0, interacoes = 0;
   const semVisual = [];
   doc.lessons.forEach((l, idx) => {
-    const conceitoVisual = l.concept?.visual !== undefined;
+    const conceitoVisual = (l.concept?.visual ?? l.concept?.video) !== undefined;
     let visual = conceitoVisual;
     passosTexto += 2 + (conceitoVisual ? 0 : 1);
     for (const i of l.interactions) {

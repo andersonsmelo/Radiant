@@ -53,6 +53,17 @@ test('paridade reprova troca de índice de categoria em categorize', () => {
   assert.ok(errors.some(e => e.includes('índice de categoria diverge')));
 });
 
+test('paridade do vídeo do conceito: ausente ou trocado na tradução reprova, na aula e no lote', () => {
+  const doc = video => { const unit = JSON.parse(formatsText); delete unit.lessons[0].concept.visual; if (video) unit.lessons[0].concept.video = video; return unit; };
+  const build = source => factory.buildRtgBatch(source, []).batch;
+  const base = doc('inverso-do-quadrado');
+  assert.deepEqual(validateSourceParity(base, doc('inverso-do-quadrado')), []);
+  for (const other of [undefined, 'mediana-em-fila']) {
+    assert.ok(validateSourceParity(base, doc(other)).some(error => /concept\.video diverge/.test(error)));
+    assert.notDeepEqual(validateBatchParity(build(base), build(doc(other))), []);
+  }
+});
+
 test('paridade do explainer: traduz textos, reprova passo a menos e vídeo trocado', () => {
   const doc = () => JSON.parse(formatsText);
   const explainerOf = unit => unit.lessons.flatMap(lesson => lesson.interactions).find(item => item.type === 'explainer');

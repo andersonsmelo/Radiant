@@ -7,7 +7,7 @@ export const RTG_2026_M32_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m32",
   "contentVersion": "rtg-2026-m32-v1",
   "locale": "en-US",
-  "materialSha256": "c80183ea72d12bcb4c265816a60248ad4eccb7f2866b816f6a2c428a8f20eb69",
+  "materialSha256": "4bb8552325deeb6e7098f8dd02d76fd9b4f046f359c893c4f7760b6f7628e381",
   "presentation": {
     "title": "Equipment Quality Control and DRLs",
     "description": "See what is tested on an x-ray unit (beam, alignment, detector, monitor), what to do when a test fails, and what diagnostic reference levels are—and are not—for.",

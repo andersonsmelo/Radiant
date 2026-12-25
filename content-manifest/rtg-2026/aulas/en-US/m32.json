@@ -104,7 +104,7 @@
           "Constancy: repeats measurements and compares them against the baseline.",
           "After maintenance: confirms whether the issue was resolved."
         ],
-        "visual": "ciclo-de-testes"
+        "video": "ciclo-de-testes"
       },
       "interactions": [
         {

@@ -7,7 +7,7 @@ export const RTG_2026_M10_EN_US: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m10",
   "contentVersion": "rtg-2026-m10-v1",
   "locale": "en-US",
-  "materialSha256": "2570580eef19d36635ba0cdc2cff2d8857672fbf4df9c6bcb185360d3bb59d8c",
+  "materialSha256": "7c83b73a8f5f2ef4b226c5fe8c4d5c7c94560a5c191cc40f743a7010f20c1570",
   "presentation": {
     "title": "Cross-Sectional Anatomy and CT Basics",
     "description": "Read the body in slices and follow CT from scout to reconstructed series: orientation, windowing, slice thickness, and dose indicators as scanner output.",

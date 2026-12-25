@@ -7,7 +7,7 @@ export const RTG_2026_M22_ES: RtgUnitLocaleOverlay = {
   "unitId": "unit:rtg-2026:m22",
   "contentVersion": "rtg-2026-m22-v1",
   "locale": "es",
-  "materialSha256": "001ea5fca80e5c6ca10f25dd142dc2fa236dd9c9455b3a20beb60009e0c336b4",
+  "materialSha256": "3806834f9b52a083e11567e6bd30de8b430c2e0c25a1a06a16a20db3f89c29b1",
   "presentation": {
     "title": "Procesamiento, visualización e informática de la imagen",
     "description": "Qué hace el sistema antes de mostrar una imagen, cómo la exhibe el monitor y cómo viajan los estudios, incluidas copias y caídas del sistema, dentro de tu rol: observar, informar y seguir el procedimiento.",

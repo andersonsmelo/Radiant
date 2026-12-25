@@ -537,11 +537,13 @@ export function lintUnit(doc, { images = [], figureTargets = defaultFigureTarget
     });
     text(`${w}.concept.title`, lesson.concept?.title, { max: 60 });
     text(`${w}.concept.body`, lesson.concept?.body, { min: 120 });
-    if (lesson.concept && typeof lesson.concept === 'object') errors.push(...keyErrors(`${w}.concept`, lesson.concept, ['title', 'body', 'keyPoints', 'visual']));
-    // Com diagrama, o corpo cede espaço a ele: 80 palavras nas unidades novas.
-    const visual = lesson.concept?.visual;
+    if (lesson.concept && typeof lesson.concept === 'object') errors.push(...keyErrors(`${w}.concept`, lesson.concept, ['title', 'body', 'keyPoints', 'visual', 'video']));
+    // Com diagrama ou vídeo, o corpo cede espaço a ele: 80 palavras nas unidades novas.
+    const { visual, video } = lesson.concept ?? {};
     if (visual !== undefined && !(typeof visual === 'string' && Object.hasOwn(DIAGRAMS, visual))) err(`${w}.concept.visual`, `diagrama fora do registro: ${visual}`);
-    const bodyLimit = visual !== undefined && !LEGACY_UNITS.includes(unit.id) ? 80 : 110;
+    if (video !== undefined && !animations.some((entry) => entry.id === video)) err(`${w}.concept.video`, `vídeo fora do cadastro: ${video}`);
+    if (visual !== undefined && video !== undefined) err(`${w}.concept`, 'use visual ou video, não os dois');
+    const bodyLimit = (visual ?? video) !== undefined && !LEGACY_UNITS.includes(unit.id) ? 80 : 110;
     if (words(lesson.concept?.body) > bodyLimit) err(`${w}.concept.body`, `${words(lesson.concept.body)} palavras (máx. ${bodyLimit}${bodyLimit === 80 ? ' com visual' : ''})`);
     if (!Array.isArray(lesson.concept?.keyPoints) || lesson.concept.keyPoints.length < 2 || lesson.concept.keyPoints.length > 3) err(`${w}.concept.keyPoints`, 'de 2 a 3 pontos');
     text(`${w}.closing.title`, lesson.closing?.title, { max: 60 });

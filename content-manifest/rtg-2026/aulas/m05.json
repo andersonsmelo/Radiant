@@ -229,7 +229,8 @@
           "Indireta: raios X viram luz e depois carga. Direta: raios X viram carga.",
           "Depois de digitalizado, o sinal é corrigido e processado antes de aparecer na tela.",
           "Aquisição, processamento e exibição são etapas separadas."
-        ]
+        ],
+        "video": "detector-convertendo"
       },
       "interactions": [
         {

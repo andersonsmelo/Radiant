@@ -827,7 +827,8 @@
           "Un material más grueso o denso aumenta la atenuación.",
           "Un campo más grande genera más radiación dispersa y reduce el contraste.",
           "La radiación dispersa viaja en todas direcciones, incluso hacia el personal."
-        ]
+        ],
+        "video": "feixe-atenuando"
       },
       "interactions": [
         {

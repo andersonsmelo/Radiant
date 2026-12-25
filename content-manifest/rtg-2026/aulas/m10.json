@@ -458,7 +458,8 @@
           "Tubo e detectores giram juntos; a mesa desloca o paciente.",
           "O localizador define onde a varredura começa e termina.",
           "O corte é reconstruído pelo computador a partir das medidas."
-        ]
+        ],
+        "video": "corte-tomografico-girando"
       },
       "interactions": [
         {

@@ -48,7 +48,8 @@
           "Objeto mais longe do detector: imagem maior.",
           "Fonte mais longe do detector: menos ampliação.",
           "Fonte pontual: a intensidade cai com o quadrado da distância."
-        ]
+        ],
+        "video": "foco-e-penumbra"
       },
       "interactions": [
         {
@@ -492,7 +493,8 @@
           "Campo certo: alvo inteiro, margem mínima.",
           "Colimar reduz área irradiada e espalhamento.",
           "Recorte na tela não desfaz a exposição."
-        ]
+        ],
+        "video": "colimador-abrindo"
       },
       "interactions": [
         {

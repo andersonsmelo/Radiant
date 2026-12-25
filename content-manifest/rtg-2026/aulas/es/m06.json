@@ -161,7 +161,8 @@
           "Aleja el objeto del detector y su imagen se agranda.",
           "Aleja la fuente del detector y la magnificación disminuye.",
           "Para una fuente puntual, la intensidad sigue la ley del inverso del cuadrado."
-        ]
+        ],
+        "video": "foco-e-penumbra"
       },
       "interactions": [
         {
@@ -1169,7 +1170,8 @@
           "Incluye todo el objetivo con el menor margen extra posible.",
           "La colimación reduce el área irradiada y la radiación dispersa.",
           "Recortar después no deshace una exposición."
-        ]
+        ],
+        "video": "colimador-abrindo"
       },
       "interactions": [
         {
